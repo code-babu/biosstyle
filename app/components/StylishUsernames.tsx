@@ -1,5 +1,5 @@
 import * as React from "react"
-import { useMemo, useState } from "react"
+import { useMemo, useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import {
   RefreshCw,
@@ -33,17 +33,23 @@ const StylishUsernames: React.FC = () => {
   const [cat, setCat] = useState<string>("all")
   const [seed, setSeed] = useState<number>(0)
   const [copied, setCopied] = useState<string | null>(null)
+  const [list, setList] = useState<Username[]>([])
+  const [isHydrated, setIsHydrated] = useState<boolean>(false)
 
-  const list = useMemo((): Username[] => {
+  useEffect(() => {
+    setIsHydrated(true)
+  }, [])
+
+  useEffect(() => {
+    if (!isHydrated) return
+
     const filtered =
       cat === "all"
         ? USERNAMES
         : USERNAMES.filter((u: Username) => u.category === cat)
 
-    return shuffle(filtered).slice(0, 12)
-
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cat, seed])
+    setList(shuffle(filtered).slice(0, 12))
+  }, [cat, seed, isHydrated])
 
   const copy = async (name: string): Promise<void> => {
     try {
