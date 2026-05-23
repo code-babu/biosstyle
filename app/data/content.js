@@ -1,5 +1,4 @@
 
-// Static curated SEO content for the Instagram content platform
 
 import {
   Sparkles, Quote, Hash, Image as ImageIcon, Type, Users, Wand2, Smile,

@@ -91,7 +91,7 @@ const Footer: React.FC = () => {
 
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-zinc-500">
-            © {new Date().getFullYear()} neongram. All trademarks
+            © {new Date().getFullYear()} biosstyle. All trademarks
             belong to their respective owners. Not affiliated with
             Instagram.
           </p>

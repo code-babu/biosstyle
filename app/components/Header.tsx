@@ -36,8 +36,8 @@ const Header: React.FC = () => {
     <header
       data-testid="site-header"
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled
-          ? "glass-strong shadow-[0_8px_30px_rgba(0,0,0,0.5)]"
-          : "bg-transparent"
+        ? "glass-strong shadow-[0_8px_30px_rgba(0,0,0,0.5)]"
+        : "bg-transparent"
         }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center gap-4">
@@ -52,7 +52,7 @@ const Header: React.FC = () => {
           </div>
 
           <span className="font-display font-extrabold text-xl tracking-tight">
-            neon<span className="text-gradient-neon">gram</span>
+            bios<span className="text-gradient-neon">style</span>
           </span>
         </Link>
 
