@@ -12,9 +12,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
   title: "BiosStyle - Instagram Bio Search Engine",
-  description: "Discover the best Instagram bios with BiosStyle, the ultimate search engine for creative and unique bio ideas. Find inspiration for your profile and stand out on Instagram!",
+  description:
+    "Discover the best Instagram bios with BiosStyle, the ultimate search engine for creative and unique bio ideas. Find inspiration for your profile and stand out on Instagram!",
 };
 
 export default function RootLayout({

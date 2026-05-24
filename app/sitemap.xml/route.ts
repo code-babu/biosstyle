@@ -1,0 +1,55 @@
+import { NextResponse } from 'next/server';
+import { CATEGORIES, NAV_LINKS, DP_GALLERY } from '../data/content';
+
+const SITE_URL = 'https://www.biosstyle.com';
+
+function escapeXml(unsafe: string) {
+    return unsafe
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+}
+
+export async function GET() {
+    const urls = new Set<string>();
+    urls.add(`${SITE_URL}/`);
+
+    NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
+    CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+
+    // Build XML sitemap with image entries for the DP gallery
+    let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
+    xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`;
+
+    for (const url of urls) {
+        xml += `<url>`;
+        xml += `<loc>${url}</loc>`;
+        xml += `<lastmod>${new Date().toISOString()}</lastmod>`;
+
+        // Attach images to the DP category page
+        if (url === `${SITE_URL}/category/dp`) {
+            for (const img of DP_GALLERY) {
+                xml += `<image:image>`;
+                xml += `<image:loc>${escapeXml(img.url)}</image:loc>`;
+                if (img.label) xml += `<image:caption>${escapeXml(img.label)}</image:caption>`;
+                if (img.keyword) xml += `<image:title>${escapeXml(img.keyword)}</image:title>`;
+                xml += `</image:image>`;
+            }
+        }
+
+        xml += `</url>`;
+    }
+
+    xml += `</urlset>`;
+
+    return new Response(xml, {
+        headers: {
+            'Content-Type': 'application/xml',
+            'Cache-Control': 's-maxage=3600, stale-while-revalidate=86400',
+        },
+    });
+}
+
+export const runtime = 'edge';

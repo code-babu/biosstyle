@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.biosstyle.com/sitemap.xml
+Host: https://www.biosstyle.com
