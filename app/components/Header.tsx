@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation"
 import { Search, Menu, X, Sparkles } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
 import { NAV_LINKS } from "@/data/content"
+import Image from "next/image"
 
 const Header: React.FC = () => {
   const [scrolled, setScrolled] = useState<boolean>(false)
@@ -48,7 +49,7 @@ const Header: React.FC = () => {
           className="flex items-center gap-2 shrink-0 group"
         >
           <div className="relative w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center shadow-[0_0_20px_rgba(255,79,216,0.5)] group-hover:scale-110 transition-transform">
-            <Sparkles className="w-4 h-4 text-white" strokeWidth={2.5} />
+            <Image src="/logo/transparent-logo.png" alt="BiosStyle Logo" width={32} height={32} />
           </div>
 
           <span className="font-display font-extrabold text-xl tracking-tight">

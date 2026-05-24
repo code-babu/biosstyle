@@ -7,6 +7,7 @@ import { Search, Sparkles, ArrowRight } from "lucide-react"
 import Marquee from "react-fast-marquee"
 import { useRouter } from "next/navigation"
 import { HERO_CHIPS } from "@/data/content"
+import Image from "next/image"
 
 const Hero: React.FC = () => {
   const [q, setQ] = useState<string>("")
@@ -34,6 +35,26 @@ const Hero: React.FC = () => {
         className="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-fuchsia-500/10 blur-3xl pointer-events-none"
         aria-hidden="true"
       />
+
+      {/* Centered Logo */}
+      <div className="relative flex justify-center mb-8">
+        <motion.div
+          animate={{ y: [0, -8, 0] }}
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        >
+          <Image
+            src="/logo/bs-logo.png"
+            alt="BiosStyle Logo"
+            width={200}
+            height={200}
+            priority
+          />
+        </motion.div>
+      </div>
 
       {/* Floating UI elements */}
       <motion.div
@@ -77,7 +98,7 @@ const Hero: React.FC = () => {
           className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs text-zinc-300 mb-6"
         >
           <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />
-          <span>12,000+ trending bios, captions & usernames</span>
+          <span>1000+ trending bios, captions & usernames</span>
         </motion.div>
 
         <motion.h1

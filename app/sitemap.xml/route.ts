@@ -1,4 +1,3 @@
-import { NextResponse } from 'next/server';
 import { CATEGORIES, NAV_LINKS, DP_GALLERY } from '../data/content';
 
 const SITE_URL = 'https://www.biosstyle.com';
