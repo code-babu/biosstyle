@@ -50,7 +50,7 @@ function useCountdown(targetDate: Date): CountdownState {
         };
     }, [targetDate]);
 
-    const [state, setState] = useState<CountdownState>(calc);
+    const [state, setState] = useState<CountdownState>({ days: "00", hours: "00", mins: "00", secs: "00" });
     useEffect(() => {
         setState(calc());
         const id = setInterval(() => setState(calc()), 1_000);
@@ -686,6 +686,7 @@ const styles: Record<string, CSSProperties> = {
     /* Notify */
     notifyRow: {
         display: "flex",
+        justifyContent: "center",
         gap: 10,
         width: "100%",
     },
