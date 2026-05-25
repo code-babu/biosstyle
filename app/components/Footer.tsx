@@ -1,6 +1,6 @@
 import * as React from "react"
-import Link from "next/link";
-import { Sparkles } from "lucide-react"
+import Link from "next/link"
+import Image from "next/image"
 import {
   FaInstagram,
   FaTwitter,
@@ -36,11 +36,17 @@ const Footer: React.FC = () => {
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center">
-                <Sparkles className="w-4 h-4 text-white" />
+                <div
+                  data-testid="logo-link"
+                  className="flex items-center gap-2 shrink-0 group"
+                >
+                  <div className="relative w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center shadow-[0_0_20px_rgba(255,79,216,0.5)] group-hover:scale-110 transition-transform">
+                    <Image src="/logo/transparent-logo.png" alt="BiosStyle Logo" width={32} height={32} />
+                  </div>
+                </div>
               </div>
-
               <span className="font-display font-extrabold text-xl">
-                neon<span className="text-gradient-neon">gram</span>
+                Bios<span className="text-gradient-neon">Style</span>
               </span>
             </Link>
 

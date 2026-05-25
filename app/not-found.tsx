@@ -161,10 +161,6 @@ function FeatureCardEl({ card }: { card: FeatureCard }) {
 /* ─── Main Component ─── */
 export default function NotFound() {
     const canvasRef = useRef<HTMLCanvasElement>(null);
-    const [submitted, setSubmitted] = useState(false);
-    const [oneSignalReady, setOneSignalReady] = useState(false);
-    const [subscribing, setSubscribing] = useState(false);
-
     const launchDateRef = useRef<Date | null>(null);
     if (launchDateRef.current === null) {
         const d = new Date();
@@ -174,46 +170,8 @@ export default function NotFound() {
     }
     const launchDate = launchDateRef.current!;
 
-    useEffect(() => {
-        if (typeof window === "undefined") return;
-
-        const checkOneSignal = () => {
-            const win = window as any;
-            if (win.OneSignal) {
-                setOneSignalReady(true);
-            }
-        };
-
-        checkOneSignal();
-        const interval = window.setInterval(() => {
-            checkOneSignal();
-            const win = window as any;
-            if (win.OneSignal) {
-                window.clearInterval(interval);
-            }
-        }, 250);
-
-        return () => window.clearInterval(interval);
-    }, []);
-
     useStarfield(canvasRef);
     const { days, hours, mins, secs } = useCountdown(launchDate);
-
-    const handleSubscribe = () => {
-        const OneSignal = (window as any).OneSignal;
-        if (!OneSignal) return;
-
-        setSubscribing(true);
-        OneSignal.push(() => {
-            if (typeof OneSignal.showSlidedownPrompt === "function") {
-                OneSignal.showSlidedownPrompt();
-            } else if (typeof OneSignal.registerForPushNotifications === "function") {
-                OneSignal.registerForPushNotifications();
-            }
-            setSubmitted(true);
-            setSubscribing(false);
-        });
-    };
 
     return (
         <>
@@ -341,8 +299,7 @@ export default function NotFound() {
                         <em style={{ fontStyle: "normal", color: "#fff", fontWeight: 400 }}>
                             getting a glow-up
                         </em>{" "}
-                        — our team is crafting something aesthetic for you. Drop your email
-                        and be the first to know when it drops. ✨
+                        — our team is crafting something aesthetic for you. Stay tuned for launch updates. ✨
                     </p>
 
                     {/* Glass card */}
@@ -361,25 +318,7 @@ export default function NotFound() {
 
                         <div style={styles.divider} />
 
-                        {/* Notify */}
-                        <p style={styles.sectionLabel}>Get notified when we launch</p>
 
-                        {submitted ? (
-                            <p style={styles.successMsg}>
-                                🎉 You're subscribed! We'll notify you when we launch.
-                            </p>
-                        ) : (
-                            <div className="notify-row-el" style={styles.notifyRow}>
-                                <button
-                                    className="notify-btn notify-btn-el"
-                                    onClick={handleSubscribe}
-                                    style={styles.notifyBtn}
-                                    disabled={!oneSignalReady || subscribing}
-                                >
-                                    {subscribing ? "Subscribing..." : "Subscribe"}
-                                </button>
-                            </div>
-                        )}
                     </div>
 
                     {/* Feature cards */}
@@ -689,6 +628,12 @@ const styles: Record<string, CSSProperties> = {
         justifyContent: "center",
         gap: 10,
         width: "100%",
+    },
+    notifyText: {
+        color: "#a1a1b0",
+        textAlign: "center",
+        fontSize: "0.95rem",
+        maxWidth: 360,
     },
     notifyInput: {
         flex: 1,
