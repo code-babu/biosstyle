@@ -6,12 +6,12 @@ import {
 } from 'lucide-react';
 
 export const NAV_LINKS = [
-  { label: 'Bios', href: '/category/bios' },
-  { label: 'Captions', href: '/category/captions' },
-  { label: 'Usernames', href: '/category/usernames' },
-  { label: 'DP', href: '/category/dp' },
-  { label: 'Fonts', href: '/category/fonts' },
-  { label: 'Tools', href: '/category/tools' },
+  { label: 'Bios', href: '/bios' },
+  { label: 'Captions', href: '/captions' },
+  { label: 'Usernames', href: '/usernames' },
+  { label: 'DP', href: '/dp' },
+  { label: 'Fonts', href: '/fonts' },
+  { label: 'Tools', href: '/tools' },
 ];
 
 export const HERO_CHIPS = [
