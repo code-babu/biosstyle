@@ -161,9 +161,9 @@ function FeatureCardEl({ card }: { card: FeatureCard }) {
 /* ─── Main Component ─── */
 export default function NotFound() {
     const canvasRef = useRef<HTMLCanvasElement>(null);
-    const [email, setEmail] = useState("");
     const [submitted, setSubmitted] = useState(false);
-    const [shake, setShake] = useState(false);
+    const [oneSignalReady, setOneSignalReady] = useState(false);
+    const [subscribing, setSubscribing] = useState(false);
 
     const launchDateRef = useRef<Date | null>(null);
     if (launchDateRef.current === null) {
@@ -174,17 +174,60 @@ export default function NotFound() {
     }
     const launchDate = launchDateRef.current!;
 
+    useEffect(() => {
+        if (typeof window === "undefined") return;
+
+        const initOneSignal = () => {
+            const OneSignal = (window as any).OneSignal || [];
+            (window as any).OneSignal = OneSignal;
+            OneSignal.push(() => {
+                OneSignal.init({
+                    appId: "8a8cc25e-829b-4e8c-b928-b45d3f833b19",
+                    safari_web_id: "web.onesignal.auto.379e9ba9-232a-4433-a939-20e3e6310530",
+                    notifyButton: {
+                        enable: true,
+                    },
+                });
+                setOneSignalReady(true);
+            });
+        };
+
+        const win = window as any;
+        win.OneSignal = win.OneSignal || [];
+
+        if (!(win.OneSignal instanceof Array)) {
+            initOneSignal();
+            return;
+        }
+
+        const script = document.createElement("script");
+        script.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+        script.defer = true;
+        script.onload = initOneSignal;
+        document.body.appendChild(script);
+
+        return () => {
+            document.body.removeChild(script);
+        };
+    }, []);
+
     useStarfield(canvasRef);
     const { days, hours, mins, secs } = useCountdown(launchDate);
 
-    const handleNotify = () => {
-        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!re.test(email)) {
-            setShake(true);
-            setTimeout(() => setShake(false), 600);
-            return;
-        }
-        setSubmitted(true);
+    const handleSubscribe = () => {
+        const OneSignal = (window as any).OneSignal;
+        if (!OneSignal) return;
+
+        setSubscribing(true);
+        OneSignal.push(() => {
+            if (typeof OneSignal.showSlidedownPrompt === "function") {
+                OneSignal.showSlidedownPrompt();
+            } else if (typeof OneSignal.registerForPushNotifications === "function") {
+                OneSignal.registerForPushNotifications();
+            }
+            setSubmitted(true);
+            setSubscribing(false);
+        });
     };
 
     return (
@@ -338,31 +381,17 @@ export default function NotFound() {
 
                         {submitted ? (
                             <p style={styles.successMsg}>
-                                🎉 You're on the list! We'll hit you up when we launch.
+                                🎉 You're subscribed! We'll notify you when we launch.
                             </p>
                         ) : (
-                            <div
-                                className="notify-row-el"
-                                style={{
-                                    ...styles.notifyRow,
-                                    animation: shake ? "shakeX 0.5s ease" : "none",
-                                }}
-                            >
-                                <input
-                                    type="email"
-                                    value={email}
-                                    onChange={(e) => setEmail(e.target.value)}
-                                    onKeyDown={(e) => e.key === "Enter" && handleNotify()}
-                                    placeholder="your@email.com"
-                                    autoComplete="off"
-                                    style={styles.notifyInput}
-                                />
+                            <div className="notify-row-el" style={styles.notifyRow}>
                                 <button
                                     className="notify-btn notify-btn-el"
-                                    onClick={handleNotify}
+                                    onClick={handleSubscribe}
                                     style={styles.notifyBtn}
+                                    disabled={!oneSignalReady || subscribing}
                                 >
-                                    Notify Me
+                                    {subscribing ? "Subscribing..." : "Subscribe"}
                                 </button>
                             </div>
                         )}
