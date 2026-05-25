@@ -85,7 +85,6 @@ function BioCard({ page, priority }: { page: BioPage; priority?: boolean }) {
                             <h2 className="font-display font-bold text-white text-base leading-snug group-hover:text-white/90 transition-colors">
                                 {page.shortTitle}
                             </h2>
-                            <span className="text-xs text-white/40">{page.badge}</span>
                         </div>
                     </div>
                     {priority && (
@@ -109,9 +108,7 @@ function BioCard({ page, priority }: { page: BioPage; priority?: boolean }) {
 
                 {/* CTA */}
                 <div className="mt-auto flex items-center justify-between">
-                    <span className="text-xs text-white/30">
-                        {page.tags.length} keyword variants
-                    </span>
+
                     <span
                         className={`text-xs font-semibold bg-gradient-to-r ${grad} bg-clip-text text-transparent group-hover:opacity-80 transition-opacity`}
                     >
