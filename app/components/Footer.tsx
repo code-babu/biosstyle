@@ -1,12 +1,6 @@
 import * as React from "react"
 import Link from "next/link"
 import Image from "next/image"
-import {
-  FaInstagram,
-  FaTwitter,
-  FaYoutube,
-  FaGithub,
-} from "react-icons/fa"
 
 import { FOOTER_LINKS } from "@/data/content"
 
@@ -18,12 +12,7 @@ const slug = (s: string): string =>
 
 type FooterLinks = Record<string, string[]>
 
-const socialIcons = [
-  { Icon: FaInstagram, label: "Instagram" },
-  { Icon: FaTwitter, label: "Twitter" },
-  { Icon: FaYoutube, label: "YouTube" },
-  { Icon: FaGithub, label: "GitHub" },
-]
+
 
 const Footer: React.FC = () => {
   return (
@@ -55,19 +44,7 @@ const Footer: React.FC = () => {
               — built for fast-scrolling Gen-Z creators.
             </p>
 
-            <div className="mt-5 flex items-center gap-2">
-              {socialIcons.map(({ Icon, label }) => (
-                <a
-                  key={label}
-                  href="#"
-                  data-testid={`social-${label.toLowerCase()}`}
-                  aria-label={label}
-                  className="w-9 h-9 rounded-full glass flex items-center justify-center hover:border-fuchsia-500/40 hover:text-fuchsia-300 transition-colors"
-                >
-                  <Icon className="w-4 h-4" />
-                </a>
-              ))}
-            </div>
+
           </div>
 
           {Object.entries(FOOTER_LINKS as FooterLinks).map(
@@ -81,7 +58,7 @@ const Footer: React.FC = () => {
                   {items.map((it: string) => (
                     <li key={it}>
                       <Link
-                        href={`/category/${slug(it)}`}
+                        href={`/bios/${slug(it)}`}
                         data-testid={`footer-link-${slug(it)}`}
                         className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
                       >
