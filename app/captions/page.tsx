@@ -86,7 +86,7 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
                     <div className="flex flex-col items-end gap-1 shrink-0">
                         {page.fastWin && (
                             <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#06b6d4]/10 text-[#06b6d4] border border-[#06b6d4]/20 whitespace-nowrap">
-                                ⚡ Fast Rank
+                                ⚡ Trending
                             </span>
                         )}
                         {featured && (
@@ -111,7 +111,7 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
 
                 {/* Footer */}
                 <div className="mt-auto flex items-center justify-between">
-                  
+
                     <span className={`text-xs font-semibold bg-gradient-to-r ${grad} bg-clip-text text-transparent group-hover:opacity-80 transition-opacity`}>
                         View all →
                     </span>
@@ -207,38 +207,7 @@ export default function CaptionHubPage() {
                     </div>
                 </header>
 
-                {/* ── FAST-WIN SPOTLIGHT ────────────────────────────────────────── */}
-                {/* <section className="max-w-5xl mx-auto px-4 py-10" aria-labelledby="fast-win-heading">
-                    <div className="rounded-3xl border border-[#06b6d4]/20 bg-[#06b6d4]/[0.04] backdrop-blur-xl overflow-hidden">
-                        <div className="h-[2px] w-full bg-gradient-to-r from-[#06b6d4] via-[#8b5cf6] to-[#ff4fd8]" aria-hidden="true" />
-                        <div className="p-6 sm:p-8">
-                            <div className="flex flex-col sm:flex-row sm:items-center gap-3 mb-5">
-                                <span className="text-[#06b6d4] text-lg" aria-hidden="true">⚡</span>
-                                <div>
-                                    <h2 id="fast-win-heading" className="font-display font-bold text-white text-lg sm:text-xl">
-                                        Fast-Rank Caption Pages
-                                    </h2>
-                                    <p className="text-xs text-white/40 mt-0.5">
-                                        Low keyword difficulty (KD ≤ 25) — these pages are built to rank quickly on Google.
-                                    </p>
-                                </div>
-                            </div>
 
-                            <div className="flex flex-wrap gap-2">
-                                {fastWinPages.map((p) => (
-                                    <Link
-                                        key={p.href}
-                                        href={p.href}
-                                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] text-sm text-white/80 hover:text-white transition-all duration-200 backdrop-blur-sm group"
-                                    >
-                                        <span>{p.label}</span>
-                                        <KdBadge kd={p.kd} />
-                                    </Link>
-                                ))}
-                            </div>
-                        </div>
-                    </div>
-                </section> */}
 
                 {/* ── TIER 1: HIGH VOLUME ───────────────────────────────────────── */}
                 <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="popular-captions-heading">
