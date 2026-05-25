@@ -193,7 +193,11 @@ export default function NotFound() {
             <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
 
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        .notfound-page, .notfound-page *, .notfound-page *::before, .notfound-page *::after {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
 
         @keyframes orbFloat {
           0%,100% { transform: translate(0,0) scale(1); }
@@ -249,7 +253,7 @@ export default function NotFound() {
         .notfound-page .home-link:hover .home-arrow {
           transform: translateX(4px);
         }
-        .home-arrow { transition: transform 0.3s; }
+        .notfound-page .home-arrow { transition: transform 0.3s; }
 
         .notfound-page .social-btn:hover {
           transform: translateY(-4px) !important;
@@ -269,16 +273,16 @@ export default function NotFound() {
         }
 
         @media (max-width: 520px) {
-          .feat-row { gap: 8px !important; }
-          .feat-card-el { padding: 14px 8px !important; }
-          .notify-row-el { flex-direction: column !important; }
-          .notify-btn-el { width: 100% !important; padding: 14px !important; }
-          .glass-card-el { padding: 26px 18px !important; border-radius: 20px !important; }
-          .hero-h1 { font-size: clamp(2.6rem, 12vw, 6rem) !important; }
+          .notfound-page .feat-row { gap: 8px !important; }
+          .notfound-page .feat-card-el { padding: 14px 8px !important; }
+          .notfound-page .notify-row-el { flex-direction: column !important; }
+          .notfound-page .notify-btn-el { width: 100% !important; padding: 14px !important; }
+          .notfound-page .glass-card-el { padding: 26px 18px !important; border-radius: 20px !important; }
+          .notfound-page .hero-h1 { font-size: clamp(2.6rem, 12vw, 6rem) !important; }
         }
       `}</style>
 
-            <div className="notfound-page" style={styles.root}>
+            <div className="notfound-page" style={styles.notroot}>
 
                 {/* ── Background layers ── */}
                 <canvas ref={canvasRef} style={styles.canvas} />
@@ -292,17 +296,6 @@ export default function NotFound() {
                 {/* ── Main content ── */}
                 <main style={styles.page}>
 
-                    {/* Logo */}
-                    <div style={{ ...styles.logoWrap, animation: "fadeUp 0.7s 0.05s ease both" }}>
-                        <div style={styles.logoIcon}>✨</div>
-                        <span style={styles.logoName}>BiosStyle</span>
-                    </div>
-
-                    {/* 404 chip */}
-                    <div style={{ ...styles.chip, animation: "fadeUp 0.7s 0.2s ease both" }}>
-                        <span style={styles.chipDot} />
-                        404 · Page Not Found
-                    </div>
 
                     {/* Hero */}
                     <h1
@@ -434,7 +427,7 @@ export default function NotFound() {
 
 /* ─── Styles ─── */
 const styles: Record<string, CSSProperties> = {
-    root: {
+    notroot: {
         fontFamily: "'DM Sans', sans-serif",
         background: "#0a0a0c",
         color: "#ffffff",
@@ -581,6 +574,7 @@ const styles: Record<string, CSSProperties> = {
 
     /* Headline */
     heroHeadline: {
+        marginTop: 20,
         fontFamily: "'Syne', sans-serif",
         fontSize: "clamp(3rem,9vw,6.2rem)",
         fontWeight: 800,
