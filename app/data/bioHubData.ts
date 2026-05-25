@@ -4,22 +4,22 @@ export const bioHubMeta = {
     title: "Instagram Bio – Stylish Bios for Boys & Girls",
     description:
         "Find the best Instagram bio for boys, girls, attitude, aesthetic & Hindi. 1000+ stylish bios — copy & paste instantly. No login needed.",
-    canonical: "https://yoursite.com/bios/",
+    canonical: "https://biosstyle.com/bios/",
     ogTitle: "Instagram Bio Collection – Copy & Paste Stylish Bios",
     ogDescription:
         "Explore 1000+ Instagram bios for boys, girls, attitude, aesthetic, shayari & more. Fresh, stylish, and ready to copy.",
-    ogImage: "https://yoursite.com/images/bio-hub-og.jpg",
+    ogImage: "https://biosstyle.com/images/bio-hub-og.jpg",
     jsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Instagram Bio Hub – Stylish Bios for Boys & Girls",
         description:
             "Explore the largest collection of Instagram bios for boys, girls, attitude, aesthetic, shayari, and more.",
-        url: "https://yoursite.com/bios/",
+        url: "https://biosstyle.com/bios/",
         publisher: {
             "@type": "Organization",
-            name: "YourSite",
-            url: "https://yoursite.com",
+            name: "BiosStyle",
+            url: "https://biosstyle.com",
         },
     },
 };
