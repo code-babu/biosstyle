@@ -177,38 +177,23 @@ export default function NotFound() {
     useEffect(() => {
         if (typeof window === "undefined") return;
 
-        const initOneSignal = () => {
-            const OneSignal = (window as any).OneSignal || [];
-            (window as any).OneSignal = OneSignal;
-            OneSignal.push(() => {
-                OneSignal.init({
-                    appId: "8a8cc25e-829b-4e8c-b928-b45d3f833b19",
-                    safari_web_id: "web.onesignal.auto.379e9ba9-232a-4433-a939-20e3e6310530",
-                    notifyButton: {
-                        enable: true,
-                    },
-                });
+        const checkOneSignal = () => {
+            const win = window as any;
+            if (win.OneSignal) {
                 setOneSignalReady(true);
-            });
+            }
         };
 
-        const win = window as any;
-        win.OneSignal = win.OneSignal || [];
+        checkOneSignal();
+        const interval = window.setInterval(() => {
+            checkOneSignal();
+            const win = window as any;
+            if (win.OneSignal) {
+                window.clearInterval(interval);
+            }
+        }, 250);
 
-        if (!(win.OneSignal instanceof Array)) {
-            initOneSignal();
-            return;
-        }
-
-        const script = document.createElement("script");
-        script.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
-        script.defer = true;
-        script.onload = initOneSignal;
-        document.body.appendChild(script);
-
-        return () => {
-            document.body.removeChild(script);
-        };
+        return () => window.clearInterval(interval);
     }, []);
 
     useStarfield(canvasRef);
