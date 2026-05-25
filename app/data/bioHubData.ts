@@ -494,7 +494,7 @@ export const bioPages: BioPage[] = [
 export const hubStats = [
     { value: "20+", label: "Bio Categories" },
     { value: "1000+", label: "Ready-to-Copy Bios" },
-    { value: "1M+", label: "Monthly Searches" },
+    // { value: "1M+", label: "Monthly Searches" },
     { value: "0", label: "Logins Required" },
 ];
 
