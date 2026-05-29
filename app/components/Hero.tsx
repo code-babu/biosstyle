@@ -1,25 +1,16 @@
 "use client"
 
 import * as React from "react"
-import { useState } from "react"
 import { motion } from "framer-motion"
 import { Search, Sparkles, ArrowRight } from "lucide-react"
 import Marquee from "react-fast-marquee"
-import { useRouter } from "next/navigation"
 import { HERO_CHIPS } from "@/data/content"
 import Image from "next/image"
 
 const Hero: React.FC = () => {
-  const [q, setQ] = useState<string>("")
-  const router = useRouter()
 
-  const submit = (e: React.FormEvent<HTMLFormElement>): void => {
-    e.preventDefault()
 
-    if (!q.trim()) return
 
-    router.push(`/search?q=${encodeURIComponent(q.trim())}`)
-  }
 
   return (
     <section
@@ -125,48 +116,7 @@ const Hero: React.FC = () => {
           copy-paste ideas.
         </motion.p>
 
-        {/* Search */}
-        <motion.form
-          onSubmit={submit}
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.25 }}
-          className="mt-10 max-w-2xl mx-auto"
-        >
-          <div className="relative group">
-            <div className="absolute inset-0 rounded-full bg-neon-gradient opacity-60 blur-xl group-hover:opacity-80 transition-opacity" />
-
-            <div className="relative flex items-center gap-2 bg-[#101010] border border-white/10 rounded-full pl-5 pr-2 py-2 shadow-[0_10px_40px_rgba(0,0,0,0.45)]">
-              <Search className="w-5 h-5 text-zinc-400 shrink-0" />
-
-              <input
-                data-testid="hero-search-input"
-                value={q}
-                onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                  setQ(e.target.value)
-                }
-                placeholder="Try ‘attitude bio’ or ‘saree captions’..."
-                className="flex-1 bg-transparent outline-none text-sm sm:text-base placeholder:text-zinc-500 py-2"
-              />
-
-              <button
-                type="submit"
-                data-testid="hero-search-submit"
-                className="hidden sm:inline-flex items-center gap-1.5 bg-neon-gradient text-white text-sm font-semibold rounded-full px-5 py-2.5 hover:scale-[1.03] transition-transform shadow-[0_0_20px_rgba(255,79,216,0.4)]"
-              >
-                Explore <ArrowRight className="w-4 h-4" />
-              </button>
-
-              <button
-                type="submit"
-                aria-label="Search"
-                className="sm:hidden inline-flex w-10 h-10 items-center justify-center bg-neon-gradient rounded-full"
-              >
-                <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
-          </div>
-        </motion.form>
+        
 
         {/* Trending chips */}
         <div className="mt-10 -mx-4">

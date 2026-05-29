@@ -57,31 +57,9 @@ const Header: React.FC = () => {
           </span>
         </Link>
 
-        {/* Desktop search */}
-        <form
-          onSubmit={submitSearch}
-          className="hidden md:flex flex-1 max-w-xl mx-auto items-center gap-2 glass rounded-full px-4 py-2 hover:border-fuchsia-500/30 transition-colors"
-        >
-          <Search className="w-4 h-4 text-zinc-400" />
-
-          <input
-            data-testid="header-search-input"
-            type="text"
-            value={q}
-            onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-              setQ(e.target.value)
-            }
-            placeholder="Search bios, captions, usernames..."
-            className="flex-1 bg-transparent outline-none text-sm placeholder:text-zinc-500"
-          />
-
-          <kbd className="hidden lg:inline text-[10px] text-zinc-500 border border-white/10 rounded px-1.5 py-0.5">
-            ⌘K
-          </kbd>
-        </form>
 
         {/* Desktop nav */}
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-1 ml-auto">
           {NAV_LINKS.map((l) => (
             <Link
               key={l.label}

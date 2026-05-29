@@ -198,7 +198,7 @@ export default function InstagramBioForGirls() {
                         {/* Eyebrow */}
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-white/60 mb-5">
                             <Sparkles size={12} className="text-neon-pink" />
-                            450+ Ready-to-Copy Bios — Updated May 2025
+                            450+ Ready-to-Copy Bios — Updated May 2026
                         </div>
 
                         {/* H1 */}
@@ -211,22 +211,7 @@ export default function InstagramBioForGirls() {
                             Find the best <strong className="text-white/80 font-medium">Instagram bio for girls</strong> — stylish, attitude, aesthetic, cute, VIP &amp; Hindi bios. All copy-paste ready, no login needed. Whether you want a <em>cool Instagram bio for girls</em>, a <em>2 line bio for Instagram</em>, or a <em>simple Instagram bio for girls</em>, we've got 450+ options.
                         </p>
 
-                        {/* Search */}
-                        <div className="relative max-w-md">
-                            <Search
-                                size={16}
-                                className="absolute left-4 top-1/2 -translate-y-1/2 text-white/30 pointer-events-none"
-                                aria-hidden="true"
-                            />
-                            <input
-                                type="search"
-                                placeholder="Search bios — e.g. attitude, cute…"
-                                value={searchQuery}
-                                onChange={(e) => setSearchQuery(e.target.value)}
-                                className="w-full bg-white/5 border border-white/10 rounded-xl pl-10 pr-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-neon-purple/50 focus:ring-1 focus:ring-neon-purple/30 transition-all"
-                                aria-label="Search Instagram bios for girls"
-                            />
-                        </div>
+
                     </div>
                 </header>
 
@@ -329,7 +314,7 @@ export default function InstagramBioForGirls() {
                     </section>
 
                     {/* ── Bio Generator CTA ── */}
-                    <section
+                    {/* <section
                         className="mt-16 relative overflow-hidden rounded-3xl p-8 md:p-12"
                         style={{
                             background:
@@ -365,7 +350,7 @@ export default function InstagramBioForGirls() {
                                 <ArrowRight size={15} />
                             </Link>
                         </div>
-                    </section>
+                    </section> */}
 
                     {/* ── SEO Article Content ── */}
                     <section

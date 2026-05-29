@@ -7,9 +7,9 @@ import CategoryGrid from "@/components/CategoryGrid"
 import TrendingBios from "@/components/TrendingBios"
 import PopularCaptions from "@/components/PopularCaptions"
 import StylishUsernames from "@/components/StylishUsernames"
-import InstagramTools from "@/components/InstagramTools"
+// import InstagramTools from "@/components/InstagramTools"
 import DPGallery from "@/components/DPGallery"
-import FestivalTrending from "@/components/FestivalTrending"
+// import FestivalTrending from "@/components/FestivalTrending"
 import FAQ from "@/components/FAQ"
 
 const Home: React.FC = () => {

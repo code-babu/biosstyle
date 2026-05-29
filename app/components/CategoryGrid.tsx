@@ -64,10 +64,10 @@ const CategoryGrid: React.FC = () => {
                         strokeWidth={2.25}
                       />
                     </div>
-
+                    {/* 
                     <span className="text-[10px] uppercase tracking-wider text-zinc-500 glass px-2 py-1 rounded-full">
                       {c.count}
-                    </span>
+                    </span> */}
                   </div>
 
                   <div className="relative">

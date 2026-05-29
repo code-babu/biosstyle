@@ -443,10 +443,9 @@ export const BIO_GIRLS_FAQS = [
 // ─── Related Categories ───────────────────────────────────────────────────────
 
 export const RELATED_CATEGORIES = [
-    { label: 'Bio For Boys', href: '/category/bio-for-boys', emoji: '👑' },
-    { label: 'Attitude Bios', href: '/category/bios', emoji: '🔥' },
-    { label: 'Aesthetic Captions', href: '/category/captions', emoji: '🌸' },
-    { label: 'Stylish Fonts', href: '/category/fonts', emoji: '✍️' },
-    { label: 'Instagram DP', href: '/category/dp', emoji: '📷' },
-    { label: 'Usernames For Girls', href: '/category/usernames', emoji: '💫' },
+    { label: 'Bio For Boys', href: '/instagram-bio-for-boys', emoji: '👑' },
+    { label: 'Attitude Bios', href: '/bios', emoji: '🔥' },
+    { label: 'Aesthetic Captions', href: '/captions', emoji: '🌸' },
+    { label: 'Instagram DP', href: '/dp', emoji: '📷' },
+    { label: 'Usernames For Girls', href: '/usernames', emoji: '💫' },
 ];

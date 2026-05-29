@@ -1,7 +1,15 @@
-import { CATEGORIES, NAV_LINKS, DP_GALLERY } from '@/data/content';
+import { NAV_LINKS, DP_GALLERY } from '@/data/content';
 
 const SITE_URL = 'https://www.biosstyle.com';
 
+const CATEGORIES = [
+    {
+        href: '/bios/instagram-bio-for-girls',
+    },
+    {
+        href: '/bios/instagram-bio-for-boys',
+    },
+];
 function escapeXml(unsafe: string) {
     return unsafe
         .replace(/&/g, '&amp;')
@@ -16,7 +24,7 @@ export async function GET() {
     urls.add(`${SITE_URL}/`);
 
     NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
-    // CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+    CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
 
     // Build XML sitemap with image entries for the DP gallery
     let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
