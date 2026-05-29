@@ -22,9 +22,9 @@ const Home: React.FC = () => {
         <TrendingBios />
         <PopularCaptions />
         <StylishUsernames />
-        <InstagramTools />
+        {/* <InstagramTools /> */}
         <DPGallery />
-        <FestivalTrending />
+        {/* <FestivalTrending /> */}
         <FAQ />
       </main>
 
