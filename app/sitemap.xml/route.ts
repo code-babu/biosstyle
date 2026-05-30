@@ -17,7 +17,13 @@ const CATEGORIES = [
     },
     {
         href: '/bios/instagram-bio-shayari-hindi',
-    }
+    },
+    {
+        href: '/bios/nepali-bio-for-instagram',
+    },
+    {
+        href: '/bios/instagram-stylish-bio'
+    },
 ];
 function escapeXml(unsafe: string) {
     return unsafe
