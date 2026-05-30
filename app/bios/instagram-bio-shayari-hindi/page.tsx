@@ -361,13 +361,16 @@ function FaqItem({ q, a, index }: { q: string; a: string; index: number }) {
                     <polyline points="6 9 12 15 18 9" />
                 </svg>
             </button>
-            {open && (
-                <div style={{ padding: "0 24px 20px" }}>
-                    <p style={{ margin: 0, fontSize: "14px", lineHeight: 1.7, color: "rgba(255,255,255,0.65)" }}>
-                        {a}
-                    </p>
-                </div>
-            )}
+            <div
+                itemScope
+                itemProp="acceptedAnswer"
+                itemType="https://schema.org/Answer"
+                style={{ padding: "0 24px 20px", display: open ? "block" : "none" }}
+            >
+                <p itemProp="text" style={{ margin: 0, fontSize: "14px", lineHeight: 1.7, color: "rgba(255,255,255,0.65)" }}>
+                    {a}
+                </p>
+            </div>
         </div>
     );
 }

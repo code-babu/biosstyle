@@ -104,11 +104,16 @@ function FAQItem({ faq, index }: { faq: { q: string; a: string }; index: number 
                     <ChevronDown size={18} className="text-white/40 shrink-0" />
                 )}
             </button>
-            {open && (
-                <div className="px-6 pb-5 text-sm leading-7 text-white/60 border-t border-white/5 pt-4">
+            <div
+                itemScope
+                itemProp="acceptedAnswer"
+                itemType="https://schema.org/Answer"
+                className={open ? "px-6 pb-5 text-sm leading-7 text-white/60 border-t border-white/5 pt-4" : "px-6 pb-5 text-sm leading-7 text-white/60 border-t border-white/5 pt-4 hidden"}
+            >
+                <p itemProp="text" className="m-0">
                     {faq.a}
-                </div>
-            )}
+                </p>
+            </div>
         </div>
     );
 }

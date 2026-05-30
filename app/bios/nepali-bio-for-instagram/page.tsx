@@ -10,7 +10,7 @@ import {
     tips,
     faqs,
     NepaliBioItem,
-} from "@/data/nepaliBioData"; // adjust import path as needed
+} from "@/data/nepaliBioData";
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 function useCopy() {
@@ -265,16 +265,14 @@ function FaqItem({ q, a, idx }: { q: string; a: string; idx: number }) {
                     <polyline points="6 9 12 15 18 9" />
                 </svg>
             </button>
-            {open && (
-                <div
-                    itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer"
-                    style={{ padding: "0 22px 18px" }}
-                >
-                    <p itemProp="text" style={{ margin: 0, fontSize: 14, lineHeight: 1.72, color: "rgba(255,255,255,.58)" }}>
-                        {a}
-                    </p>
-                </div>
-            )}
+            <div
+                itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer"
+                style={{ padding: "0 22px 18px", display: open ? "block" : "none" }}
+            >
+                <p itemProp="text" style={{ margin: 0, fontSize: 14, lineHeight: 1.72, color: "rgba(255,255,255,.58)" }}>
+                    {a}
+                </p>
+            </div>
         </div>
     );
 }
