@@ -1,0 +1,553 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Data: Swag Attitude Bio for Instagram for Girl
+// Page: /bios/swag-attitude-bio-for-instagram-for-girl
+// Primary keyword: swag attitude bio for instagram for girl (40500V / 35KD)
+// ─────────────────────────────────────────────────────────────────────────────
+
+export interface GirlAttitudeBio {
+    id: number;
+    text: string;
+    translation?: string; // for Hindi/Hinglish bios
+    language: "English" | "Hindi" | "Hinglish";
+    category: GirlCategory;
+    vibe: Vibe;
+    tags: string[];
+}
+
+export type GirlCategory =
+    | "Queen Attitude"
+    | "Self Love"
+    | "Boss Girl"
+    | "Savage"
+    | "Classy"
+    | "Baddie"
+    | "Independent"
+    | "Slay";
+
+export type Vibe = "bold" | "fierce" | "classy" | "funny" | "motivational" | "savage";
+
+// ── Categories config ─────────────────────────────────────────────────────────
+
+export const GIRL_CATEGORIES: {
+    key: GirlCategory | "All";
+    label: string;
+    emoji: string;
+    accent: string;
+}[] = [
+        { key: "All", label: "All Vibes", emoji: "✨", accent: "#f472b6" },
+        { key: "Queen Attitude", label: "Queen Attitude", emoji: "👑", accent: "#f59e0b" },
+        { key: "Self Love", label: "Self Love", emoji: "💗", accent: "#ec4899" },
+        { key: "Boss Girl", label: "Boss Girl", emoji: "💼", accent: "#a78bfa" },
+        { key: "Savage", label: "Savage", emoji: "🔥", accent: "#f97316" },
+        { key: "Classy", label: "Classy", emoji: "🥂", accent: "#e2c97e" },
+        { key: "Baddie", label: "Baddie", emoji: "😈", accent: "#f43f5e" },
+        { key: "Independent", label: "Independent", emoji: "⚡", accent: "#06b6d4" },
+        { key: "Slay", label: "Slay", emoji: "💅", accent: "#d946ef" },
+    ];
+
+// ── Bios data ─────────────────────────────────────────────────────────────────
+
+export const GIRL_ATTITUDE_BIOS: GirlAttitudeBio[] = [
+
+    // ── Queen Attitude ────────────────────────────────────────────────────────
+
+    {
+        id: 1,
+        text: "Not your queen? Then bow down anyway. 👑",
+        language: "English",
+        category: "Queen Attitude",
+        vibe: "bold",
+        tags: ["queen", "attitude", "crown"],
+    },
+    {
+        id: 2,
+        text: "Crown doesn't slip. Neither does my attitude. 💅",
+        language: "English",
+        category: "Queen Attitude",
+        vibe: "fierce",
+        tags: ["crown", "queen", "attitude"],
+    },
+    {
+        id: 3,
+        text: "रानी हूँ — किसी की permission नहीं चाहिए।",
+        translation: "I am a queen — I don't need anyone's permission.",
+        language: "Hindi",
+        category: "Queen Attitude",
+        vibe: "bold",
+        tags: ["queen", "hindi", "attitude"],
+    },
+    {
+        id: 4,
+        text: "Queens don't compete. We reign. 👑✨",
+        language: "English",
+        category: "Queen Attitude",
+        vibe: "classy",
+        tags: ["queen", "reign", "compete"],
+    },
+    {
+        id: 5,
+        text: "Main apni favourite hoon. 💕 Queen energy only.",
+        translation: "I am my own favourite. Queen energy only.",
+        language: "Hinglish",
+        category: "Queen Attitude",
+        vibe: "fierce",
+        tags: ["queen", "hinglish", "favourite"],
+    },
+    {
+        id: 6,
+        text: "Built like a queen. Sharp like a sword. 🗡️",
+        language: "English",
+        category: "Queen Attitude",
+        vibe: "bold",
+        tags: ["queen", "sharp", "built"],
+    },
+
+    // ── Self Love ─────────────────────────────────────────────────────────────
+
+    {
+        id: 7,
+        text: "Self-love isn't selfish. It's survival. 💗",
+        language: "English",
+        category: "Self Love",
+        vibe: "motivational",
+        tags: ["self-love", "survival", "love"],
+    },
+    {
+        id: 8,
+        text: "खुद से प्यार करो — दुनिया की परवाह छोड़ो।",
+        translation: "Love yourself — stop worrying about the world.",
+        language: "Hindi",
+        category: "Self Love",
+        vibe: "bold",
+        tags: ["self-love", "hindi", "dunya"],
+    },
+    {
+        id: 9,
+        text: "I am my own muse, my own magic. ✨",
+        language: "English",
+        category: "Self Love",
+        vibe: "classy",
+        tags: ["self-love", "muse", "magic"],
+    },
+    {
+        id: 10,
+        text: "Healing, glowing, growing. 🌸",
+        language: "English",
+        category: "Self Love",
+        vibe: "motivational",
+        tags: ["self-love", "healing", "glow"],
+    },
+    {
+        id: 11,
+        text: "Jo hoon woh kaafi hoon. Aur thoda aur hoti jaa rahi hoon. 💕",
+        translation: "What I am is enough. And I'm becoming even more.",
+        language: "Hinglish",
+        category: "Self Love",
+        vibe: "motivational",
+        tags: ["self-love", "hinglish", "enough"],
+    },
+    {
+        id: 12,
+        text: "Unapologetically, irrevocably, magnificently me. 🌟",
+        language: "English",
+        category: "Self Love",
+        vibe: "fierce",
+        tags: ["self-love", "unapologetic", "me"],
+    },
+    {
+        id: 13,
+        text: "I fell in love with taking care of myself. 💆‍♀️✨",
+        language: "English",
+        category: "Self Love",
+        vibe: "classy",
+        tags: ["self-love", "care", "fell"],
+    },
+
+    // ── Boss Girl ─────────────────────────────────────────────────────────────
+
+    {
+        id: 14,
+        text: "CEO of my own life. No co-founders needed. 💼",
+        language: "English",
+        category: "Boss Girl",
+        vibe: "bold",
+        tags: ["boss", "ceo", "independent"],
+    },
+    {
+        id: 15,
+        text: "Apna khud ka boss hoon. Orders nahi leti. ⚡",
+        translation: "I am my own boss. I don't take orders.",
+        language: "Hinglish",
+        category: "Boss Girl",
+        vibe: "fierce",
+        tags: ["boss", "hinglish", "orders"],
+    },
+    {
+        id: 16,
+        text: "She built her empire in heels and silence. 👠",
+        language: "English",
+        category: "Boss Girl",
+        vibe: "classy",
+        tags: ["boss", "empire", "heels"],
+    },
+    {
+        id: 17,
+        text: "Making moves, breaking rules, taking names. 💼🔥",
+        language: "English",
+        category: "Boss Girl",
+        vibe: "bold",
+        tags: ["boss", "moves", "rules"],
+    },
+    {
+        id: 18,
+        text: "महिला हूँ पर कमज़ोर नहीं — मेरी मेहनत मेरी पहचान है।",
+        translation: "I'm a woman but not weak — my hard work is my identity.",
+        language: "Hindi",
+        category: "Boss Girl",
+        vibe: "motivational",
+        tags: ["boss", "hindi", "mehnat"],
+    },
+    {
+        id: 19,
+        text: "Hustle, heels & a whole lot of attitude. 💅",
+        language: "English",
+        category: "Boss Girl",
+        vibe: "fierce",
+        tags: ["boss", "hustle", "heels"],
+    },
+    {
+        id: 20,
+        text: "Behind every successful girl is herself. 💪✨",
+        language: "English",
+        category: "Boss Girl",
+        vibe: "motivational",
+        tags: ["boss", "success", "herself"],
+    },
+
+    // ── Savage ────────────────────────────────────────────────────────────────
+
+    {
+        id: 21,
+        text: "Too glam to give a damn. 💁‍♀️🔥",
+        language: "English",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "glam", "attitude"],
+    },
+    {
+        id: 22,
+        text: "Jalne waale jala karo — hum toh roz naya shine karte hain. 😎",
+        translation: "Let the jealous ones burn — I shine brighter every day.",
+        language: "Hinglish",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "hinglish", "shine"],
+    },
+    {
+        id: 23,
+        text: "My vibe is too expensive for your drama. 💸",
+        language: "English",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "vibe", "drama"],
+    },
+    {
+        id: 24,
+        text: "Sweet as sugar, cold as ice. Hurt me once? Think twice. 🧊🔥",
+        language: "English",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "cold", "hurt"],
+    },
+    {
+        id: 25,
+        text: "मुझे ignore करने की कोशिश मत करना — मैं याद रहती हूँ। 😏",
+        translation: "Don't try to ignore me — I tend to be remembered.",
+        language: "Hindi",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "hindi", "ignore"],
+    },
+    {
+        id: 26,
+        text: "I don't chase. I attract. What's mine will find me. ✨",
+        language: "English",
+        category: "Savage",
+        vibe: "fierce",
+        tags: ["savage", "attract", "chase"],
+    },
+    {
+        id: 27,
+        text: "Catch flights, not feelings. 🛫💅",
+        language: "English",
+        category: "Savage",
+        vibe: "savage",
+        tags: ["savage", "flights", "feelings"],
+    },
+
+    // ── Classy ────────────────────────────────────────────────────────────────
+
+    {
+        id: 28,
+        text: "Elegance is the only beauty that never fades. 🥂",
+        language: "English",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "elegance", "beauty"],
+    },
+    {
+        id: 29,
+        text: "Sophisticated mind. Rebellious spirit. Dangerous combination. 💋",
+        language: "English",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "sophisticated", "rebel"],
+    },
+    {
+        id: 30,
+        text: "Classy is the new sexy. And I wear it well. 👄✨",
+        language: "English",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "sexy", "style"],
+    },
+    {
+        id: 31,
+        text: "शरीफ़ दिखती हूँ — पर खामोशी में भी attitude है। 🌹",
+        translation: "I look gentle — but even my silence has attitude.",
+        language: "Hindi",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "hindi", "khamoshi"],
+    },
+    {
+        id: 32,
+        text: "Less drama. More luxury. 🥂💎",
+        language: "English",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "luxury", "drama"],
+    },
+    {
+        id: 33,
+        text: "Pearls, poise, and a pinch of chaos. 💎",
+        language: "English",
+        category: "Classy",
+        vibe: "classy",
+        tags: ["classy", "pearls", "chaos"],
+    },
+
+    // ── Baddie ────────────────────────────────────────────────────────────────
+
+    {
+        id: 34,
+        text: "Baddie by nature. Soft by choice. 😈💗",
+        language: "English",
+        category: "Baddie",
+        vibe: "fierce",
+        tags: ["baddie", "soft", "nature"],
+    },
+    {
+        id: 35,
+        text: "Main baddie nahi — main original hoon. 💅🔥",
+        translation: "I'm not a baddie — I'm an original.",
+        language: "Hinglish",
+        category: "Baddie",
+        vibe: "savage",
+        tags: ["baddie", "hinglish", "original"],
+    },
+    {
+        id: 36,
+        text: "Villain era loading... ✨😈",
+        language: "English",
+        category: "Baddie",
+        vibe: "bold",
+        tags: ["baddie", "villain", "era"],
+    },
+    {
+        id: 37,
+        text: "She's not mean — she just has standards. 🖤",
+        language: "English",
+        category: "Baddie",
+        vibe: "savage",
+        tags: ["baddie", "standards", "mean"],
+    },
+    {
+        id: 38,
+        text: "Pretty face. Wild soul. Don't test either. 💋🔥",
+        language: "English",
+        category: "Baddie",
+        vibe: "fierce",
+        tags: ["baddie", "wild", "pretty"],
+    },
+    {
+        id: 39,
+        text: "आँखें तेज़, नज़रें तेज़, attitude उससे भी तेज़। 😏",
+        translation: "Sharp eyes, sharp gaze, sharper attitude.",
+        language: "Hindi",
+        category: "Baddie",
+        vibe: "bold",
+        tags: ["baddie", "hindi", "sharp"],
+    },
+
+    // ── Independent ───────────────────────────────────────────────────────────
+
+    {
+        id: 40,
+        text: "Independent woman. Unpredictable wildflower. ⚡🌸",
+        language: "English",
+        category: "Independent",
+        vibe: "motivational",
+        tags: ["independent", "wildflower", "woman"],
+    },
+    {
+        id: 41,
+        text: "Apne paon par khadi hoon — kisi ke kandhe ki zaroorat nahi. ⚡",
+        translation: "Standing on my own feet — don't need anyone's shoulder.",
+        language: "Hinglish",
+        category: "Independent",
+        vibe: "bold",
+        tags: ["independent", "hinglish", "khud"],
+    },
+    {
+        id: 42,
+        text: "She needed a hero, so she became one. ⚡",
+        language: "English",
+        category: "Independent",
+        vibe: "motivational",
+        tags: ["independent", "hero", "became"],
+    },
+    {
+        id: 43,
+        text: "Akeli hoon, tanha nahi. Fark samajh lo. 🌙",
+        translation: "I'm alone, not lonely. Know the difference.",
+        language: "Hinglish",
+        category: "Independent",
+        vibe: "bold",
+        tags: ["independent", "hinglish", "alone"],
+    },
+    {
+        id: 44,
+        text: "My independence is not a phase — it's my personality. 💪",
+        language: "English",
+        category: "Independent",
+        vibe: "fierce",
+        tags: ["independent", "phase", "personality"],
+    },
+
+    // ── Slay ──────────────────────────────────────────────────────────────────
+
+    {
+        id: 45,
+        text: "Slaying since birth. Glow-up never stops. 💅✨",
+        language: "English",
+        category: "Slay",
+        vibe: "fierce",
+        tags: ["slay", "glow-up", "birth"],
+    },
+    {
+        id: 46,
+        text: "Roz slay karti hoon. Days off nahi hote. 💅🔥",
+        translation: "I slay every day. No days off.",
+        language: "Hinglish",
+        category: "Slay",
+        vibe: "savage",
+        tags: ["slay", "hinglish", "roz"],
+    },
+    {
+        id: 47,
+        text: "I don't wake up flawless — I wake up and MAKE it flawless. ✨",
+        language: "English",
+        category: "Slay",
+        vibe: "bold",
+        tags: ["slay", "flawless", "wake-up"],
+    },
+    {
+        id: 48,
+        text: "Slay mode: ON. Chill mode: also ON. Because balance. 💅😎",
+        language: "English",
+        category: "Slay",
+        vibe: "funny",
+        tags: ["slay", "balance", "chill"],
+    },
+    {
+        id: 49,
+        text: "खुद को इतना निखारो कि आईना भी शर्मा जाए। ✨",
+        translation: "Polish yourself so much that even the mirror feels shy.",
+        language: "Hindi",
+        category: "Slay",
+        vibe: "fierce",
+        tags: ["slay", "hindi", "nikharo"],
+    },
+    {
+        id: 50,
+        text: "She slays in silence. The loudest ones are never the strongest. 💎",
+        language: "English",
+        category: "Slay",
+        vibe: "classy",
+        tags: ["slay", "silence", "strong"],
+    },
+];
+
+// ── Related internal pages ────────────────────────────────────────────────────
+
+export const RELATED_PAGES = [
+    { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls", emoji: "🌸" },
+    { href: "/bios/instagram-bio-for-girls-attitude", label: "Girls Attitude Bio", emoji: "👑" },
+    { href: "/bios/quotes-in-hindi-for-instagram-bio", label: "Quotes in Hindi for Instagram", emoji: "✨" },
+    { href: "/bios/sad-bio-for-instagram-in-hindi", label: "Sad Bio for Instagram in Hindi", emoji: "🌧️" },
+    { href: "/bios/instagram-bio-for-boys-attitude", label: "Boys Attitude Bio", emoji: "⚡" },
+    { href: "/bios/instagram-bio-shayari-hindi", label: "Instagram Bio Shayari", emoji: "📜" },
+    { href: "/bios/instagram-stylish-bio", label: "Stylish Instagram Bio", emoji: "💫" },
+    { href: "/bios/nepali-bio-for-instagram", label: "Nepali Bio for Instagram", emoji: "🏔️" },
+];
+
+// ── FAQ ───────────────────────────────────────────────────────────────────────
+
+export const GIRL_ATTITUDE_FAQ = [
+    {
+        q: "What is the best swag attitude bio for Instagram for girls?",
+        a: "The best swag attitude bio for Instagram for a girl is one that reflects her true personality. Whether it's a queen attitude bio, a savage one-liner, or a classy self-love quote — the right bio speaks for itself without over-explaining. Our collection has 50+ options across 8 categories to match every girl's vibe.",
+    },
+    {
+        q: "Can I use both Hindi and English attitude bios for Instagram?",
+        a: "Absolutely! Hinglish bios (mix of Hindi and English) are trending massively on Instagram right now. They're relatable, punchy, and instantly grab attention. You'll find English, Hindi, and Hinglish swag attitude bios for girls in our collection.",
+    },
+    {
+        q: "Which attitude bio category is most popular for girls on Instagram?",
+        a: "Queen Attitude, Savage, and Baddie categories are the most searched swag attitude bio for Instagram for girl categories. Boss Girl and Self Love bios are also extremely popular among girls who want to project confidence and independence.",
+    },
+    {
+        q: "How do I add a swag attitude bio on Instagram?",
+        a: "Copy any bio from this page by clicking the Copy button. Open Instagram → go to your Profile → tap Edit Profile → paste the bio in the Bio field → tap Done/Save. That's it — your new swag attitude bio for Instagram is live!",
+    },
+    {
+        q: "Are these attitude bios for Instagram girls copyright-free?",
+        a: "Yes! Every swag attitude bio for Instagram for girl on this page is original and completely free to use. Copy, paste, and own it.",
+    },
+];
+
+// ── Tips ─────────────────────────────────────────────────────────────────────
+
+export const GIRL_ATTITUDE_TIPS = [
+    {
+        icon: "👑",
+        title: "Match Your Energy",
+        text: "Pick a bio that matches your current vibe. Bold day? Go Savage. Feeling luxurious? Pick Classy. Feeling yourself? Self Love it is. Your bio should feel like you wrote it yourself.",
+    },
+    {
+        icon: "💅",
+        title: "Keep It Under 150 Characters",
+        text: "Instagram bio has a 150-character limit. All swag attitude bios for girls in our collection are already within the limit — copy and paste without worrying.",
+    },
+    {
+        icon: "✨",
+        title: "Add Emojis Strategically",
+        text: "One or two power emojis (👑💅🔥) can amplify your attitude bio's impact. Don't overdo it — less is always more when you're dripping confidence.",
+    },
+    {
+        icon: "🔄",
+        title: "Update With Your Era",
+        text: "In your boss era? Use Boss Girl bios. Just had a glow-up? Slay section is your friend. Keep your bio current — it tells people exactly who they're dealing with.",
+    },
+];

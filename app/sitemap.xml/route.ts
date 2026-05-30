@@ -30,6 +30,9 @@ const CATEGORIES = [
     {
         href: '/bios/sad-bio-instagram-in-hindi'
     },
+    {
+        href: '/bios/swag-attitude-bio-for-instagram-for-girl'
+    }
 ];
 function escapeXml(unsafe: string) {
     return unsafe
