@@ -398,11 +398,12 @@ export default function BoysAttitudeBioPage() {
                         <div
                             style={{
                                 display: "flex",
+                                flexWrap: "wrap",
+                                justifyContent: "center",
                                 gap: "0.45rem",
                                 overflowX: "auto",
                                 paddingBottom: "0.5rem",
                                 marginBottom: "1.5rem",
-                                scrollbarWidth: "none",
                             }}
                         >
                             {boysAttitudeBioCategories.map((cat) => (
@@ -874,7 +875,7 @@ export default function BoysAttitudeBioPage() {
                                                 fontWeight: 600,
                                             }}
                                         >
-                                         →
+                                            →
                                         </div>
                                     </Link>
                                 ))}
