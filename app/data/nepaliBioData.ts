@@ -1,0 +1,541 @@
+export interface NepaliBioItem {
+    id: number;
+    text: string;
+    category: string;
+    emoji: string;
+    tags: string[];
+}
+
+export interface BioCategory {
+    id: string;
+    label: string;
+    emoji: string;
+    nepali: string;
+}
+
+export const bioCategories: BioCategory[] = [
+    { id: "all", label: "All Bios", emoji: "✨", nepali: "सबै" },
+    { id: "attitude", label: "Attitude", emoji: "🔥", nepali: "एटिट्युड" },
+    { id: "love", label: "Love", emoji: "💜", nepali: "प्रेम" },
+    { id: "sad", label: "Sad", emoji: "🥀", nepali: "दुःख" },
+    { id: "funny", label: "Funny", emoji: "😄", nepali: "मजेदार" },
+    { id: "motivational", label: "Motivational", emoji: "⚡", nepali: "प्रेरणादायक" },
+    { id: "stylish", label: "Stylish", emoji: "👑", nepali: "स्टाइलिस" },
+    { id: "desh", label: "Nepali Pride", emoji: "🏔️", nepali: "नेपाल गर्व" },
+    { id: "friendship", label: "Friendship", emoji: "🤝", nepali: "साथी" },
+    { id: "boys", label: "Boys", emoji: "💪", nepali: "केटाहरू" },
+    { id: "girls", label: "Girls", emoji: "🌸", nepali: "केटीहरू" },
+];
+
+export const nepaliBios: NepaliBioItem[] = [
+    // ── ATTITUDE ───────────────────────────────────────────────
+    {
+        id: 1,
+        text: "मेरो attitude मेरो identity हो,\nमन नपरे block गर्नुस् 🔥",
+        category: "attitude",
+        emoji: "🔥",
+        tags: ["attitude", "bold", "nepali bio"],
+    },
+    {
+        id: 2,
+        text: "जो मलाई चिन्दैन,\nउसले मेरो बारेमा बोल्ने हक छैन।",
+        category: "attitude",
+        emoji: "👑",
+        tags: ["attitude", "nepali"],
+    },
+    {
+        id: 3,
+        text: "Simple छु तर cheap छैन,\nDifferent छु तर alone छैन।",
+        category: "attitude",
+        emoji: "💎",
+        tags: ["attitude", "stylish"],
+    },
+    {
+        id: 4,
+        text: "मेरो हाँसो देखेर नभुल्नुस्,\nमलाई दुख दिने सबैलाई सम्झिन्छु।",
+        category: "attitude",
+        emoji: "😏",
+        tags: ["attitude", "savage"],
+    },
+    {
+        id: 5,
+        text: "गलत मान्छेसँग लडाइँ गर्दिनँ,\nसही बाटोमा हिँड्छु — नतिजा आफैँ बोल्छ।",
+        category: "attitude",
+        emoji: "⚡",
+        tags: ["attitude", "confidence"],
+    },
+    {
+        id: 6,
+        text: "मेरो value थाहा छ,\nDiscount माग्नेलाई माफ गर।",
+        category: "attitude",
+        emoji: "💰",
+        tags: ["attitude", "self-worth"],
+    },
+    {
+        id: 7,
+        text: "तिमी जे सोच्छौ त्यो होइन म,\nम त्योभन्दा कहीं बढी छु।",
+        category: "attitude",
+        emoji: "🌟",
+        tags: ["attitude", "mysterious"],
+    },
+    {
+        id: 8,
+        text: "हार मान्दिनँ,\nहारे पनि सिक्छु र फर्कन्छु।",
+        category: "attitude",
+        emoji: "🦁",
+        tags: ["attitude", "strong"],
+    },
+
+    // ── LOVE ───────────────────────────────────────────────────
+    {
+        id: 9,
+        text: "तिम्रो नाम मेरो मुटुमा लेखिएको छ,\nमेटाउन मलाई नै मेटाउनु पर्छ। 💜",
+        category: "love",
+        emoji: "💜",
+        tags: ["love", "romantic", "nepali bio"],
+    },
+    {
+        id: 10,
+        text: "प्रेमले पागल बनाउँछ भन्थे,\nतिमी भेटेपछि थाहा भयो — सत्य हो। 🥀",
+        category: "love",
+        emoji: "🥀",
+        tags: ["love", "deep"],
+    },
+    {
+        id: 11,
+        text: "तिम्रो एउटा मुस्कानले\nमेरो सारा दिन बन्छ।",
+        category: "love",
+        emoji: "🌹",
+        tags: ["love", "sweet"],
+    },
+    {
+        id: 12,
+        text: "बिनु तिम्रो — मेरो संसार अधुरो,\nसँगै छौ भने — जिन्दगी पूरो।",
+        category: "love",
+        emoji: "❤️",
+        tags: ["love", "sentimental"],
+    },
+    {
+        id: 13,
+        text: "तिमीलाई खोजेको थिइनँ,\nतिमी नै आएर मेरो दुनिया बनायौ।",
+        category: "love",
+        emoji: "💫",
+        tags: ["love", "fate"],
+    },
+    {
+        id: 14,
+        text: "Love मा पर्नु भनेको\nआफूलाई भुल्नु होइन — झन् चिन्नु हो।",
+        category: "love",
+        emoji: "💜",
+        tags: ["love", "self-love"],
+    },
+
+    // ── SAD ────────────────────────────────────────────────────
+    {
+        id: 15,
+        text: "मुस्कुराउन सिकेँ,\nतर भित्रभित्र रुन पनि सिकेँ। 🥀",
+        category: "sad",
+        emoji: "🥀",
+        tags: ["sad", "deep", "nepali"],
+    },
+    {
+        id: 16,
+        text: "जसले सबभन्दा बढी हँसाउँछ,\nउसैलाई सबभन्दा बढी दुख हुन्छ।",
+        category: "sad",
+        emoji: "🌧️",
+        tags: ["sad", "truth"],
+    },
+    {
+        id: 17,
+        text: "टुटेको मन जोड्न सकिन्छ,\nतर दाग रहन्छ — सधैँका लागि।",
+        category: "sad",
+        emoji: "💔",
+        tags: ["sad", "heartbreak"],
+    },
+    {
+        id: 18,
+        text: "एक्लोपन कहिलेकाहीँ\nसबभन्दा राम्रो साथी हुन्छ।",
+        category: "sad",
+        emoji: "🌑",
+        tags: ["sad", "alone"],
+    },
+    {
+        id: 19,
+        text: "दुख लुकाउन सिकेँ,\nहाँसो ओढेर बाँचेँ।",
+        category: "sad",
+        emoji: "🎭",
+        tags: ["sad", "hidden pain"],
+    },
+    {
+        id: 20,
+        text: "उसले छोड्यो भने के भो,\nआफैँ उठ्न जानेँ — यही काफी छ।",
+        category: "sad",
+        emoji: "🌤️",
+        tags: ["sad", "moving on"],
+    },
+
+    // ── FUNNY ──────────────────────────────────────────────────
+    {
+        id: 21,
+        text: "Bio पढ्दैछौ भने congrats —\nतिमी मेरो fan नं. 1 भयौ! 😂",
+        category: "funny",
+        emoji: "😂",
+        tags: ["funny", "witty", "nepali bio"],
+    },
+    {
+        id: 22,
+        text: "पैसा छैन तर style छ,\nPoor मान्छे Expensive look मा! 😅",
+        category: "funny",
+        emoji: "💸",
+        tags: ["funny", "relatable"],
+    },
+    {
+        id: 23,
+        text: "Single छु, available छैन —\nKinakinai सोध्नु पर्दैन। 😏",
+        category: "funny",
+        emoji: "😏",
+        tags: ["funny", "single"],
+    },
+    {
+        id: 24,
+        text: "काम गर्ने plan थियो,\nसुत्न बसेँ — कल गर्नेछु! 😴",
+        category: "funny",
+        emoji: "😴",
+        tags: ["funny", "lazy", "relatable"],
+    },
+    {
+        id: 25,
+        text: "Mood swing छैन मलाई,\nमैं हरेक second नयाँ मान्छे हुँ। 🌀",
+        category: "funny",
+        emoji: "🌀",
+        tags: ["funny", "quirky"],
+    },
+    {
+        id: 26,
+        text: "Google मा search गर पनि\nयस्तो unique मान्छे भेटिँदैन। 😎",
+        category: "funny",
+        emoji: "😎",
+        tags: ["funny", "confident"],
+    },
+
+    // ── MOTIVATIONAL ───────────────────────────────────────────
+    {
+        id: 27,
+        text: "हर राति पछि बिहान आउँछ,\nहर दुख पछि खुसी आउँछ। ⚡",
+        category: "motivational",
+        emoji: "🌅",
+        tags: ["motivational", "hope"],
+    },
+    {
+        id: 28,
+        text: "सपना ठूलो राख्नुस्,\nमेहनत त्योभन्दा ठूलो राख्नुस्।",
+        category: "motivational",
+        emoji: "🚀",
+        tags: ["motivational", "dream", "nepali bio"],
+    },
+    {
+        id: 29,
+        text: "अरूले के भन्छन् सुन्नु,\nतर आफूले के गर्नु भन्ने आफैँ ठान्नु।",
+        category: "motivational",
+        emoji: "💪",
+        tags: ["motivational", "self-belief"],
+    },
+    {
+        id: 30,
+        text: "हारेको मान्छे ऊठ्छ,\nभागेको मान्छे हार्छ।",
+        category: "motivational",
+        emoji: "🏆",
+        tags: ["motivational", "strong"],
+    },
+    {
+        id: 31,
+        text: "आफूमाथि विश्वास राख्नुस् —\nदुनिया आफैँ मान्नेछ।",
+        category: "motivational",
+        emoji: "⚡",
+        tags: ["motivational", "confidence"],
+    },
+    {
+        id: 32,
+        text: "बाटो कठिन छ भनेर रोकिने होइन,\nकठिन बाटो नै राम्रो ठाउँ पुर्‍याउँछ।",
+        category: "motivational",
+        emoji: "🌟",
+        tags: ["motivational", "journey"],
+    },
+
+    // ── STYLISH ────────────────────────────────────────────────
+    {
+        id: 33,
+        text: "✦ Born to stand out ✦\nNepali swag worldwide 🌏",
+        category: "stylish",
+        emoji: "👑",
+        tags: ["stylish", "english-nepali", "instagram bio"],
+    },
+    {
+        id: 34,
+        text: "𝗡𝗲𝗽𝗮𝗹𝗶 💜 | Dreamer ⚡\nCreating my own story 📖",
+        category: "stylish",
+        emoji: "💎",
+        tags: ["stylish", "english", "nepali bio"],
+    },
+    {
+        id: 35,
+        text: "🏔️ Nepali by birth\n👑 Royal by nature\n🔥 Dangerous by choice",
+        category: "stylish",
+        emoji: "🏔️",
+        tags: ["stylish", "pride"],
+    },
+    {
+        id: 36,
+        text: "Not perfect,\nBut definitely Limited Edition. 💎",
+        category: "stylish",
+        emoji: "💎",
+        tags: ["stylish", "unique"],
+    },
+    {
+        id: 37,
+        text: "📍 Nepal\n✨ Living my best life\n💜 Unapologetically me",
+        category: "stylish",
+        emoji: "✨",
+        tags: ["stylish", "nepali", "bio"],
+    },
+    {
+        id: 38,
+        text: "Hustle in silence.\nLet success make the noise. 🔥",
+        category: "stylish",
+        emoji: "🔥",
+        tags: ["stylish", "motivational"],
+    },
+
+    // ── NEPALI PRIDE ───────────────────────────────────────────
+    {
+        id: 39,
+        text: "नेपाली हुनु गर्वको कुरा हो,\nहिमालको छोरो/छोरी हुँ म। 🏔️",
+        category: "desh",
+        emoji: "🏔️",
+        tags: ["nepali pride", "desh", "patriotic"],
+    },
+    {
+        id: 40,
+        text: "जन्म नेपालमा, सपना आकाशमा,\nमेहनत आफ्नै हातले। 🇳🇵",
+        category: "desh",
+        emoji: "🇳🇵",
+        tags: ["nepali", "patriotic", "proud"],
+    },
+    {
+        id: 41,
+        text: "सगरमाथाको देशको छु म,\nठूलो सोच्नु मेरो अधिकार हो। 🏔️",
+        category: "desh",
+        emoji: "🏔️",
+        tags: ["nepal", "pride", "everest"],
+    },
+    {
+        id: 42,
+        text: "🇳🇵 Proud to be Nepali\n🏔️ Land of Himalayas\n💜 Heart full of culture",
+        category: "desh",
+        emoji: "🇳🇵",
+        tags: ["nepali", "culture", "pride"],
+    },
+    {
+        id: 43,
+        text: "नेपाली माटोको खुसबु,\nसारा दुनियाँ घुम्दा पनि बिर्सिन्न।",
+        category: "desh",
+        emoji: "🌿",
+        tags: ["nepali", "nostalgic", "pride"],
+    },
+
+    // ── FRIENDSHIP ─────────────────────────────────────────────
+    {
+        id: 44,
+        text: "साथीहरू नभए\nजीवन अधुरो थियो। 🤝",
+        category: "friendship",
+        emoji: "🤝",
+        tags: ["friendship", "dosti", "nepali"],
+    },
+    {
+        id: 45,
+        text: "असली साथी ती हुन्\nजो बुरो समयमा साथ दिन्छन्।",
+        category: "friendship",
+        emoji: "💜",
+        tags: ["friendship", "real", "loyal"],
+    },
+    {
+        id: 46,
+        text: "साथीको संगतमा हरेक दिन festival हो। 🎉",
+        category: "friendship",
+        emoji: "🎉",
+        tags: ["friendship", "fun", "vibe"],
+    },
+    {
+        id: 47,
+        text: "🤝 Loyal to my squad\n💪 We rise together\n🔥 Nepali gang",
+        category: "friendship",
+        emoji: "🔥",
+        tags: ["friendship", "squad", "nepali"],
+    },
+
+    // ── BOYS ───────────────────────────────────────────────────
+    {
+        id: 48,
+        text: "Single Engine,\nMultiple Destinations. 🚀\nNepali Boy Unlimited.",
+        category: "boys",
+        emoji: "🚀",
+        tags: ["boys", "nepali", "attitude"],
+    },
+    {
+        id: 49,
+        text: "छोरो हुँ नेपालको,\nसहर होस् कि पहाड —\nजहाँ पनि छाउने छु। 🔥",
+        category: "boys",
+        emoji: "🔥",
+        tags: ["boys", "nepali", "proud"],
+    },
+    {
+        id: 50,
+        text: "King को title किन्दैनन्,\nकमाएर लिन्छन् — सम्झी राख्नुस्। 👑",
+        category: "boys",
+        emoji: "👑",
+        tags: ["boys", "attitude", "king"],
+    },
+    {
+        id: 51,
+        text: "💪 Gym is my therapy\n🍜 Momo is my love\n🏔️ Nepal is my pride",
+        category: "boys",
+        emoji: "💪",
+        tags: ["boys", "nepali", "relatable", "funny"],
+    },
+    {
+        id: 52,
+        text: "आफ्नो मेहनतले बनेको मान्छे हुँ,\nकसैको दया माग्दिनँ। 💪",
+        category: "boys",
+        emoji: "💪",
+        tags: ["boys", "self-made", "motivation"],
+    },
+
+    // ── GIRLS ──────────────────────────────────────────────────
+    {
+        id: 53,
+        text: "नेपाली केटी हुँ —\nSoft देखिन्छु, Strong छु। 🌸",
+        category: "girls",
+        emoji: "🌸",
+        tags: ["girls", "nepali", "strong"],
+    },
+    {
+        id: 54,
+        text: "Queen हुँ आफ्नो,\nकसैको princess होइन। 👑",
+        category: "girls",
+        emoji: "👑",
+        tags: ["girls", "independent", "attitude"],
+    },
+    {
+        id: 55,
+        text: "🌸 Nepali Girl\n✨ Soft but not weak\n💜 Dreaming big",
+        category: "girls",
+        emoji: "✨",
+        tags: ["girls", "nepali", "stylish"],
+    },
+    {
+        id: 56,
+        text: "Smile जति महँगो कुनै makeup छैन,\nआफूलाई माया गर्नुस् पहिले। 💜",
+        category: "girls",
+        emoji: "💜",
+        tags: ["girls", "self-love", "positivity"],
+    },
+    {
+        id: 57,
+        text: "🍵 Chiya lover\n📚 Dream chaser\n🏔️ Nepal ko chori",
+        category: "girls",
+        emoji: "🌺",
+        tags: ["girls", "nepali", "cute", "relatable"],
+    },
+    {
+        id: 58,
+        text: "I'm not perfect,\nतर म authentic छु — र त्यही काफी छ। 🌟",
+        category: "girls",
+        emoji: "🌟",
+        tags: ["girls", "confidence", "nepali"],
+    },
+
+    // ── EXTRA ATTITUDE ─────────────────────────────────────────
+    {
+        id: 59,
+        text: "मलाई copy गर्नेहरू —\nOriginal जस्तो कहिल्यै हुँदैन। 😎",
+        category: "attitude",
+        emoji: "😎",
+        tags: ["attitude", "unique"],
+    },
+    {
+        id: 60,
+        text: "जे गर्छु — class सँग गर्छु,\nजे बोल्छु — सोचेर बोल्छु।",
+        category: "attitude",
+        emoji: "💎",
+        tags: ["attitude", "class"],
+    },
+];
+
+export const pageSEO = {
+    title: "Nepali Bio for Instagram | 500+ Best नेपाली Instagram Bio 2026",
+    description:
+        "Best nepali bio for instagram — 500+ attitude, love, sad, funny, stylish Nepali bios. Copy गर्नुस् एक click मा। Nepali instagram bio for boys, girls, shayari page र pride bios सब यहाँ छन्।",
+    keywords:
+        "nepali bio for instagram, instagram bio nepali, nepali bio for instagram for boy, nepali bio for instagram for girl, best nepali bio for instagram, attitude bio for instagram in nepali, funny nepali bio for instagram, nepali stylish bio",
+    canonical: "https://www.biosstyle.com/nepali-bio-for-instagram",
+    ogImage: "https://www.biosstyle.com/og-nepali-bio.jpg",
+};
+
+export const howToSteps = [
+    {
+        step: "01",
+        title: "Bio छान्नुस्",
+        desc: "Category filter प्रयोग गर्नुस् — Attitude, Love, Funny, Stylish जे मन लाग्छ।",
+    },
+    {
+        step: "02",
+        title: "Copy गर्नुस्",
+        desc: "'Copy' button थिच्नुस् — Bio तुरुन्तै clipboard मा जान्छ।",
+    },
+    {
+        step: "03",
+        title: "Instagram खोल्नुस्",
+        desc: "Instagram app → Profile → Edit Profile → Bio section मा जानुस्।",
+    },
+    {
+        step: "04",
+        title: "Paste गरी Save गर्नुस्",
+        desc: "Bio field मा paste गर्नुस् र Save थिच्नुस्। Done! 🎉",
+    },
+];
+
+export const tips = [
+    "Bio मा आफ्नो city वा 'Nepali' ज़रूर mention गर्नुस् — identity बन्छ",
+    "Emoji बीचबीचमा राख्नुस् — profile attractive देखिन्छ",
+    "Instagram bio को limit 150 characters हो — छोटो र impactful बनाउनुस्",
+    "Attitude bio for instagram in nepali मा bold tone राख्नुस्",
+    "शायरी page को लागि — niche (Sad, Love, Motivational) bio मा clearly देखाउनुस्",
+    "एउटा call-to-action line पनि राख्नुस् — 'Follow for daily bios' जस्तो",
+];
+
+export const faqs = [
+    {
+        q: "Best nepali bio for instagram कुन हो?",
+        a: "यो तपाईँको personality मा निर्भर गर्छ। Attitude lover लाई attitude bio, romantic लाई love bio सबभन्दा राम्रो हुन्छ। माथि दिएको collection मा सबै category का best bios छन्।",
+    },
+    {
+        q: "Nepali bio for instagram for boy कहाँ पाइन्छ?",
+        a: "माथि 'Boys' category filter गर्नुस् — King, Attitude, Self-made, र Funny bios सबै पाइन्छन्। एक click मा copy गर्न सकिन्छ।",
+    },
+    {
+        q: "Nepali bio for instagram for girl कुन राम्रो छ?",
+        a: "'Girls' category मा Soft but Strong, Queen, Self-love र Cute bios छन्। आफ्नो vibe अनुसार choose गर्नुस्।",
+    },
+    {
+        q: "Attitude bio for instagram in nepali कसरी लेख्ने?",
+        a: "Attitude bio मा bold, confident tone राख्नुस्। 'म' र 'मेरो' बाट start गर्नुस्। माथि 'Attitude' category मा 10+ ready-made bios छन् — copy गर्नुस्।",
+    },
+    {
+        q: "Instagram bio मा Nepali font कसरी राख्ने?",
+        a: "Nepali (Devanagari) text copy गरेर directly Instagram bio मा paste गर्नुस् — Instagram ले support गर्छ। Extra app चाहिँदैन।",
+    },
+    {
+        q: "के यी bios free मा copy गर्न पाइन्छ?",
+        a: "हो, बिल्कुल free! सबै bios personal use को लागि freely copy गर्न सकिन्छ। कुनै account वा subscription चाहिँदैन।",
+    },
+];
