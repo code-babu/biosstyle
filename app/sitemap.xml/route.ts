@@ -15,6 +15,9 @@ const CATEGORIES = [
     {
         href: '/bios/instagram-bio-for-girls-attitude',
     },
+    {
+        href: '/bios/instagram-bio-shayari-hindi',
+    }
 ];
 function escapeXml(unsafe: string) {
     return unsafe
