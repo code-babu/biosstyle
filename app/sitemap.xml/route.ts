@@ -10,7 +10,10 @@ const CATEGORIES = [
         href: '/bios/instagram-bio-for-boys',
     },
     {
-        href: '/bios/instagram-stylish-bio',
+        href: '/bios/instagram-bio-for-boys-attitude',
+    },
+    {
+        href: '/bios/instagram-bio-for-girls-attitude',
     },
 ];
 function escapeXml(unsafe: string) {
