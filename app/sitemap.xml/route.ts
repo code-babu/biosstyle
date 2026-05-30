@@ -24,6 +24,9 @@ const CATEGORIES = [
     {
         href: '/bios/instagram-stylish-bio'
     },
+    {
+        href: '/bios/quotes-in-hindi-for-instagram-bio'
+    }
 ];
 function escapeXml(unsafe: string) {
     return unsafe
