@@ -26,7 +26,10 @@ const CATEGORIES = [
     },
     {
         href: '/bios/quotes-in-hindi-for-instagram-bio'
-    }
+    },
+    {
+        href: '/bios/sad-bio-instagram-in-hindi'
+    },
 ];
 function escapeXml(unsafe: string) {
     return unsafe
