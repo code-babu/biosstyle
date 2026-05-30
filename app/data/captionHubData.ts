@@ -6,22 +6,22 @@ export const captionHubMeta = {
     title: "Instagram Captions for Girls – Copy & Paste",
     description:
         "Best Instagram captions for girls — attitude, short, self love, cute, traditional & Hindi. 500+ captions, free to copy. No login needed.",
-    canonical: "https://yoursite.com/captions/",
+    canonical: "https://biosstyle.com/captions/",
     ogTitle: "Instagram Captions for Girls – 500+ Stylish Captions",
     ogDescription:
         "Short captions, attitude captions, self love captions, traditional & Hindi captions for Instagram girls. Tap to copy instantly.",
-    ogImage: "https://yoursite.com/images/caption-hub-og.jpg",
+    ogImage: "https://biosstyle.com/images/caption-hub-og.jpg",
     jsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Instagram Captions for Girls – Caption Hub",
         description:
             "The largest collection of Instagram captions for girls — attitude, aesthetic, short, cute, traditional, Hindi shayari and more.",
-        url: "https://yoursite.com/captions/",
+        url: "https://biosstyle.com/captions/",
         publisher: {
             "@type": "Organization",
             name: "YourSite",
-            url: "https://yoursite.com",
+            url: "https://biosstyle.com",
         },
     },
 };

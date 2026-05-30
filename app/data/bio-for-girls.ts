@@ -5,7 +5,7 @@ export const PAGE_META = {
     title: 'Instagram Bio for Girls 2025 – 450+ Stylish & Attitude Bios',
     description:
         'Copy the best Instagram bio for girls – stylish, attitude, aesthetic, cute & VIP bios in English & Hindi. 450+ trending options, no login needed.',
-    canonical: 'https://www.biosstyle.com/category/bio-for-girls',
+    canonical: 'https://www.biosstyle.com/bios/instagram-bio-for-girls',
     keywords:
         'instagram bio for girls, cool instagram bio for girls, instagram bio for girls stylish, bio for instagram for girls attitude, best bio for instagram for girls, aesthetic bio for instagram for girl, instagram vip bio for girls',
 };
@@ -16,19 +16,19 @@ export const SCHEMA_LD = {
     name: 'Instagram Bio For Girls 2025 – 450+ Stylish & Attitude Bios',
     description:
         'Copy the best Instagram bio for girls – stylish, attitude, aesthetic, cute & VIP bios in English & Hindi.',
-    url: 'https://www.biosstyle.com/category/bio-for-girls',
+    url: 'https://www.biosstyle.com/bios/instagram-bio-for-girls',
     inLanguage: 'en-IN',
     dateModified: '2025-05-25',
     breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biosstyle.com' },
-            { '@type': 'ListItem', position: 2, name: 'Bios', item: 'https://www.biosstyle.com/category/bios' },
+            { '@type': 'ListItem', position: 2, name: 'Bios', item: 'https://www.biosstyle.com//bios' },
             {
                 '@type': 'ListItem',
                 position: 3,
                 name: 'Instagram Bio for Girls',
-                item: 'https://www.biosstyle.com/category/bio-for-girls',
+                item: 'https://www.biosstyle.com/bios/instagram-bio-for-girls',
             },
         ],
     },

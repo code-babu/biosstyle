@@ -6,22 +6,22 @@ export const usernameHubMeta = {
     title: "Instagram Usernames for Girls – Cute & Unique",
     description:
         "Find the best Instagram usernames for girls — aesthetic, cute, attitude, sad & unique. 500+ ideas ready to copy. No login needed.",
-    canonical: "https://yoursite.com/usernames/",
+    canonical: "https://biosstyle.com/usernames/",
     ogTitle: "Instagram Usernames for Girls – 500+ Unique Ideas",
     ogDescription:
         "Aesthetic, cute, attitude, sad & unique Instagram username ideas for girls. Copy your perfect username instantly.",
-    ogImage: "https://yoursite.com/images/username-hub-og.jpg",
+    ogImage: "https://biosstyle.com/images/username-hub-og.jpg",
     jsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Instagram Usernames for Girls",
         description:
             "The largest collection of Instagram username ideas for girls — aesthetic, cute, attitude, sad, Arabic, savage, and more.",
-        url: "https://yoursite.com/usernames/",
+        url: "https://biosstyle.com/usernames/",
         publisher: {
             "@type": "Organization",
             name: "YourSite",
-            url: "https://yoursite.com",
+            url: "https://biosstyle.com",
         },
     },
 };
