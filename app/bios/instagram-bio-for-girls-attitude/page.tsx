@@ -252,7 +252,6 @@ export default function GirlsAttitudeBioPage() {
                             {[
                                 { n: `${totalBios}+`, l: "Attitude Bios" },
                                 { n: "8", l: "Categories" },
-                                { n: "104K", l: "Monthly Searches" },
                                 { n: "1-Click", l: "Copy" },
                             ].map(({ n, l }) => (
                                 <div key={l} style={{ textAlign: "center" }}>
@@ -948,7 +947,7 @@ export default function GirlsAttitudeBioPage() {
                                                 fontWeight: 600,
                                             }}
                                         >
-                                            {page.volume} →
+                                        →
                                         </div>
                                     </Link>
                                 ))}

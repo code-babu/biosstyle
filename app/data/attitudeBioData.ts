@@ -12,7 +12,6 @@ export interface RelatedPage {
     title: string;
     emoji: string;
     description: string;
-    volume: string;
 }
 
 // ─── Boys Attitude Bio Data ───────────────────────────────────────────────────
@@ -431,20 +430,20 @@ export const relatedPages: RelatedPage[] = [
         title: "Instagram Stylish Bio",
         emoji: "✨",
         description: "500+ stylish bios for all moods with font generator",
-        volume: "110K searches/mo",
+        // volume: "110K searches/mo",
     },
     {
         href: "/bios/instagram-bio-for-boys-attitude",
         title: "Attitude Bio for Boys",
         emoji: "👑",
         description: "Best attitude & swag bios for boys",
-        volume: "150K+ searches/mo",
+        // volume: "150K+ searches/mo",
     },
     {
         href: "/bios/instagram-bio-for-girls-attitude",
         title: "Attitude Bio for Girls",
         emoji: "👸",
         description: "Queen, swag & savage bios for girls",
-        volume: "100K+ searches/mo",
+        // volume: "100K+ searches/mo",
     },
 ];
