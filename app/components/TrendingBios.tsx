@@ -134,7 +134,7 @@ const TrendingBios: React.FC = () => {
 
         <div className="mt-10 flex justify-center">
           <a
-            href="/category/bios"
+            href="/bios"
             data-testid="view-more-bios"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass hover:border-fuchsia-500/40 hover:-translate-y-0.5 transition-all text-sm font-medium"
           >
