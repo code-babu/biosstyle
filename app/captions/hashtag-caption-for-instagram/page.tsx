@@ -709,9 +709,6 @@ export default function HashtagCaptionForInstagram() {
 
                 {/* ── FOOTER ── */}
                 <footer style={{ textAlign: "center", padding: "44px 20px", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
-                    <p style={{ color: "rgba(255,255,255,0.22)", fontSize: 13, margin: "0 0 10px" }}>
-                        © 2026 · Hashtag Caption for Instagram · All captions original &amp; free to use.
-                    </p>
                     <p style={{ color: "rgba(255,255,255,0.18)", fontSize: 12, margin: 0 }}>
                         Also explore:{" "}
                         <Link href="/bios/quotes-in-hindi-for-instagram-bio" style={{ color: "#8b5cf6", textDecoration: "underline" }}>Hindi Quotes for Instagram Bio</Link>
