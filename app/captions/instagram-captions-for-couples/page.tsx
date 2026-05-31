@@ -213,16 +213,7 @@ export default function CoupleCaptionsPage() {
 
             <div className="min-h-screen bg-[#0a0a0a]" style={{ backgroundImage: "radial-gradient(circle at 20% 10%, rgba(255,79,216,0.07) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(6,182,212,0.06) 0%, transparent 45%), radial-gradient(circle at 50% 80%, rgba(139,92,246,0.07) 0%, transparent 50%)" }}>
 
-                {/* ── breadcrumb ───────────────────────────────────────── */}
-                <nav className="max-w-5xl mx-auto px-4 pt-6 pb-0">
-                    <ol className="flex items-center gap-2 text-xs text-white/40">
-                        <li><Link href="/" className="hover:text-white/70 transition-colors">Home</Link></li>
-                        <li>/</li>
-                        <li><Link href="/captions" className="hover:text-white/70 transition-colors">Captions</Link></li>
-                        <li>/</li>
-                        <li className="text-white/60">Couple Captions</li>
-                    </ol>
-                </nav>
+
 
                 {/* ── HERO ─────────────────────────────────────────────── */}
                 <header className="max-w-5xl mx-auto px-4 pt-12 pb-10 text-center">

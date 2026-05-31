@@ -65,7 +65,7 @@ const CAPTIONSCATEGORIES = [
         href: '/captions/nature-captions-for-instagram',
     },
     {
-        href: '/captions/attitude-captions-for-couples',
+        href: '/captions/instagram-captions-for-couples',
     }
 
 ];

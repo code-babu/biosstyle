@@ -1,3 +1,6 @@
+// app/captions/page.tsx  — Caption Hub Page
+// Route: /captions/
+// Uses: captionHubData.ts
 
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -7,10 +10,11 @@ import {
     captionHubStats,
     captionHubFaqs,
     captionTips,
+    captionRelatedLinks,
     type CaptionPage,
 } from "@/data/captionHubData";
 
-// ── SEO Metadata ─────────────────────────────────────────────────────────────
+// ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
     title: captionHubMeta.title,
     description: captionHubMeta.description,
@@ -29,7 +33,7 @@ export const metadata: Metadata = {
     },
 };
 
-// ── Gradient Maps ─────────────────────────────────────────────────────────────
+// ── Gradient / Glow Maps ──────────────────────────────────────────────────────
 const gradientMap = {
     pink: "from-[#ff4fd8] to-[#8b5cf6]",
     purple: "from-[#8b5cf6] to-[#06b6d4]",
@@ -76,11 +80,9 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
                         >
                             {page.emoji}
                         </span>
-                        <div>
-                            <h2 className="font-display font-bold text-white text-base leading-snug group-hover:text-white/90 transition-colors">
-                                {page.shortTitle}
-                            </h2>
-                        </div>
+                        <h2 className="font-display font-bold text-white text-base leading-snug group-hover:text-white/90 transition-colors">
+                            {page.shortTitle}
+                        </h2>
                     </div>
 
                     <div className="flex flex-col items-end gap-1 shrink-0">
@@ -109,9 +111,8 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
                     ))}
                 </ul>
 
-                {/* Footer */}
-                <div className="mt-auto flex items-center justify-between">
-
+                {/* CTA */}
+                <div className="mt-auto">
                     <span className={`text-xs font-semibold bg-gradient-to-r ${grad} bg-clip-text text-transparent group-hover:opacity-80 transition-opacity`}>
                         View all →
                     </span>
@@ -121,11 +122,13 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
     );
 }
 
-
-// ── Page ──────────────────────────────────────────────────────────────────────
+// ── Main Page ─────────────────────────────────────────────────────────────────
 export default function CaptionHubPage() {
+    // Tier 1: 22K+ (main captions for girls page)
     const tier1 = captionPages.filter((p) => p.volume >= 22000);
+    // Tier 2: 4K–22K (attitude, traditional, self love x3, hashtag, aesthetic, nature)
     const tier2 = captionPages.filter((p) => p.volume >= 4000 && p.volume < 22000);
+    // Tier 3: niche (couple attitude captions)
     const tier3 = captionPages.filter((p) => p.volume < 4000);
 
     return (
@@ -156,42 +159,40 @@ export default function CaptionHubPage() {
                         {/* Pill */}
                         <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.04] text-xs text-white/60 mb-6 backdrop-blur-md">
                             <span className="w-1.5 h-1.5 rounded-full bg-[#ff4fd8] animate-pulse" aria-hidden="true" />
-                            Updated Weekly · 500+ Copy-Paste Captions for Girls
+                            Updated Weekly · 500+ Copy-Paste Captions · No Login
                         </span>
 
                         {/* H1 */}
                         <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
                             Instagram{" "}
                             <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                                Captions for Girls
-                            </span>
+                                Captions
+                            </span>{" "}
+                            Collection
                         </h1>
 
                         <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-                            Find the perfect <strong className="text-white/80 font-semibold">caption for instagram for girls</strong> —
-                            short, attitude, aesthetic, cute, traditional, Hindi shayari, and more.
-                            Every caption is free to <strong className="text-white/80 font-semibold">copy and paste</strong> instantly.
+                            Find the perfect{" "}
+                            <strong className="text-white/80 font-semibold">Instagram captions for girls</strong> —
+                            attitude, self love, aesthetic, traditional, nature, Hindi, and more.
+                            Every caption is free to{" "}
+                            <strong className="text-white/80 font-semibold">copy and paste</strong> instantly. No login required.
                         </p>
 
-                        {/* Quick nav */}
-                        <div className="flex flex-wrap justify-center gap-2 mb-10">
-                            {[
-                                { label: "Short Captions", href: "/captions/short-captions-for-instagram-for-girls/" },
-                                { label: "Attitude Captions", href: "/captions/attitude-captions-for-instagram-for-girls/" },
-                                { label: "Self Love Captions", href: "/captions/self-captions-for-instagram-for-girls/" },
-                                { label: "Traditional Captions", href: "/captions/traditional-captions-for-instagram-for-girls/" },
-                                { label: "Hindi Captions", href: "/captions/instagram-captions-for-girls-in-hindi/" },
-                                { label: "Cute Captions", href: "/captions/cute-captions-for-instagram-for-girls/" },
-                            ].map((l) => (
-                                <Link
-                                    key={l.href}
-                                    href={l.href}
-                                    className="px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/[0.04] text-white/70 hover:text-white hover:border-white/20 hover:bg-white/[0.07] transition-all duration-200 backdrop-blur-sm"
-                                >
-                                    {l.label}
-                                </Link>
-                            ))}
-                        </div>
+                        {/* Quick nav — all 10 real categories */}
+                        <nav aria-label="Caption category quick links">
+                            <div className="flex flex-wrap justify-center gap-2 mb-10">
+                                {captionRelatedLinks.map((l) => (
+                                    <Link
+                                        key={l.href}
+                                        href={l.href}
+                                        className="px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/[0.04] text-white/70 hover:text-white hover:border-white/20 hover:bg-white/[0.07] transition-all duration-200 backdrop-blur-sm"
+                                    >
+                                        {l.label}
+                                    </Link>
+                                ))}
+                            </div>
+                        </nav>
 
                         {/* Stats */}
                         <div className="inline-flex flex-wrap justify-center gap-6 sm:gap-10 px-6 py-4 rounded-2xl bg-white/[0.03] border border-white/[0.07] backdrop-blur-xl">
@@ -207,9 +208,7 @@ export default function CaptionHubPage() {
                     </div>
                 </header>
 
-
-
-                {/* ── TIER 1: HIGH VOLUME ───────────────────────────────────────── */}
+                {/* ── TIER 1: MOST SEARCHED ─────────────────────────────────────── */}
                 <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="popular-captions-heading">
                     <div className="mb-8">
                         <h2
@@ -219,7 +218,7 @@ export default function CaptionHubPage() {
                             Most Searched Caption Categories
                         </h2>
                         <p className="text-sm text-white/40">
-                            Millions of girls search for these caption styles every month — the definitive collections.
+                            Millions of people search for these caption styles every month — the definitive collections.
                         </p>
                     </div>
 
@@ -235,7 +234,7 @@ export default function CaptionHubPage() {
                     <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden="true" />
                 </div>
 
-                {/* ── TIER 2: MID VOLUME ────────────────────────────────────────── */}
+                {/* ── TIER 2: TRENDING ──────────────────────────────────────────── */}
                 <section className="max-w-5xl mx-auto px-4 py-12" aria-labelledby="trending-captions-heading">
                     <div className="mb-8">
                         <span className="text-xs font-semibold text-[#ff4fd8] uppercase tracking-widest mb-2 block">
@@ -245,10 +244,10 @@ export default function CaptionHubPage() {
                             id="trending-captions-heading"
                             className="font-display font-bold text-2xl sm:text-3xl text-white mb-2"
                         >
-                            Trending Caption Styles for Girls
+                            Trending Caption Styles
                         </h2>
                         <p className="text-sm text-white/40">
-                            Outfit captions, smile captions, self love captions, post captions — every moment covered.
+                            Self love captions, aesthetic captions, nature captions, hashtag captions & more — every mood covered.
                         </p>
                     </div>
 
@@ -275,8 +274,7 @@ export default function CaptionHubPage() {
                                 How to Write the Perfect Instagram Caption
                             </h2>
                             <p className="text-sm text-white/40 mb-8 max-w-2xl">
-                                The right <strong className="text-white/60">caption for instagram for girls</strong> can double
-                                your engagement. Here are five rules the top creators follow.
+                                The right caption can double your engagement. Here are five rules the top creators follow.
                             </p>
 
                             <ol
@@ -304,28 +302,30 @@ export default function CaptionHubPage() {
                 </section>
 
                 {/* ── TIER 3: NICHE PAGES ───────────────────────────────────────── */}
-                <section className="max-w-5xl mx-auto px-4 py-4 pb-12" aria-labelledby="more-captions-heading">
-                    <div className="mb-8">
-                        <h2
-                            id="more-captions-heading"
-                            className="font-display font-bold text-2xl sm:text-3xl text-white mb-2"
-                        >
-                            More Caption Collections for Girls
-                        </h2>
-                        <p className="text-sm text-white/40">
-                            Niche caption pages with low competition — Hindi, Punjabi, love, funny, and aesthetic captions for every girl&apos;s Instagram.
-                        </p>
-                    </div>
+                {tier3.length > 0 && (
+                    <section className="max-w-5xl mx-auto px-4 py-4 pb-12" aria-labelledby="more-captions-heading">
+                        <div className="mb-8">
+                            <h2
+                                id="more-captions-heading"
+                                className="font-display font-bold text-2xl sm:text-3xl text-white mb-2"
+                            >
+                                More Caption Collections
+                            </h2>
+                            <p className="text-sm text-white/40">
+                                Couple attitude captions and niche styles for every kind of Instagram post.
+                            </p>
+                        </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        {tier3.map((page) => (
-                            <CaptionCard key={page.slug} page={page} />
-                        ))}
-                    </div>
-                </section>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                            {tier3.map((page) => (
+                                <CaptionCard key={page.slug} page={page} />
+                            ))}
+                        </div>
+                    </section>
+                )}
 
                 {/* ── SEO PROSE BLOCK ───────────────────────────────────────────── */}
-                <section className="max-w-5xl mx-auto px-4 py-4 pb-12">
+                <section className="max-w-5xl mx-auto px-4 py-4 pb-12" aria-label="About this caption collection">
                     <article>
                         <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl p-6 sm:p-10 space-y-5">
                             <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
@@ -333,29 +333,54 @@ export default function CaptionHubPage() {
                             </h2>
 
                             <p className="text-sm text-white/55 leading-relaxed">
-                                Your photo gets attention — your <strong className="text-white/80">Instagram caption</strong> keeps it.
-                                The best <strong className="text-white/80">Instagram captions for girls</strong> do three things at once:
-                                they reflect your personality, invite engagement, and make people stop their scroll. Whether you need a
-                                fierce <strong className="text-white/80">attitude caption for instagram for girl</strong> or a
-                                soft <strong className="text-white/80">self love caption for instagram for girl</strong>, the right words
-                                turn a good photo into a viral post.
+                                Your photo gets attention — your{" "}
+                                <strong className="text-white/80">Instagram caption</strong> keeps it. The best{" "}
+                                <strong className="text-white/80">Instagram captions for girls</strong> do three things:
+                                they reflect your personality, invite engagement, and make people stop their scroll.
+                                Whether you need a fierce{" "}
+                                <strong className="text-white/80">attitude caption for girls</strong> or a heartfelt{" "}
+                                <strong className="text-white/80">self love caption for Instagram</strong>, the right
+                                words turn a good photo into a viral post.
                             </p>
 
                             <p className="text-sm text-white/55 leading-relaxed">
-                                Short captions dominate in 2025. A punchy <strong className="text-white/80">short caption for
-                                    instagram for girl</strong> — under 10 words, maybe a single emoji — outperforms paragraph-length
-                                captions almost every time. But context matters: a traditional outfit post earns a thoughtful
-                                <strong className="text-white/80"> traditional look caption</strong>, while a mirror selfie needs
-                                something snappier, like our <strong className="text-white/80">attitude captions for instagram for girl</strong> collection.
+                                Right now the fastest-growing caption styles are{" "}
+                                <strong className="text-white/80">self love captions in Hindi for Instagram</strong> —
+                                empowering lines that resonate with Hindi-speaking audiences —{" "}
+                                <strong className="text-white/80">aesthetic captions for Instagram</strong> for dreamy
+                                and poetic posts, and{" "}
+                                <strong className="text-white/80">nature captions for Instagram</strong> for anyone
+                                capturing travel, mountains, or golden-hour moments. Our{" "}
+                                <strong className="text-white/80">hashtag captions for Instagram</strong> page pairs
+                                ready-to-copy captions with the right hashtags for maximum reach.
                             </p>
 
                             <p className="text-sm text-white/55 leading-relaxed">
-                                We cover every niche: <strong className="text-white/80">cute instagram captions for girls</strong>,
-                                <strong className="text-white/80"> aesthetic captions</strong>, festival captions for Diwali, Navratri,
-                                Eid and Garba, <strong className="text-white/80">Instagram captions for girls in Hindi</strong>, Punjabi
-                                captions, and even <strong className="text-white/80">funny instagram captions for girls</strong> for those
-                                who make followers laugh. Everything is free — just tap the copy button and you&apos;re done.
+                                We also cover niche styles:{" "}
+                                <strong className="text-white/80">traditional captions for girls</strong> for saree and
+                                ethnic wear posts,{" "}
+                                <strong className="text-white/80">attitude captions for couples</strong> for power
+                                couple energy, and multiple{" "}
+                                <strong className="text-white/80">self love caption</strong> pages for both
+                                English and Hindi audiences. Everything is 100% free — tap to copy and paste
+                                directly into your Instagram post.
                             </p>
+
+                            {/* Internal link block */}
+                            <nav
+                                aria-label="Related caption collections"
+                                className="pt-2 flex flex-wrap gap-2"
+                            >
+                                {captionRelatedLinks.map((l) => (
+                                    <Link
+                                        key={l.href}
+                                        href={l.href}
+                                        className="text-xs px-3 py-1.5 rounded-full border border-white/[0.08] bg-white/[0.03] text-white/50 hover:text-white/80 hover:border-white/20 transition-colors"
+                                    >
+                                        {l.label}
+                                    </Link>
+                                ))}
+                            </nav>
                         </div>
                     </article>
                 </section>
@@ -430,7 +455,7 @@ export default function CaptionHubPage() {
                                 is one tap away.
                             </h2>
                             <p className="text-sm text-white/45 mb-8 max-w-md mx-auto">
-                                Pick a category below, find your vibe, and copy the caption directly into your Instagram post.
+                                Pick a category, copy your favourite caption, and paste it directly into your Instagram post.
                                 Zero hassle. Zero login.
                             </p>
                             <div className="flex flex-wrap justify-center gap-3">
@@ -445,7 +470,7 @@ export default function CaptionHubPage() {
                                     💫 Browse All Captions
                                 </Link>
                                 <Link
-                                    href="/captions/attitude-captions-for-instagram-for-girls/"
+                                    href="/captions/instagram-captions-for-girls-attitude/"
                                     className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white/80 border border-white/15 hover:border-white/30 hover:text-white transition-all duration-200"
                                 >
                                     🔥 Attitude Captions
