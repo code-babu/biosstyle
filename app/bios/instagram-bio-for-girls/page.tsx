@@ -189,16 +189,7 @@ export default function InstagramBioForGirls() {
                     />
 
                     <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6">
-                        {/* Breadcrumb */}
-                        <nav aria-label="Breadcrumb" className="mb-6">
-                            <ol className="flex items-center gap-2 text-sm text-white/40 flex-wrap">
-                                <li><Link href="/" className="hover:text-white/70 transition-colors">Home</Link></li>
-                                <li aria-hidden="true" className="text-white/20">/</li>
-                                <li><Link href="/category/bios" className="hover:text-white/70 transition-colors">Bios</Link></li>
-                                <li aria-hidden="true" className="text-white/20">/</li>
-                                <li className="text-white/70" aria-current="page">Instagram Bio For Girls</li>
-                            </ol>
-                        </nav>
+                       
 
                         {/* Eyebrow */}
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-white/60 mb-5">
@@ -318,44 +309,6 @@ export default function InstagramBioForGirls() {
                         </div>
                     </section>
 
-                    {/* ── Bio Generator CTA ── */}
-                    {/* <section
-                        className="mt-16 relative overflow-hidden rounded-3xl p-8 md:p-12"
-                        style={{
-                            background:
-                                'linear-gradient(135deg, rgba(255,79,216,0.12) 0%, rgba(139,92,246,0.15) 50%, rgba(6,182,212,0.10) 100%)',
-                            border: '1px solid rgba(255,255,255,0.08)',
-                        }}
-                        aria-labelledby="generator-cta-heading"
-                    >
-                        <div
-                            aria-hidden="true"
-                            className="pointer-events-none absolute -top-10 -right-10 w-40 h-40 rounded-full"
-                            style={{ background: 'radial-gradient(circle, rgba(139,92,246,0.2) 0%, transparent 70%)' }}
-                        />
-                        <div className="relative z-10 flex flex-col sm:flex-row items-start sm:items-center gap-6">
-                            <div className="flex-1">
-                                <div className="inline-flex items-center gap-2 text-xs font-medium text-neon-pink mb-3 uppercase tracking-widest">
-                                    <Wand2 size={12} />
-                                    AI Bio Generator
-                                </div>
-                                <h2 id="generator-cta-heading" className="font-display text-2xl sm:text-3xl font-bold mb-2">
-                                    Build Your Perfect Bio in 10 Seconds
-                                </h2>
-                                <p className="text-white/55 text-sm leading-relaxed">
-                                    Our Instagram bio generator for girls creates personalised, stylish bios based on your mood, niche, and emoji preferences. No login required.
-                                </p>
-                            </div>
-                            <Link
-                                href="/category/bio-generator"
-                                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-medium text-sm text-white shrink-0 transition-all duration-200 hover:opacity-90 hover:scale-[1.02] active:scale-[0.98]"
-                                style={{ background: 'linear-gradient(135deg, #ff4fd8, #8b5cf6)' }}
-                            >
-                                Try Bio Generator
-                                <ArrowRight size={15} />
-                            </Link>
-                        </div>
-                    </section> */}
 
                     {/* ── SEO Article Content ── */}
                     <section

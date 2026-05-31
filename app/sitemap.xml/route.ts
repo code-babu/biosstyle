@@ -98,7 +98,7 @@ export async function GET() {
         xml += `<lastmod>${new Date().toISOString()}</lastmod>`;
 
         // Attach images to the DP category page
-        if (url === `${SITE_URL}/category/dp`) {
+        if (url === `${SITE_URL}/dp`) {
             for (const img of DP_GALLERY) {
                 xml += `<image:image>`;
                 xml += `<image:loc>${escapeXml(img.url)}</image:loc>`;
