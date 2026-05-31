@@ -58,6 +58,10 @@ const CAPTIONSCATEGORIES = [
     {
         href: '/captions/hashtag-caption-for-instagram',
     },
+    {
+        href: '/captions/aesthetic-captions-for-instagram',
+    },
+
 ];
 
 
