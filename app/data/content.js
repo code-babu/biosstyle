@@ -10,8 +10,7 @@ export const NAV_LINKS = [
   { label: 'Captions', href: '/captions' },
   { label: 'Usernames', href: '/usernames' },
   { label: 'DP', href: '/dp' },
-  // { label: 'Fonts', href: '/fonts' },
-  // { label: 'Tools', href: '/tools' },
+
 ];
 
 export const HERO_CHIPS = [
@@ -33,14 +32,14 @@ export const CATEGORIES = [
     sub: 'Cute, classy & aesthetic',
     icon: Sparkles,
     gradient: 'from-pink-500/80 via-fuchsia-500/60 to-purple-600/40',
-    href: 'bios/bio-for-girls',
+    href: 'bios/instagram-bio-for-girls',
   },
   {
     title: 'Instagram Bio For Boys',
     sub: 'Attitude, cool & VIP',
     icon: Crown,
     gradient: 'from-cyan-500/80 via-sky-500/60 to-indigo-600/40',
-    href: 'bios/bio-for-boys',
+    href: 'bios/instagram-bio-for-boys',
   },
   {
     title: 'Instagram Captions',
@@ -63,27 +62,7 @@ export const CATEGORIES = [
     gradient: 'from-rose-500/80 via-pink-500/60 to-fuchsia-600/40',
     href: '/dp',
   },
-  // {
-  //   title: 'Stylish Fonts',
-  //   sub: 'Copy-paste cool fonts',
-  //   icon: Type,
-  //   gradient: 'from-amber-500/70 via-orange-500/50 to-pink-600/40',
-  //   href: '/fonts',
-  //   },
-  // {
-  //   title: 'Emoji Collection',
-  //   sub: 'Trending emoji combos',
-  //   icon: Smile,
-  //   gradient: 'from-yellow-400/70 via-amber-500/50 to-rose-500/40',
-  //   href: '/emojis',
-  // },
-  // {
-  //   title: 'Instagram Bio Generator',
-  //   sub: 'Build a bio in 10 seconds',
-  //   icon: Wand2,
-  //   gradient: 'from-indigo-500/80 via-purple-500/60 to-fuchsia-600/40',
-  //   href: '/bio-generator',
-  // },
+ 
 ];
 
 export const TRENDING_BIOS = [
