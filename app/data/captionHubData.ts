@@ -1,7 +1,3 @@
-// captionHubData.ts — Caption Hub Page Content & SEO Data
-// Route: /captions/
-// Primary target: "instagram captions for girls" (165K/mo)
-
 export const captionHubMeta = {
     title: "Instagram Captions for Girls – Copy & Paste",
     description:

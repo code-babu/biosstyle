@@ -70,16 +70,7 @@ export default function AttitudeCaptionsGirlsPage() {
                 <div aria-hidden style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 0, background: "radial-gradient(ellipse 65% 50% at 10% 5%, rgba(255,79,216,0.12) 0%, transparent 60%), radial-gradient(ellipse 55% 40% at 90% 10%, rgba(139,92,246,0.10) 0%, transparent 55%), radial-gradient(ellipse 50% 45% at 50% 98%, rgba(6,182,212,0.08) 0%, transparent 60%)" }} />
 
                 <div style={{ position: "relative", zIndex: 1 }}>
-                    {/* breadcrumb */}
-                    <nav style={{ maxWidth: "960px", margin: "0 auto", padding: "1.25rem 1.25rem 0" }}>
-                        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", fontSize: "0.78rem", color: "#60608a" }}>
-                            <Link href="/" style={{ color: "#60608a", textDecoration: "none" }}>Home</Link>
-                            <span>›</span>
-                            <Link href="/instagram-captions-for-girls" style={{ color: "#60608a", textDecoration: "none" }}>Instagram Captions for Girls</Link>
-                            <span>›</span>
-                            <span style={{ color: "#f9a8d4" }}>Attitude</span>
-                        </div>
-                    </nav>
+
 
                     {/* ══ HERO ══ */}
                     <section style={{ textAlign: "center", padding: "3.5rem 1.25rem 3rem", maxWidth: "820px", margin: "0 auto" }}>
