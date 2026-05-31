@@ -119,8 +119,6 @@ function CaptionCard({
         <article
             className={visible ? "card-in" : "card-out"}
             data-id={caption.id}
-            itemScope
-            itemType="https://schema.org/SocialMediaPosting"
             style={{
                 breakInside: "avoid",
                 marginBottom: "1.1rem",
@@ -157,7 +155,6 @@ function CaptionCard({
 
             {/* Caption text */}
             <p
-                itemProp="text"
                 lang={caption.language === "Hindi" ? "hi" : "en"}
                 style={{
                     fontSize: "clamp(0.95rem, 1.7vw, 1.08rem)",

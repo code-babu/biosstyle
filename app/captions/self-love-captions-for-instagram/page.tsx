@@ -200,9 +200,7 @@ function Faq({ q, a, i }: { q: string; a: string; i: number }) {
             background: P.card, border: `1px solid ${open ? "rgba(192,132,252,.38)" : P.border}`, borderRadius: 16,
             overflow: "hidden", marginBottom: 10, transition: "border-color .3s",
             animation: "fadeUp .5s ease both", animationDelay: `${i * .08}s`
-        }}
-            itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
-            <meta itemProp="name" content={q} />
+        }}>
             <button onClick={() => setOpen(!open)} style={{
                 width: "100%", background: "none", border: "none",
                 padding: "18px 22px", display: "flex", alignItems: "center", justifyContent: "space-between",
@@ -214,8 +212,8 @@ function Faq({ q, a, i }: { q: string; a: string; i: number }) {
                     <polyline points="6 9 12 15 18 9" />
                 </svg>
             </button>
-            {open && <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer" style={{ padding: "0 22px 18px" }}>
-                <p itemProp="text" style={{ margin: 0, fontSize: 14, lineHeight: 1.72, color: P.muted }}>{a}</p>
+            {open && <div style={{ padding: "0 22px 18px" }}>
+                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.72, color: P.muted }}>{a}</p>
             </div>}
         </div>
     );
@@ -518,8 +516,7 @@ export default function SelfLoveCaptionsPage() {
                     </section>
 
                     {/* ── FAQ ── */}
-                    <section style={{ maxWidth: 820, margin: "0 auto 80px", padding: "0 20px" }}
-                        itemScope itemType="https://schema.org/FAQPage">
+                    <section style={{ maxWidth: 820, margin: "0 auto 80px", padding: "0 20px" }}>
                         <h2 style={{
                             fontFamily: "'Playfair Display',serif", fontSize: "clamp(22px,4vw,34px)", fontWeight: 700,
                             color: "#fff", textAlign: "center", margin: "0 0 30px", fontStyle: "italic"
