@@ -45,7 +45,16 @@ const CAPTIONSCATEGORIES = [
     },
     {
         href: '/captions/instagram-captions-for-girls-traditional',
-    }
+    },
+    {
+        href: '/captions/self-love-captions-for-instagram',
+    },
+    {
+        href: '/captions/self-love-captions-for-instagram-for-girl',
+    },
+    {
+        href: '/captions/self-love-captions-in-hindi-for-instagram',
+    },
 ];
 
 
