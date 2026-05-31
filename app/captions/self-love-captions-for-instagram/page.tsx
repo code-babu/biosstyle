@@ -314,7 +314,7 @@ export default function SelfLoveCaptionsPage() {
                                 The ultimate collection of <strong style={{ color: P.faint }}>self love captions for Instagram</strong> — short, savage, aesthetic, motivational, healing &amp; funny. Copy in one click.
                             </p>
                             <p style={{ fontSize: 13, color: "rgba(255,255,255,.28)", margin: "0 0 44px" }}>
-                                {selfLoveCaptions.length}+ captions • 10 categories • Updated 2024 • 100% Free
+                                {selfLoveCaptions.length}+ captions • 10 categories • Updated 2026 • 100% Free
                             </p>
 
                             {/* stats */}

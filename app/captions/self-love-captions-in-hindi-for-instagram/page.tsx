@@ -380,23 +380,6 @@ export default function SelfLoveHindiPage() {
                         </div>
                     </section>
 
-                    {/* ── SEARCH ── */}
-                    {/* <div style={{ maxWidth: 520, margin: "32px auto 0", padding: "0 20px" }}>
-                        <div style={{ position: "relative" }}>
-                            <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="rgba(251,191,36,.65)" strokeWidth={2}
-                                style={{ position: "absolute", left: 16, top: "50%", transform: "translateY(-50%)" }}>
-                                <circle cx={11} cy={11} r={8} /><path d="m21 21-4.35-4.35" />
-                            </svg>
-                            <input type="search" placeholder="खोजें... (Search in Hindi/Punjabi)" value={q} onChange={e => setQ(e.target.value)}
-                                style={{
-                                    width: "100%", padding: "14px 20px 14px 46px", background: "rgba(255,255,255,.05)",
-                                    border: `1px solid ${P.border}`, borderRadius: 14, color: "#fff", fontSize: 15, outline: "none",
-                                    fontFamily: "'Plus Jakarta Sans',sans-serif", transition: "border-color .3s"
-                                }}
-                                onFocus={e => e.target.style.borderColor = "rgba(251,191,36,.45)"}
-                                onBlur={e => e.target.style.borderColor = P.border} />
-                        </div>
-                    </div> */}
 
                     {/* ── FILTER ── */}
                     <div className="hide-scroll" style={{ maxWidth: 1200, margin: "24px auto 0", padding: "0 20px", overflowX: "auto" }}>
