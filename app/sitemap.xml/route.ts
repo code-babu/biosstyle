@@ -55,6 +55,9 @@ const CAPTIONSCATEGORIES = [
     {
         href: '/captions/self-love-captions-in-hindi-for-instagram',
     },
+    {
+        href: '/captions/hashtag-caption-for-instagram',
+    },
 ];
 
 
