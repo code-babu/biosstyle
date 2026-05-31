@@ -8,7 +8,7 @@ const slug = (s: string): string =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "")
 
-// Each entry: [label, explicit href] — explicit href avoids slug mismatches
+// Bios — explicit hrefs matching live routes
 const TRENDING_BIOS: [string, string][] = [
   ["Instagram Bio for Girls", "/bios/instagram-bio-for-girls/"],
   ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys/"],
@@ -22,16 +22,22 @@ const TRENDING_BIOS: [string, string][] = [
   ["Instagram Stylish Bio", "/bios/instagram-stylish-bio/"],
 ]
 
-// Other sections — hrefs kept as-is (not in scope for this update)
+// Captions — explicit hrefs matching live routes
+const POPULAR_CAPTIONS: [string, string][] = [
+  ["Captions for Girls", "/captions/instagram-captions-for-girls/"],
+  ["Attitude Captions", "/captions/instagram-captions-for-girls-attitude/"],
+  ["Traditional Captions", "/captions/instagram-captions-for-girls-traditional/"],
+  ["Self Love Captions", "/captions/self-love-captions-for-instagram/"],
+  ["Self Love for Girls", "/captions/self-love-captions-for-instagram-for-girl/"],
+  ["Self Love in Hindi", "/captions/self-love-captions-in-hindi-for-instagram/"],
+  ["Hashtag Captions", "/captions/hashtag-caption-for-instagram/"],
+  ["Aesthetic Captions", "/captions/aesthetic-captions-for-instagram/"],
+  ["Nature Captions", "/captions/nature-captions-for-instagram/"],
+  ["Couple Attitude Captions", "/captions/attitude-captions-for-couples/"],
+]
+
+// Other sections — not in scope yet, hrefs kept neutral
 const OTHER_SECTIONS: Record<string, string[]> = {
-  "Popular Captions": [
-    "Instagram Captions",
-    "Aesthetic Captions For Instagram",
-    "Self Love Captions For Instagram",
-    "Saree Captions For Instagram",
-    "Captions For Instagram For Girls",
-    "Best Friend Captions",
-  ],
   "Stylish Usernames": [
     "Instagram Usernames",
     "Unique Instagram Username",
@@ -82,8 +88,8 @@ const Footer: React.FC = () => {
             </p>
           </div>
 
-          {/* Trending Bios — explicit hrefs matching live routes */}
-          <div className="col-span-2 md:col-span-1">
+          {/* Trending Bios */}
+          <div>
             <h4 className="font-display font-semibold text-sm text-white mb-3">
               Trending Bios
             </h4>
@@ -92,7 +98,7 @@ const Footer: React.FC = () => {
                 <li key={href}>
                   <Link
                     href={href}
-                    data-testid={`footer-link-${href.replace(/\//g, "").replace("bios", "")}`}
+                    data-testid={`footer-link-${slug(label)}`}
                     className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
                   >
                     {label}
@@ -102,7 +108,27 @@ const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Other sections */}
+          {/* Popular Captions */}
+          <div>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">
+              Popular Captions
+            </h4>
+            <ul className="space-y-2">
+              {POPULAR_CAPTIONS.map(([label, href]) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    data-testid={`footer-link-${slug(label)}`}
+                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Remaining sections */}
           {Object.entries(OTHER_SECTIONS).map(([title, items]) => (
             <div key={title}>
               <h4 className="font-display font-semibold text-sm text-white mb-3">
