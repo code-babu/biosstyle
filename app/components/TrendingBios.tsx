@@ -98,8 +98,8 @@ const TrendingBios: React.FC = () => {
                 >
                   <Heart
                     className={`w-4 h-4 transition-colors ${saved.has(i)
-                        ? "text-fuchsia-400 fill-fuchsia-400"
-                        : "text-zinc-400"
+                      ? "text-fuchsia-400 fill-fuchsia-400"
+                      : "text-zinc-400"
                       }`}
                   />
                 </button>
