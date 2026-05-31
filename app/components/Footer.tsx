@@ -33,7 +33,7 @@ const POPULAR_CAPTIONS: [string, string][] = [
   ["Hashtag Captions", "/captions/hashtag-caption-for-instagram/"],
   ["Aesthetic Captions", "/captions/aesthetic-captions-for-instagram/"],
   ["Nature Captions", "/captions/nature-captions-for-instagram/"],
-  ["Couple Attitude Captions", "/captions/attitude-captions-for-couples/"],
+  ["Couple Instagram Captions", "/captions/instagram-captions-for-couples/"],
 ]
 
 // Other sections — not in scope yet, hrefs kept neutral
