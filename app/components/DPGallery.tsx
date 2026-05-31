@@ -1,9 +1,23 @@
 import * as React from "react"
 import { motion } from "framer-motion"
 import { Download, ImageIcon } from "lucide-react"
-import { DP_GALLERY } from "@/data/content"
+import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/data/dpallery"
+
+const shuffleArray = <T,>(items: T[]) => {
+  const list = [...items]
+  for (let i = list.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1))
+      ;[list[i], list[j]] = [list[j], list[i]]
+  }
+  return list
+}
 
 const DPGallery: React.FC = () => {
+  const galleryItems = React.useMemo(
+    () => shuffleArray([...COUPLE_DP, ...INSTA_DP_FOR_GIRLS]),
+    []
+  )
+
   return (
     <section
       data-testid="dp-gallery"
@@ -29,9 +43,9 @@ const DPGallery: React.FC = () => {
         </div>
 
         <div className="masonry-3">
-          {DP_GALLERY.map((g, i: number) => (
+          {galleryItems.map((g, i: number) => (
             <motion.div
-              key={i}
+              key={`${g.url}-${i}`}
               initial={{ opacity: 0, scale: 0.97 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-50px" }}

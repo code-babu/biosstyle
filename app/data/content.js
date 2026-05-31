@@ -184,50 +184,6 @@ export const USERNAMES = [
 
 export const USERNAME_CATEGORIES = ['all', 'aesthetic', 'anime', 'attitude', 'cute', 'vip'];
 
-export const TOOLS = [
-  {
-    title: 'Instagram Bio Generator',
-    desc: 'Build a stylish bio in 10 seconds with emojis & fonts.',
-    icon: Wand2,
-    href: '/bio-generator',
-    accent: 'from-fuchsia-500 to-purple-600',
-  },
-  {
-    title: 'Font Generator',
-    desc: '100+ stylish copy-paste fonts for your IG bio.',
-    icon: Type,
-    href: '/fonts',
-    accent: 'from-cyan-500 to-blue-600',
-  },
-  {
-    title: 'Hashtag Generator',
-    desc: 'Viral trending hashtags ranked by reach.',
-    icon: Hash,
-    href: '/hashtags',
-    accent: 'from-pink-500 to-rose-600',
-  },
-  {
-    title: 'Followers Count Tool',
-    desc: 'Live track any public Instagram account.',
-    icon: BarChart3,
-    href: '/follower-count',
-    accent: 'from-emerald-500 to-teal-600',
-  },
-  {
-    title: 'QR Code Generator',
-    desc: 'Convert any IG handle to a sharable QR.',
-    icon: QrCode,
-    href: '/qr-code',
-    accent: 'from-amber-500 to-orange-600',
-  },
-  {
-    title: 'Bio Idea Finder',
-    desc: 'Mood-based aesthetic bio suggestions.',
-    icon: Sparkles,
-    href: '/bio-ideas',
-    accent: 'from-indigo-500 to-violet-600',
-  },
-];
 
 export const DP_GALLERY = [
   {
