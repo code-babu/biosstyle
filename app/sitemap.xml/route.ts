@@ -2,7 +2,7 @@ import { NAV_LINKS, DP_GALLERY } from '@/data/content';
 
 const SITE_URL = 'https://www.biosstyle.com';
 
-const CATEGORIES = [
+const BIOSCATEGORIES = [
     {
         href: '/bios/instagram-bio-for-girls',
     },
@@ -34,6 +34,21 @@ const CATEGORIES = [
         href: '/bios/swag-attitude-bio-for-instagram-for-girl'
     }
 ];
+
+
+const CAPTIONSCATEGORIES = [
+    {
+        href: '/captions/instagram-captions-for-girls',
+    },
+    {
+        href: '/captions/instagram-captions-for-girls-attitude',
+    },
+    {
+        href: '/captions/instagram-captions-for-girls-traditional',
+    }
+];
+
+
 function escapeXml(unsafe: string) {
     return unsafe
         .replace(/&/g, '&amp;')
@@ -48,7 +63,8 @@ export async function GET() {
     urls.add(`${SITE_URL}/`);
 
     NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
-    CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+    BIOSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+    CAPTIONSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
 
     // Build XML sitemap with image entries for the DP gallery
     let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
