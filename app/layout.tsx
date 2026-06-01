@@ -38,20 +38,8 @@ export const metadata: Metadata = {
     siteName: "BiosStyle",
     title: "BiosStyle – Instagram Bio, Captions & Username Ideas",
     description:
-      "Discover thousands of Instagram bios for girls and boys, stylish captions, unique usernames, aesthetic DPs, and attitude bios. Copy, paste, and stand out!",
-    images: [
-      {
-        url: "/og-image/biosstyle-og-image.webp",
-        width: 1200,
-        height: 630,
-        alt: "BiosStyle – Instagram Bio & Caption Ideas",
-        type: "image/webp",
-      },
-    ],
+      "Discover thousands of Instagram bios for girls and boys, stylish captions, unique usernames, aesthetic DPs, and attitude bios. Copy, paste, and stand out!"
   },
-
-
-  // ── Robots & Indexing ─────────────────────────────────────────────────────
   robots: {
     index: true,
     follow: true,
