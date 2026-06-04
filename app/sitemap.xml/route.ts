@@ -70,6 +70,59 @@ const CAPTIONSCATEGORIES = [
 
 ];
 
+const DP_CATEGORIES = [
+    {
+        href: '/dp/aesthetic-dp-for-instagram',
+
+    },
+    {
+        href: '/dp/best-dp-for-instagram-for-girls',
+    },
+    {
+        href: '/dp/couple-dp-for-instagram',
+    },
+    {
+        href: '/dp/instagram-cute-dp',
+    },
+    {
+        href: '/dp/instagram-dp-for-girls',
+    },
+    {
+        href: '/dp/instagram-hijab-dp',
+    },
+    {
+        href: '/dp/love-dp-for-instagram',
+    },
+    {
+        href: '/dp/sad-dp-for-instagram',
+    },
+]
+
+const USERNAME_CATEGORIES = [
+    {
+        href: '/usernames/instagram-username-for-girls',
+    },
+    {
+        href: '/usernames/instagram-usernames-for-boys',
+    },
+    {
+        href: '/usernames/aesthetic-instagram-usernames',
+    },
+    {
+        href: '/usernames/attitude-instagram-usernames',
+    },
+    {
+        href: '/usernames/stylish-instagram-usernames',
+    },
+    {
+        href: '/usernames/unique-instagram-usernames',
+
+    },
+    {
+        href: '/usernames/sad-instagram-usernames',
+    }
+
+]
 
 function escapeXml(unsafe: string) {
     return unsafe
@@ -87,8 +140,10 @@ export async function GET() {
     NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
     BIOSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
     CAPTIONSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+    DP_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+    USERNAME_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
 
-    // Build XML sitemap with image entries for the DP gallery
+
     let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
     xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`;
 

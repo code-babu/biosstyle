@@ -8,7 +8,9 @@ export type DPCategory =
     | "hidden-face"
     | "simple"
     | "beautiful"
-    | "with-quotes";
+    | "sad"
+    | "with-quotes"
+    | "hijab";
 
 export interface DPItem {
     id: string;
@@ -29,6 +31,8 @@ export const DP_CATEGORIES: { value: DPCategory; label: string }[] = [
     { value: "hidden-face", label: "Hidden Face" },
     { value: "simple", label: "Simple" },
     { value: "beautiful", label: "Beautiful" },
+    { value: "sad", label: "Sad" },
+    { value: "hijab", label: "Hijab" },
     { value: "with-quotes", label: "With Quotes" },
 ];
 
@@ -140,6 +144,33 @@ export const DP_GALLERY: DPItem[] = [
         category: ["hidden-face"],
         keyword: "girl dp for instagram",
         h: "h-64",
+    },
+    {
+        id: "dp-021",
+        url: "https://images.unsplash.com/photo-1517841905240-472988babdf9?crop=entropy&cs=srgb&fm=jpg&w=600&q=80",
+        alt: "Sad DP for Instagram – moody portrait of a thoughtful girl with rainy window light",
+        label: "Rainy Reflection",
+        category: ["sad", "aesthetic"],
+        keyword: "sad dp for instagram",
+        h: "h-96",
+    },
+    {
+        id: "dp-022",
+        url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?crop=entropy&cs=srgb&fm=jpg&w=600&q=80",
+        alt: "Sad Instagram DP – emotional portrait with muted blue tones and introspective gaze",
+        label: "Muted Blue",
+        category: ["sad", "beautiful"],
+        keyword: "sad instagram dp",
+        h: "h-80",
+    },
+    {
+        id: "dp-023",
+        url: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&w=600&q=80",
+        alt: "Sad DP for Instagram – quiet, soft-focus portrait expressing longing and emotion",
+        label: "Quiet Longing",
+        category: ["sad", "hidden-face"],
+        keyword: "sad dp for instagram",
+        h: "h-72",
     },
 
     // ── Simple ────────────────────────────────────────────────────────────────
