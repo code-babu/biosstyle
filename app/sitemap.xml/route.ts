@@ -1,8 +1,19 @@
 import { NAV_LINKS } from '@/data/content';
 import { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM } from '@/data/dpallery'
 
-
 const SITE_URL = 'https://www.biosstyle.com';
+const DEFAULT_PAGE_IMAGE = '/og-image/biosstyle-og-image.webp';
+
+const DP_PAGE_IMAGES: Record<string, string[]> = {
+    '/dp/aesthetic-dp-for-instagram': AESTHETIC_DP_FOR_INSTAGRAM.map((img) => img.url),
+    '/dp/best-dp-for-instagram-for-girls': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+    '/dp/couple-dp-for-instagram': COUPLE_DP.map((img) => img.url),
+    '/dp/instagram-cute-dp': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+    '/dp/instagram-dp-for-girls': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+    '/dp/instagram-hijab-dp': INSTA_HIJAB_DP.map((img) => img.url),
+    '/dp/love-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+    '/dp/sad-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+};
 
 const BIOSCATEGORIES = [
     {
@@ -150,9 +161,22 @@ export async function GET() {
     xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`;
 
     for (const url of urls) {
+        const path = url.replace(SITE_URL, '');
+        const pageImages = DP_PAGE_IMAGES[path] || [DEFAULT_PAGE_IMAGE];
+        const caption = `BiosStyle image for ${path || '/'} page`;
+
         xml += `<url>`;
         xml += `<loc>${url}</loc>`;
         xml += `<lastmod>${new Date().toISOString()}</lastmod>`;
+
+        for (const pageImage of pageImages) {
+            xml += `<image:image>`;
+            xml += `<image:loc>${escapeXml(`${SITE_URL}${pageImage}`)}</image:loc>`;
+            xml += `<image:caption>${escapeXml(caption)}</image:caption>`;
+            xml += `<image:title>${escapeXml('BiosStyle page image')}</image:title>`;
+            xml += `</image:image>`;
+        }
+
         xml += `</url>`;
     }
 
