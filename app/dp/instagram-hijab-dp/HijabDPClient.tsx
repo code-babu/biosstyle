@@ -2,7 +2,8 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
+import type { DPItem } from "@/data/dp-data";
+import { INSTA_HIJAB_DP } from "@/data/dpallery";
 
 async function handleDownload(url: string, label: string) {
     try {
@@ -105,8 +106,17 @@ const CHIPS = [
 ];
 
 export default function HijabDPClient() {
-    const hijabDPs = useMemo(
-        () => DP_GALLERY.filter((dp) => dp.category.includes("hijab")),
+    const hijabDPs = useMemo<DPItem[]>(
+        () =>
+            INSTA_HIJAB_DP.map((dp, index) => ({
+                id: `hijab-dp-${index + 1}`,
+                url: dp.url,
+                label: dp.label,
+                keyword: dp.keyword,
+                h: dp.h,
+                alt: `${dp.label} — ${dp.keyword}`,
+                category: ["hijab"],
+            })),
         []
     );
 
