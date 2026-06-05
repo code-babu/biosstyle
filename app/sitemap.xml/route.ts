@@ -4,15 +4,47 @@ import { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGR
 const SITE_URL = 'https://www.biosstyle.com';
 const DEFAULT_PAGE_IMAGE = '/og-image/biosstyle-og-image.webp';
 
-const DP_PAGE_IMAGES: Record<string, string[]> = {
-    '/dp/aesthetic-dp-for-instagram': AESTHETIC_DP_FOR_INSTAGRAM.map((img) => img.url),
-    '/dp/best-dp-for-instagram-for-girls': INSTA_DP_FOR_GIRLS.map((img) => img.url),
-    '/dp/couple-dp-for-instagram': COUPLE_DP.map((img) => img.url),
-    '/dp/instagram-cute-dp': INSTA_DP_FOR_GIRLS.map((img) => img.url),
-    '/dp/instagram-dp-for-girls': INSTA_DP_FOR_GIRLS.map((img) => img.url),
-    '/dp/instagram-hijab-dp': INSTA_HIJAB_DP.map((img) => img.url),
-    '/dp/love-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => img.url),
-    '/dp/sad-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => img.url),
+const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {
+    '/dp/aesthetic-dp-for-instagram': AESTHETIC_DP_FOR_INSTAGRAM.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/best-dp-for-instagram-for-girls': INSTA_DP_FOR_GIRLS.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/couple-dp-for-instagram': COUPLE_DP.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/instagram-cute-dp': INSTA_DP_FOR_GIRLS.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/instagram-dp-for-girls': INSTA_DP_FOR_GIRLS.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/instagram-hijab-dp': INSTA_HIJAB_DP.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/love-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
+    '/dp/sad-dp-for-instagram': INSTA_DP_FOR_GIRLS.map((img) => ({
+        url: img.url,
+        caption: img.label,
+        title: img.keyword || img.label,
+    })),
 };
 
 const BIOSCATEGORIES = [
@@ -162,8 +194,11 @@ export async function GET() {
 
     for (const url of urls) {
         const path = url.replace(SITE_URL, '');
-        const pageImages = DP_PAGE_IMAGES[path] || [DEFAULT_PAGE_IMAGE];
-        const caption = `BiosStyle image for ${path || '/'} page`;
+        const pageImages = DP_PAGE_IMAGES[path] || [{
+            url: DEFAULT_PAGE_IMAGE,
+            caption: `BiosStyle image for ${path || '/'} page`,
+            title: 'BiosStyle page image',
+        }];
 
         xml += `<url>`;
         xml += `<loc>${url}</loc>`;
@@ -171,9 +206,9 @@ export async function GET() {
 
         for (const pageImage of pageImages) {
             xml += `<image:image>`;
-            xml += `<image:loc>${escapeXml(`${SITE_URL}${pageImage}`)}</image:loc>`;
-            xml += `<image:caption>${escapeXml(caption)}</image:caption>`;
-            xml += `<image:title>${escapeXml('BiosStyle page image')}</image:title>`;
+            xml += `<image:loc>${escapeXml(`${SITE_URL}${pageImage.url}`)}</image:loc>`;
+            xml += `<image:caption>${escapeXml(pageImage.caption)}</image:caption>`;
+            xml += `<image:title>${escapeXml(pageImage.title)}</image:title>`;
             xml += `</image:image>`;
         }
 
