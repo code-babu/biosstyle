@@ -1,4 +1,4 @@
-import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from '@/data/dpallery'
+import { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM } from '@/data/dpallery'
 
 const SITE_URL = 'https://www.biosstyle.com'
 
@@ -12,7 +12,7 @@ function escapeXml(unsafe: string) {
 }
 
 export async function GET() {
-  const images = [...COUPLE_DP, ...INSTA_DP_FOR_GIRLS]
+  const images = [...COUPLE_DP, ...INSTA_DP_FOR_GIRLS, ...INSTA_HIJAB_DP, ...AESTHETIC_DP_FOR_INSTAGRAM]
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>`
   xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`
