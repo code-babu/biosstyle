@@ -3,18 +3,12 @@ import { motion } from "framer-motion"
 import { Download, ImageIcon } from "lucide-react"
 import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/data/dpallery"
 
-const shuffleArray = <T,>(items: T[]) => {
-  const list = [...items]
-  for (let i = list.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1))
-      ;[list[i], list[j]] = [list[j], list[i]]
-  }
-  return list
-}
+const compareDpItems = (a: { url: string }, b: { url: string }) =>
+  a.url.localeCompare(b.url)
 
 const DPGallery: React.FC = () => {
   const galleryItems = React.useMemo(
-    () => shuffleArray([...COUPLE_DP, ...INSTA_DP_FOR_GIRLS]),
+    () => [...COUPLE_DP, ...INSTA_DP_FOR_GIRLS].sort(compareDpItems),
     []
   )
 

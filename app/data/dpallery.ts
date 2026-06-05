@@ -389,4 +389,97 @@ const AESTHETIC_DP_FOR_INSTAGRAM = [
     },
 ];
 
-export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM }
+
+const SAD_DP_FOR_INSTAGRAM = [
+    {
+        url: '/sad-dp-for-instagram/rainy-night-sad-dp.webp',
+        label: 'Rainy Night Sad DP',
+        keyword: 'sad dp for instagram with rainy night aesthetic portrait',
+        h: 'h-96',
+    },
+    {
+        url: '/sad-dp-for-instagram/rooftop-solitude-sad-dp.webp',
+        label: 'Rooftop Solitude DP',
+        keyword: 'sad dp for instagram silhouette on rooftop at sunset',
+        h: 'h-64',
+    },
+    {
+        url: '/sad-dp-for-instagram/fairy-light-sad-dp.webp',
+        label: 'Fairy Light Sad DP',
+        keyword: 'sad dp for instagram with fairy lights and emotional mood',
+        h: 'h-80',
+    },
+    {
+        url: '/sad-dp-for-instagram/luxury-melancholy-sad-dp.webp',
+        label: 'Luxury Melancholy DP',
+        keyword: 'elegant sad dp for instagram with luxury aesthetic',
+        h: 'h-72',
+    },
+    {
+        url: '/sad-dp-for-instagram/autumn-memory-sad-dp.webp',
+        label: 'Autumn Memory DP',
+        keyword: 'vintage sad dp for instagram with autumn aesthetic',
+        h: 'h-96',
+    },
+    {
+        url: '/sad-dp-for-instagram/smoke-and-silence-sad-dp.webp',
+        label: 'Smoke & Silence DP',
+        keyword: 'black and white sad dp for instagram profile picture',
+        h: 'h-64',
+    },
+    {
+        url: '/sad-dp-for-instagram/midnight-alley-sad-dp.webp',
+        label: 'Midnight Alley DP',
+        keyword: 'urban sad dp for instagram with night city lights',
+        h: 'h-80',
+    },
+    {
+        url: '/sad-dp-for-instagram/misty-morning-sad-dp.webp',
+        label: 'Misty Morning DP',
+        keyword: 'sad dp for instagram near foggy lake scenery',
+        h: 'h-72',
+    },
+    {
+        url: '/sad-dp-for-instagram/ocean-thoughts-sad-dp.webp',
+        label: 'Ocean Thoughts DP',
+        keyword: 'sad dp for instagram with ocean silhouette view',
+        h: 'h-96',
+    },
+    {
+        url: '/sad-dp-for-instagram/neon-heartbreak-sad-dp.webp',
+        label: 'Neon Heartbreak DP',
+        keyword: 'sad dp for instagram with neon anime aesthetic',
+        h: 'h-64',
+    },
+    {
+        url: '/sad-dp-for-instagram/rose-shadow-sad-dp.webp',
+        label: 'Rose Shadow DP',
+        keyword: 'artistic sad dp for instagram with dark roses',
+        h: 'h-80',
+    },
+    {
+        url: '/sad-dp-for-instagram/window-reflections-sad-dp.webp',
+        label: 'Window Reflections DP',
+        keyword: 'sad dp for instagram with rainy train window scene',
+        h: 'h-72',
+    },
+    {
+        url: '/sad-dp-for-instagram/winter-silence-sad-dp.webp',
+        label: 'Winter Silence DP',
+        keyword: 'winter sad dp for instagram with snowy aesthetic',
+        h: 'h-96',
+    },
+    {
+        url: '/sad-dp-for-instagram/cosmic-emotions-sad-dp.webp',
+        label: 'Cosmic Emotions DP',
+        keyword: 'creative sad dp for instagram with galaxy art style',
+        h: 'h-64',
+    },
+    {
+        url: '/sad-dp-for-instagram/quiet-reflection-sad-dp.webp',
+        label: 'Quiet Reflection DP',
+        keyword: 'minimalist sad dp for instagram profile picture',
+        h: 'h-80',
+    },
+];
+export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM, SAD_DP_FOR_INSTAGRAM }

@@ -105,13 +105,13 @@ const CHIPS = [
 export default function AestheticDPClient() {
     const aestheticDPs = useMemo<DPItem[]>(
         () => AESTHETIC_DP_FOR_INSTAGRAM.map((dp, index) => ({
-            id: `hijab-dp-${index + 1}`,
+            id: `aesthetic-dp-${index + 1}`,
             url: dp.url,
             label: dp.label,
             keyword: dp.keyword,
             h: dp.h,
             alt: `${dp.label} — ${dp.keyword}`,
-            category: ["hijab"],
+            category: ["aesthetic"],
         })),
         []
     );

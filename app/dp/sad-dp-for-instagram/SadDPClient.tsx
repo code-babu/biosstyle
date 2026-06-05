@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
 import { DP_GALLERY } from "@/data/dp-data";
+import { SAD_DP_FOR_INSTAGRAM, DPItem } from "@/data/dpallery";
 
 async function handleDownload(url: string, label: string) {
     try {
@@ -104,8 +105,16 @@ const CHIPS = [
 ];
 
 export default function SadDPClient() {
-    const sadDPs = useMemo(
-        () => DP_GALLERY.filter((dp) => dp.category.includes("sad")),
+    const sadDPs = useMemo<DPItem[]>(
+        () => SAD_DP_FOR_INSTAGRAM.map((dp, index) => ({
+            id: `sad-dp-${index + 1}`,
+            url: dp.url,
+            label: dp.label,
+            keyword: dp.keyword,
+            h: dp.h,
+            alt: `${dp.label} — ${dp.keyword}`,
+            category: ["sad"],
+        })),
         []
     );
 
