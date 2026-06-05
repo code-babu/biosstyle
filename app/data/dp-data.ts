@@ -8,6 +8,7 @@ export type DPCategory =
     | "hidden-face"
     | "simple"
     | "beautiful"
+    | "girls"
     | "sad"
     | "with-quotes"
     | "hijab";
