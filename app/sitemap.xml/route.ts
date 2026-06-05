@@ -1,4 +1,6 @@
-import { NAV_LINKS, DP_GALLERY } from '@/data/content';
+import { NAV_LINKS } from '@/data/content';
+import { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM } from '@/data/dpallery'
+
 
 const SITE_URL = 'https://www.biosstyle.com';
 
@@ -151,18 +153,6 @@ export async function GET() {
         xml += `<url>`;
         xml += `<loc>${url}</loc>`;
         xml += `<lastmod>${new Date().toISOString()}</lastmod>`;
-
-        // Attach images to the DP category page
-        if (url === `${SITE_URL}/dp`) {
-            for (const img of DP_GALLERY) {
-                xml += `<image:image>`;
-                xml += `<image:loc>${escapeXml(img.url)}</image:loc>`;
-                if (img.label) xml += `<image:caption>${escapeXml(img.label)}</image:caption>`;
-                if (img.keyword) xml += `<image:title>${escapeXml(img.keyword)}</image:title>`;
-                xml += `</image:image>`;
-            }
-        }
-
         xml += `</url>`;
     }
 
