@@ -1,3 +1,26 @@
+export type DPCategory =
+    | "all"
+    | "cute"
+    | "aesthetic"
+    | "hidden-face"
+    | "simple"
+    | "beautiful"
+    | "sad"
+    | "with-quotes"
+    | "hijab";
+
+export interface DPItem {
+    id: string;
+    url: string;
+    alt: string; // SEO-rich alt text
+    label: string;
+    category: DPCategory[];
+    keyword: string; // primary target keyword
+    h: string; // masonry height class
+    isNew?: boolean;
+    quote?: string; // optional overlay quote
+}
+
 const COUPLE_DP = [
     {
         url: '/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp',
@@ -168,4 +191,99 @@ const INSTA_HIJAB_DP = [
         h: 'h-72',
     },
 ];
-export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP }
+
+
+const AESTHETIC_DP_FOR_INSTAGRAM = [
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-minimalist-beige.webp',
+        label: 'Minimalist Beige DP',
+        keyword: 'aesthetic dp for instagram with minimalist beige portrait',
+        h: 'h-94',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-sunset-silhouette.webp',
+        label: 'Sunset Silhouette DP',
+        keyword: 'aesthetic dp for instagram sunset silhouette profile picture',
+        h: 'h-64',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-luxury-gold-glow.webp',
+        label: 'Luxury Gold Glow DP',
+        keyword: 'luxury aesthetic dp for instagram with golden city lights',
+        h: 'h-72',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-nature-escape.webp',
+        label: 'Nature Escape DP',
+        keyword: 'aesthetic dp for instagram nature-inspired mountain portrait',
+        h: 'h-80',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-vintage-street.webp',
+        label: 'Vintage Street DP',
+        keyword: 'vintage aesthetic dp for instagram retro street portrait',
+        h: 'h-94',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-neon-city.webp',
+        label: 'Neon City DP',
+        keyword: 'aesthetic dp for instagram neon urban night portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-dream-cloud.webp',
+        label: 'Dream Cloud DP',
+        keyword: 'dreamy aesthetic dp for instagram with pastel clouds',
+        h: 'h-72',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-monochrome-elegance.webp',
+        label: 'Monochrome Elegance DP',
+        keyword: 'black and white aesthetic dp for instagram portrait',
+        h: 'h-80',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-mirror-mood.webp',
+        label: 'Mirror Mood DP',
+        keyword: 'aesthetic dp for instagram mirror reflection portrait',
+        h: 'h-94',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-rainy-day.webp',
+        label: 'Rainy Day DP',
+        keyword: 'aesthetic dp for instagram rainy day portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-blossom-dream.webp',
+        label: 'Blossom Dream DP',
+        keyword: 'aesthetic dp for instagram with cherry blossom background',
+        h: 'h-72',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-skyline-vibes.webp',
+        label: 'Skyline Vibes DP',
+        keyword: 'aesthetic dp for instagram rooftop city portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-coffeehouse-aesthetic.webp',
+        label: 'Coffeehouse Aesthetic DP',
+        keyword: 'aesthetic dp for instagram cozy cafe portrait',
+        h: 'h-94',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-moonlight-serenity.webp',
+        label: 'Moonlight Serenity DP',
+        keyword: 'aesthetic dp for instagram moonlit silhouette profile',
+        h: 'h-64',
+    },
+    {
+        url: '/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-soft-glow.webp',
+        label: 'Soft Glow DP',
+        keyword: 'aesthetic dp for instagram artistic bokeh portrait',
+        h: 'h-72    ',
+    },
+];
+
+export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM }

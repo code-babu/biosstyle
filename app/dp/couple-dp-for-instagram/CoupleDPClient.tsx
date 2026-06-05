@@ -2,7 +2,8 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
+import type { DPItem } from "@/data/dp-data";
+import { COUPLE_DP } from "@/data/dpallery";
 
 async function handleDownload(url: string, label: string) {
     try {
@@ -104,8 +105,16 @@ const CHIPS = [
 ];
 
 export default function CoupleDPClient() {
-    const coupleDPs = useMemo(
-        () => DP_GALLERY.filter((dp) => dp.category.includes("beautiful") || dp.category.includes("aesthetic") || dp.category.includes("with-quotes")),
+    const coupleDPs = useMemo<DPItem[]>(
+        () => COUPLE_DP.map((dp, index) => ({
+            id: `hijab-dp-${index + 1}`,
+            url: dp.url,
+            label: dp.label,
+            keyword: dp.keyword,
+            h: dp.h,
+            alt: `${dp.label} — ${dp.keyword}`,
+            category: ["hijab"],
+        })),
         []
     );
 
