@@ -98,6 +98,108 @@ const INSTA_DP_FOR_GIRLS = [
         keyword: 'Glamorous pink Instagram DP for girl',
         h: 'h-84',
     },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-lavender-dream-profile-picture.webp',
+        label: 'Lavender Dream DP',
+        keyword: 'Best Instagram DP for girls in lavender flower field with dreamy aesthetic portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-street-style-profile-picture.webp',
+        label: 'Street Style DP',
+        keyword: 'Best Instagram DP for girls with trendy streetwear fashion and graffiti background',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-luxury-queen-profile-picture.webp',
+        label: 'Luxury Queen DP',
+        keyword: 'Best Instagram DP for girls with luxury fashion style and city night background',
+        h: 'h-84',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-minimal-muse-profile-picture.webp',
+        label: 'Minimal Muse DP',
+        keyword: 'Best Instagram DP for girls with minimalist aesthetic and soft natural lighting',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-sunset-silhouette-profile-picture.webp',
+        label: 'Sunset Silhouette DP',
+        keyword: 'Best Instagram DP for girls with sunset silhouette and ocean view background',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-neon-street-profile-picture.webp',
+        label: 'Neon Street DP',
+        keyword: 'Best Instagram DP for girls with neon city lights and urban fashion aesthetic',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-vintage-charm-profile-picture.webp',
+        label: 'Vintage Charm DP',
+        keyword: 'Best Instagram DP for girls with vintage style portrait and retro vibes',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-moonlight-magic-profile-picture.webp',
+        label: 'Moonlight Magic DP',
+        keyword: 'Best Instagram DP for girls with dreamy moonlight portrait and fairy lights',
+        h: 'h-84',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-royal-grace-profile-picture.webp',
+        label: 'Royal Grace DP',
+        keyword: 'Best Instagram DP for girls with elegant traditional outfit and graceful look',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-mountain-serenity-profile-picture.webp',
+        label: 'Mountain Serenity DP',
+        keyword: 'Best Instagram DP for girls with nature aesthetic and mountain lake background',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-floral-art-profile-picture.webp',
+        label: 'Floral Art DP',
+        keyword: 'Best Instagram DP for girls with artistic floral portrait and pastel colors',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-coffee-mood-profile-picture.webp',
+        label: 'Coffee Mood DP',
+        keyword: 'Best Instagram DP for girls with cozy cafe aesthetic and coffee portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-rooftop-chic-profile-picture.webp',
+        label: 'Rooftop Chic DP',
+        keyword: 'Best Instagram DP for girls with modern fashion style and rooftop view',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-rainy-night-profile-picture.webp',
+        label: 'Rainy Night DP',
+        keyword: 'Best Instagram DP for girls with cinematic rainy night portrait and city lights',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-blossom-beauty-profile-picture.webp',
+        label: 'Blossom Beauty DP',
+        keyword: 'Best Instagram DP for girls with cherry blossom aesthetic and soft pink tones',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-street-style-profile-pic.webp',
+        label: 'Street Style',
+        keyword: 'Best Instagram DP for girls with trendy streetwear fashion and graffiti background',
+        h: 'h-84',
+    },
+    {
+        url: '/instagram-dp-for-girl/best-instagram-dp-for-girls-lavender-dream-profile-pic.webp',
+        label: 'Dream in Lavender',
+        keyword: 'Best Instagram DP for girls in lavender flower field with dreamy aesthetic portrait',
+        h: 'h-64',
+    },
 ]
 
 const INSTA_HIJAB_DP = [

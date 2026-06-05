@@ -8,7 +8,7 @@ const slug = (s: string): string =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "")
 
-// Bios — explicit hrefs matching live routes
+// Bios — unchanged
 const TRENDING_BIOS: [string, string][] = [
   ["Instagram Bio for Girls", "/bios/instagram-bio-for-girls/"],
   ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys/"],
@@ -22,7 +22,7 @@ const TRENDING_BIOS: [string, string][] = [
   ["Instagram Stylish Bio", "/bios/instagram-stylish-bio/"],
 ]
 
-// Captions — explicit hrefs matching live routes
+// Captions — unchanged
 const POPULAR_CAPTIONS: [string, string][] = [
   ["Captions for Girls", "/captions/instagram-captions-for-girls/"],
   ["Attitude Captions", "/captions/instagram-captions-for-girls-attitude/"],
@@ -36,24 +36,28 @@ const POPULAR_CAPTIONS: [string, string][] = [
   ["Couple Instagram Captions", "/captions/instagram-captions-for-couples/"],
 ]
 
-// Other sections — not in scope yet, hrefs kept neutral
-const OTHER_SECTIONS: Record<string, string[]> = {
-  "Stylish Usernames": [
-    "Instagram Usernames",
-    "Unique Instagram Username",
-    "Instagram Usernames For Girls",
-    "Instagram Usernames For Boys",
-    "Stylish Instagram Names",
-    "Aesthetic Instagram Usernames",
-  ],
-  "DP": [
-    "Instagram DP For Girls",
-    "Couple DP For Instagram",
-    "Aesthetic DP For Instagram",
-    "Black DP",
-    "Anime DP",
-  ],
-}
+// Usernames — explicit hrefs matching live routes
+const STYLISH_USERNAMES: [string, string][] = [
+  ["Username for Girls", "/usernames/instagram-username-for-girls/"],
+  ["Usernames for Boys", "/usernames/instagram-usernames-for-boys/"],
+  ["Aesthetic Usernames", "/usernames/aesthetic-instagram-usernames/"],
+  ["Attitude Usernames", "/usernames/attitude-instagram-usernames/"],
+  ["Stylish Usernames", "/usernames/stylish-instagram-usernames/"],
+  ["Unique Usernames", "/usernames/unique-instagram-usernames/"],
+  ["Sad Usernames", "/usernames/sad-instagram-usernames/"],
+]
+
+// DP — explicit hrefs matching live routes
+const DP_LINKS: [string, string][] = [
+  ["Aesthetic DP", "/dp/aesthetic-dp-for-instagram/"],
+  ["Best DP for Girls", "/dp/best-dp-for-instagram-for-girls/"],
+  ["Couple DP", "/dp/couple-dp-for-instagram/"],
+  ["Cute DP", "/dp/instagram-cute-dp/"],
+  ["DP for Girls", "/dp/instagram-dp-for-girls/"],
+  ["Hijab DP", "/dp/instagram-hijab-dp/"],
+  ["Love DP", "/dp/love-dp-for-instagram/"],
+  ["Sad DP", "/dp/sad-dp-for-instagram/"],
+]
 
 const Footer: React.FC = () => {
   return (
@@ -128,27 +132,45 @@ const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Remaining sections */}
-          {Object.entries(OTHER_SECTIONS).map(([title, items]) => (
-            <div key={title}>
-              <h4 className="font-display font-semibold text-sm text-white mb-3">
-                {title}
-              </h4>
-              <ul className="space-y-2">
-                {items.map((it) => (
-                  <li key={it}>
-                    <Link
-                      href={`/${slug(title.toLowerCase().split(" ")[0])}/${slug(it)}/`}
-                      data-testid={`footer-link-${slug(it)}`}
-                      className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
-                    >
-                      {it}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {/* Stylish Usernames */}
+          <div>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">
+              Stylish Usernames
+            </h4>
+            <ul className="space-y-2">
+              {STYLISH_USERNAMES.map(([label, href]) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    data-testid={`footer-link-${slug(label)}`}
+                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* DP */}
+          <div>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">
+              DP
+            </h4>
+            <ul className="space-y-2">
+              {DP_LINKS.map(([label, href]) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    data-testid={`footer-link-${slug(label)}`}
+                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
 
         </div>
 
