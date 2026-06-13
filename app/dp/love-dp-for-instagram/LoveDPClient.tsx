@@ -2,7 +2,9 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
+import type { DPItem } from "@/data/dp-data";
+import { LOVE_DP_FOR_INSTAGRAM } from "@/data/dpallery";
+
 
 async function handleDownload(url: string, label: string) {
     try {
@@ -106,7 +108,18 @@ const CHIPS = [
 ];
 
 export default function LoveDPClient() {
-    const loveDPs = useMemo(() => DP_GALLERY.filter((dp) => dp.category.includes("beautiful") || dp.category.includes("with-quotes") || dp.category.includes("aesthetic")), []);
+    const loveDPs = useMemo<DPItem[]>(
+        () => LOVE_DP_FOR_INSTAGRAM.map((dp, index) => ({
+            id: `love-dp-${index + 1}`,
+            url: dp.url,
+            label: dp.label,
+            keyword: dp.keyword,
+            h: dp.h,
+            alt: `${dp.label} — ${dp.keyword}`,
+            category: ["love"],
+        })),
+        []
+    );
 
     return (
         <DPPageTemplate

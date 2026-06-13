@@ -8,18 +8,20 @@ export type DPCategory =
     | "girls"
     | "sad"
     | "with-quotes"
-    | "hijab";
+    | "hijab"
+    | "love"
+    ;
 
 export interface DPItem {
     id: string;
     url: string;
-    alt: string; // SEO-rich alt text
+    alt: string; 
     label: string;
     category: DPCategory[];
-    keyword: string; // primary target keyword
-    h: string; // masonry height class
+    keyword: string;
+    h: string; 
     isNew?: boolean;
-    quote?: string; // optional overlay quote
+    quote?: string;
 }
 
 const COUPLE_DP = [
@@ -576,4 +578,106 @@ const INSTAGRAM_CUTE_DP = [
     },
 ];
 
-export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM, SAD_DP_FOR_INSTAGRAM, INSTAGRAM_CUTE_DP }
+const LOVE_DP_FOR_INSTAGRAM = [
+    {
+        url: '/love-dp-for-instagram/rose-romance-dp.webp',
+        label: 'Rose Romance DP',
+        keyword: 'Romantic love DP for Instagram with rose and sunset glow',
+        h: 'h-72',
+    },
+    {
+        url: '/love-dp-for-instagram/sunset-love-silhouette.webp',
+        label: 'Sunset Love Silhouette',
+        keyword: 'Sunset couple silhouette love DP for Instagram',
+        h: 'h-96',
+    },
+    {
+        url: '/love-dp-for-instagram/fairy-light-love-dp.webp',
+        label: 'Fairy Light Love DP',
+        keyword: 'Cute aesthetic love DP for Instagram with fairy lights',
+        h: 'h-80',
+    },
+    {
+        url: '/love-dp-for-instagram/neon-heart-dp.webp',
+        label: 'Neon Heart DP',
+        keyword: 'Urban neon love DP for Instagram profile picture',
+        h: 'h-64',
+    },
+    {
+        url: '/love-dp-for-instagram/royal-romance-dp.webp',
+        label: 'Royal Romance DP',
+        keyword: 'Elegant red dress love DP for Instagram',
+        h: 'h-[28rem]',
+    },
+    {
+        url: '/love-dp-for-instagram/blossom-love-dp.webp',
+        label: 'Blossom Love DP',
+        keyword: 'Cherry blossom love DP for Instagram aesthetic',
+        h: 'h-72',
+    },
+    {
+        url: '/love-dp-for-instagram/dream-heart-art-dp.webp',
+        label: 'Dream Heart Art DP',
+        keyword: 'Artistic double exposure love DP for Instagram',
+        h: 'h-[26rem]',
+    },
+    {
+        url: '/love-dp-for-instagram/vintage-love-notes-dp.webp',
+        label: 'Vintage Love Notes DP',
+        keyword: 'Vintage love letter DP for Instagram profile',
+        h: 'h-96',
+    },
+    {
+        url: '/love-dp-for-instagram/lavender-love-dp.webp',
+        label: 'Lavender Love DP',
+        keyword: 'Lavender field love DP for Instagram',
+        h: 'h-80',
+    },
+    {
+        url: '/love-dp-for-instagram/minimal-heart-dp.webp',
+        label: 'Minimal Heart DP',
+        keyword: 'Minimalist love DP for Instagram with heart',
+        h: 'h-60',
+    },
+    {
+        url: '/love-dp-for-instagram/rainy-love-mood-dp.webp',
+        label: 'Rainy Love Mood DP',
+        keyword: 'Rainy romantic love DP for Instagram profile',
+        h: 'h-[30rem]',
+    },
+    {
+        url: '/love-dp-for-instagram/moonlit-love-dp.webp',
+        label: 'Moonlit Love DP',
+        keyword: 'Moonlight fantasy love DP for Instagram',
+        h: 'h-72',
+    },
+    {
+        url: '/love-dp-for-instagram/coffee-love-dp.webp',
+        label: 'Coffee Love DP',
+        keyword: 'Cozy cafe love DP for Instagram aesthetic',
+        h: 'h-64',
+    },
+    {
+        url: '/love-dp-for-instagram/luxury-love-dp.webp',
+        label: 'Luxury Love DP',
+        keyword: 'Luxury couple love DP for Instagram profile',
+        h: 'h-[27rem]',
+    },
+    {
+        url: '/love-dp-for-instagram/sunrise-love-dp.webp',
+        label: 'Sunrise Love DP',
+        keyword: 'Nature love DP for Instagram with sunrise lake',
+        h: 'h-80',
+    },
+];
+
+
+export {
+    COUPLE_DP,
+    INSTA_DP_FOR_GIRLS,
+    INSTA_HIJAB_DP,
+    AESTHETIC_DP_FOR_INSTAGRAM,
+    SAD_DP_FOR_INSTAGRAM,
+    INSTAGRAM_CUTE_DP,
+    LOVE_DP_FOR_INSTAGRAM
+}

@@ -11,7 +11,9 @@ export type DPCategory =
     | "girls"
     | "sad"
     | "with-quotes"
-    | "hijab";
+    | "hijab"
+    | "love"
+    ;
 
 export interface DPItem {
     id: string;
