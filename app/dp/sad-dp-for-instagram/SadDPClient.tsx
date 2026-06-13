@@ -2,7 +2,6 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
 import { SAD_DP_FOR_INSTAGRAM, DPItem } from "@/data/dpallery";
 
 async function handleDownload(url: string, label: string) {

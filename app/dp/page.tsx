@@ -67,12 +67,11 @@ const DP_HUB_CARDS = [
     },
 ];
 
-function DPCard({ href, title, description, emoji, count }: {
+function DPCard({ href, title, description, emoji }: {
     href: string;
     title: string;
     description: string;
     emoji: string;
-    count?: number;
 }) {
     return (
         <Link
@@ -84,11 +83,7 @@ function DPCard({ href, title, description, emoji, count }: {
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-pink-500 via-violet-500 to-cyan-500 text-xl">
                     {emoji}
                 </span>
-                {count ? (
-                    <span className="rounded-full bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.2em] text-white/75">
-                        {count}+ images
-                    </span>
-                ) : null}
+             
             </div>
             <h2 className="font-display text-xl font-bold text-white mb-3">{title}</h2>
             <p className="text-sm leading-6 text-white/70">{description}</p>
@@ -175,7 +170,7 @@ export default function DPHubPage() {
                                 title={card.title}
                                 description={card.description}
                                 emoji={card.emoji}
-                                count={count}
+
                             />
                         );
                     })}
