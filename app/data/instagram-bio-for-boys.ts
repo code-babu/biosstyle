@@ -33,14 +33,12 @@ export type BioCategory = {
 export type BioEntry = {
     id: string;
     text: string;
-    tags: string[];        // used for filtering
+    tags: string[];       
     lang?: "en" | "hi" | "pa" | "mr" | "gu";
     emoji?: boolean;
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 1 — ATTITUDE  (49.5K + 27.1K KW)
-// ─────────────────────────────────────────────
+
 export const attitudeBios: BioCategory = {
     id: "attitude",
     title: "Attitude Bio for Instagram Boys",
@@ -112,9 +110,7 @@ export const attitudeBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 2 — STYLISH / VIP  (60.5K + 14.8K KW)
-// ─────────────────────────────────────────────
+
 export const stylishBios: BioCategory = {
     id: "stylish",
     title: "Stylish Instagram Bio for Boys with Font",
@@ -186,9 +182,7 @@ export const stylishBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 3 — 2-LINE BIOS  (27.1K KW)
-// ─────────────────────────────────────────────
+
 export const twoLineBios: BioCategory = {
     id: "two-line",
     title: "2 Line Bio for Instagram for Boys",
@@ -250,9 +244,7 @@ export const twoLineBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 4 — SWAG & COOL  (4.4K + 2.4K KW)
-// ─────────────────────────────────────────────
+
 export const swagBios: BioCategory = {
     id: "swag",
     title: "Swag & Cool Bio for Instagram Boys",
@@ -324,9 +316,7 @@ export const swagBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 5 — MOTIVATIONAL  (880 KW)
-// ─────────────────────────────────────────────
+
 export const motivationalBios: BioCategory = {
     id: "motivational",
     title: "Motivational Bio for Instagram Boys",
@@ -378,9 +368,7 @@ export const motivationalBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 6 — HINDI BIOS  (4.4K KW)
-// ─────────────────────────────────────────────
+
 export const hindiBios: BioCategory = {
     id: "hindi",
     title: "Instagram Bio for Boys in Hindi",
@@ -440,9 +428,6 @@ export const hindiBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 7 — SIMPLE / SHORT  (390 KW)
-// ─────────────────────────────────────────────
 export const simpleBios: BioCategory = {
     id: "simple",
     title: "Simple & Short Bio for Instagram Boys",
@@ -504,9 +489,7 @@ export const simpleBios: BioCategory = {
     ],
 };
 
-// ─────────────────────────────────────────────
-//  CATEGORY 8 — SAVAGE / BAD BOY  (880 KW)
-// ─────────────────────────────────────────────
+
 export const savageBios: BioCategory = {
     id: "savage",
     title: "Savage & Bad Boy Bio for Instagram",

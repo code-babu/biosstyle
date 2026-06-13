@@ -482,4 +482,98 @@ const SAD_DP_FOR_INSTAGRAM = [
         h: 'h-80',
     },
 ];
-export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM, SAD_DP_FOR_INSTAGRAM }
+
+const INSTAGRAM_CUTE_DP = [
+    {
+        url: '/instagram-cute-dp/pastel-sweet-dp.webp',
+        label: 'Pastel Sweet DP',
+        keyword: 'Instagram cute DP with pastel pink aesthetic portrait',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-cute-dp/blossom-dream-dp.webp',
+        label: 'Blossom Dream DP',
+        keyword: 'Cute Instagram DP with cherry blossom background',
+        h: 'h-80',
+    },
+    {
+        url: '/instagram-cute-dp/rooftop-glow-dp.webp',
+        label: 'Rooftop Glow DP',
+        keyword: 'Urban Instagram cute DP with city sunset vibes',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-cute-dp/retro-charm-dp.webp',
+        label: 'Retro Charm DP',
+        keyword: 'Vintage-inspired Instagram cute DP portrait',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-cute-dp/misty-morning-dp.webp',
+        label: 'Misty Morning DP',
+        keyword: 'Nature-inspired cute Instagram DP by a lake',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-cute-dp/sunset-silhouette-dp.webp',
+        label: 'Sunset Silhouette DP',
+        keyword: 'Sunset silhouette Instagram cute DP',
+        h: 'h-80',
+    },
+    {
+        url: '/instagram-cute-dp/fairy-glow-dp.webp',
+        label: 'Fairy Glow DP',
+        keyword: 'Cute Instagram DP with fairy light bokeh',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-cute-dp/lavender-bliss-dp.webp',
+        label: 'Lavender Bliss DP',
+        keyword: 'Lavender field Instagram cute DP portrait',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-cute-dp/neon-nights-dp.webp',
+        label: 'Neon Nights DP',
+        keyword: 'Neon aesthetic Instagram cute DP portrait',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-cute-dp/cozy-reader-dp.webp',
+        label: 'Cozy Reader DP',
+        keyword: 'Cozy reading-themed Instagram cute DP',
+        h: 'h-80',
+    },
+    {
+        url: '/instagram-cute-dp/sunflower-smile-dp.webp',
+        label: 'Sunflower Smile DP',
+        keyword: 'Sunflower-themed Instagram cute DP',
+        h: 'h-72',
+    },
+    {
+        url: '/instagram-cute-dp/cloud-garden-dp.webp',
+        label: 'Cloud Garden DP',
+        keyword: 'Dreamy fantasy Instagram cute DP portrait',
+        h: 'h-96',
+    },
+    {
+        url: '/instagram-cute-dp/luxe-minimal-dp.webp',
+        label: 'Luxe Minimal DP',
+        keyword: 'Luxury minimalist Instagram cute DP',
+        h: 'h-64',
+    },
+    {
+        url: '/instagram-cute-dp/rainy-mood-dp.webp',
+        label: 'Rainy Mood DP',
+        keyword: 'Rainy cinematic Instagram cute DP portrait',
+        h: 'h-80',
+    },
+    {
+        url: '/instagram-cute-dp/butterfly-magic-dp.webp',
+        label: 'Butterfly Magic DP',
+        keyword: 'Butterfly garden Instagram cute DP',
+        h: 'h-72',
+    },
+];
+
+export { COUPLE_DP, INSTA_DP_FOR_GIRLS, INSTA_HIJAB_DP, AESTHETIC_DP_FOR_INSTAGRAM, SAD_DP_FOR_INSTAGRAM, INSTAGRAM_CUTE_DP }

@@ -449,7 +449,7 @@ export default function InstagramBioForBoysPage() {
                             </h2>
                             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                                 {[
-                                    { href: "/bios/instagram-bio-for-girl/", label: "Instagram Bio for Girls", emoji: "👸" },
+                                    { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls", emoji: "👸" },
                                     { href: "/bios/attitude-bio-for-instagram/", label: "Attitude Bio for Instagram", emoji: "🔥" },
                                     { href: "/bios/instagram-bio-for-boys-hindi/", label: "Instagram Bio in Hindi", emoji: "🇮🇳" },
                                     { href: "/bios/swag-bio-for-instagram/", label: "Swag Bio for Instagram", emoji: "😎" },

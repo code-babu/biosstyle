@@ -2,7 +2,10 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
+import type { DPItem } from "@/data/dp-data";
+import { INSTAGRAM_CUTE_DP } from "@/data/dpallery";;
+
+
 
 // ─── Download helper ──────────────────────────────────────────────────────
 async function handleDownload(url: string, label: string) {
@@ -116,12 +119,18 @@ const CHIPS = [
 ];
 
 export default function CuteDPClient() {
-    // Filter only cute DPs from the gallery
-    const cuteDPs = useMemo(
-        () => DP_GALLERY.filter((dp) => dp.category.includes("cute")),
+    const cuteDPs = useMemo<DPItem[]>(
+        () => INSTAGRAM_CUTE_DP.map((dp, index) => ({
+            id: `cute-dp-${index + 1}`,
+            url: dp.url,
+            label: dp.label,
+            keyword: dp.keyword,
+            h: dp.h,
+            alt: `${dp.label} — ${dp.keyword}`,
+            category: ["cute"],
+        })),
         []
     );
-
     return (
         <DPPageTemplate
             pageTitle="Instagram Cute DP for Girls"
