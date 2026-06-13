@@ -710,7 +710,7 @@ export default function HashtagCaptionForInstagram() {
                         Also explore:{" "}
                         <Link href="/bios/quotes-in-hindi-for-instagram-bio" style={{ color: "#8b5cf6", textDecoration: "underline" }}>Hindi Quotes for Instagram Bio</Link>
                         {" · "}
-                        <Link href="/bios/sad-bio-for-instagram-in-hindi" style={{ color: "#8b5cf6", textDecoration: "underline" }}>Sad Bio for Instagram in Hindi</Link>
+                        <Link href="/bios/sad-bio-instagram-in-hindi" style={{ color: "#8b5cf6", textDecoration: "underline" }}>Sad Bio for Instagram in Hindi</Link>
                         {" · "}
                         <Link href="/bios/swag-attitude-bio-for-instagram-for-girl" style={{ color: "#8b5cf6", textDecoration: "underline" }}>Girl Attitude Bio</Link>
                     </p>

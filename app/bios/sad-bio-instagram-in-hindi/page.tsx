@@ -74,7 +74,7 @@ export default function SadBioForInstagramInHindi() {
     const pageTitle = "Sad Bio for Instagram in Hindi – 100+ दर्द भरी Bio (2026)";
     const pageDesc =
         "100+ sad bio for Instagram in Hindi — दर्द, अकेलापन, टूटा दिल, बेवफाई, यादें। Copy-ready sad Instagram bio in Hindi for boys & girls. Best sad Hindi bio 2026.";
-    const canonical = "https://yourdomain.com/bios/sad-bio-for-instagram-in-hindi";
+    const canonical = "https://biosstyle.com/bios/sad-bio-instagram-in-hindi";
 
     return (
         <>
@@ -134,8 +134,8 @@ export default function SadBioForInstagramInHindi() {
                             "@context": "https://schema.org",
                             "@type": "BreadcrumbList",
                             itemListElement: [
-                                { "@type": "ListItem", position: 1, name: "Home", item: "https://yourdomain.com" },
-                                { "@type": "ListItem", position: 2, name: "Bios", item: "https://yourdomain.com/bios" },
+                                { "@type": "ListItem", position: 1, name: "Home", item: "https://biosstyle.com" },
+                                { "@type": "ListItem", position: 2, name: "Bios", item: "https://biosstyle.com/bios" },
                                 { "@type": "ListItem", position: 3, name: "Sad Bio for Instagram in Hindi", item: canonical },
                             ],
                         }),
