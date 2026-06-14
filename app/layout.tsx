@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "Find the best Instagram bios for girls and boys, stylish captions, unique usernames, attitude bios, and aesthetic DPs. BiosStyle is your #1 source for creative Instagram profile ideas.",
 
   // ── Canonical & Base URL ──────────────────────────────────────────────────
-  metadataBase: new URL("https://www.biosstyle"),
+  metadataBase: new URL("https://www.biosstyle.com"),
   alternates: {
     canonical: "/",
   },

@@ -25,7 +25,7 @@ const jsonLd = {
     publisher: {
         "@type": "Organization",
         name: "BiosStyle",
-        url: "https://biosstyle.com",
+        url: "https://www.biosstyle.com",
     },
     mainEntity: {
         "@type": "ItemList",
@@ -308,7 +308,6 @@ export default function InstagramBioForBoysPage() {
                 <meta property="og:description" content={pageMetadata.description} />
                 <meta property="og:url" content={pageMetadata.canonical} />
                 <meta property="og:type" content="website" />
-                <meta property="og:image" content={pageMetadata.ogImage} />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={pageMetadata.title} />
                 <meta name="twitter:description" content={pageMetadata.description} />
