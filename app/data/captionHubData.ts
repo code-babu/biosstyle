@@ -325,7 +325,7 @@ export const captionRelatedLinks = [
     { label: "Hashtag Captions", href: "/captions/hashtag-caption-for-instagram/" },
     { label: "Aesthetic Captions", href: "/captions/aesthetic-captions-for-instagram/" },
     { label: "Nature Captions", href: "/captions/nature-captions-for-instagram/" },
-    { label: "Couple Attitude Captions", href: "/captions/attitude-captions-for-couples/" },
+    { label: "Couple Captions", href: "/captions/instagram-captions-for-couples/" },
 ];
 
 // ─── FAQs ──────────────────────────────────────────────────────────────────────

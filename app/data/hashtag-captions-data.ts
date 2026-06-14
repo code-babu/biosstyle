@@ -722,7 +722,7 @@ export const CAPTION_TIPS = [
 
 export const RELATED_PAGES = [
     { href: "/bios/quotes-in-hindi-for-instagram-bio", label: "Quotes in Hindi for Instagram Bio", emoji: "✨" },
-    { href: "/bios/sad-bio-for-instagram-in-hindi", label: "Sad Bio for Instagram in Hindi", emoji: "🌧️" },
+    { href: "/bios/sad-bio-instagram-in-hindi", label: "Sad Bio for Instagram in Hindi", emoji: "🌧️" },
     { href: "/bios/swag-attitude-bio-for-instagram-for-girl", label: "Swag Attitude Bio for Girls", emoji: "👑" },
     { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls", emoji: "🌸" },
     { href: "/bios/instagram-bio-for-boys", label: "Instagram Bio for Boys", emoji: "🔥" },
