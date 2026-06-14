@@ -101,7 +101,7 @@ export default function InstagramStylishBioPage() {
         name: "Instagram Stylish Bio – 500+ Cool Bios for Boys & Girls (2026)",
         description:
             "Copy 500+ Instagram stylish bio ideas for boys and girls. Attitude, aesthetic, funny, motivational & luxury bios with fancy font generator.",
-        url: "https://biosstyle.com/bios/instagram-stylish-bio",
+        url: "https://www.biosstyle.com/bios/instagram-stylish-bio",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({
@@ -126,7 +126,7 @@ export default function InstagramStylishBioPage() {
                     name="keywords"
                     content="instagram stylish bio, instagram bio for boys stylish, instagram bio stylish, stylish bio for instagram, cool instagram bio"
                 />
-                <link rel="canonical" href="https://biosstyle.com/bios/instagram-stylish-bio" />
+                <link rel="canonical" href="https://www.biosstyle.com/bios/instagram-stylish-bio" />
                 <meta property="og:title" content="Instagram Stylish Bio – 500+ Cool Ideas (2026)" />
                 <meta property="og:description" content="500+ stylish Instagram bio ideas for boys and girls. Copy attitude, aesthetic, funny & luxury bios instantly." />
                 <meta property="og:type" content="website" />

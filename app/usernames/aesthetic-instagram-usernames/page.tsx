@@ -33,7 +33,7 @@ export default function AestheticInstagramUsernamesPage() {
         "@type": "WebPage",
         name: "Aesthetic Instagram Usernames — Ideas for Girls, Boys, Short, Soft, K-Pop, Grunge",
         description: "Aesthetic Instagram usernames for girls, boys, soft style, short handles, K-pop, and grunge accounts. 72+ curated aesthetic username ideas and search-focused guidance.",
-        url: "https://biosstyle.com/usernames/aesthetic-instagram-usernames",
+        url: "https://www.biosstyle.com/usernames/aesthetic-instagram-usernames",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -46,7 +46,7 @@ export default function AestheticInstagramUsernamesPage() {
                 <title>Aesthetic Instagram Usernames — 72+ Ideas for Girls, Boys, Soft & Short</title>
                 <meta name="description" content="Aesthetic Instagram usernames for girls, boys, short handles, soft aesthetic, K-pop, and grunge styles. Explore 72+ creative username ideas and avoid keyword cannibalization." />
                 <meta name="keywords" content="aesthetic username for instagram, aesthetic username for instagram for boy, aesthetic usernames for instagram for girl, instagram username for girls aesthetic, username for instagram for girl aesthetic, short aesthetic usernames for instagram, aesthetic username ideas for instagram, soft aesthetic usernames for instagram, aesthetic kpop usernames for instagram, grunge aesthetic usernames for instagram, instagram aesthetic usernames for girls" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/aesthetic-instagram-usernames" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/aesthetic-instagram-usernames" />
                 <meta property="og:title" content="Aesthetic Instagram Usernames — 72+ Ideas for Girls, Boys, Soft & Short" />
                 <meta property="og:description" content="Find aesthetic username ideas for Instagram, including for girls, for boys, short handles, soft vibes, K-pop style, and grunge aesthetics." />
                 <meta property="og:type" content="website" />
@@ -54,7 +54,7 @@ export default function AestheticInstagramUsernamesPage() {
             </Head>
 
             <PageWrapper ambientGlow={ambientGlow}>
-              
+
 
                 <section style={{ textAlign: "center", padding: "3.5rem 1.25rem 2.75rem", maxWidth: "880px", margin: "0 auto" }}>
                     <SectionBadge label={`${totalUsernames}+ Aesthetic Usernames · Updated 2026`} emoji="✨" color={accent.primary} />

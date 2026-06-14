@@ -1,7 +1,7 @@
 "use client";
 
+import type { Metadata } from "next";
 import { useState, useEffect } from "react";
-import Head from "next/head";
 import Link from "next/link";
 import {
     girlsSelfLoveCaptions,
@@ -11,6 +11,25 @@ import {
     internalLinks,
     Caption,
 } from "@/data/Selflovedata";
+
+export const metadata: Metadata = {
+    title: girlsPageSEO.title,
+    description: girlsPageSEO.description,
+    alternates: { canonical: girlsPageSEO.canonical },
+    keywords: girlsPageSEO.keywords,
+    openGraph: {
+        title: girlsPageSEO.title,
+        description: girlsPageSEO.description,
+        url: girlsPageSEO.canonical,
+        images: [{ url: girlsPageSEO.ogImage, width: 1200, height: 630 }],
+        type: "website",
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: girlsPageSEO.title,
+        description: girlsPageSEO.description,
+    },
+};
 
 // ─── Styles ───────────────────────────────────────────────────────────────────
 const G = `
@@ -255,21 +274,9 @@ export default function SelfLoveGirlsPage() {
 
     return (
         <>
-            <Head>
-                <title>{girlsPageSEO.title}</title>
-                <meta name="description" content={girlsPageSEO.description} />
-                <meta name="keywords" content={girlsPageSEO.keywords} />
-                <link rel="canonical" href={girlsPageSEO.canonical} />
-                <meta property="og:title" content={girlsPageSEO.title} />
-                <meta property="og:description" content={girlsPageSEO.description} />
-                <meta property="og:url" content={girlsPageSEO.canonical} />
-                <meta property="og:type" content="website" />
-                <meta property="og:image" content={girlsPageSEO.ogImage} />
-                <meta name="twitter:card" content="summary_large_image" />
-                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            </Head>
             <style dangerouslySetInnerHTML={{ __html: G }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <div style={{ position: "relative", minHeight: "100vh", fontFamily: "'Plus Jakarta Sans',system-ui,sans-serif" }}>
                 <Bg />

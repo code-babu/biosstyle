@@ -267,7 +267,7 @@ export default function HashtagCaptionForInstagram() {
     const activeCatConf = CAPTION_CATEGORIES.find((c) => c.key === activeCategory);
     const pageTitle = "Hashtag Caption for Instagram – 61 Ready-to-Copy Captions + Hashtags (2026)";
     const pageDesc = "61 ready-to-copy hashtag captions for Instagram — travel, wedding, Indian wedding, gym, friends, couples, sad, boy, girl & Royal Enfield. Best caption and hashtag for Instagram 2026.";
-    const canonical = "https://biosstyle.com/captions/hashtag-caption-for-instagram";
+    const canonical = "https://www.biosstyle.com/captions/hashtag-caption-for-instagram";
 
     return (
         <>
@@ -310,8 +310,8 @@ export default function HashtagCaptionForInstagram() {
                         "@context": "https://schema.org",
                         "@type": "BreadcrumbList",
                         itemListElement: [
-                            { "@type": "ListItem", position: 1, name: "Home", item: "https://biosstyle.com" },
-                            { "@type": "ListItem", position: 2, name: "Captions", item: "https://biosstyle.com/captions" },
+                            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.biosstyle.com" },
+                            { "@type": "ListItem", position: 2, name: "Captions", item: "https://www.biosstyle.com/captions" },
                             { "@type": "ListItem", position: 3, name: "Hashtag Caption for Instagram", item: canonical },
                         ],
                     })

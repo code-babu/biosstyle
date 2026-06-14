@@ -4,22 +4,22 @@ export const captionHubMeta = {
     title: "Instagram Captions for Girls – 500+ Copy & Paste Captions | BiosStyle",
     description:
         "Best Instagram captions for girls — attitude, self love, aesthetic, traditional, Hindi & more. 500+ captions free to copy-paste. No login needed. Updated weekly.",
-    canonical: "https://biosstyle.com/captions/",
+    canonical: "https://www.biosstyle.com/captions/",
     ogTitle: "Instagram Captions for Girls – 500+ Stylish Captions",
     ogDescription:
         "Attitude captions, self love captions, aesthetic captions, traditional captions, nature captions & more. Tap to copy instantly. No login required.",
-    ogImage: "https://biosstyle.com/images/caption-hub-og.jpg",
+    ogImage: "https://www.biosstyle.com/images/caption-hub-og.jpg",
     jsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         name: "Instagram Captions for Girls – Caption Hub",
         description:
             "The largest collection of Instagram captions for girls — attitude, aesthetic, self love, traditional, nature, Hindi, and couples captions.",
-        url: "https://biosstyle.com/captions/",
+        url: "https://www.biosstyle.com/captions/",
         publisher: {
             "@type": "Organization",
             name: "BiosStyle",
-            url: "https://biosstyle.com",
+            url: "https://www.biosstyle.com",
         },
     },
 };

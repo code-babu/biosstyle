@@ -159,7 +159,7 @@ export default function CoupleCaptionsPage() {
         "name": META.title,
         "description": META.description,
         "url": META.canonical,
-        "publisher": { "@type": "Organization", "name": "BiosStyle", "url": "https://biosstyle.com" },
+        "publisher": { "@type": "Organization", "name": "BiosStyle", "url": "https://www.biosstyle.com" },
         "mainEntity": {
             "@type": "ItemList",
             "name": "Couple Captions for Instagram",
@@ -175,8 +175,8 @@ export default function CoupleCaptionsPage() {
         "breadcrumb": {
             "@type": "BreadcrumbList",
             "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://biosstyle.com" },
-                { "@type": "ListItem", "position": 2, "name": "Captions", "item": "https://biosstyle.com/captions" },
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biosstyle.com" },
+                { "@type": "ListItem", "position": 2, "name": "Captions", "item": "https://www.biosstyle.com/captions" },
                 { "@type": "ListItem", "position": 3, "name": "Couple Captions", "item": META.canonical },
             ],
         },

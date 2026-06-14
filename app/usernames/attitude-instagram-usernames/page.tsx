@@ -32,7 +32,7 @@ export default function AttitudeInstagramUsernamesPage() {
         "@type": "WebPage",
         name: "Attitude Instagram Usernames — Boy, Girl, Indian, Dark & Stylish Ideas",
         description: "Attitude Instagram usernames for boys, girls, Indian boys, and stylish attitude accounts. Find bold, memorable handles for Instagram username attitude searches.",
-        url: "https://biosstyle.com/usernames/attitude-instagram-usernames",
+        url: "https://www.biosstyle.com/usernames/attitude-instagram-usernames",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -45,7 +45,7 @@ export default function AttitudeInstagramUsernamesPage() {
                 <title>Attitude Instagram Usernames — Boy, Girl & Indian Attitude Handles</title>
                 <meta name="description" content="Attitude Instagram usernames for boys, girls, Indian boys, short handles, stylish attitude, and dark mood names. Explore strong and modern attitude username ideas." />
                 <meta name="keywords" content="username for instagram for boy attitude, attitude username for instagram, instagram username attitude, username for instagram for girl attitude, instagram attitude username, attitude instagram username, stylish attitude usernames for instagram for boy indian" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/attitude-instagram-usernames" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/attitude-instagram-usernames" />
                 <meta property="og:title" content="Attitude Instagram Usernames — Boy, Girl & Indian Attitude Handles" />
                 <meta property="og:description" content="Find attitude Instagram username ideas for boys, girls, Indian boys, and polished savage handles. Strong, searchable names built for attitude searches." />
                 <meta property="og:type" content="website" />
@@ -53,7 +53,7 @@ export default function AttitudeInstagramUsernamesPage() {
             </Head>
 
             <PageWrapper ambientGlow={ambientGlow}>
-                
+
 
                 <section style={{ textAlign: "center", padding: "3.5rem 1.25rem 2.75rem", maxWidth: "880px", margin: "0 auto" }}>
                     <SectionBadge label={`${totalUsernames}+ Attitude Usernames · Updated 2026`} emoji="🔥" color={accent.primary} />

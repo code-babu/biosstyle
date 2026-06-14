@@ -37,7 +37,7 @@ export default function InstagramUsernameForGirlsPage() {
         "@type": "WebPage",
         name: "Instagram Username for Girls – 144+ Best Username Ideas (2026)",
         description: "Best Instagram usernames for girls — aesthetic, cute, attitude, sad, savage, unique & cultural. 144+ ideas with free AI username generator.",
-        url: "https://biosstyle.com/usernames/instagram-username-for-girls",
+        url: "https://www.biosstyle.com/usernames/instagram-username-for-girls",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -50,7 +50,7 @@ export default function InstagramUsernameForGirlsPage() {
                 <title>Instagram Username for Girls – 144+ Best Ideas  (2026)</title>
                 <meta name="description" content="Best Instagram username for girls — aesthetic, cute, attitude, sad, unique, savage & cultural. 144+ ready-to-use usernames + free AI username generator. Copy in one click." />
                 <meta name="keywords" content="instagram username for girls, instagram usernames for girls, best username for instagram for girls, aesthetic usernames for instagram for girl, instagram username for girls aesthetic, sad username for instagram for girl, cute instagram usernames for girls, unique username for instagram for girl, attitude username for instagram for girl, username for instagram for girl, cool instagram usernames for girls, savage username for instagram for girl" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/instagram-username-for-girls" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/instagram-username-for-girls" />
                 <meta property="og:title" content="Instagram Username for Girls – 144+ Ideas   (2026)" />
                 <meta property="og:description" content="Aesthetic, cute, attitude, sad, savage & unique Instagram usernames for girls. Free  creates personalized ideas in seconds." />
                 <meta property="og:type" content="website" />
@@ -59,7 +59,7 @@ export default function InstagramUsernameForGirlsPage() {
 
             <PageWrapper ambientGlow={ambientGlow}>
 
-               
+
 
                 {/* ══ HERO ══ */}
                 <section style={{ textAlign: "center", padding: "3.5rem 1.25rem 2.75rem", maxWidth: "880px", margin: "0 auto" }}>

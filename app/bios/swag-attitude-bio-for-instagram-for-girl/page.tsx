@@ -202,7 +202,7 @@ export default function SwagAttitudeBioForInstagramGirl() {
 
     const pageTitle = "Swag Attitude Bio for Instagram for Girl – 50+ Best Bios (2026)";
     const pageDesc = "50+ swag attitude bio for Instagram for girl — queen, savage, baddie, boss girl, classy & self love. English, Hindi & Hinglish bios. Copy in 1 click. Best girl attitude bio 2026.";
-    const canonical = "https://biosstyle.com/bios/swag-attitude-bio-for-instagram-for-girl";
+    const canonical = "https://www.biosstyle.com/bios/swag-attitude-bio-for-instagram-for-girl";
 
     return (
         <>
@@ -251,8 +251,8 @@ export default function SwagAttitudeBioForInstagramGirl() {
                         "@context": "https://schema.org",
                         "@type": "BreadcrumbList",
                         itemListElement: [
-                            { "@type": "ListItem", position: 1, name: "Home", item: "https://biosstyle.com" },
-                            { "@type": "ListItem", position: 2, name: "Bios", item: "https://biosstyle.com/bios" },
+                            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.biosstyle.com" },
+                            { "@type": "ListItem", position: 2, name: "Bios", item: "https://www.biosstyle.com/bios" },
                             { "@type": "ListItem", position: 3, name: "Swag Attitude Bio for Instagram for Girl", item: canonical },
                         ],
                     })

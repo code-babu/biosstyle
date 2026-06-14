@@ -29,7 +29,7 @@ export default function UniqueInstagramUsernamesPage() {
         "@type": "WebPage",
         name: "Unique Instagram Usernames — Creative, Cool, and Brandable Username Ideas",
         description: "Unique Instagram usernames and creative username ideas for girls, boys, and brands. Find the best unique username for Instagram and new handle ideas that stand out.",
-        url: "https://biosstyle.com/usernames/unique-instagram-usernames",
+        url: "https://www.biosstyle.com/usernames/unique-instagram-usernames",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -42,7 +42,7 @@ export default function UniqueInstagramUsernamesPage() {
                 <title>Unique Instagram Usernames — Creative Username Ideas</title>
                 <meta name="description" content="Find unique Instagram usernames, unique name for Instagram username ideas, and cool Instagram username ideas for girls, boys, and brands." />
                 <meta name="keywords" content="unique instagram usernames, instagram username unique, unique username instagram, unique name for instagram username, instgram unique username for boy, unique instagram usernames for girls, instagram unique username for girl, a unique username for instagram" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/unique-instagram-usernames" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/unique-instagram-usernames" />
                 <meta property="og:title" content="Unique Instagram Usernames — Creative Username Ideas" />
                 <meta property="og:description" content="Unique Instagram usernames and creative handle ideas for girls, boys, and brands. Discover the best new username for Instagram and cool username ideas." />
                 <meta property="og:type" content="website" />

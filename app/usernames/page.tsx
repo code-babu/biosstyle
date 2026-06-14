@@ -7,7 +7,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
     title: "Instagram Usernames Hub — Best Username Ideas & Collections",
     description: "Browse curated Instagram username collections: aesthetic, attitude, stylish, unique, sad and more. Find the perfect handle for your profile.",
-    alternates: { canonical: "https://biosstyle.com/usernames/" },
+    alternates: { canonical: "https://www.biosstyle.com/usernames/" },
 };
 
 const gradientMap = {
@@ -160,7 +160,7 @@ export default function UsernameHubPage() {
         "@type": "WebPage",
         name: "Instagram Username Hub",
         description: "Browse curated Instagram username collections: aesthetic, attitude, stylish, unique, sad and more.",
-        url: "https://biosstyle.com/usernames/",
+        url: "https://www.biosstyle.com/usernames/",
     };
 
     return (

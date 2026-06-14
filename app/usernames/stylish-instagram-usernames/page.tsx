@@ -33,7 +33,7 @@ export default function StylishInstagramUsernamesPage() {
         "@type": "WebPage",
         name: "Stylish Instagram Usernames — Stylish, Brandable, and Search-Friendly Handles",
         description: "Instagram username style and stylish username for Instagram ideas with premium, minimal, and urban categories. Find the best stylish username for Instagram that fits your profile.",
-        url: "https://biosstyle.com/usernames/stylish-instagram-usernames",
+        url: "https://www.biosstyle.com/usernames/stylish-instagram-usernames",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -46,7 +46,7 @@ export default function StylishInstagramUsernamesPage() {
                 <title>Stylish Instagram Usernames — Stylish Username for Instagram Ideas</title>
                 <meta name="description" content="Instagram username style ideas for girls, boys, and brands. Discover stylish username for Instagram examples, short handles, and the best stylish username for Instagram." />
                 <meta name="keywords" content="instagram username style, stylish username for instagram, instagram style username, username style for instagram, best stylish username for instagram" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/stylish-instagram-usernames" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/stylish-instagram-usernames" />
                 <meta property="og:title" content="Stylish Instagram Usernames — Stylish Username for Instagram Ideas" />
                 <meta property="og:description" content="Find Instagram username style ideas for premium, minimal, and brand-worthy handles. Stylish username for Instagram examples that are easy to read, memorable, and polished." />
                 <meta property="og:type" content="website" />

@@ -434,7 +434,7 @@ export const pageSEO = {
     title: "Instagram Bio Shayari Hindi | 500+ Best शायरी for Bio 2026",
     description:
         "Best Instagram bio shayari Hindi collection – 500+ attitude, love, sad, motivational shayari for Instagram bio. Copy करें एक click में। Hindi shayari for instagram bio, best bio for instagram shayari page in hindi.",
-    url: "https://biosstyle.com/bios/instagram-bio-shayari-hindi",
+    url: "https://www.biosstyle.com/bios/instagram-bio-shayari-hindi",
 };
 
 export const faqs = [

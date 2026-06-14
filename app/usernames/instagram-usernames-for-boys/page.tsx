@@ -34,7 +34,7 @@ export default function InstagramUsernamesForBoysPage() {
         "@type": "WebPage",
         name: "Instagram Usernames for Boys – 144+ Best Username Ideas (2026)",
         description: "Best Instagram usernames for boys — attitude, aesthetic, cool, unique, desi, bad boy, and stylish. 144+ ready-to-use username ideas with free AI username inspiration.",
-        url: "https://biosstyle.com/usernames/instagram-usernames-for-boys",
+        url: "https://www.biosstyle.com/usernames/instagram-usernames-for-boys",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -47,7 +47,7 @@ export default function InstagramUsernamesForBoysPage() {
                 <title>Instagram Usernames for Boys – 144+ Best Ideas (2026)</title>
                 <meta name="description" content="Best Instagram usernames for boys — attitude, aesthetic, cool, unique, desi, and savage ideas. 144+ ready-to-copy usernames with a free inspiration guide." />
                 <meta name="keywords" content="instagram usernames for boys, instagram username for boys, cool instagram usernames for boys, aesthetic username for instagram boy, attitude username for instagram boy, unique username for instagram boy, bad boy instagram username, desi instagram usernames for boys" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/instagram-usernames-for-boys" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/instagram-usernames-for-boys" />
                 <meta property="og:title" content="Instagram Usernames for Boys – 144+ Ideas (2026)" />
                 <meta property="og:description" content="Aesthetic, attitude, cool, unique and desi Instagram usernames for boys. Free username ideas built for vibe and style." />
                 <meta property="og:type" content="website" />
@@ -55,7 +55,7 @@ export default function InstagramUsernamesForBoysPage() {
             </Head>
 
             <PageWrapper ambientGlow={ambientGlow}>
-               
+
 
                 <section style={{ textAlign: "center", padding: "3.5rem 1.25rem 2.75rem", maxWidth: "880px", margin: "0 auto" }}>
                     <SectionBadge label={`${totalUsernames}+ Usernames · Updated 2026`} emoji="🔥" color={accent.primary} />

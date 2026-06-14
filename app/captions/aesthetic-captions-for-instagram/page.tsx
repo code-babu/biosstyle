@@ -287,7 +287,7 @@ export default function AestheticCaptionsForInstagramPage() {
     const activeCategoryConf = getCatConf(activeCategory);
     const pageTitle = "Aesthetic Captions for Instagram — Boys, Girls, Flower, Short, One Word, Hindi Songs (2026)";
     const pageDesc = "Aesthetic captions for Instagram for boys, girls, flower, friends, Hindi songs, short, one word, sun, bubble and savage flower posts. 100+ original captions ready to copy for your Instagram post.";
-    const canonical = "https://biosstyle.com/captions/aesthetic-captions-for-instagram";
+    const canonical = "https://www.biosstyle.com/captions/aesthetic-captions-for-instagram";
 
     const copyCaption = async (text: string, id: number) => {
         await navigator.clipboard.writeText(text);

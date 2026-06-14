@@ -95,7 +95,7 @@ export default function GirlsAttitudeBioPage() {
         name: "Attitude Bio for Instagram for Girl – 96+ Queen, Swag & Savage Bios (2026)",
         description:
             "Best attitude bio for Instagram for girl. 96+ swag, queen, savage & independent Instagram bio for girls with attitude. One-click copy.",
-        url: "https://biosstyle.com/bios/instagram-bio-for-girls-attitude",
+        url: "https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: girlsFaqs.map((f) => ({
@@ -122,7 +122,7 @@ export default function GirlsAttitudeBioPage() {
                 />
                 <link
                     rel="canonical"
-                    href="https://biosstyle.com/bios/instagram-bio-for-girls-attitude"
+                    href="https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude"
                 />
                 <meta
                     property="og:title"

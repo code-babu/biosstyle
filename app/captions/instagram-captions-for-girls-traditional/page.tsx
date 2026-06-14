@@ -42,7 +42,7 @@ export default function TraditionalCaptionsGirlsPage() {
         "@type": "WebPage",
         name: "Traditional Look Captions for Instagram for Girl – 96+ Captions (2026)",
         description: "Best traditional look captions for Instagram for girl. Saree, lehenga, suit, Navratri, Diwali & Eid captions. Copy in one click.",
-        url: "https://biosstyle.com/captions/instagram-captions-for-girls-traditional",
+        url: "https://www.biosstyle.com/captions/instagram-captions-for-girls-traditional",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: traditionalFaqs.map((f) => ({
@@ -63,7 +63,7 @@ export default function TraditionalCaptionsGirlsPage() {
                 <title>Traditional Look Captions for Instagram for Girl – 96+ Captions (2026)</title>
                 <meta name="description" content="Best traditional look captions for Instagram for girl. Saree, lehenga, Navratri garba, Diwali, Eid & outfit captions ready to copy. 96+ captions, one click." />
                 <meta name="keywords" content="traditional look captions for instagram for girl, traditional outfit captions for instagram for girl, lehenga captions for instagram for girl, saree captions for instagram, navratri captions for instagram for girl, diwali captions for instagram for girl, outfit captions for instagram for girl, caption for suit girl for instagram, garba captions for instagram for girl, eid captions for instagram for girl, black dress caption for instagram for girl, suits captions for instagram for girl" />
-                <link rel="canonical" href="https://biosstyle.com/captions/instagram-captions-for-girls-traditional" />
+                <link rel="canonical" href="https://www.biosstyle.com/captions/instagram-captions-for-girls-traditional" />
                 <meta property="og:title" content="Traditional Look Captions for Instagram for Girl – 96+ (2026)" />
                 <meta property="og:description" content="Saree, lehenga, Navratri, Diwali, Eid & outfit captions for girls on Instagram. 96+ ready to copy." />
                 <meta property="og:type" content="website" />

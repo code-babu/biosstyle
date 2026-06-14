@@ -95,7 +95,7 @@ export default function BoysAttitudeBioPage() {
         name: "Attitude Bio for Instagram for Boy – 96+ Best Bios (2026)",
         description:
             "Best attitude bio for Instagram for boy. 96+ savage, king, swag & motivational Instagram bio for boys with attitude. Copy in one click.",
-        url: "https://biosstyle.com/bios/instagram-bio-for-boys-attitude",
+        url: "https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: boysFaqs.map((f) => ({
@@ -122,7 +122,7 @@ export default function BoysAttitudeBioPage() {
                 />
                 <link
                     rel="canonical"
-                    href="https://biosstyle.com/bios/instagram-bio-for-boys-attitude"
+                    href="https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude"
                 />
                 <meta
                     property="og:title"

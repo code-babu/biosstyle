@@ -29,7 +29,7 @@ export default function SadInstagramUsernamesPage() {
         "@type": "WebPage",
         name: "Sad Instagram Usernames — Sad Username for Instagram Ideas",
         description: "Sad Instagram usernames, sad username for instagram for girl ideas, and poetic sad username ideas for Instagram. Find moody handles that feel emotional and memorable.",
-        url: "https://biosstyle.com/usernames/sad-instagram-usernames",
+        url: "https://www.biosstyle.com/usernames/sad-instagram-usernames",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
@@ -42,7 +42,7 @@ export default function SadInstagramUsernamesPage() {
                 <title>Sad Instagram Usernames — Sad Username for Instagram Ideas</title>
                 <meta name="description" content="Sad Instagram usernames, sad username for instagram for girl ideas, and sad usernames for instagram that feel emotional and memorable." />
                 <meta name="keywords" content="sad username for instagram for girl, sad username for instagram, sad usernames for instagram, sad instagram username" />
-                <link rel="canonical" href="https://biosstyle.com/usernames/sad-instagram-usernames" />
+                <link rel="canonical" href="https://www.biosstyle.com/usernames/sad-instagram-usernames" />
                 <meta property="og:title" content="Sad Instagram Usernames — Sad Username for Instagram Ideas" />
                 <meta property="og:description" content="Poetic sad username for Instagram ideas for girls, boys, and moody profiles. Discover sad usernames for Instagram that are easy to remember and search-friendly." />
                 <meta property="og:type" content="website" />

@@ -4,7 +4,7 @@ export const pageMetadata = {
     title: "Instagram Bio for Boys – 300+ Stylish & Attitude Bios",
     description:
         "Find the best Instagram bio for boys – stylish fonts, attitude, swag, VIP & 2-line bios. Copy-paste ready for 2025.",
-    canonical: "https://biosstyle.com/bios/instagram-bio-for-boys/",
+    canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys/",
     lastModified: "2026-05-29",
 };
 

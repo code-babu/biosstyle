@@ -42,7 +42,7 @@ export default function AttitudeCaptionsGirlsPage() {
         "@type": "WebPage",
         name: "Attitude Captions for Instagram for Girl – 72+ Best Captions (2026)",
         description: "Best attitude captions for Instagram for girl — savage, queen, short attitude, killing & dark captions. Copy in one click.",
-        url: "https://biosstyle.com/captions/instagram-captions-for-girls-attitude",
+        url: "https://www.biosstyle.com/captions/instagram-captions-for-girls-attitude",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: attitudeFaqs.map((f) => ({
@@ -59,7 +59,7 @@ export default function AttitudeCaptionsGirlsPage() {
                 <title>Attitude Captions for Instagram for Girl – 72+ Captions (2026) | Copy Free</title>
                 <meta name="description" content="Best attitude captions for Instagram for girl. Savage, queen energy, killing, dark & short attitude caption for Instagram for girl. 72+ bios, one-click copy." />
                 <meta name="keywords" content="attitude captions for instagram for girl, attitude caption for instagram for girl, short captions for instagram for girl attitude, girls attitude caption for instagram, caption for instagram for girls attitude, captions for instagram for girls attitude, killing captions for instagram for girl" />
-                <link rel="canonical" href="https://biosstyle.com/captions/instagram-captions-for-girls-attitude" />
+                <link rel="canonical" href="https://www.biosstyle.com/captions/instagram-captions-for-girls-attitude" />
                 <meta property="og:title" content="Attitude Captions for Instagram for Girl – 72+ Best (2026)" />
                 <meta property="og:description" content="Savage, queen, killing & short attitude captions for Instagram for girl. Copy in one click." />
                 <meta property="og:type" content="website" />

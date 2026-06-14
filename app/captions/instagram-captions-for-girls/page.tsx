@@ -87,7 +87,7 @@ export default function InstagramCaptionsForGirlsPage() {
         name: "Instagram Captions for Girls – 500+ Best Captions (2026)",
         description:
             "Best Instagram captions for girls — attitude, self love, selfie, smile, cute, aesthetic, sassy & more. 500+ captions ready to copy.",
-        url: "https://biosstyle.com/captions/instagram-captions-for-girls",
+        url: "https://www.biosstyle.com/captions/instagram-captions-for-girls",
         mainEntity: {
             "@type": "FAQPage",
             mainEntity: mainFaqs.map((f) => ({
@@ -110,7 +110,7 @@ export default function InstagramCaptionsForGirlsPage() {
                     name="keywords"
                     content="instagram captions for girls, caption for instagram for girls, caption for instagram girls, short captions for instagram for girl, caption for girls instagram, caption for instagram post for girls, self captions for instagram for girl, captions for girls on instagram"
                 />
-                <link rel="canonical" href="https://biosstyle.com/captions/instagram-captions-for-girls" />
+                <link rel="canonical" href="https://www.biosstyle.com/captions/instagram-captions-for-girls" />
                 <meta property="og:title" content="Instagram Captions for Girls – 500+ Best Captions (2026)" />
                 <meta property="og:description" content="500+ caption for Instagram for girls — attitude, self love, cute, aesthetic, classy, sassy & more. Copy in one click, no login." />
                 <meta property="og:type" content="website" />
