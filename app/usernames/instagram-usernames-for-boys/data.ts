@@ -375,7 +375,7 @@ export const seoBlocks: SeoBlockItem[] = [
 
 // ─── Related pages ────────────────────────────────────────────────────────────
 export const relatedPages: RelatedPageItem[] = [
-    { href: "/username/instagram-username-for-girls", title: "Username for Girls", emoji: "👸", description: "Aesthetic, cute & attitude usernames", },
+    { href: "/usernames/instagram-username-for-girls", title: "Username for Girls", emoji: "👸", description: "Aesthetic, cute & attitude usernames", },
     { href: "/bios/instagram-bio-for-boys-attitude", title: "Attitude Bio for Boys", emoji: "👑", description: "Savage, king & boss attitude bios", },
     { href: "/bios/instagram-stylish-bio", title: "Stylish Instagram Bio", emoji: "✨", description: "500+ stylish bios + font generator", },
     { href: "/dp/instagram-dp-for-girls", title: "Girls DP for Instagram", emoji: "📸", description: "Stylish & cool profile picture ideas", },

@@ -195,6 +195,6 @@ export const relatedPages: RelatedPageItem[] = [
     { href: "/usernames/instagram-usernames-for-boys", title: "Instagram Usernames for Boys", emoji: "🌙", description: "More attitude, cool, and stylish boy username ideas." },
     { href: "/usernames/instagram-username-for-girls", title: "Instagram Username for Girls", emoji: "🌸", description: "Girl-focused usernames with attitude, cute, and aesthetic collections." },
     { href: "/usernames/aesthetic-instagram-usernames", title: "Aesthetic Instagram Usernames", emoji: "✨", description: "Soft, short, and mood-driven aesthetic handles." },
-    { href: "/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "📝", description: "Bios to match your attitude username." },
-    { href: "/instagram-attitude-bio/boys", title: "Attitude Bio for Boys", emoji: "👊", description: "Bold bios for boys with attitude." },
+    { href: "/bios/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "📝", description: "Bios to match your attitude username." },
+    { href: "/bios/instagram-bio-for-boys-attitude", title: "Attitude Bio for Boys", emoji: "👊", description: "Bold bios for boys with attitude." },
 ];

@@ -195,5 +195,5 @@ export const relatedPages: RelatedPageItem[] = [
     { href: "/usernames/attitude-instagram-usernames", title: "Attitude Instagram Usernames", emoji: "🔥", description: "Bold, powerful handles for attitude-driven profiles." },
     { href: "/usernames/instagram-username-for-girls", title: "Instagram Username for Girls", emoji: "🌸", description: "Styled username ideas tailored for girl profiles." },
     { href: "/usernames/instagram-usernames-for-boys", title: "Instagram Usernames for Boys", emoji: "🌙", description: "Male-focused username collections with style and edge." },
-    { href: "/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "📝", description: "Bios that match your stylish username and profile tone." },
+    { href: "/bios/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "📝", description: "Bios that match your stylish username and profile tone." },
 ];

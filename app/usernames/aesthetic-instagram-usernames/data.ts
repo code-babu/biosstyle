@@ -194,7 +194,7 @@ export const seoBlocks: SeoBlockItem[] = [
 export const relatedPages: RelatedPageItem[] = [
     { href: "/usernames/instagram-username-for-girls", title: "Instagram Username for Girls", emoji: "🌸", description: "A complete girls-focused username collection" },
     { href: "/usernames/instagram-usernames-for-boys", title: "Instagram Usernames for Boys", emoji: "🌙", description: "Stylish and attitude usernames for boys" },
-    { href: "/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "✨", description: "Bios that match your aesthetic username" },
-    { href: "/instagram-captions-for-girls", title: "Captions for Girls", emoji: "📝", description: "Aesthetic caption ideas for girl profiles" },
-    { href: "/instagram-dp", title: "Best Instagram DP", emoji: "📸", description: "Profile picture ideas that fit aesthetic handles" },
+    { href: "/bios/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "✨", description: "Bios that match your aesthetic username" },
+    { href: "/captions/instagram-captions-for-girls", title: "Captions for Girls", emoji: "📝", description: "Aesthetic caption ideas for girl profiles" },
+    { href: "/dp/instagram-dp-for-girls", title: "Best Instagram DP", emoji: "📸", description: "Profile picture ideas that fit aesthetic handles" },
 ];

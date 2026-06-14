@@ -336,10 +336,10 @@ export const seoBlocks: SeoBlockItem[] = [
 
 // ─── Related pages ────────────────────────────────────────────────────────────
 export const relatedPages: RelatedPageItem[] = [
-    { href: "/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "✨", description: "500+ stylish bios with font generator" },
-    { href: "/instagram-captions-for-girls", title: "Captions for Girls", emoji: "📝", description: "500+ caption ideas for every mood" },
-    { href: "/instagram-attitude-bio/girls", title: "Attitude Bio for Girls", emoji: "👸", description: "Queen, savage & swag bios" },
-    { href: "/instagram-dp/girls", title: "Girls DP for Instagram", emoji: "📸", description: "Cute & aesthetic profile picture ideas" },
-    { href: "/instagram-dp", title: "Best Instagram DP", emoji: "🌟", description: "Complete DP ideas for all styles" },
-    { href: "/instagram-attitude-bio/boys", title: "Attitude Bio for Boys", emoji: "👑", description: "Savage & king attitude bios" },
+    { href: "/bios/instagram-stylish-bio", title: "Instagram Stylish Bio", emoji: "✨", description: "500+ stylish bios with font generator" },
+    { href: "/captions/instagram-captions-for-girls", title: "Captions for Girls", emoji: "📝", description: "500+ caption ideas for every mood" },
+    { href: "/bios/instagram-bio-for-girls-attitude", title: "Attitude Bio for Girls", emoji: "👸", description: "Queen, savage & swag bios" },
+    { href: "/dp/instagram-dp-for-girls", title: "Girls DP for Instagram", emoji: "📸", description: "Cute & aesthetic profile picture ideas" },
+    { href: "/dp/best-dp-for-instagram-for-girls", title: "Best Instagram DP", emoji: "🌟", description: "Complete DP ideas for all styles" },
+    { href: "/bios/instagram-bio-for-boys-attitude", title: "Attitude Bio for Boys", emoji: "👑", description: "Savage & king attitude bios" },
 ];
