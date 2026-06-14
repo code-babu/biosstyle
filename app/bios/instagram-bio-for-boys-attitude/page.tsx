@@ -819,7 +819,7 @@ export default function BoysAttitudeBioPage() {
                             }}
                         >
                             {relatedPages
-                                .filter((p) => p.href !== "/instagram-attitude-bio/boys")
+                                .filter((p) => p.href !== "/bios/instagram-bio-for-boys-attitude")
                                 .map((page) => (
                                     <Link
                                         key={page.href}

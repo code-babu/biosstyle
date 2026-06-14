@@ -83,7 +83,7 @@ function DPCard({ href, title, description, emoji }: {
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-pink-500 via-violet-500 to-cyan-500 text-xl">
                     {emoji}
                 </span>
-             
+
             </div>
             <h2 className="font-display text-xl font-bold text-white mb-3">{title}</h2>
             <p className="text-sm leading-6 text-white/70">{description}</p>
@@ -220,6 +220,51 @@ export default function DPHubPage() {
                             </p>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            <section className="max-w-5xl mx-auto px-4 py-12" aria-labelledby="related-collections-heading">
+                <div className="mb-8">
+                    <h2 id="related-collections-heading" className="font-display font-bold text-2xl sm:text-3xl text-white mb-2">Related Instagram Collections</h2>
+                    <p className="text-sm text-white/40">Complete your Instagram presence with curated bios, captions, and usernames.</p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <Link
+                        href="/bios/"
+                        className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
+                        style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
+                    >
+                        <span className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4`} aria-hidden="true" />
+                        <span className="text-2xl mb-2">📝</span>
+                        <h3 className="font-display font-bold text-white text-lg mb-2">Instagram Bios Hub</h3>
+                        <p className="text-sm text-white/55 leading-relaxed flex-1">Discover unique, attitude, stylish, and sad Instagram bios for girls and boys.</p>
+                        <span className="text-xs font-semibold text-[#8b5cf6] mt-4 group-hover:opacity-80 transition-opacity">Browse Bios →</span>
+                    </Link>
+
+                    <Link
+                        href="/captions/"
+                        className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
+                        style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
+                    >
+                        <span className={`block h-0.75 w-full bg-linear-to-r from-[#06b6d4] to-[#8b5cf6] mb-4`} aria-hidden="true" />
+                        <span className="text-2xl mb-2">✍️</span>
+                        <h3 className="font-display font-bold text-white text-lg mb-2">Instagram Captions Hub</h3>
+                        <p className="text-sm text-white/55 leading-relaxed flex-1">Find aesthetic, attitude, self-love, and couple captions with hashtags.</p>
+                        <span className="text-xs font-semibold text-[#06b6d4] mt-4 group-hover:opacity-80 transition-opacity">Browse Captions →</span>
+                    </Link>
+
+                    <Link
+                        href="/usernames/"
+                        className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
+                        style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
+                    >
+                        <span className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4`} aria-hidden="true" />
+                        <span className="text-2xl mb-2">👤</span>
+                        <h3 className="font-display font-bold text-white text-lg mb-2">Instagram Usernames Hub</h3>
+                        <p className="text-sm text-white/55 leading-relaxed flex-1">Discover unique, aesthetic, attitude, and stylish Instagram handles.</p>
+                        <span className="text-xs font-semibold text-[#8b5cf6] mt-4 group-hover:opacity-80 transition-opacity">Browse Usernames →</span>
+                    </Link>
                 </div>
             </section>
         </main>

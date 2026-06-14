@@ -495,7 +495,7 @@ export const RELATED_PAGES = [
     { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls", emoji: "🌸" },
     { href: "/bios/instagram-bio-for-girls-attitude", label: "Girls Attitude Bio", emoji: "👑" },
     { href: "/bios/quotes-in-hindi-for-instagram-bio", label: "Quotes in Hindi for Instagram", emoji: "✨" },
-    { href: "/bios/sad-bio-for-instagram-in-hindi", label: "Sad Bio for Instagram in Hindi", emoji: "🌧️" },
+    { href: "/bios/sad-bio-instagram-in-hindi", label: "Sad Bio for Instagram in Hindi", emoji: "🌧️" },
     { href: "/bios/instagram-bio-for-boys-attitude", label: "Boys Attitude Bio", emoji: "⚡" },
     { href: "/bios/instagram-bio-shayari-hindi", label: "Instagram Bio Shayari", emoji: "📜" },
     { href: "/bios/instagram-stylish-bio", label: "Stylish Instagram Bio", emoji: "💫" },

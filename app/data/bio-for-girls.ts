@@ -443,9 +443,9 @@ export const BIO_GIRLS_FAQS = [
 // ─── Related Categories ───────────────────────────────────────────────────────
 
 export const RELATED_CATEGORIES = [
-    { label: 'Bio For Boys', href: '/instagram-bio-for-boys', emoji: '👑' },
-    { label: 'Attitude Bios', href: '/bios', emoji: '🔥' },
-    { label: 'Aesthetic Captions', href: '/captions', emoji: '🌸' },
-    { label: 'Instagram DP', href: '/dp', emoji: '📷' },
-    { label: 'Usernames For Girls', href: '/usernames', emoji: '💫' },
+    { label: 'Bio for Boys', href: '/bios/instagram-bio-for-boys', emoji: '👑' },
+    { label: 'Boys Attitude Bio', href: '/bios/instagram-bio-for-boys-attitude', emoji: '⚡' },
+    { label: 'Girls Attitude Bio', href: '/bios/instagram-bio-for-girls-attitude', emoji: '👸' },
+    { label: 'Swag Attitude Bio for Girls', href: '/bios/swag-attitude-bio-for-instagram-for-girl', emoji: '👑' },
+    { label: 'Instagram Stylish Bio', href: '/bios/instagram-stylish-bio', emoji: '💫' },
 ];
