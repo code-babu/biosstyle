@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Explore the best hijab DPs for Instagram. Elegant, stylish, modest, and beautiful profile pictures for girls in hijab.",
         type: "website",
-        url: "https://www.biostyle.com/dp/instagram-hijab-dp",
+        url: "https://www.biosstyle.com/dp/instagram-hijab-dp",
     },
     keywords: [
         "instagram hijab dp",

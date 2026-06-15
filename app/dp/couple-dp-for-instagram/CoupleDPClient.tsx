@@ -153,7 +153,7 @@ export default function CoupleDPClient() {
                 name: "Couple DP for Instagram",
                 description:
                     "Best couple DP for Instagram — romantic matching profile pictures and love-inspired DPs for couples.",
-                url: "https://www.biostyle.com/dp/couple-dp-for-instagram",
+                url: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
             }}
         />
     );

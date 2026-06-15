@@ -94,7 +94,7 @@ export default function DPPageTemplate({
                         publisher: {
                             "@type": "Organization",
                             name: "BioStyle",
-                            url: "https://www.biostyle.com",
+                            url: "https://www.biosstyle.com",
                         },
                         mainEntity: {
                             "@type": "ImageGallery",

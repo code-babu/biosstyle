@@ -152,7 +152,7 @@ export default function SadDPClient() {
                 name: "Sad DP for Instagram",
                 description:
                     "Sad DP for Instagram — emotional, moody profile pictures and sad avatars for Instagram.",
-                url: "https://www.biostyle.com/dp/sad-dp-for-instagram",
+                url: "https://www.biosstyle.com/dp/sad-dp-for-instagram",
             }}
         />
     );

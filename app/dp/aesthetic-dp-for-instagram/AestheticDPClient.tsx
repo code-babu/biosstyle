@@ -151,7 +151,7 @@ export default function AestheticDPClient() {
                 name: "Aesthetic DP for Instagram",
                 description:
                     "Best aesthetic DP for Instagram — trendy profile pictures, stylish avatars, and beautiful aesthetic DPs.",
-                url: "https://www.biostyle.com/dp/aesthetic-dp-for-instagram",
+                url: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
             }}
         />
     );

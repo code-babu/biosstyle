@@ -168,7 +168,7 @@ export default function CuteDPClient() {
                 name: "Instagram Cute DP for Girls",
                 description:
                     "Best cute Instagram DP for girls – adorable, playful, charming and beautiful cute DPs.",
-                url: "https://www.biostyle.com/dp/instagram-cute-dp",
+                url: "https://www.biosstyle.com/dp/instagram-cute-dp",
             }}
         />
     );

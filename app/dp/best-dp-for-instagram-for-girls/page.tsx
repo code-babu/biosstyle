@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Discover the best Instagram DP for girls. Aesthetic, beautiful, stylish DPs — all premium quality and free to download.",
         type: "website",
-        url: "https://www.biostyle.com/dp/best-dp-for-instagram-for-girls",
+        url: "https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls",
     },
     keywords: [
         "best dp for instagram for girls",

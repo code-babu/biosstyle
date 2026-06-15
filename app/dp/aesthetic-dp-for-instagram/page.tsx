@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Discover aesthetic DPs for Instagram. Trendy, stylish, and beautiful profile pictures for girls.",
         type: "website",
-        url: "https://www.biostyle.com/dp/aesthetic-dp-for-instagram",
+        url: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
     },
     keywords: [
         "aesthetic dp for instagram",

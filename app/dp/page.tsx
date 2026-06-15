@@ -100,7 +100,7 @@ export const metadata: Metadata = {
         description:
             "Explore all Instagram DP categories in one place. Find aesthetic, cute, couple, hijab, love, sad and best girl DPs with free downloads.",
         type: "website",
-        url: "https://www.biostyle.com/dp",
+        url: "https://www.biosstyle.com/dp",
     },
     keywords: [
         "instagram dp hub",

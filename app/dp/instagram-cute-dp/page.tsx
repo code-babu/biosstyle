@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Find the best cute Instagram DP for girls. Adorable, charming, playful, and beautiful DPs — all free HD.",
         type: "website",
-        url: "https://www.biostyle.com/dp/instagram-cute-dp",
+        url: "https://www.biosstyle.com/dp/instagram-cute-dp",
     },
     keywords: [
         "instagram cute dp",

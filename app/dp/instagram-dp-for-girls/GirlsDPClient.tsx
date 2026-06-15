@@ -74,11 +74,11 @@ export default function GirlsDPClient() {
                         name: "Instagram Girls DP",
                         description:
                             "Best Instagram girls DP – beautiful, stylish, confident and elegant girls profile pictures.",
-                        url: "https://www.biostyle.com/dp/instagram-girls-dp",
+                        url: "https://www.biosstyle.com/dp/instagram-girls-dp",
                         publisher: {
                             "@type": "Organization",
                             name: "BioStyle",
-                            url: "https://www.biostyle.com",
+                            url: "https://www.biosstyle.com",
                         },
                         mainEntity: {
                             "@type": "ImageGallery",

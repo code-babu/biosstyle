@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Discover sad DP for Instagram with moody, emotional, and expressive profile pictures. Free HD sad Instagram DPs for girls.",
         type: "website",
-        url: "https://www.biostyle.com/dp/  ",
+        url: "https://www.biosstyle.com/dp/sad-dp-for-instagram",
     },
     keywords: [
         "sad dp for instagram",

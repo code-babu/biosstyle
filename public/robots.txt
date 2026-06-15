@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
 
-# Sitemap
 Sitemap: https://www.biosstyle.com/sitemap.xml
-Sitemap: https://www.biosstyle.com/image-sitemap.xml
-Host: https://www.biosstyle.com
+Host: www.biosstyle.com

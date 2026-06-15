@@ -166,7 +166,7 @@ export default function BestDPClient() {
                 name: "Best DP for Instagram for Girls",
                 description:
                     "Best Instagram DP for girls – premium profile pictures, aesthetic DPs, trending girl avatars.",
-                url: "https://www.biostyle.com/dp/best-dp-for-instagram-for-girls",
+                url: "https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls",
             }}
         />
     );

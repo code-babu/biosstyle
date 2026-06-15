@@ -23,7 +23,7 @@ export const SCHEMA_LD = {
         '@type': 'BreadcrumbList',
         itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biosstyle.com' },
-            { '@type': 'ListItem', position: 2, name: 'Bios', item: 'https://www.biosstyle.com//bios' },
+            { '@type': 'ListItem', position: 2, name: 'Bios', item: 'https://www.biosstyle.com/bios' },
             {
                 '@type': 'ListItem',
                 position: 3,

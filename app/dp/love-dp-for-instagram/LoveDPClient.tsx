@@ -156,7 +156,7 @@ export default function LoveDPClient() {
                 name: "Love DP for Instagram",
                 description:
                     "Best love DP for Instagram — romantic profile pictures, cute portraits, and heart-themed DPs for girls.",
-                url: "https://www.biostyle.com/dp/love-dp-for-instagram",
+                url: "https://www.biosstyle.com/dp/love-dp-for-instagram",
             }}
         />
     );

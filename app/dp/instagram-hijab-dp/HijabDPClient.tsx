@@ -156,7 +156,7 @@ export default function HijabDPClient() {
                 name: "Instagram Hijab DP",
                 description:
                     "Best Instagram hijab DP collection for girls — elegant hijab profile pictures and stylish modest portraits.",
-                url: "https://www.biostyle.com/dp/instagram-hijab-dp",
+                url: "https://www.biosstyle.com/dp/instagram-hijab-dp",
             }}
         />
     );

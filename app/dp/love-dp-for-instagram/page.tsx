@@ -10,7 +10,7 @@ export const metadata: Metadata = {
         description:
             "Explore romantic love DPs for Instagram. Cute, emotional, and beautiful love profile pictures for girls and couples.",
         type: "website",
-        url: "https://www.biostyle.com/dp/love-dp-for-instagram",
+        url: "https://www.biosstyle.com/dp/love-dp-for-instagram",
     },
     keywords: [
         "love dp for instagram",
