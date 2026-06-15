@@ -1,8 +1,10 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState } from "react";
 import Head from "next/head";
 import Link from "next/link";
+import { CategorySection } from "@/components/captions/CategorySection";
+import { FAQItem } from "@/components/captions/FAQItem";
 import {
     META,
     CAPTION_CATEGORIES,
@@ -15,112 +17,6 @@ import {
 // ─── tiny util ───────────────────────────────────────────────────────────────
 function cn(...classes: (string | undefined | false | null)[]) {
     return classes.filter(Boolean).join(" ");
-}
-
-// ─── Copy button ─────────────────────────────────────────────────────────────
-function CopyButton({ text }: { text: string }) {
-    const [copied, setCopied] = useState(false);
-    const handle = () => {
-        navigator.clipboard.writeText(text);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1800);
-    };
-    return (
-        <button
-            onClick={handle}
-            aria-label="Copy caption"
-            className={cn(
-                "flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center transition-all duration-200",
-                "opacity-0 group-hover:opacity-100",
-                copied
-                    ? "bg-green-500/20 text-green-400"
-                    : "bg-white/5 hover:bg-white/10 text-muted-foreground hover:text-white"
-            )}
-        >
-            {copied ? (
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-            ) : (
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                </svg>
-            )}
-        </button>
-    );
-}
-
-// ─── Caption card ─────────────────────────────────────────────────────────────
-function CaptionCard({ text }: { text: string }) {
-    return (
-        <div className="group flex items-start gap-3 p-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/[0.06] hover:border-white/[0.12] transition-all duration-200 break-inside-avoid mb-3">
-            <p className="flex-1 text-sm leading-relaxed text-white/80 group-hover:text-white transition-colors">{text}</p>
-            <CopyButton text={text} />
-        </div>
-    );
-}
-
-// ─── Category section ─────────────────────────────────────────────────────────
-function CategorySection({ cat }: { cat: CaptionCategory }) {
-    const [expanded, setExpanded] = useState(false);
-    const shown = expanded ? cat.captions : cat.captions.slice(0, 8);
-
-    return (
-        <section id={cat.slug} className="scroll-mt-24">
-            {/* header */}
-            <div className="flex items-center gap-3 mb-4">
-                <span className="text-2xl">{cat.emoji}</span>
-                <div>
-                    <h2 className="font-display text-xl font-bold text-white">{cat.label}</h2>
-                    <p className="text-sm text-white/50 mt-0.5">{cat.description}</p>
-                </div>
-            </div>
-
-            {/* masonry grid */}
-            <div className="masonry-3">
-                {shown.map((c, i) => (
-                    <CaptionCard key={i} text={c} />
-                ))}
-            </div>
-
-            {cat.captions.length > 8 && (
-                <button
-                    onClick={() => setExpanded((e) => !e)}
-                    className="mt-2 text-sm text-neon-purple hover:text-neon-pink transition-colors font-medium"
-                >
-                    {expanded ? "Show less ↑" : `Show all ${cat.captions.length} captions ↓`}
-                </button>
-            )}
-
-            <hr className="mt-8 mb-8 border-white/[0.06]" />
-        </section>
-    );
-}
-
-// ─── FAQ item ─────────────────────────────────────────────────────────────────
-function FAQItem({ q, a }: { q: string; a: string }) {
-    const [open, setOpen] = useState(false);
-    return (
-        <div className="border border-white/[0.08] rounded-2xl overflow-hidden">
-            <button
-                onClick={() => setOpen((o) => !o)}
-                className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-white/[0.03] transition-colors"
-            >
-                <span className="text-sm font-semibold text-white">{q}</span>
-                <svg
-                    className={cn("w-4 h-4 flex-shrink-0 text-neon-purple transition-transform duration-300", open && "rotate-180")}
-                    fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}
-                >
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                </svg>
-            </button>
-            {open && (
-                <div className="px-5 pb-4">
-                    <p className="text-sm text-white/60 leading-relaxed">{a}</p>
-                </div>
-            )}
-        </div>
-    );
 }
 
 // ─── Related link pill ────────────────────────────────────────────────────────
@@ -298,7 +194,13 @@ export default function CoupleCaptionsPage() {
                     {/* caption sections */}
                     <div className="space-y-2">
                         {filtered.map((cat) => (
-                            <CategorySection key={cat.id} cat={cat} />
+                            <CategorySection
+                                key={cat.id}
+                                title={cat.label}
+                                description={cat.description}
+                                emoji={cat.emoji}
+                                captions={cat.captions}
+                            />
                         ))}
                     </div>
 
@@ -345,7 +247,9 @@ export default function CoupleCaptionsPage() {
                                 Frequently Asked Questions
                             </h2>
                             <div className="space-y-3">
-                                {FAQ.map((f, i) => <FAQItem key={i} q={f.q} a={f.a} />)}
+                                {FAQ.map((f, i) => (
+                                    <FAQItem key={i} question={f.q} answer={f.a} />
+                                ))}
                             </div>
                         </section>
                     )}

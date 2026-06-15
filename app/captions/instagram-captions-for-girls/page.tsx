@@ -3,75 +3,13 @@
 import { useState } from "react";
 import Head from "next/head";
 import Link from "next/link";
+import { CaptionCard } from "@/components/captions/CaptionCard";
 import {
     generalCaptionCategories,
     captionTips,
     mainFaqs,
     subPages,
 } from "@/data/instagram-captions-for-girls";
-
-// ─── Helpers ──────────────────────────────────────────────────────────────────
-function CopyButton({ text }: { text: string }) {
-    const [copied, setCopied] = useState(false);
-    const copy = async () => {
-        await navigator.clipboard.writeText(text);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1800);
-    };
-    return (
-        <button
-            onClick={copy}
-            aria-label="Copy caption"
-            style={{
-                background: copied ? "linear-gradient(135deg,#06b6d4,#8b5cf6)" : "rgba(255,255,255,0.06)",
-                border: "1px solid rgba(255,255,255,0.10)",
-                borderRadius: "0.55rem",
-                color: copied ? "#fff" : "#9090b0",
-                cursor: "pointer",
-                fontSize: "0.72rem",
-                fontWeight: 600,
-                letterSpacing: "0.04em",
-                padding: "4px 13px",
-                transition: "all 0.2s",
-                whiteSpace: "nowrap",
-                flexShrink: 0,
-            }}
-        >
-            {copied ? "✓ Copied" : "Copy"}
-        </button>
-    );
-}
-
-function CaptionCard({ caption }: { caption: string }) {
-    return (
-        <div
-            style={{
-                background: "rgba(255,255,255,0.025)",
-                border: "1px solid rgba(255,255,255,0.07)",
-                borderRadius: "0.85rem",
-                padding: "0.85rem 1rem",
-                display: "flex",
-                alignItems: "flex-start",
-                justifyContent: "space-between",
-                gap: "0.75rem",
-                marginBottom: "0.55rem",
-                transition: "border-color 0.2s, background 0.2s",
-                lineHeight: 1.55,
-            }}
-            onMouseEnter={(e) => {
-                (e.currentTarget as HTMLDivElement).style.borderColor = "rgba(255,79,216,0.28)";
-                (e.currentTarget as HTMLDivElement).style.background = "rgba(255,79,216,0.04)";
-            }}
-            onMouseLeave={(e) => {
-                (e.currentTarget as HTMLDivElement).style.borderColor = "rgba(255,255,255,0.07)";
-                (e.currentTarget as HTMLDivElement).style.background = "rgba(255,255,255,0.025)";
-            }}
-        >
-            <span style={{ color: "#e8e8f0", fontSize: "0.91rem", flex: 1 }}>{caption}</span>
-            <CopyButton text={caption} />
-        </div>
-    );
-}
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 export default function InstagramCaptionsForGirlsPage() {

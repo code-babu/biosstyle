@@ -1,8 +1,9 @@
-"use client";
+﻿"use client";
 
 import Head from "next/head";
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
+import { PageLayout } from "@/components/captions/PageLayout";
 import {
     AESTHETIC_CAPTIONS,
     AESTHETIC_CATEGORIES,
@@ -13,10 +14,6 @@ import {
     type AestheticCategory,
     type AestheticVibe,
 } from "@/data/aesthetic-captions";
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Constants & helpers
-// ─────────────────────────────────────────────────────────────────────────────
 
 const VIBES: (AestheticVibe | "All")[] = [
     "All", "dreamy", "soft", "ethereal", "golden", "dark", "minimal", "melancholy", "bold", "savage", "nostalgic",
@@ -31,10 +28,6 @@ const LANG_TAG: Record<string, { bg: string; color: string; text: string }> = {
     Hindi: { bg: "rgba(251,146,60,0.1)", color: "#fdba74", text: "हि" },
     Hinglish: { bg: "rgba(167,139,250,0.1)", color: "#c4b5fd", text: "HI+EN" },
 };
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Particle field — generative starfield unique to this page
-// ─────────────────────────────────────────────────────────────────────────────
 
 function StarField() {
     const STARS = Array.from({ length: 55 }, (_, i) => ({
@@ -51,25 +44,24 @@ function StarField() {
         <div aria-hidden style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 0, overflow: "hidden" }}>
             {STARS.map((s, i) => (
                 <div key={i} style={{
-                    position: "absolute", left: s.left, top: s.top,
-                    width: s.size, height: s.size,
-                    borderRadius: "50%", background: s.color,
+                    position: "absolute",
+                    left: s.left,
+                    top: s.top,
+                    width: s.size,
+                    height: s.size,
+                    borderRadius: "50%",
+                    background: s.color,
                     boxShadow: `0 0 ${s.size * 4}px ${s.color}`,
                     opacity: s.opacity,
                     animation: `twinkle ${s.dur} ease-in-out ${s.delay} infinite`,
                 }} />
             ))}
-            {/* Nebula blobs */}
             <div style={{ position: "absolute", top: "-15%", left: "60%", width: "45%", height: "45%", borderRadius: "50%", background: "radial-gradient(circle,rgba(139,92,246,0.08) 0%,transparent 70%)", filter: "blur(60px)" }} />
             <div style={{ position: "absolute", bottom: "5%", left: "-5%", width: "40%", height: "40%", borderRadius: "50%", background: "radial-gradient(circle,rgba(236,72,153,0.06) 0%,transparent 70%)", filter: "blur(80px)" }} />
             <div style={{ position: "absolute", top: "40%", right: "5%", width: "30%", height: "30%", borderRadius: "50%", background: "radial-gradient(circle,rgba(6,182,212,0.06) 0%,transparent 70%)", filter: "blur(60px)" }} />
         </div>
     );
 }
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Caption Card
-// ─────────────────────────────────────────────────────────────────────────────
 
 function AestheticCard({
     item,
@@ -108,7 +100,8 @@ function AestheticCard({
                 border: `1px solid ${hov ? cat.accent + "55" : "rgba(255,255,255,0.07)"}`,
                 borderRadius: item.isOneWord ? 28 : 22,
                 padding: item.isOneWord ? "36px 24px 28px" : "24px 20px 18px",
-                position: "relative", overflow: "hidden",
+                position: "relative",
+                overflow: "hidden",
                 transition: "border-color 0.25s, box-shadow 0.25s, transform 0.25s",
                 transform: hov ? "translateY(-3px)" : "none",
                 boxShadow: hov ? `0 10px 40px ${cat.accent}22, 0 0 0 1px ${cat.accent}22` : "none",
@@ -116,43 +109,53 @@ function AestheticCard({
                 textAlign: item.isOneWord ? "center" : "left",
             }}
         >
-            {/* Gradient top shimmer */}
             <div aria-hidden style={{
-                position: "absolute", top: 0, left: 0, right: 0, height: 1,
+                position: "absolute",
+                top: 0,
+                left: 0,
+                right: 0,
+                height: 1,
                 background: `linear-gradient(90deg, transparent 0%, ${cat.accent}88 50%, transparent 100%)`,
                 opacity: hov ? 1 : 0.3,
                 transition: "opacity 0.3s",
             }} />
-
-            {/* Glow orb top-right */}
             <div aria-hidden style={{
-                position: "absolute", top: -24, right: -24, width: 72, height: 72,
-                borderRadius: "50%", background: cat.accent,
-                opacity: hov ? 0.08 : 0.03, filter: "blur(18px)",
-                transition: "opacity 0.3s", pointerEvents: "none",
+                position: "absolute",
+                top: -24,
+                right: -24,
+                width: 72,
+                height: 72,
+                borderRadius: "50%",
+                background: cat.accent,
+                opacity: hov ? 0.08 : 0.03,
+                filter: "blur(18px)",
+                transition: "opacity 0.3s",
+                pointerEvents: "none",
             }} />
 
-            {/* One-word badge */}
             {item.isOneWord && (
                 <div style={{
-                    display: "inline-block", marginBottom: 12,
-                    fontSize: 9, fontWeight: 900, letterSpacing: "0.15em",
-                    textTransform: "uppercase", color: cat.accent,
-                    background: `${cat.accent}18`, border: `1px solid ${cat.accent}44`,
-                    padding: "3px 12px", borderRadius: 999,
+                    display: "inline-block",
+                    marginBottom: 12,
+                    fontSize: 9,
+                    fontWeight: 900,
+                    letterSpacing: "0.15em",
+                    textTransform: "uppercase",
+                    color: cat.accent,
+                    background: `${cat.accent}18`,
+                    border: `1px solid ${cat.accent}44`,
+                    padding: "3px 12px",
+                    borderRadius: 999,
                 }}>
                     One Word
                 </div>
             )}
 
-            {/* Main text */}
             <p
                 itemProp="text"
                 lang={item.language === "Hindi" ? "hi" : "en"}
                 style={{
-                    fontSize: item.isOneWord
-                        ? "clamp(1.8rem, 4vw, 2.8rem)"
-                        : "clamp(0.95rem, 1.75vw, 1.1rem)",
+                    fontSize: item.isOneWord ? "clamp(1.8rem, 4vw, 2.8rem)" : "clamp(0.95rem, 1.75vw, 1.1rem)",
                     fontFamily: "'Outfit', system-ui, sans-serif",
                     fontWeight: item.isOneWord ? 900 : 700,
                     lineHeight: item.isOneWord ? 1.1 : 1.65,
@@ -160,9 +163,7 @@ function AestheticCard({
                     marginBottom: item.translation ? 8 : 16,
                     paddingTop: item.isOneWord ? 0 : 4,
                     letterSpacing: item.isOneWord ? "-0.02em" : "normal",
-                    background: item.isOneWord
-                        ? cat.gradient
-                        : "none",
+                    background: item.isOneWord ? cat.gradient : "none",
                     WebkitBackgroundClip: item.isOneWord ? "text" : undefined,
                     backgroundClip: item.isOneWord ? "text" : undefined,
                     WebkitTextFillColor: item.isOneWord ? "transparent" : undefined,
@@ -171,47 +172,60 @@ function AestheticCard({
                 {item.text}
             </p>
 
-            {/* Translation */}
             {item.translation && (
                 <p style={{
-                    fontSize: 12, color: "rgba(255,255,255,0.28)",
-                    fontStyle: "italic", marginBottom: 14, lineHeight: 1.5,
+                    fontSize: 12,
+                    color: "rgba(255,255,255,0.28)",
+                    fontStyle: "italic",
+                    marginBottom: 14,
+                    lineHeight: 1.5,
                     textAlign: item.isOneWord ? "center" : "left",
                 }}>
                     — {item.translation}
                 </p>
             )}
 
-            {/* Footer */}
             <div style={{
-                display: "flex", alignItems: "center",
+                display: "flex",
+                alignItems: "center",
                 justifyContent: item.isOneWord ? "center" : "space-between",
-                flexWrap: "wrap", gap: 7, marginTop: item.isOneWord ? 16 : 4,
+                flexWrap: "wrap",
+                gap: 7,
+                marginTop: item.isOneWord ? 16 : 4,
             }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-                    {/* Vibe badge */}
                     <span style={{
-                        fontSize: 10, fontWeight: 800, letterSpacing: "0.07em",
-                        textTransform: "uppercase", padding: "3px 10px",
-                        borderRadius: 999, background: vibe.bg,
-                        color: vibe.color, border: `1px solid ${vibe.border}`,
+                        fontSize: 10,
+                        fontWeight: 800,
+                        letterSpacing: "0.07em",
+                        textTransform: "uppercase",
+                        padding: "3px 10px",
+                        borderRadius: 999,
+                        background: vibe.bg,
+                        color: vibe.color,
+                        border: `1px solid ${vibe.border}`,
                     }}>
                         {vibe.label}
                     </span>
-                    {/* Lang */}
                     <span style={{
-                        fontSize: 10, fontWeight: 800, letterSpacing: "0.07em",
-                        padding: "3px 9px", borderRadius: 999,
-                        background: lang.bg, color: lang.color,
+                        fontSize: 10,
+                        fontWeight: 800,
+                        letterSpacing: "0.07em",
+                        padding: "3px 9px",
+                        borderRadius: 999,
+                        background: lang.bg,
+                        color: lang.color,
                         border: `1px solid ${lang.color}33`,
                     }}>
                         {lang.text}
                     </span>
-                    {/* Short badge */}
                     {item.isShort && !item.isOneWord && (
                         <span style={{
-                            fontSize: 10, fontWeight: 800, letterSpacing: "0.06em",
-                            textTransform: "uppercase", padding: "3px 9px",
+                            fontSize: 10,
+                            fontWeight: 800,
+                            letterSpacing: "0.06em",
+                            textTransform: "uppercase",
+                            padding: "3px 9px",
                             borderRadius: 999,
                             background: "rgba(255,255,255,0.05)",
                             color: "rgba(255,255,255,0.35)",
@@ -225,12 +239,17 @@ function AestheticCard({
                     onClick={onCopy}
                     aria-label={`Copy: ${item.text}`}
                     style={{
-                        display: "flex", alignItems: "center", gap: 5,
-                        padding: "6px 14px", borderRadius: 11,
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 5,
+                        padding: "6px 14px",
+                        borderRadius: 11,
                         border: isCopied ? `1px solid ${cat.accent}66` : "1px solid rgba(255,255,255,0.1)",
                         background: isCopied ? `${cat.accent}18` : "rgba(255,255,255,0.04)",
                         color: isCopied ? cat.accent : "rgba(255,255,255,0.4)",
-                        fontSize: 11, fontWeight: 800, cursor: "pointer",
+                        fontSize: 11,
+                        fontWeight: 800,
+                        cursor: "pointer",
                         transition: "all 0.2s",
                         boxShadow: isCopied ? `0 0 12px ${cat.accent}33` : "none",
                     }}
@@ -246,19 +265,6 @@ function AestheticCard({
     );
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Shared UI
-// ─────────────────────────────────────────────────────────────────────────────
-
-function Divider() {
-    return (
-        <div aria-hidden style={{
-            height: 1, margin: "0 0 64px",
-            background: "linear-gradient(90deg,transparent,rgba(139,92,246,0.3),rgba(236,72,153,0.2),transparent)",
-        }} />
-    );
-}
-
 function SectionHead({ title, sub }: { title: string; sub: string }) {
     return (
         <>
@@ -269,7 +275,7 @@ function SectionHead({ title, sub }: { title: string; sub: string }) {
 }
 
 export default function AestheticCaptionsForInstagramPage() {
-    const [activeCategory, setActiveCategory] = useState<AestheticCategory | "All">("All");
+    const [activeCategory, setActiveCategory] = useState<string | "All" | null>("All");
     const [activeVibe, setActiveVibe] = useState<typeof VIBES[number]>("All");
     const [copiedId, setCopiedId] = useState<number | null>(null);
     const [mounted, setMounted] = useState(false);
@@ -278,13 +284,16 @@ export default function AestheticCaptionsForInstagramPage() {
         setMounted(true);
     }, []);
 
-    const filteredCaptions = AESTHETIC_CAPTIONS.filter((item) => {
-        const matchesCategory = activeCategory === "All" || item.category === activeCategory;
-        const matchesVibe = activeVibe === "All" || item.vibe === activeVibe;
-        return matchesCategory && matchesVibe;
-    });
+    const filteredCaptions = useMemo(
+        () => AESTHETIC_CAPTIONS.filter((item) => {
+            const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+            const matchesVibe = activeVibe === "All" || item.vibe === activeVibe;
+            return matchesCategory && matchesVibe;
+        }),
+        [activeCategory, activeVibe]
+    );
 
-    const activeCategoryConf = getCatConf(activeCategory);
+    const activeCategoryConf = getCatConf(activeCategory ?? "All");
     const pageTitle = "Aesthetic Captions for Instagram — Boys, Girls, Flower, Short, One Word, Hindi Songs (2026)";
     const pageDesc = "Aesthetic captions for Instagram for boys, girls, flower, friends, Hindi songs, short, one word, sun, bubble and savage flower posts. 100+ original captions ready to copy for your Instagram post.";
     const canonical = "https://www.biosstyle.com/captions/aesthetic-captions-for-instagram";
@@ -293,6 +302,19 @@ export default function AestheticCaptionsForInstagramPage() {
         await navigator.clipboard.writeText(text);
         setCopiedId(id);
         window.setTimeout(() => setCopiedId((current) => (current === id ? null : current)), 1800);
+    };
+
+    const categories = AESTHETIC_CATEGORIES.map((cat) => ({
+        id: cat.key,
+        emoji: cat.emoji,
+        title: cat.label,
+        captions: cat.key === "All"
+            ? AESTHETIC_CAPTIONS.map((item) => item.text)
+            : AESTHETIC_CAPTIONS.filter((item) => item.category === cat.key).map((item) => item.text),
+    }));
+
+    const handleCategoryChange = (id: string | null) => {
+        setActiveCategory(id === null ? null : id);
     };
 
     return (
@@ -325,40 +347,34 @@ export default function AestheticCaptionsForInstagramPage() {
                 />
             </Head>
 
-            <style>{`
-        @keyframes fadeSlideUp {
-          from { opacity: 0; transform: translateY(26px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes twinkle {
-          0%, 100% { opacity: 0.12; transform: scale(1) translateY(0); }
-          50% { opacity: 0.24; transform: scale(1.12) translateY(-4px); }
-        }
-        .card-in { animation: fadeSlideUp 0.45s cubic-bezier(.22,1,.36,1) forwards; }
-        .card-out { opacity: 0; transform: translateY(26px); }
-        .filter-btn, .cat-btn { transition: all 0.22s ease; }
-        .filter-btn:hover, .cat-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
-      `}</style>
-
-            <main style={{ minHeight: "100vh", background: "#09090f", color: "#fff", fontFamily: "'Manrope', system-ui, sans-serif", overflowX: "hidden", position: "relative" }}>
-                <StarField />
-
-                <section style={{ position: "relative", padding: "4.5rem 1.25rem 3rem", maxWidth: "980px", margin: "0 auto" }}>
-                    <div style={{ display: "inline-flex", alignItems: "center", gap: "0.55rem", background: "rgba(139,92,246,0.12)", border: "1px solid rgba(139,92,246,0.28)", borderRadius: "999px", padding: "8px 18px", fontSize: "0.72rem", fontWeight: 700, color: "#c4b5fd", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
-                        <span>🌌</span> {AESTHETIC_CAPTIONS.length}+ Aesthetic Captions · 2026
-                    </div>
-
-                    <h1 style={{ fontFamily: "'Outfit', system-ui, sans-serif", fontSize: "clamp(2rem, 5.5vw, 3.8rem)", fontWeight: 900, lineHeight: 1.05, letterSpacing: "-0.035em", margin: "0 0 1rem" }}>
-                        <span style={{ background: "linear-gradient(135deg,#8b5cf6 0%,#06b6d4 50%,#f472b6 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>Aesthetic Captions</span>
-                        <br /> for Instagram
-                    </h1>
-
-                    <p style={{ color: "#a7a6bf", fontSize: "clamp(0.94rem, 2.2vw, 1.05rem)", lineHeight: 1.8, maxWidth: "690px", margin: "0 auto" }}>
-                        Rounded-up aesthetic captions for Instagram across every vibe — boys, girls, flowers, Hindi songs, one word, short lines, sun, bubble, and savage flowers. Pick a category, filter by mood, then copy the caption with one click.
-                    </p>
-                </section>
-
-                <section style={{ maxWidth: "980px", margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
+            <PageLayout
+                heroTitle="Aesthetic Captions for Instagram"
+                heroSubtitle="Original captions for every vibe"
+                heroDescription="Browse aesthetic captions for boys, girls, flowers, Hindi songs, short one-word lines, sun, bubble, and savage flower posts. Copy the perfect caption with one tap."
+                heroBadge={{ emoji: "🌌", text: `${AESTHETIC_CAPTIONS.length}+ captions · 2026` }}
+                heroStats={[
+                    { number: `${AESTHETIC_CAPTIONS.length}+`, label: "Aesthetic captions" },
+                    { number: `${AESTHETIC_CATEGORIES.length - 1}`, label: "Categories" },
+                    { number: "10", label: "Vibes" },
+                ]}
+                categories={categories}
+                activeCategory={activeCategory}
+                onCategoryChange={handleCategoryChange}
+                captionLibraryTitle="Aesthetic Caption Collection"
+                captionLibrarySubtitle="Handpicked caption ideas for mood-driven Instagram posts."
+                showDefaultLibrary={false}
+                showTabs={false}
+                showSEO={false}
+                showFAQ={false}
+                showRelated={false}
+                accentColor="#8b5cf6"
+                gradientStart="#8b5cf6"
+                gradientEnd="#06b6d4"
+                bgAccent1="rgba(139,92,246,0.08)"
+                bgAccent2="rgba(236,72,153,0.07)"
+                bgAccent3="rgba(6,182,212,0.05)"
+                backgroundExtras={<StarField />}
+                topContent={
                     <div style={{ display: "grid", gap: "1.2rem" }}>
                         <div style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: "1.35rem", padding: "1.5rem 1.4rem" }}>
                             <SectionHead title="Explore by category" sub="Find the right aesthetic caption for your photo or mood." />
@@ -417,9 +433,9 @@ export default function AestheticCaptionsForInstagramPage() {
                             </div>
                         </div>
                     </div>
-                </section>
-
-                <section style={{ maxWidth: "980px", margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
+                }
+            >
+                <div style={{ maxWidth: 980, margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
                     <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "1rem", alignItems: "center", marginBottom: "1rem" }}>
                         <div>
                             <h2 style={{ fontFamily: "'Outfit', system-ui, sans-serif", fontSize: "clamp(1.55rem,2.5vw,2.15rem)", fontWeight: 800, margin: 0, color: "#fff" }}>Captions</h2>
@@ -442,9 +458,9 @@ export default function AestheticCaptionsForInstagramPage() {
                             />
                         ))}
                     </div>
-                </section>
+                </div>
 
-                <section style={{ maxWidth: "980px", margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
+                <div style={{ maxWidth: 980, margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
                     <div style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: "1.35rem", padding: "2rem 2rem" }}>
                         <SectionHead title="Aesthetic caption tips" sub="Make every caption feel polished, poetic and scroll-stopping." />
                         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: "1rem" }}>
@@ -457,18 +473,17 @@ export default function AestheticCaptionsForInstagramPage() {
                             ))}
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <section style={{ maxWidth: "980px", margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
-                    <SectionHead title="Aesthetic captions for Instagram — all top searches" sub="This one page covers every important aesthetic caption search for Instagram in 2026." />
+                <div style={{ maxWidth: 980, margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
                     <div style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: "1.35rem", padding: "1.75rem", color: "#c8c8dc", lineHeight: 1.8, fontSize: "0.95rem" }}>
                         <p>Use this page for the best aesthetic captions for instagram and exact phrases like aesthetic captions for instagram for boys, aesthetic captions for instagram for girls, aesthetic flower captions for instagram, and short aesthetic captions for instagram. We also include one word aesthetic captions for instagram, aesthetic captions for instagram post, and the singular search aesthetic captions for instagram for boy.</p>
                         <p>This is the complete topical guide for aesthetic hindi songs captions for instagram, instagram caption for aesthetic bubble, aesthetic instagram captions for friends, happy aesthetic captions for instagram, aesthetic savage flower captions for instagram, and aesthetic sun caption for instagram. Every category is written with unique caption examples and page copy designed for a new domain's topical authority.</p>
                         <p>Whether you want a dreamy girls caption, a brooding boys caption, a floral caption, a friend caption, or a Hindi songs caption, this page is built to rank on the first page for the full set of aesthetic Instagram caption searches.</p>
                     </div>
-                </section>
+                </div>
 
-                <section style={{ maxWidth: "980px", margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
+                <div style={{ maxWidth: 980, margin: "0 auto 3.5rem", padding: "0 1.25rem" }}>
                     <SectionHead title="Frequently asked questions" sub="Quick answers for aesthetic captions and how to use them." />
                     <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
                         {AESTHETIC_FAQ.map((faq, index) => (
@@ -478,9 +493,9 @@ export default function AestheticCaptionsForInstagramPage() {
                             </div>
                         ))}
                     </div>
-                </section>
+                </div>
 
-                <section style={{ maxWidth: "980px", margin: "0 auto 6rem", padding: "0 1.25rem" }}>
+                <div style={{ maxWidth: 980, margin: "0 auto 6rem", padding: "0 1.25rem" }}>
                     <SectionHead title="More related Instagram collections" sub="Explore nearby caption and bio pages for your next post." />
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: "1rem" }}>
                         {RELATED_PAGES.map((page) => (
@@ -491,8 +506,23 @@ export default function AestheticCaptionsForInstagramPage() {
                             </Link>
                         ))}
                     </div>
-                </section>
-            </main>
+                </div>
+            </PageLayout>
+
+            <style>{`
+                @keyframes fadeSlideUp {
+                  from { opacity: 0; transform: translateY(26px); }
+                  to { opacity: 1; transform: translateY(0); }
+                }
+                @keyframes twinkle {
+                  0%, 100% { opacity: 0.12; transform: scale(1) translateY(0); }
+                  50% { opacity: 0.24; transform: scale(1.12) translateY(-4px); }
+                }
+                .card-in { animation: fadeSlideUp 0.45s cubic-bezier(.22,1,.36,1) forwards; }
+                .card-out { opacity: 0; transform: translateY(26px); }
+                .filter-btn, .cat-btn { transition: all 0.22s ease; }
+                .filter-btn:hover, .cat-btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+            `}</style>
         </>
     );
 }
