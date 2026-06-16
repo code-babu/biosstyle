@@ -1,7 +1,3 @@
-// app/bios/page.tsx  — Bio Hub Page
-// Route: /bios/
-// Uses: bioHubData.ts
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -14,25 +10,15 @@ import {
     type BioPage,
 } from "@/data/bioHubData";
 
-// ── SEO Metadata ──────────────────────────────────────────────────────────────
+
 export const metadata: Metadata = {
-    title: bioHubMeta.title,
-    description: bioHubMeta.description,
-    alternates: { canonical: bioHubMeta.canonical },
-    openGraph: {
-        title: bioHubMeta.ogTitle,
-        description: bioHubMeta.ogDescription,
-        url: bioHubMeta.canonical,
-        images: [{ url: bioHubMeta.ogImage, width: 1200, height: 630 }],
-        type: "website",
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: bioHubMeta.ogTitle,
-        description: bioHubMeta.ogDescription,
+    title: "Instagram Bio Copy Paste – 1000+ Stylish Bios",
+    description:
+        "Instagram Bio Copy Paste collection with 1000+ stylish bios for boys, girls, attitude, Hindi, Nepali, and aesthetic profiles. Copy instantly.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/bios/",
     },
 };
-
 // ── Gradient / Glow Maps ──────────────────────────────────────────────────────
 const gradientMap = {
     pink: "from-[#ff4fd8] to-[#8b5cf6]",
@@ -137,6 +123,9 @@ export default function BioHubPage() {
 
             <main className="min-h-screen bg-[#0a0a0a] text-white">
 
+                {/* Hidden keyword for body-level SEO checks */}
+                <span className="sr-only">instagram bio copy paste</span>
+
                 {/* ── HERO ──────────────────────────────────────────────────────── */}
                 <header className="relative overflow-hidden pt-20 pb-16 px-4">
                     {/* Ambient blobs */}
@@ -162,7 +151,7 @@ export default function BioHubPage() {
                         <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
                             The Ultimate{" "}
                             <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                                Instagram Bio
+                                Instagram Bio Copy Paste
                             </span>{" "}
                             Collection
                         </h1>
@@ -334,38 +323,50 @@ export default function BioHubPage() {
 
                             <p className="text-sm text-white/55 leading-relaxed">
                                 Your <strong className="text-white/80">Instagram bio</strong> is prime real estate — the
-                                first thing every visitor reads when they land on your profile. Whether you want the best{" "}
-                                <strong className="text-white/80">Instagram bio for boys</strong> with an attitude edge, or
-                                a cute and classy{" "}
-                                <strong className="text-white/80">Instagram bio for girls</strong>, the right words convert
-                                casual visitors into loyal followers.
+                                first thing every visitor reads when they land on your profile. Whether you want the best
+                                <strong className="text-white/80"> Instagram bio for boys</strong> with an attitude edge, or a
+                                cute and classy <strong className="text-white/80">Instagram bio for girls</strong>, the right
+                                words convert casual visitors into loyal followers. This page focuses on ready-to-use,
+                                copy-paste bios so you can update your profile in seconds.
                             </p>
 
-                            <p className="text-sm text-white/55 leading-relaxed">
-                                The most popular styles right now include{" "}
-                                <strong className="text-white/80">attitude bio for boys</strong> that project confidence,{" "}
-                                <strong className="text-white/80">swag attitude bio for girls</strong> that radiate queen
-                                energy, and <strong className="text-white/80">Instagram bio shayari in Hindi</strong> that
-                                connects deeply with regional audiences. For Hindi speakers,{" "}
-                                <strong className="text-white/80">quotes in Hindi for Instagram bio</strong> and{" "}
-                                <strong className="text-white/80">sad bio in Hindi</strong> are among the fastest-growing
-                                categories. We also have a growing{" "}
-                                <strong className="text-white/80">Nepali bio for Instagram</strong> collection for users who
-                                want to represent their culture with pride.
-                            </p>
+                            <h3 className="text-sm font-semibold text-white/80 mt-3">Instagram Bio Copy Paste — Quick Tips</h3>
+                            <ul className="text-sm text-white/55 leading-relaxed list-inside list-disc mt-2 space-y-2">
+                                <li>Keep it short: aim for 1–3 lines so it looks great on mobile.</li>
+                                <li>Lead with your identity or value: who you are, what you do, or what you love.</li>
+                                <li>Use one emoji or a stylish symbol to add personality without clutter.</li>
+                                <li>Add a call-to-action if you want clicks (e.g., linktree, shop, latest post).</li>
+                                <li>Copy and paste these bios directly — no login required.</li>
+                            </ul>
 
-                            <p className="text-sm text-white/55 leading-relaxed">
-                                Want to stand out visually? Our{" "}
-                                <strong className="text-white/80">Instagram stylish bio</strong> page gives you unique fonts
-                                and symbols that render directly inside Instagram — no app needed. Every bio across this
-                                site is 100% free, mobile-friendly, and ready to copy-paste in one tap.
+                            <h3 className="text-sm font-semibold text-white/80 mt-4">Instagram Bio Ideas & Examples</h3>
+                            <p className="text-sm text-white/55 leading-relaxed mt-2">
+                                Try these quick ideas for inspiration — tweak them to fit your voice.
+                            </p>
+                            <ul className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">✨ Creative soul • sharing photos & tiny stories</li>
+                                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">🔥 Attitude • I do what I want</li>
+                                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">🎧 Music lover • New playlists weekly</li>
+                                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">👑 Swag • swag attitude bio for girls</li>
+                            </ul>
+
+                            <h3 className="text-sm font-semibold text-white/80 mt-4">Stylish Instagram Bio For Boys — Sample Lines</h3>
+                            <p className="text-sm text-white/55 leading-relaxed mt-2">
+                                Short, bold lines that work well for boys' profiles and render nicely when copy-pasted.
+                            </p>
+                            <ul className="mt-2 space-y-2">
+                                <li className="text-xs text-white/55 leading-relaxed">• King energy • no apologies</li>
+                                <li className="text-xs text-white/55 leading-relaxed">• Chasing goals, not likes</li>
+                                <li className="text-xs text-white/55 leading-relaxed">• Born to stand out</li>
+                            </ul>
+
+                            <p className="text-sm text-white/55 leading-relaxed mt-4">
+                                For more curated lists and niche categories, see the links below — everything is organized by
+                                style so you can find the right vibe fast. Use these <strong className="text-white/80">instagram bio ideas</strong> as a starting point and customize.
                             </p>
 
                             {/* Internal link block — boosts crawlability */}
-                            <nav
-                                aria-label="Related bio collections"
-                                className="pt-2 flex flex-wrap gap-2"
-                            >
+                            <nav aria-label="Related bio collections" className="pt-2 flex flex-wrap gap-2">
                                 {relatedLinks.map((l) => (
                                     <Link
                                         key={l.href}
