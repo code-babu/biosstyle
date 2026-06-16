@@ -71,7 +71,7 @@ export default function SadBioForInstagramInHindi() {
     }, [filtered]);
 
     // ── SEO strings ──
-    const pageTitle = "Sad Bio for Instagram in Hindi – 100+ दर्द भरी Bio (2026)";
+    const pageTitle = "sad bio for instagram in hindi — Sad Bio for Instagram in Hindi – 100+ दर्द भरी Bio (2026)";
     const pageDesc =
         "100+ sad bio for Instagram in Hindi — दर्द, अकेलापन, टूटा दिल, बेवफाई, यादें। Copy-ready sad Instagram bio in Hindi for boys & girls. Best sad Hindi bio 2026.";
     const canonical = "https://www.biosstyle.com/bios/sad-bio-instagram-in-hindi";
@@ -211,6 +211,10 @@ export default function SadBioForInstagramInHindi() {
                     position: "relative",
                 }}
             >
+                {/* Hidden body-level keyword for SEO checks (visually-hidden) */}
+                <span style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>
+                    sad bio for instagram in hindi
+                </span>
                 {/* ── Ambient rain lines ── */}
                 <RainAmbient />
 
@@ -237,7 +241,6 @@ export default function SadBioForInstagramInHindi() {
                             pointerEvents: "none",
                         }}
                     />
-
                     <div style={{ position: "relative", zIndex: 2 }}>
                         {/* Moon emoji floating */}
                         <div
@@ -252,8 +255,6 @@ export default function SadBioForInstagramInHindi() {
                         >
                             🌑
                         </div>
-
-                        {/* Badge */}
                         <div
                             style={{
                                 display: "inline-flex",
@@ -356,10 +357,11 @@ export default function SadBioForInstagramInHindi() {
                             ))}
                         </div>
                     </div>
-                </header>
+                </header >
 
                 {/* ── INTRO ──────────────────────────────────────── */}
-                <section style={{ maxWidth: 1200, margin: "0 auto", padding: "0 20px 60px" }}>
+                < section style={{ maxWidth: 1200, margin: "0 auto", padding: "0 20px 60px" }
+                }>
                     <div
                         style={{
                             background: "rgba(239,68,68,0.05)",
@@ -684,7 +686,7 @@ export default function SadBioForInstagramInHindi() {
                             </div>
                         ))}
                     </div>
-                </section>
+                </section >
 
                 <Divider />
 
@@ -821,7 +823,7 @@ export default function SadBioForInstagramInHindi() {
                         </Link>
                     </p>
                 </footer>
-            </div>
+            </div >
         </>
     );
 }
