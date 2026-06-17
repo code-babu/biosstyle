@@ -15,12 +15,12 @@ export const metadata: Metadata = {
         "instagram username",
         "about BiosStyle",
     ],
-    alternates: { canonical: "https://yourwebsite.com/about" },
+    alternates: { canonical: "https://www.biosstyle.com/about" },
     openGraph: {
         title: "About BiosStyle — Instagram Bio, Fonts & Caption Tools",
         description:
             "The free platform for Instagram bio for girls and boys, stylish fonts, captions, DPs and usernames. Learn about our mission and team.",
-        url: "https://yourwebsite.com/about",
+        url: "https://www.biosstyle.com/about",
         type: "website",
     },
     twitter: {
