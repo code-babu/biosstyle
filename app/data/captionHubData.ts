@@ -317,7 +317,7 @@ export const captionHubStats = [
 // ─── Related Links (all 10 real routes — used for quicknav + internal linking) ──
 export const captionRelatedLinks = [
     { label: "Captions for Girls", href: "/captions/instagram-captions-for-girls/" },
-    { label: "Attitude Captions", href: "/captions/instagram-captions-for-girls-attitude/" },
+    { label: "Attitude Captions", href: "/captions/instagram-captions-for-girls-attitude" },
     { label: "Traditional Captions", href: "/captions/instagram-captions-for-girls-traditional/" },
     { label: "Self Love Captions", href: "/captions/self-love-captions-for-instagram/" },
     { label: "Self Love for Girls", href: "/captions/self-love-captions-for-instagram-for-girl/" },

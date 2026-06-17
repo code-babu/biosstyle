@@ -333,7 +333,7 @@ export default function NotFound() {
 
                     {/* Back link */}
                     <div style={{ animation: "fadeUp 0.8s 0.98s ease both" }}>
-                        <a href="https://www.biosstyle.com/" className="home-link" style={styles.homeLink}>
+                        <a href="https://www.biosstyle.com" className="home-link" style={styles.homeLink}>
                             <span>← Back to BiosStyle</span>
                             <svg
                                 className="home-arrow"

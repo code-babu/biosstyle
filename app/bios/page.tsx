@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description:
         "Instagram Bio Copy Paste collection with 1000+ stylish bios for boys, girls, attitude, Hindi, Nepali, and aesthetic profiles. Copy instantly.",
     alternates: {
-        canonical: "https://www.biosstyle.com/bios/",
+        canonical: "https://www.biosstyle.com/bios",
     },
 };
 // ── Gradient / Glow Maps ──────────────────────────────────────────────────────
@@ -394,7 +394,7 @@ export default function BioHubPage() {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         <Link
-                            href="/captions/"
+                            href="/captions"
                             className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
                             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
                         >
@@ -406,7 +406,7 @@ export default function BioHubPage() {
                         </Link>
 
                         <Link
-                            href="/usernames/"
+                            href="/usernames"
                             className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
                             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
                         >
@@ -418,7 +418,7 @@ export default function BioHubPage() {
                         </Link>
 
                         <Link
-                            href="/dp/"
+                            href="/dp"
                             className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
                             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
                         >
@@ -509,7 +509,7 @@ export default function BioHubPage() {
                                 Zero hassle, zero login.
                             </p>
                             <Link
-                                href="/bios/instagram-stylish-bio/"
+                                href="/bios/instagram-stylish-bio"
                                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white"
                                 style={{
                                     background: "linear-gradient(135deg, #ff4fd8, #8b5cf6, #06b6d4)",

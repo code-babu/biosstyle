@@ -521,7 +521,7 @@ export default function CaptionHubPage() {
                                     💫 Browse All Captions
                                 </Link>
                                 <Link
-                                    href="/captions/instagram-captions-for-girls-attitude/"
+                                    href="/captions/instagram-captions-for-girls-attitude"
                                     className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white/80 border border-white/15 hover:border-white/30 hover:text-white transition-all duration-200"
                                 >
                                     🔥 Attitude Captions

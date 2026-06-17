@@ -10,53 +10,53 @@ const slug = (s: string): string =>
 
 // Bios — unchanged
 const TRENDING_BIOS: [string, string][] = [
-  ["Instagram Bio for Girls", "/bios/instagram-bio-for-girls/"],
-  ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys/"],
-  ["Attitude Bio for Boys", "/bios/instagram-bio-for-boys-attitude/"],
-  ["Attitude Bio for Girls", "/bios/instagram-bio-for-girls-attitude/"],
-  ["Swag Attitude Bio for Girls", "/bios/swag-attitude-bio-for-instagram-for-girl/"],
-  ["Instagram Bio Shayari Hindi", "/bios/instagram-bio-shayari-hindi/"],
-  ["Quotes in Hindi for Instagram Bio", "/bios/quotes-in-hindi-for-instagram-bio/"],
-  ["Sad Bio in Hindi", "/bios/sad-bio-instagram-in-hindi/"],
-  ["Nepali Bio for Instagram", "/bios/nepali-bio-for-instagram/"],
-  ["Instagram Stylish Bio", "/bios/instagram-stylish-bio/"],
+  ["Instagram Bio for Girls", "/bios/instagram-bio-for-girls"],
+  ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys"],
+  ["Attitude Bio for Boys", "/bios/instagram-bio-for-boys-attitude"],
+  ["Attitude Bio for Girls", "/bios/instagram-bio-for-girls-attitude"],
+  ["Swag Attitude Bio for Girls", "/bios/swag-attitude-bio-for-instagram-for-girl"],
+  ["Instagram Bio Shayari Hindi", "/bios/instagram-bio-shayari-hindi"],
+  ["Quotes in Hindi for Instagram Bio", "/bios/quotes-in-hindi-for-instagram-bio"],
+  ["Sad Bio in Hindi", "/bios/sad-bio-instagram-in-hindi"],
+  ["Nepali Bio for Instagram", "/bios/nepali-bio-for-instagram"],
+  ["Instagram Stylish Bio", "/bios/instagram-stylish-bio"],
 ]
 
 // Captions — unchanged
 const POPULAR_CAPTIONS: [string, string][] = [
-  ["Captions for Girls", "/captions/instagram-captions-for-girls/"],
-  ["Attitude Captions", "/captions/instagram-captions-for-girls-attitude/"],
-  ["Traditional Captions", "/captions/instagram-captions-for-girls-traditional/"],
-  ["Self Love Captions", "/captions/self-love-captions-for-instagram/"],
-  ["Self Love for Girls", "/captions/self-love-captions-for-instagram-for-girl/"],
-  ["Self Love in Hindi", "/captions/self-love-captions-in-hindi-for-instagram/"],
-  ["Hashtag Captions", "/captions/hashtag-caption-for-instagram/"],
-  ["Aesthetic Captions", "/captions/aesthetic-captions-for-instagram/"],
-  ["Nature Captions", "/captions/nature-captions-for-instagram/"],
-  ["Couple Instagram Captions", "/captions/instagram-captions-for-couples/"],
+  ["Captions for Girls", "/captions/instagram-captions-for-girls"],
+  ["Attitude Captions", "/captions/instagram-captions-for-girls-attitude"],
+  ["Traditional Captions", "/captions/instagram-captions-for-girls-traditional"],
+  ["Self Love Captions", "/captions/self-love-captions-for-instagram"],
+  ["Self Love for Girls", "/captions/self-love-captions-for-instagram-for-girl"],
+  ["Self Love in Hindi", "/captions/self-love-captions-in-hindi-for-instagram"],
+  ["Hashtag Captions", "/captions/hashtag-caption-for-instagram"],
+  ["Aesthetic Captions", "/captions/aesthetic-captions-for-instagram"],
+  ["Nature Captions", "/captions/nature-captions-for-instagram"],
+  ["Couple Instagram Captions", "/captions/instagram-captions-for-couples"],
 ]
 
 // Usernames — explicit hrefs matching live routes
 const STYLISH_USERNAMES: [string, string][] = [
-  ["Username for Girls", "/usernames/instagram-username-for-girls/"],
-  ["Usernames for Boys", "/usernames/instagram-usernames-for-boys/"],
-  ["Aesthetic Usernames", "/usernames/aesthetic-instagram-usernames/"],
-  ["Attitude Usernames", "/usernames/attitude-instagram-usernames/"],
-  ["Stylish Usernames", "/usernames/stylish-instagram-usernames/"],
-  ["Unique Usernames", "/usernames/unique-instagram-usernames/"],
-  ["Sad Usernames", "/usernames/sad-instagram-usernames/"],
+  ["Username for Girls", "/usernames/instagram-username-for-girls"],
+  ["Usernames for Boys", "/usernames/instagram-usernames-for-boys"],
+  ["Aesthetic Usernames", "/usernames/aesthetic-instagram-usernames"],
+  ["Attitude Usernames", "/usernames/attitude-instagram-usernames"],
+  ["Stylish Usernames", "/usernames/stylish-instagram-usernames"],
+  ["Unique Usernames", "/usernames/unique-instagram-usernames"],
+  ["Sad Usernames", "/usernames/sad-instagram-usernames"],
 ]
 
 // DP — explicit hrefs matching live routes
 const DP_LINKS: [string, string][] = [
-  ["Aesthetic DP", "/dp/aesthetic-dp-for-instagram/"],
-  ["Best DP for Girls", "/dp/best-dp-for-instagram-for-girls/"],
-  ["Couple DP", "/dp/couple-dp-for-instagram/"],
-  ["Cute DP", "/dp/instagram-cute-dp/"],
-  ["DP for Girls", "/dp/instagram-dp-for-girls/"],
-  ["Hijab DP", "/dp/instagram-hijab-dp/"],
-  ["Love DP", "/dp/love-dp-for-instagram/"],
-  ["Sad DP", "/dp/sad-dp-for-instagram/"],
+  ["Aesthetic DP", "/dp/aesthetic-dp-for-instagram"],
+  ["Best DP for Girls", "/dp/best-dp-for-instagram-for-girls"],
+  ["Couple DP", "/dp/couple-dp-for-instagram"],
+  ["Cute DP", "/dp/instagram-cute-dp"],
+  ["DP for Girls", "/dp/instagram-dp-for-girls"],
+  ["Hijab DP", "/dp/instagram-hijab-dp"],
+  ["Love DP", "/dp/love-dp-for-instagram"],
+  ["Sad DP", "/dp/sad-dp-for-instagram"],
 ]
 
 const Footer: React.FC = () => {
