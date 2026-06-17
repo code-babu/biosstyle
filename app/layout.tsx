@@ -17,10 +17,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   // ── Core Title & Description ──────────────────────────────────────────────
-  title: {
-    default: "BiosStyle – Instagram Bio, Captions & Username Ideas",
-    template: "%s | BiosStyle",
-  },
+  title: "BiosStyle – Instagram Bio, Captions & Username Ideas",
   description:
     "Find the best Instagram bios for girls and boys, stylish captions, unique usernames, attitude bios, and aesthetic DPs. BiosStyle is your #1 source for creative Instagram profile ideas.",
 
