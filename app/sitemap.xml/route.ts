@@ -175,6 +175,13 @@ const USERNAME_CATEGORIES = [
 
 ]
 
+const Pages = [
+    { href: "/contact" },
+    { href: "/about" },
+    { href: "/privacy-policy" },
+    { href: "/terms-and-conditions" },
+];
+
 function escapeXml(unsafe: string) {
     return unsafe
         .replace(/&/g, '&amp;')
@@ -188,12 +195,12 @@ export async function GET() {
     const urls = new Set<string>();
     urls.add(`${SITE_URL}/`);
 
+    Pages.forEach((p: { href: string }) => urls.add(`${SITE_URL}${p.href}`));
     NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
     BIOSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
     CAPTIONSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
     DP_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
     USERNAME_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
-
 
     let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
     xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`;
