@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import DPPageTemplate from "@/components/dp/DPPageTemplate";
-import { DP_GALLERY } from "@/data/dp-data";
+import { INSTA_DP_FOR_GIRLS, DPItem } from "@/data/dpallery";
 
 // ─── Download helper ──────────────────────────────────────────────────────
 async function handleDownload(url: string, label: string) {
@@ -119,15 +119,19 @@ const CHIPS = [
 ];
 
 export default function BestDPClient() {
-    // Filter to show best DPs (mix of beautiful, aesthetic, and with-quotes)
-    const bestDPs = useMemo(() => {
-        return DP_GALLERY.filter(
-            (dp) =>
-                dp.category.includes("beautiful") ||
-                dp.category.includes("aesthetic") ||
-                dp.category.includes("with-quotes")
-        );
-    }, []);
+    const bestDPs = useMemo<DPItem[]>(
+        () =>
+            INSTA_DP_FOR_GIRLS.map((dp, index) => ({
+                id: `best-girls-dp-${index + 1}`,
+                url: dp.url,
+                label: dp.label,
+                keyword: dp.keyword,
+                h: dp.h,
+                alt: `${dp.label} — ${dp.keyword}`,
+                category: ["girls"],
+            })),
+        []
+    );
 
     return (
         <DPPageTemplate

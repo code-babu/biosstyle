@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { DP_GALLERY } from "@/data/dp-data";
 
 const DP_HUB_CARDS = [
     {
@@ -116,7 +115,7 @@ export const metadata: Metadata = {
 };
 
 export default function DPHubPage() {
-    const totalDPs = DP_GALLERY.length;
+    // const totalDPs = DP_GALLERY.length;
 
     return (
         <main className="min-h-screen bg-[#050505] text-white">
@@ -159,21 +158,15 @@ export default function DPHubPage() {
 
             <section className="max-w-6xl mx-auto px-4 pb-20">
                 <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
-                    {DP_HUB_CARDS.map((card) => {
-                        const count = card.category
-                            ? DP_GALLERY.filter((dp) => dp.category.includes(card.category as any)).length
-                            : undefined;
-                        return (
-                            <DPCard
-                                key={card.href}
-                                href={card.href}
-                                title={card.title}
-                                description={card.description}
-                                emoji={card.emoji}
-
-                            />
-                        );
-                    })}
+                    {DP_HUB_CARDS.map((card) => (
+                        <DPCard
+                            key={card.href}
+                            href={card.href}
+                            title={card.title}
+                            description={card.description}
+                            emoji={card.emoji}
+                        />
+                    ))}
                 </div>
             </section>
 
@@ -190,7 +183,7 @@ export default function DPHubPage() {
                                 <p className="text-xs uppercase tracking-[0.3em] text-white/60">Categories</p>
                             </div>
                             <div className="rounded-3xl bg-white/6 p-4 text-center">
-                                <p className="text-3xl font-bold text-white">{totalDPs}</p>
+                                {/* <p className="text-3xl font-bold text-white">{totalDPs}</p> */}
                                 <p className="text-xs uppercase tracking-[0.3em] text-white/60">DP Images</p>
                             </div>
                             <div className="rounded-3xl bg-white/6 p-4 text-center">
