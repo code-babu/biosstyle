@@ -99,14 +99,14 @@ export default function RootLayout({
 
         <Script
           async
-          src="https://www.googletagmanager.com/gtag/js?id=G-SH9J4KXG8V"
+          src="https://www.googletagmanager.com/gtag/js?id=G-1R4F6CTD4C"
           strategy="afterInteractive"
         />
         <Script id="gtag-init" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-SH9J4KXG8V');`}
+          gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
       </head>
       <body className="min-h-full flex flex-col">
