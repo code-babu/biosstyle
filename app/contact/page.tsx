@@ -105,7 +105,7 @@ export default function ContactPage() {
                         <div style={{ background: "rgba(255,255,255,0.025)", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "1.1rem", padding: "1.4rem 1.5rem" }}>
                             <h3 style={{ fontFamily: "'Outfit',system-ui,sans-serif", fontSize: "1rem", fontWeight: 700, color: "#e0e0f8", margin: "0 0 0.6rem" }}>🔗 Quick links</h3>
                             <div style={{ display: "flex", flexDirection: "column", gap: "0.45rem" }}>
-                                {[{ href: "/bios/instagram-bio-for-girls", l: "Instagram Bio for Girls" }, { href: "/bios/instagram-bio-for-boys", l: "Instagram Bio for Boys" }, { href: "/tools/instagram-fonts", l: "Instagram Fonts Tool" }, { href: "/usernames/instagram-username-for-girls", l: "Username for Girls" }].map((item) => (
+                                {[{ href: "/bios/instagram-bio-for-girls", l: "Instagram Bio for Girls" }, { href: "/bios/instagram-bio-for-boys", l: "Instagram Bio for Boys" }, { href: "/usernames/instagram-username-for-girls", l: "Username for Girls" }].map((item) => (
                                     <Link key={item.href} href={item.href} style={{ color: "#c4b5fd", fontSize: "0.82rem", fontWeight: 600, textDecoration: "none" }}>{item.l} →</Link>
                                 ))}
                             </div>
