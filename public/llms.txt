@@ -1,0 +1,94 @@
+# BiosStyle
+
+> BiosStyle is a curated platform offering Instagram bios, captions, stylish usernames, display picture (DP) ideas, quotes, and social media inspiration. The website publishes regularly updated collections for boys, girls, couples, attitude, aesthetic, self-love, love, friendship, Hindi, Nepali, and other trending themes.
+
+Website: https://biosstyle.com
+
+## Primary Content
+
+- Instagram Bios
+  - https://biosstyle.com/bios
+- Instagram Captions
+  - https://biosstyle.com/captions
+- Display Picture (DP) Ideas
+  - https://biosstyle.com/dp
+- Stylish Usernames
+  - https://biosstyle.com/usernames
+
+## Main Pages
+
+- Home
+  - https://biosstyle.com/
+- About
+  - https://biosstyle.com/about
+- Contact
+  - https://biosstyle.com/contact
+
+## Content Topics
+
+BiosStyle publishes content including:
+
+- Instagram bios
+- Stylish bios
+- Attitude bios
+- Love bios
+- Sad bios
+- Couple bios
+- Self-love bios
+- Aesthetic bios
+- Hindi bios
+- Nepali bios
+- Instagram captions
+- Couple captions
+- Nature captions
+- Self-love captions
+- Instagram username ideas
+- Stylish usernames
+- Display picture ideas
+- Girl DP
+- Boy DP
+- Couple DP
+- Hijab DP
+- Sad DP
+- Love DP
+- Quotes for social media
+- Trending social media content
+
+## Audience
+
+- Instagram users
+- Content creators
+- Students
+- Influencers
+- Social media enthusiasts
+- Anyone looking to improve their online profile
+
+## Languages
+
+- English
+- Hindi
+- Nepali
+
+## Important Resources
+
+Sitemap:
+https://biosstyle.com/sitemap.xml
+
+Robots:
+https://biosstyle.com/robots.txt
+
+## Policies
+
+Privacy Policy
+https://biosstyle.com/privacy-policy
+
+Terms & Conditions
+https://biosstyle.com/terms-and-conditions
+
+## Update Frequency
+
+The website is updated regularly with new Instagram bios, captions, usernames, display picture ideas, and trending content.
+
+## Canonical Website
+
+https://biosstyle.com
