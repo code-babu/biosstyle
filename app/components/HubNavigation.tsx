@@ -13,28 +13,28 @@ type HubLink = {
 const hubLinks: HubLink[] = [
     {
         label: "Instagram Bios",
-        href: "/bios/",
+        href: "/bios",
         description: "Unique bios for girls, boys, attitude, and more",
         emoji: "📝",
         color: "#ff4fd8",
     },
     {
         label: "Instagram Captions",
-        href: "/captions/",
+        href: "/captions",
         description: "Aesthetic, self-love, and attitude captions",
         emoji: "✍️",
         color: "#06b6d4",
     },
     {
         label: "Instagram Usernames",
-        href: "/usernames/",
+        href: "/usernames",
         description: "Cool handles and unique username ideas",
         emoji: "👤",
         color: "#8b5cf6",
     },
     {
         label: "Instagram DPs",
-        href: "/dp/",
+        href: "/dp",
         description: "Profile pictures for every mood and style",
         emoji: "📸",
         color: "#ff4fd8",

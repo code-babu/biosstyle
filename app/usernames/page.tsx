@@ -290,7 +290,7 @@ export default function UsernameHubPage() {
                         </Link>
 
                         <Link
-                            href="/captions/"
+                            href="/captions"
                             className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 p-6"
                             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
                         >
