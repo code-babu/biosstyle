@@ -15,11 +15,11 @@ export type DPCategory =
 export interface DPItem {
     id: string;
     url: string;
-    alt: string; 
+    alt: string;
     label: string;
     category: DPCategory[];
     keyword: string;
-    h: string; 
+    h: string;
     isNew?: boolean;
     quote?: string;
 }
@@ -295,6 +295,356 @@ const INSTA_HIJAB_DP = [
         keyword: 'elegant instagram hijab dp with islamic architecture',
         h: 'h-72',
     },
+    {
+        url: "/instagram-hijab-dp/minimal-beige-hijab-dp.webp",
+        label: "Minimal Beige Hijab DP",
+        keyword: "minimal beige instagram hijab dp",
+        alt: "Elegant Muslim woman wearing a beige hijab against a minimal beige background for Instagram profile picture.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/cafe-hijab-dp.webp",
+        label: "Cafe Hijab DP",
+        keyword: "cafe aesthetic instagram hijab dp",
+        alt: "Stylish hijabi woman sitting in a cozy cafe for Instagram profile picture.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/rain-hijab-dp.webp",
+        label: "Rainy Day Hijab DP",
+        keyword: "rain aesthetic hijab dp instagram",
+        alt: "Beautiful hijabi girl standing in light rain for Instagram DP.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/sunset-hijab-dp.webp",
+        label: "Sunset Hijab DP",
+        keyword: "sunset instagram hijab dp",
+        alt: "Young Muslim woman wearing a hijab during a colorful sunset.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/mountain-hijab-dp.webp",
+        label: "Mountain Hijab DP",
+        keyword: "mountain aesthetic hijab dp",
+        alt: "Hijabi girl standing with scenic mountains behind her.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/luxury-car-hijab-dp.webp",
+        label: "Luxury Car Hijab DP",
+        keyword: "luxury car hijab dp instagram",
+        alt: "Fashionable hijabi woman beside a luxury car.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/flower-hijab-dp.webp",
+        label: "Flower Garden Hijab DP",
+        keyword: "flower hijab dp aesthetic",
+        alt: "Muslim woman surrounded by colorful flowers for Instagram DP.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/library-hijab-dp.webp",
+        label: "Library Hijab DP",
+        keyword: "library hijab dp instagram",
+        alt: "Elegant hijabi student in a modern library.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/university-hijab-dp.webp",
+        label: "University Hijab DP",
+        keyword: "university hijab dp girl",
+        alt: "Confident Muslim student wearing hijab on university campus.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/neon-hijab-dp.webp",
+        label: "Neon Lights Hijab DP",
+        keyword: "neon hijab dp instagram",
+        alt: "Hijabi woman standing under colorful neon lights.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/night-city-hijab-dp.webp",
+        label: "Night City Hijab DP",
+        keyword: "night city hijab dp",
+        alt: "Muslim woman wearing a hijab in a vibrant city at night.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/forest-hijab-dp.webp",
+        label: "Forest Hijab DP",
+        keyword: "forest hijab dp aesthetic",
+        alt: "Beautiful hijabi woman in a peaceful forest.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/golden-hour-hijab-dp.webp",
+        label: "Golden Hour Hijab DP",
+        keyword: "golden hour instagram hijab dp aesthetic",
+        alt: "Elegant Muslim woman wearing a beige hijab during golden hour.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/coffee-shop-hijab-dp.webp",
+        label: "Coffee Shop Hijab DP",
+        keyword: "coffee shop hijab dp",
+        alt: "Stylish Muslim woman enjoying coffee in a modern coffee shop.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/black-wall-hijab-dp.webp",
+        label: "Black Wall Hijab DP",
+        keyword: "black wall hijab dp",
+        alt: "Minimal black wall portrait of a hijabi woman.",
+        h: "h-64"
+    },
+    {
+        url: "/instagram-hijab-dp/modern-architecture-hijab-dp.webp",
+        label: "Modern Architecture Hijab DP",
+        keyword: "architecture hijab dp",
+        alt: "Fashionable hijabi woman near modern architecture.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/beach-hijab-dp.webp",
+        label: "Beach Hijab DP",
+        keyword: "beach hijab dp instagram",
+        alt: "Muslim woman wearing a flowing hijab by the beach.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/pink-sky-hijab-dp.webp",
+        label: "Pink Sky Hijab DP",
+        keyword: "pink sky hijab dp",
+        alt: "Elegant hijabi woman beneath a dreamy pink sky.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/white-studio-hijab-dp.webp",
+        label: "White Studio Hijab DP",
+        keyword: "white studio hijab dp",
+        alt: "Professional studio portrait of a Muslim woman wearing a hijab.",
+        h: "h-64"
+    },
+    {
+        url: "/instagram-hijab-dp/royal-palace-hijab-dp.webp",
+        label: "Royal Palace Hijab DP",
+        keyword: "royal palace hijab dp",
+        alt: "Elegant hijabi woman standing inside a royal palace.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/vintage-street-hijab-dp.webp",
+        label: "Vintage Street Hijab DP",
+        keyword: "vintage street hijab dp",
+        alt: "Stylish hijabi woman walking through a vintage street.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/garden-hijab-dp.webp",
+        label: "Garden Hijab DP",
+        keyword: "garden hijab dp",
+        alt: "Young Muslim woman surrounded by a lush garden.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/mirror-selfie-hijab-dp.webp",
+        label: "Mirror Selfie Hijab DP",
+        keyword: "mirror selfie hijab dp",
+        alt: "Fashionable hijabi mirror selfie profile picture.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/balcony-hijab-dp.webp",
+        label: "Balcony Hijab DP",
+        keyword: "balcony hijab dp",
+        alt: "Muslim woman standing on a modern balcony.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/snow-hijab-dp.webp",
+        label: "Snow Hijab DP",
+        keyword: "snow hijab dp",
+        alt: "Beautiful hijabi woman standing in snowfall.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/autumn-hijab-dp.webp",
+        label: "Autumn Hijab DP",
+        keyword: "autumn hijab dp",
+        alt: "Hijabi woman surrounded by colorful autumn leaves.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/luxury-home-hijab-dp.webp",
+        label: "Luxury Home Hijab DP",
+        keyword: "luxury home hijab dp",
+        alt: "Elegant hijabi woman inside a luxury modern home.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/desert-hijab-dp.webp",
+        label: "Desert Hijab DP",
+        keyword: "desert hijab dp",
+        alt: "Muslim woman wearing a flowing hijab in the desert.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/mosque-hijab-dp.webp",
+        label: "Mosque Hijab DP",
+        keyword: "mosque hijab dp",
+        alt: "Elegant Muslim woman wearing hijab outside a beautiful mosque.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/cherry-blossom-hijab-dp.webp",
+        label: "Cherry Blossom Hijab DP",
+        keyword: "cherry blossom hijab dp",
+        alt: "Hijabi woman under blooming cherry blossoms.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/paris-street-hijab-dp.webp",
+        label: "Paris Street Hijab DP",
+        keyword: "paris street hijab dp",
+        alt: "Stylish Muslim woman walking on a Paris street.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/blue-ocean-hijab-dp.webp",
+        label: "Blue Ocean Hijab DP",
+        keyword: "blue ocean hijab dp",
+        alt: "Beautiful hijabi woman beside a blue ocean.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/window-light-hijab-dp.webp",
+        label: "Window Light Hijab DP",
+        keyword: "window light hijab dp",
+        alt: "Soft window light portrait of a Muslim woman.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/studio-portrait-hijab-dp.webp",
+        label: "Studio Portrait Hijab DP",
+        keyword: "studio portrait hijab dp",
+        alt: "Professional hijab portrait in a photography studio.",
+        h: "h-64"
+    },
+    {
+        url: "/instagram-hijab-dp/green-park-hijab-dp.webp",
+        label: "Green Park Hijab DP",
+        keyword: "green park hijab dp",
+        alt: "Hijabi woman smiling in a green park.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/old-town-hijab-dp.webp",
+        label: "Old Town Hijab DP",
+        keyword: "old town hijab dp",
+        alt: "Elegant Muslim woman in a historic old town.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/luxury-hotel-hijab-dp.webp",
+        label: "Luxury Hotel Hijab DP",
+        keyword: "luxury hotel hijab dp",
+        alt: "Stylish hijabi woman in a luxury hotel lobby.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/book-store-hijab-dp.webp",
+        label: "Book Store Hijab DP",
+        keyword: "book store hijab dp",
+        alt: "Muslim woman browsing books in a bookstore.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/airport-hijab-dp.webp",
+        label: "Airport Hijab DP",
+        keyword: "airport hijab dp",
+        alt: "Travel aesthetic hijabi woman at an airport.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/rooftop-hijab-dp.webp",
+        label: "Rooftop Hijab DP",
+        keyword: "rooftop hijab dp",
+        alt: "Fashionable hijabi woman standing on a rooftop.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/soft-clouds-hijab-dp.webp",
+        label: "Soft Clouds Hijab DP",
+        keyword: "soft clouds hijab dp",
+        alt: "Elegant hijabi woman beneath soft clouds.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/wedding-garden-hijab-dp.webp",
+        label: "Wedding Garden Hijab DP",
+        keyword: "wedding garden hijab dp",
+        alt: "Beautiful Muslim woman in a floral wedding garden.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/luxury-mall-hijab-dp.webp",
+        label: "Luxury Mall Hijab DP",
+        keyword: "luxury mall hijab dp",
+        alt: "Stylish hijabi woman shopping in a luxury mall.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/street-fashion-hijab-dp.webp",
+        label: "Street Fashion Hijab DP",
+        keyword: "street fashion hijab dp",
+        alt: "Modern street fashion portrait of a hijabi woman.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/brown-aesthetic-hijab-dp.webp",
+        label: "Brown Aesthetic Hijab DP",
+        keyword: "brown aesthetic hijab dp",
+        alt: "Elegant brown aesthetic hijab profile picture.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/dark-moody-hijab-dp.webp",
+        label: "Dark Moody Hijab DP",
+        keyword: "dark aesthetic hijab dp",
+        alt: "Dark moody portrait of a hijabi woman.",
+        h: "h-96"
+    },
+    {
+        url: "/instagram-hijab-dp/white-flowers-hijab-dp.webp",
+        label: "White Flowers Hijab DP",
+        keyword: "white flowers hijab dp",
+        alt: "Beautiful Muslim woman surrounded by white flowers.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/golden-leaves-hijab-dp.webp",
+        label: "Golden Leaves Hijab DP",
+        keyword: "golden leaves hijab dp",
+        alt: "Hijabi woman surrounded by golden leaves.",
+        h: "h-80"
+    },
+    {
+        url: "/instagram-hijab-dp/coffee-aesthetic-hijab-dp.webp",
+        label: "Coffee Aesthetic Hijab DP",
+        keyword: "coffee aesthetic hijab dp",
+        alt: "Warm coffee aesthetic portrait of a hijabi woman.",
+        h: "h-72"
+    },
+    {
+        url: "/instagram-hijab-dp/minimal-white-hijab-dp.webp",
+        label: "Minimal White Hijab DP",
+        keyword: "minimal white hijab dp",
+        alt: "Clean minimal white background hijab profile picture.",
+        h: "h-64"
+    }
 ];
 
 
