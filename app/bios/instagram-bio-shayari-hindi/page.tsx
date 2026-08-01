@@ -422,9 +422,11 @@ export default function InstagramBioShayariPage() {
             <Head>
                 <title>{pageSEO.title}</title>
                 <meta name="description" content={pageSEO.description} />
+                <link rel="canonical" href={pageSEO.url} />
                 <meta name="url" content={pageSEO.url} />
                 <meta property="og:title" content={pageSEO.title} />
                 <meta property="og:description" content={pageSEO.description} />
+                <meta property="og:url" content={pageSEO.url} />
                 <meta property="og:type" content="website" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={pageSEO.title} />
