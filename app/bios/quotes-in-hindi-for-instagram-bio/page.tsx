@@ -51,6 +51,7 @@ export default function QuotesInHindiForInstagramBio() {
                     content="Copy-ready quotes in Hindi for Instagram bio. Attitude, love, deep & motivational — all the best quotes for your Instagram bio in Hindi."
                 />
                 <meta property="og:type" content="website" />
+                <meta property="og:url" content="https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio" />
                 <link rel="canonical" href="https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio" />
                 <script
                     type="application/ld+json"

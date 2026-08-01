@@ -53,6 +53,7 @@ export default function InstagramUsernameForGirlsPage() {
                 <link rel="canonical" href="https://www.biosstyle.com/usernames/instagram-username-for-girls" />
                 <meta property="og:title" content="Instagram Username for Girls – 144+ Ideas   (2026)" />
                 <meta property="og:description" content="Aesthetic, cute, attitude, sad, savage & unique Instagram usernames for girls. Free  creates personalized ideas in seconds." />
+                <meta property="og:url" content="https://www.biosstyle.com/usernames/instagram-username-for-girls" />
                 <meta property="og:type" content="website" />
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
             </Head>

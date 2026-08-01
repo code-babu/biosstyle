@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Love DP for Instagram 2026 – Romantic & Cute Profile Pictures",
     description:
         "Find the best love DP for Instagram for girls — romantic profile pictures, cute couple-inspired DPs, heart-themed portraits, and beautiful love avatars. Free HD downloads for Instagram & WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/love-dp-for-instagram",
+    },
     openGraph: {
         title: "Love DP for Instagram 2026 – Romantic & Cute Profile Pictures",
         description:

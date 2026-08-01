@@ -49,6 +49,7 @@ export default function StylishInstagramUsernamesPage() {
                 <link rel="canonical" href="https://www.biosstyle.com/usernames/stylish-instagram-usernames" />
                 <meta property="og:title" content="Stylish Instagram Usernames — Stylish Username for Instagram Ideas" />
                 <meta property="og:description" content="Find Instagram username style ideas for premium, minimal, and brand-worthy handles. Stylish username for Instagram examples that are easy to read, memorable, and polished." />
+                <meta property="og:url" content="https://www.biosstyle.com/usernames/stylish-instagram-usernames" />
                 <meta property="og:type" content="website" />
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
             </Head>
