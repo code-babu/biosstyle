@@ -12,12 +12,12 @@ export const metadata: Metadata = {
         "instagram bio copy paste",
         "contact BiosStyle",
     ],
-    alternates: { canonical: "https://yourwebsite.com/contact" },
+    alternates: { canonical: "https://biosstyle.com/contact" },
     openGraph: {
         title: "Contact BiosStyle — Instagram Bio Generator Help",
         description:
             "Reach out to the BiosStyle team. We help with bio generators, copy-paste tools, and any Instagram content question.",
-        url: "https://yourwebsite.com/contact",
+        url: "https://biosstyle.com/contact",
         type: "website",
     },
     twitter: {
