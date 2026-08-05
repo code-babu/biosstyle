@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Sad DP for Instagram 2026 – Moody Sad Profile Pictures",
     description:
         "Explore sad DP for Instagram — emotional profile pictures, moody girl avatars, and sad Instagram display pictures. Free HD downloads for Instagram and WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/sad-dp-for-instagram",
+    },
     openGraph: {
         title: "Sad DP for Instagram 2026 – Moody Sad Profile Pictures",
         description:

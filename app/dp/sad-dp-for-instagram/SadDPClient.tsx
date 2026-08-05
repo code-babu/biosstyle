@@ -85,6 +85,16 @@ const SEO_BLOCKS = [
             </>
         ),
     },
+    {
+        title: "Sad DPs That Feel Real and Authentic",
+        content: (
+            <>
+                These sad Instagram DPs are chosen for their emotional honesty and expressive
+                storytelling. Each portrait is designed to connect with viewers and make your
+                profile feel more memorable, moody, and beautifully authentic.
+            </>
+        ),
+    },
 ];
 
 const STATS = [
