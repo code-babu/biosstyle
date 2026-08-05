@@ -76,7 +76,13 @@ export default function SadBioClient() {
                         const isVisible = visibleCards.has(bio.id);
                         const accent = catAccent(bio.category);
                         return (
-                            <div key={bio.id} data-id={bio.id} ref={(el) => el && cardRefs.current.set(bio.id, el)} className={`bio-card ${isVisible ? "card-visible" : "card-hidden"}`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.033)", border: `1px solid ${isVisible ? accent.border : "rgba(255,255,255,0.07)"}`, borderRadius: 16, padding: 18 }}>
+                            <div key={bio.id} data-id={bio.id} ref={(el) => {
+                                if (el) {
+                                    cardRefs.current.set(bio.id, el);
+                                } else {
+                                    cardRefs.current.delete(bio.id);
+                                }
+                            }} className={`bio-card ${isVisible ? "card-visible" : "card-hidden"}`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.033)", border: `1px solid ${isVisible ? accent.border : "rgba(255,255,255,0.07)"}`, borderRadius: 16, padding: 18 }}>
                                 <p style={{ fontSize: 14.5, lineHeight: 1.7, color: "rgba(255,255,255,0.9)", whiteSpace: "pre-line", margin: 0 }}>{bio.hindi}</p>
                                 <div style={{ display: "flex", gap: 8, marginTop: 12 }}>
                                     <button className="copy-btn" onClick={() => { navigator.clipboard.writeText(bio.hindi).then(() => { setCopiedId(bio.id); setTimeout(() => setCopiedId(null), 2200); }); }} style={{ padding: "8px 12px", borderRadius: 10 }}>{copiedId === bio.id ? 'Copied' : 'Copy'}</button>

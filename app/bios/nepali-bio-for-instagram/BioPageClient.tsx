@@ -3,31 +3,33 @@
 import { useState, useMemo, useEffect } from "react";
 import { Search, Sparkles } from "lucide-react";
 import { heroContent, categories, nepaliItems, faqItems } from "./data";
-import { CategorySection, FAQSection, StatBadge, useCopy } from "@/components/BioPageComponents";
+import type { BioCategory } from "../../data/nepaliBioData";
+import { CategorySection, FAQSection, StatBadge, useCopy } from "../../components/BioPageComponents";
+import type { SharedBioCategory } from "../../components/BioPageComponents";
 
 export default function NepaliBioClient() {
     const [activeCategory, setActiveCategory] = useState("all");
     const [searchQuery, setSearchQuery] = useState("");
     const { copiedId, copy } = useCopy(1800);
 
-    const categorySections = useMemo(() => {
+    const categorySections = useMemo<SharedBioCategory[]>(() => {
         const q = searchQuery.trim().toLowerCase();
         return categories
-            .map((cat) => ({
+            .map((cat: BioCategory) => ({
                 id: cat.id,
-                title: cat.label || cat.title || cat.id,
-                description: cat.description || "",
+                title: cat.label,
+                description: cat.nepali || "",
                 emoji: cat.emoji || "",
-                accent: "mixed",
+                accent: "mixed" as const,
                 bios: nepaliItems
                     .filter((b) => cat.id === "all" || b.category === cat.id)
                     .filter((b) => !q || b.text.toLowerCase().includes(q) || b.tags.some((t) => t.includes(q)))
-                    .map((b) => ({ id: `np-${b.id}`, text: b.text || b.nepali || b.text, tags: b.tags || [] })),
+                    .map((b) => ({ id: `np-${b.id}`, text: b.text, tags: b.tags || [] })),
             }))
             .filter((c) => c.bios.length > 0);
     }, [searchQuery]);
 
-    const visible = useMemo(() => (activeCategory === "all" ? categorySections : categorySections.filter((c) => c.id === activeCategory)), [activeCategory, categorySections]);
+    const visible = useMemo(() => (activeCategory === "all" ? categorySections : categorySections.filter((c: SharedBioCategory) => c.id === activeCategory)), [activeCategory, categorySections]);
 
     useEffect(() => setActiveCategory("all"), []);
 
@@ -47,9 +49,9 @@ export default function NepaliBioClient() {
 
                 <section className="rounded-3xl border border-white/10 bg-white/5 p-6">
                     <div className="flex flex-wrap gap-2 mb-4">
-                        <button onClick={() => setActiveCategory("all")} className={`rounded-full px-4 py-2 ${activeCategory === "all" ? "bg-gradient-to-r from-[#ff4fd8] to-[#8b5cf6] text-white" : "bg-white/5 text-white/70"}`}>All</button>
-                        {categories.map((cat) => (
-                            <button key={cat.id} onClick={() => setActiveCategory(cat.id)} className={`rounded-full px-4 py-2 ${activeCategory === cat.id ? "bg-gradient-to-r from-[#ff4fd8] to-[#8b5cf6] text-white" : "bg-white/5 text-white/70"}`}>{cat.emoji} {cat.label || cat.title}</button>
+                        <button onClick={() => setActiveCategory("all")} className={`rounded-full px-4 py-2 ${activeCategory === "all" ? "bg-linear-to-r from-[#ff4fd8] to-[#8b5cf6] text-white" : "bg-white/5 text-white/70"}`}>All</button>
+                        {categories.map((cat: BioCategory) => (
+                            <button key={cat.id} onClick={() => setActiveCategory(cat.id)} className={`rounded-full px-4 py-2 ${activeCategory === cat.id ? "bg-linear-to-r from-[#ff4fd8] to-[#8b5cf6] text-white" : "bg-white/5 text-white/70"}`}>{cat.emoji} {cat.label}</button>
                         ))}
                     </div>
                     <div className="relative max-w-2xl">
@@ -59,8 +61,8 @@ export default function NepaliBioClient() {
                 </section>
 
                 <section className="mt-10 space-y-10">
-                    {visible.map((cat) => (
-                        <CategorySection key={cat.id} category={cat as any} copiedId={copiedId} onCopy={copy} />
+                    {visible.map((cat: SharedBioCategory) => (
+                        <CategorySection key={cat.id} category={cat} copiedId={copiedId} onCopy={copy} />
                     ))}
                 </section>
 

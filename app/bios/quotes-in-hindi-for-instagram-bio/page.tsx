@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic";
-import { pageMetadata } from "./data";
+import { pageMetadata, buildStyles } from "./data";
+import type { Quote } from "@/data/quotes-in-hindi-for-instagram-bio";
 
 const QuotesClient = dynamic(() => import("./BioPageClient"), { ssr: false });
 
@@ -7,6 +8,9 @@ export const metadata = {
     title: pageMetadata.title,
     description: pageMetadata.description,
     keywords: pageMetadata.keywords,
+     alternates: {
+        canonical: pageMetadata.canonical,
+      },
 };
 
 export default function QuotesInHindiForInstagramBio() {

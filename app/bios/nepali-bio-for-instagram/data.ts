@@ -1,4 +1,4 @@
-import { nepaliBios, shayariCategories as sourceCategories, pageSEO, faqs } from "@/data/nepaliBioData";
+import { nepaliBios, bioCategories as sourceCategories, pageSEO, faqs } from "../../data/nepaliBioData";
 
 export const pageMetadata = {
     title: pageSEO.title,

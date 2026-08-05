@@ -23,6 +23,14 @@ export default function SwagAttitudeClient() {
 
     const handleCopy = useCallback((text: string, id: number) => { navigator.clipboard.writeText(text).then(() => { setCopiedId(id); setTimeout(() => setCopiedId(null), 2400); }); }, []);
 
+    const attachCardRef = (id: number) => (el: HTMLElement | null) => {
+        if (el) {
+            cardRefs.current.set(id, el);
+        } else {
+            cardRefs.current.delete(id);
+        }
+    };
+
     useEffect(() => {
         setVisibleIds(new Set());
         const obs = new IntersectionObserver((entries) => { entries.forEach((e) => { if (e.isIntersecting) setVisibleIds((prev) => new Set([...prev, Number((e.target as HTMLElement).dataset.id)])); }); }, { threshold: 0.07, rootMargin: "0px 0px -30px 0px" });
@@ -49,7 +57,13 @@ export default function SwagAttitudeClient() {
 
                 <div className="masonry" style={{ columnGap: "1rem" }}>
                     {filtered.map((b: any) => (
-                        <article key={b.id} data-id={b.id} ref={(el) => el && cardRefs.current.set(b.id, el)} className={`bio-card`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)", borderRadius: 12, padding: 18 }}>
+                        <article key={b.id} data-id={b.id} ref={(el) => {
+                            if (el) {
+                                cardRefs.current.set(b.id, el);
+                            } else {
+                                cardRefs.current.delete(b.id);
+                            }
+                        }} className={`bio-card`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)", borderRadius: 12, padding: 18 }}>
                             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                                 <div>
                                     <div style={{ fontSize: 14.5, lineHeight: 1.6 }}>{b.text}</div>
