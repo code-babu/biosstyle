@@ -124,6 +124,7 @@ export default function GirlsAttitudeBioPage() {
                     rel="canonical"
                     href="https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude"
                 />
+                <meta property="og:url" content="https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude" />
                 <meta
                     property="og:title"
                     content="Attitude Bio for Instagram for Girl – 96+ Swag & Queen Bios (2026)"
@@ -133,6 +134,14 @@ export default function GirlsAttitudeBioPage() {
                     content="96+ attitude bios for girls — queen energy, swag, savage, independent, classy & dark aesthetic. Copy in one click."
                 />
                 <meta property="og:type" content="website" />
+                <meta property="og:site_name" content="BiosStyle" />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content="Attitude Bio for Instagram for Girl – 96+ Swag & Queen Bios (2026)" />
+                <meta
+                    name="twitter:description"
+                    content="96+ attitude bios for girls — queen energy, swag, savage, independent, classy & dark aesthetic. Copy in one click."
+                />
+                <meta name="robots" content="index, follow" />
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

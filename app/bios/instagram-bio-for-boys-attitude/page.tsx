@@ -124,15 +124,21 @@ export default function BoysAttitudeBioPage() {
                     rel="canonical"
                     href="https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude"
                 />
-                <meta
-                    property="og:title"
-                    content="Attitude Bio for Instagram for Boy – 96+ Best Bios (2026)"
-                />
+                <meta property="og:url" content="https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude" />
+                <meta property="og:title" content="Attitude Bio for Instagram for Boy – 96+ Best Bios (2026)" />
                 <meta
                     property="og:description"
                     content="96+ savage, king, swag & motivational attitude bios for boys on Instagram. Copy in one click."
                 />
                 <meta property="og:type" content="website" />
+                <meta property="og:site_name" content="BiosStyle" />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content="Attitude Bio for Instagram for Boy – 96+ Best Bios (2026)" />
+                <meta
+                    name="twitter:description"
+                    content="96+ savage, king, swag & motivational attitude bios for boys on Instagram. Copy in one click."
+                />
+                <meta name="robots" content="index, follow" />
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
