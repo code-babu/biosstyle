@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Couple DP for Instagram 2026 – Romantic Couple Profile Pictures",
     description:
         "Explore the best couple DP for Instagram — romantic couple profile pictures, matching avatar pairs, stylish partner DPs, and beautiful love portraits. Free HD downloads for Instagram & WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
+    },
     openGraph: {
         title: "Couple DP for Instagram 2026 – Romantic Couple Profile Pictures",
         description:

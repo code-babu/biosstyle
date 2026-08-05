@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Instagram Girls DP 2026 – Beautiful & Stylish Girl Profile Pictures",
     description:
         "Explore 50+ best Instagram girls DP – beautiful girl profile pictures, stylish girl DPs, confident girl portraits, and elegant female avatars. Free HD girls DP for Instagram & WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/instagram-girls-dp",
+    },
     openGraph: {
         title: "Instagram Girls DP 2026 – Beautiful & Stylish Girl Profile Pictures",
         description:

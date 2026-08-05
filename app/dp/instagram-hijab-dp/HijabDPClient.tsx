@@ -87,6 +87,17 @@ const SEO_BLOCKS = [
             </>
         ),
     },
+    {
+        title: "Hijab DPs Designed for Real Profiles",
+        content: (
+            <>
+                These hijab profile pictures are crafted to look beautiful in the Instagram circle,
+                on story highlights, and across your feed. Choose an image that reflects your
+                cultural style, personal grace, and modern fashion sense for a striking social
+                media presence.
+            </>
+        ),
+    },
 ];
 
 const STATS = [

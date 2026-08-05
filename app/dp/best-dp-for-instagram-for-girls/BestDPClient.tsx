@@ -92,9 +92,20 @@ const SEO_BLOCKS = [
             <>
                 Our <strong>best DP collection for girls</strong> is completely free with no
                 watermarks or usage restrictions. Download the premium-quality images and use them
-                on Instagram, WhatsApp, Facebook, or any social platform. These are the{" "}
-                <strong>best-rated girl DPs</strong> that thousands of users trust for their
+                on Instagram, WhatsApp, Facebook, or any social platform. These are the <strong>best-rated girl DPs</strong> that thousands of users trust for their
                 profile pictures.
+            </>
+        ),
+    },
+    {
+        title: "Upgrade Your Instagram Profile with Better DPs",
+        content: (
+            <>
+                A strong Instagram DP can make your profile look more polished and professional.
+                This collection helps you choose profile pictures that are not only pretty but also
+                expressive, shareable, and optimized for both mobile and desktop displays.
+                Select a DP that fits your aesthetic, and watch your profile stand out in search
+                and follower feeds.
             </>
         ),
     },

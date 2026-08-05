@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Instagram Hijab DP 2026 – Stylish & Elegant Hijab Profile Pictures",
     description:
         "Discover the best Instagram hijab DP collection for girls — elegant hijab profile pictures, modest fashion DPs, stylish hijab portraits, and beautiful hijab avatars. Free HD downloads for Instagram & WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/instagram-hijab-dp",
+    },
     openGraph: {
         title: "Instagram Hijab DP 2026 – Stylish & Elegant Hijab Profile Pictures",
         description:

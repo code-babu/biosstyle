@@ -86,6 +86,17 @@ const SEO_BLOCKS = [
             </>
         ),
     },
+    {
+        title: "Perfect Match DPs for Every Couple",
+        content: (
+            <>
+                Whether you want a cozy portrait, a glamorous duo shot, or a playful matching image,
+                our couple DP collection offers options for every relationship vibe. Pick a photo
+                that feels authentic, complements your partner's style, and creates a memorable
+                Instagram presence for both of you.
+            </>
+        ),
+    },
 ];
 
 const STATS = [

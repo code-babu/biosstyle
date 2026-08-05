@@ -5,6 +5,9 @@ export const metadata: Metadata = {
     title: "Instagram Cute DP 2026 – Adorable, Beautiful & Playful Girl DPs",
     description:
         "Explore 50+ best cute Instagram DP for girls – adorable girl dp, charming portraits, playful close-ups, and beautiful smiling DPs. Free HD cute girl DP for Instagram & WhatsApp.",
+    alternates: {
+        canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
+    },
     openGraph: {
         title: "Instagram Cute DP 2026 – Adorable, Beautiful & Playful Girl DPs",
         description:

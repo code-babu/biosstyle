@@ -98,6 +98,17 @@ const SEO_BLOCKS = [
             </>
         ),
     },
+    {
+        title: "Cute DPs That Match Your Social Style",
+        content: (
+            <>
+                Our cute girl DP gallery includes soft pastel portraits, joyful expressions, and
+                charming aesthetics to match your Instagram personality. These profile pictures are
+                designed to look great in the circle icon, on stories, and across your entire social
+                media profile.
+            </>
+        ),
+    },
 ];
 
 // ─── Stats ────────────────────────────────────────────────
