@@ -1,16 +1,13 @@
-"use client";
+import dynamic from "next/dynamic";
+import { pageMetadata } from "./data";
 
-import { useState, useEffect, useRef } from "react";
-import Head from "next/head";
-import {
-    nepaliBios,
-    bioCategories,
-    pageSEO,
-    howToSteps,
-    tips,
-    faqs,
-    NepaliBioItem,
-} from "@/data/nepaliBioData";
+const NepaliBioClient = dynamic(() => import("./BioPageClient"), { ssr: false });
+
+export const metadata = {
+    title: pageMetadata.title,
+    description: pageMetadata.description,
+    keywords: pageMetadata.keywords,
+};
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 function useCopy() {
@@ -301,131 +298,30 @@ export default function NepaliBioForInstagramPage() {
     const [search, setSearch] = useState("");
     const [visible, setVisible] = useState(24);
 
-    const filtered = nepaliBios.filter(b => {
-        const catOk = activeCategory === "all" || b.category === activeCategory;
-        const q = search.trim().toLowerCase();
-        const searchOk = !q || b.text.toLowerCase().includes(q) || b.tags.some(t => t.includes(q)) || b.category.includes(q);
-        return catOk && searchOk;
-    });
+    export default function NepaliBioForInstagramPage() {
+        return <NepaliBioClient />;
+    }
+    {/* H1 */ }
+    <h1 style={{
+        fontFamily: "'Syne',system-ui,sans-serif",
+        fontSize: "clamp(36px,7.5vw,72px)",
+        fontWeight: 800, lineHeight: 1.05,
+        margin: "0 0 22px", letterSpacing: "-.03em",
+    }}>
+        <span style={{
+            background: "linear-gradient(135deg,#ff4fd8 0%,#8b5cf6 45%,#06b6d4 100%)",
+            WebkitBackgroundClip: "text", backgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+            backgroundSize: "200% auto",
+            animation: "shimmer 4s linear infinite",
+        }}>
+            Nepali Bio
+        </span>
+        <br />
+        <span style={{ color: "#ffffff" }}>for Instagram</span>
+    </h1>
 
-    useEffect(() => { setVisible(24); }, [activeCategory, search]);
-
-    const jsonLd = {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        name: pageSEO.title,
-        description: pageSEO.description,
-        url: pageSEO.canonical,
-        inLanguage: ["ne", "en"],
-        keywords: pageSEO.keywords,
-        publisher: { "@type": "Organization", name: "BiosStyle", url: "https://www.biosstyle.com" },
-        mainEntity: {
-            "@type": "ItemList",
-            name: "Nepali Bio for Instagram Collection",
-            numberOfItems: nepaliBios.length,
-            itemListElement: nepaliBios.slice(0, 10).map((b, i) => ({
-                "@type": "ListItem",
-                position: i + 1,
-                name: b.text.slice(0, 60).replace(/\n/g, " "),
-            })),
-        },
-    };
-
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqs.map(f => ({
-            "@type": "Question", name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-    };
-
-    return (
-        <>
-            <Head>
-                <title>{pageSEO.title}</title>
-                <meta name="description" content={pageSEO.description} />
-                <meta name="keywords" content={pageSEO.keywords} />
-                <link rel="canonical" href={pageSEO.canonical} />
-                <meta property="og:title" content={pageSEO.title} />
-                <meta property="og:description" content={pageSEO.description} />
-                <meta property="og:url" content={pageSEO.canonical} />
-                <meta property="og:type" content="website" />
-                <meta property="og:image" content={pageSEO.ogImage} />
-                <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content={pageSEO.title} />
-                <meta name="twitter:description" content={pageSEO.description} />
-                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            </Head>
-
-            <style dangerouslySetInnerHTML={{ __html: GLOBAL_STYLES }} />
-
-            <div style={{
-                position: "relative", minHeight: "100vh", background: "#0a0a0a",
-                fontFamily: "'DM Sans',system-ui,sans-serif"
-            }}>
-                <Background />
-
-                <div style={{ position: "relative", zIndex: 1 }}>
-
-                    {/* ══ HERO ══════════════════════════════════════════════════════════ */}
-                    <section style={{
-                        padding: "88px 20px 0", textAlign: "center",
-                        animation: "fadeUp .75s ease both",
-                    }}>
-                        {/* Rotating ring decoration */}
-                        <div style={{
-                            position: "absolute", top: 24, left: "50%", transform: "translateX(-50%)",
-                            width: 320, height: 320, borderRadius: "50%",
-                            border: "1px solid rgba(139,92,246,.08)",
-                            animation: "rotateSlow 40s linear infinite",
-                            pointerEvents: "none",
-                        }}>
-                            <div style={{
-                                position: "absolute", top: -4, left: "50%", transform: "translateX(-50%)",
-                                width: 8, height: 8, borderRadius: "50%",
-                                background: "linear-gradient(135deg,#ff4fd8,#8b5cf6)",
-                            }} />
-                        </div>
-
-                        <div style={{ position: "relative", maxWidth: 860, margin: "0 auto" }}>
-
-                            {/* Flag badge */}
-                            <div style={{
-                                display: "inline-flex", alignItems: "center", gap: 10,
-                                padding: "8px 20px", borderRadius: 50,
-                                background: "rgba(255,79,216,.08)", border: "1px solid rgba(255,79,216,.2)",
-                                fontSize: 13, fontWeight: 700, color: "rgba(255,79,216,.95)",
-                                letterSpacing: ".05em", marginBottom: 30,
-                                animation: "glowPulse 3.5s ease-in-out infinite",
-                            }}>
-                                <span style={{ fontSize: 16 }}>🇳🇵</span>
-                                <span>Best Nepali Instagram Bios — Free Copy</span>
-                                <span style={{ fontSize: 16 }}>🏔️</span>
-                            </div>
-
-                            {/* H1 */}
-                            <h1 style={{
-                                fontFamily: "'Syne',system-ui,sans-serif",
-                                fontSize: "clamp(36px,7.5vw,72px)",
-                                fontWeight: 800, lineHeight: 1.05,
-                                margin: "0 0 22px", letterSpacing: "-.03em",
-                            }}>
-                                <span style={{
-                                    background: "linear-gradient(135deg,#ff4fd8 0%,#8b5cf6 45%,#06b6d4 100%)",
-                                    WebkitBackgroundClip: "text", backgroundClip: "text",
-                                    WebkitTextFillColor: "transparent",
-                                    backgroundSize: "200% auto",
-                                    animation: "shimmer 4s linear infinite",
-                                }}>
-                                    Nepali Bio
-                                </span>
-                                <br />
-                                <span style={{ color: "#ffffff" }}>for Instagram</span>
-                            </h1>
-
-                            {/* Subhead — keyword-rich, natural */}
+    {/* Subhead — keyword-rich, natural */ }
                             <p style={{
                                 fontSize: "clamp(15px,2.4vw,18px)", lineHeight: 1.72,
                                 color: "rgba(255,255,255,.58)", margin: "0 0 10px",
@@ -438,145 +334,150 @@ export default function NepaliBioForInstagramPage() {
                                 {nepaliBios.length}+ Bios • 11 Categories • Updated 2026 • 100% Free
                             </p>
 
-                            {/* Stats */}
-                            <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: 14, marginBottom: 60 }}>
-                                <Stat val={`${nepaliBios.length}+`} label="Nepali Bios" />
-                                <Stat val="11" label="Categories" />
-                                <Stat val="1 Click" label="Copy गर्नुस्" />
-                                <Stat val="Free" label="100%" />
-                            </div>
-                        </div>
+    {/* Stats */ }
+    <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: 14, marginBottom: 60 }}>
+        <Stat val={`${nepaliBios.length}+`} label="Nepali Bios" />
+        <Stat val="11" label="Categories" />
+        <Stat val="1 Click" label="Copy गर्नुस्" />
+        <Stat val="Free" label="100%" />
+    </div>
+                        </div >
 
-                        {/* Mountain decoration */}
-                        <div style={{ maxWidth: 1400, margin: "0 auto" }}>
-                            <MountainDeco />
-                        </div>
-                    </section>
+        {/* Mountain decoration */ }
+        < div style = {{ maxWidth: 1400, margin: "0 auto" }
+}>
+    <MountainDeco />
+                        </div >
+                    </section >
 
-                    {/* ══ SEO INTRO ═════════════════════════════════════════════════════ */}
-                    <section style={{
-                        maxWidth: 820, margin: "0 auto 56px", padding: "0 20px",
-                        animation: "fadeUp .8s ease both", animationDelay: ".1s"
+    {/* ══ SEO INTRO ═════════════════════════════════════════════════════ */ }
+    < section style = {{
+    maxWidth: 820, margin: "0 auto 56px", padding: "0 20px",
+        animation: "fadeUp .8s ease both", animationDelay: ".1s"
+}}>
+    <div style={{
+        background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.07)",
+        borderRadius: 22, padding: "28px 32px",
+    }}>
+        <h2 style={{
+            fontFamily: "'Syne',sans-serif", fontSize: 20, fontWeight: 800,
+            color: "#fff", margin: "0 0 14px",
+        }}>
+            Instagram Bio मा Nepali किन राख्ने?
+        </h2>
+        <p style={{ fontSize: 15, lineHeight: 1.76, color: "rgba(255,255,255,.58)", margin: "0 0 12px" }}>
+            तपाईँको <strong style={{ color: "rgba(255,255,255,.84)" }}>Instagram bio</strong> पहिलो छाप हो। एउटा राम्रो{" "}
+            <strong style={{ color: "rgba(255,255,255,.84)" }}>nepali bio for instagram</strong> ले
+            profile लाई unique बनाउँछ, followers बढाउँछ र तपाईँको identity देखाउँछ। चाहे{" "}
+            <strong style={{ color: "rgba(255,255,255,.84)" }}>attitude bio</strong> होस्, love bio होस् वा funny bio —
+            सही words ले सबै फरक पार्छ।
+        </p>
+        <p style={{ fontSize: 15, lineHeight: 1.76, color: "rgba(255,255,255,.58)", margin: 0 }}>
+            Nepali language मा bio राख्दा authenticity देखिन्छ। यहाँ{" "}
+            <strong style={{ color: "rgba(255,255,255,.84)" }}>best nepali bio for instagram for boy</strong> र{" "}
+            <strong style={{ color: "rgba(255,255,255,.84)" }}>nepali bio for instagram for girl</strong> दुवैको
+            collection छ — attitude, love, sad, funny, stylish, र Nepali pride सहित।
+        </p>
+    </div>
+                    </section >
+
+    {/* ══ CATEGORY FILTER ═══════════════════════════════════════════════ */ }
+    < div className = "hide-scroll" style = {{
+    maxWidth: 1200, margin: "0 auto 40px", padding: "0 20px",
+        overflowX: "auto",
                     }}>
-                        <div style={{
-                            background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.07)",
-                            borderRadius: 22, padding: "28px 32px",
-                        }}>
-                            <h2 style={{
-                                fontFamily: "'Syne',sans-serif", fontSize: 20, fontWeight: 800,
-                                color: "#fff", margin: "0 0 14px",
-                            }}>
-                                Instagram Bio मा Nepali किन राख्ने?
-                            </h2>
-                            <p style={{ fontSize: 15, lineHeight: 1.76, color: "rgba(255,255,255,.58)", margin: "0 0 12px" }}>
-                                तपाईँको <strong style={{ color: "rgba(255,255,255,.84)" }}>Instagram bio</strong> पहिलो छाप हो। एउटा राम्रो{" "}
-                                <strong style={{ color: "rgba(255,255,255,.84)" }}>nepali bio for instagram</strong> ले
-                                profile लाई unique बनाउँछ, followers बढाउँछ र तपाईँको identity देखाउँछ। चाहे{" "}
-                                <strong style={{ color: "rgba(255,255,255,.84)" }}>attitude bio</strong> होस्, love bio होस् वा funny bio —
-                                सही words ले सबै फरक पार्छ।
-                            </p>
-                            <p style={{ fontSize: 15, lineHeight: 1.76, color: "rgba(255,255,255,.58)", margin: 0 }}>
-                                Nepali language मा bio राख्दा authenticity देखिन्छ। यहाँ{" "}
-                                <strong style={{ color: "rgba(255,255,255,.84)" }}>best nepali bio for instagram for boy</strong> र{" "}
-                                <strong style={{ color: "rgba(255,255,255,.84)" }}>nepali bio for instagram for girl</strong> दुवैको
-                                collection छ — attitude, love, sad, funny, stylish, र Nepali pride सहित।
-                            </p>
-                        </div>
-                    </section>
+    <div style={{ display: "flex", gap: 10, flexWrap: "nowrap" }}>
+        {bioCategories.map(cat => {
+            const active = activeCategory === cat.id;
+            return (
+                <button key={cat.id} className="cat-btn"
+                    onClick={() => setActiveCategory(cat.id)}
+                    aria-pressed={active}
+                    style={{
+                        flexShrink: 0, display: "flex", alignItems: "center", gap: 6,
+                        padding: "10px 18px", borderRadius: 50,
+                        border: `1px solid ${active ? "transparent" : "rgba(255,255,255,.1)"}`,
+                        background: active
+                            ? "linear-gradient(135deg,#ff4fd8,#8b5cf6)"
+                            : "rgba(255,255,255,.04)",
+                        color: active ? "#fff" : "rgba(255,255,255,.58)",
+                        fontSize: 13, fontWeight: 700, cursor: "pointer", outline: "none",
+                        boxShadow: active ? "0 4px 22px rgba(255,79,216,.35)" : "none",
+                    }}
+                    onMouseEnter={e => {
+                        if (!active) {
+                            e.currentTarget.style.borderColor = "rgba(255,79,216,.4)";
+                            e.currentTarget.style.color = "#fff";
+                        }
+                    }}
+                    onMouseLeave={e => {
+                        if (!active) {
+                            e.currentTarget.style.borderColor = "rgba(255,255,255,.1)";
+                            e.currentTarget.style.color = "rgba(255,255,255,.58)";
+                        }
+                    }}
+                >
+                    <span>{cat.emoji}</span>
+                    <span>{cat.label}</span>
+                </button>
+            );
+        })}
+    </div>
+                    </div >
 
-                    {/* ══ CATEGORY FILTER ═══════════════════════════════════════════════ */}
-                    <div className="hide-scroll" style={{
-                        maxWidth: 1200, margin: "0 auto 40px", padding: "0 20px",
-                        overflowX: "auto",
-                    }}>
-                        <div style={{ display: "flex", gap: 10, flexWrap: "nowrap" }}>
-                            {bioCategories.map(cat => {
-                                const active = activeCategory === cat.id;
-                                return (
-                                    <button key={cat.id} className="cat-btn"
-                                        onClick={() => setActiveCategory(cat.id)}
-                                        aria-pressed={active}
-                                        style={{
-                                            flexShrink: 0, display: "flex", alignItems: "center", gap: 6,
-                                            padding: "10px 18px", borderRadius: 50,
-                                            border: `1px solid ${active ? "transparent" : "rgba(255,255,255,.1)"}`,
-                                            background: active
-                                                ? "linear-gradient(135deg,#ff4fd8,#8b5cf6)"
-                                                : "rgba(255,255,255,.04)",
-                                            color: active ? "#fff" : "rgba(255,255,255,.58)",
-                                            fontSize: 13, fontWeight: 700, cursor: "pointer", outline: "none",
-                                            boxShadow: active ? "0 4px 22px rgba(255,79,216,.35)" : "none",
-                                        }}
-                                        onMouseEnter={e => {
-                                            if (!active) {
-                                                e.currentTarget.style.borderColor = "rgba(255,79,216,.4)";
-                                                e.currentTarget.style.color = "#fff";
-                                            }
-                                        }}
-                                        onMouseLeave={e => {
-                                            if (!active) {
-                                                e.currentTarget.style.borderColor = "rgba(255,255,255,.1)";
-                                                e.currentTarget.style.color = "rgba(255,255,255,.58)";
-                                            }
-                                        }}
-                                    >
-                                        <span>{cat.emoji}</span>
-                                        <span>{cat.label}</span>
-                                    </button>
-                                );
-                            })}
-                        </div>
-                    </div>
+    {/* ══ MASONRY GRID ══════════════════════════════════════════════════ */ }
+    < main id = "bio-collection" style = {{ maxWidth: 1200, margin: "0 auto", padding: "0 20px 64px" }}>
 
-                    {/* ══ MASONRY GRID ══════════════════════════════════════════════════ */}
-                    <main id="bio-collection" style={{ maxWidth: 1200, margin: "0 auto", padding: "0 20px 64px" }}>
+    {
+        filtered.length === 0 ? (
+            <div style={{ textAlign: "center", padding: "64px 20px", color: "rgba(255,255,255,.38)" }}>
+                <p style={{ fontSize: 40, margin: "0 0 12px" }}>🏔️</p>
+                <p style={{ fontSize: 16 }}>कुनै bio भेटिएन। अर्को keyword try गर्नुस्।</p>
+            </div>
+        ) : (
+            <div className="masonry" style={{ columnCount: 1, columnGap: 16 }}>
+                {filtered.slice(0, visible).map((item, i) => (
+                    <BioCard key={item.id} item={item} index={i}
+                        copiedId={copiedId} onCopy={copy} />
+                ))}
+            </div>
+        )
+    }
 
-                        {filtered.length === 0 ? (
-                            <div style={{ textAlign: "center", padding: "64px 20px", color: "rgba(255,255,255,.38)" }}>
-                                <p style={{ fontSize: 40, margin: "0 0 12px" }}>🏔️</p>
-                                <p style={{ fontSize: 16 }}>कुनै bio भेटिएन। अर्को keyword try गर्नुस्।</p>
-                            </div>
-                        ) : (
-                            <div className="masonry" style={{ columnCount: 1, columnGap: 16 }}>
-                                {filtered.slice(0, visible).map((item, i) => (
-                                    <BioCard key={item.id} item={item} index={i}
-                                        copiedId={copiedId} onCopy={copy} />
-                                ))}
-                            </div>
-                        )}
+{/* Load more */ }
+{
+    visible < filtered.length && (
+        <div style={{ textAlign: "center", marginTop: 44 }}>
+            <button
+                onClick={() => setVisible(n => n + 24)}
+                style={{
+                    padding: "14px 44px", borderRadius: 50,
+                    background: "linear-gradient(135deg,rgba(255,79,216,.18),rgba(139,92,246,.18))",
+                    border: "1px solid rgba(255,79,216,.3)",
+                    color: "#fff", fontSize: 15, fontWeight: 700,
+                    cursor: "pointer", outline: "none", letterSpacing: ".03em",
+                    transition: "all .3s ease",
+                }}
+                onMouseEnter={e => {
+                    e.currentTarget.style.background = "linear-gradient(135deg,#ff4fd8,#8b5cf6)";
+                    e.currentTarget.style.boxShadow = "0 8px 32px rgba(255,79,216,.4)";
+                    e.currentTarget.style.borderColor = "transparent";
+                }}
+                onMouseLeave={e => {
+                    e.currentTarget.style.background = "linear-gradient(135deg,rgba(255,79,216,.18),rgba(139,92,246,.18))";
+                    e.currentTarget.style.boxShadow = "none";
+                    e.currentTarget.style.borderColor = "rgba(255,79,216,.3)";
+                }}
+            >
+                थप Bios हेर्नुस् ({filtered.length - visible} बाँकी)
+            </button>
+        </div>
+    )
+}
+                    </main >
 
-                        {/* Load more */}
-                        {visible < filtered.length && (
-                            <div style={{ textAlign: "center", marginTop: 44 }}>
-                                <button
-                                    onClick={() => setVisible(n => n + 24)}
-                                    style={{
-                                        padding: "14px 44px", borderRadius: 50,
-                                        background: "linear-gradient(135deg,rgba(255,79,216,.18),rgba(139,92,246,.18))",
-                                        border: "1px solid rgba(255,79,216,.3)",
-                                        color: "#fff", fontSize: 15, fontWeight: 700,
-                                        cursor: "pointer", outline: "none", letterSpacing: ".03em",
-                                        transition: "all .3s ease",
-                                    }}
-                                    onMouseEnter={e => {
-                                        e.currentTarget.style.background = "linear-gradient(135deg,#ff4fd8,#8b5cf6)";
-                                        e.currentTarget.style.boxShadow = "0 8px 32px rgba(255,79,216,.4)";
-                                        e.currentTarget.style.borderColor = "transparent";
-                                    }}
-                                    onMouseLeave={e => {
-                                        e.currentTarget.style.background = "linear-gradient(135deg,rgba(255,79,216,.18),rgba(139,92,246,.18))";
-                                        e.currentTarget.style.boxShadow = "none";
-                                        e.currentTarget.style.borderColor = "rgba(255,79,216,.3)";
-                                    }}
-                                >
-                                    थप Bios हेर्नुस् ({filtered.length - visible} बाँकी)
-                                </button>
-                            </div>
-                        )}
-                    </main>
-
-                    {/* ══ HOW TO USE ════════════════════════════════════════════════════ */}
-                    <section style={{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
+    {/* ══ HOW TO USE ════════════════════════════════════════════════════ */ }
+    < section style = {{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
                         <h2 style={{
                             fontFamily: "'Syne',sans-serif", fontSize: "clamp(22px,4vw,34px)",
                             fontWeight: 800, color: "#fff", textAlign: "center", margin: "0 0 34px",
@@ -606,37 +507,37 @@ export default function NepaliBioForInstagramPage() {
                                 </div>
                             ))}
                         </div>
-                    </section>
+                    </section >
 
-                    {/* ══ TIPS ══════════════════════════════════════════════════════════ */}
-                    <section style={{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
-                        <div style={{
-                            background: "rgba(255,79,216,.06)", border: "1px solid rgba(255,79,216,.18)",
-                            borderRadius: 22, padding: "30px 32px",
-                        }}>
-                            <h2 style={{
-                                fontFamily: "'Syne',sans-serif", fontSize: 20, fontWeight: 800,
-                                color: "#fff", margin: "0 0 18px",
-                            }}>
-                                💡 Perfect Nepali Instagram Bio बनाउने Tips
-                            </h2>
-                            <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
-                                {tips.map((tip, i) => (
-                                    <li key={i} style={{
-                                        display: "flex", gap: 10, alignItems: "flex-start",
-                                        marginBottom: i < tips.length - 1 ? 11 : 0,
-                                        fontSize: 14, color: "rgba(255,255,255,.62)", lineHeight: 1.65,
-                                    }}>
-                                        <span style={{ color: "#ff4fd8", fontWeight: 800, flexShrink: 0 }}>→</span>
-                                        {tip}
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </section>
+    {/* ══ TIPS ══════════════════════════════════════════════════════════ */ }
+    < section style = {{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
+        <div style={{
+            background: "rgba(255,79,216,.06)", border: "1px solid rgba(255,79,216,.18)",
+            borderRadius: 22, padding: "30px 32px",
+        }}>
+            <h2 style={{
+                fontFamily: "'Syne',sans-serif", fontSize: 20, fontWeight: 800,
+                color: "#fff", margin: "0 0 18px",
+            }}>
+                💡 Perfect Nepali Instagram Bio बनाउने Tips
+            </h2>
+            <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
+                {tips.map((tip, i) => (
+                    <li key={i} style={{
+                        display: "flex", gap: 10, alignItems: "flex-start",
+                        marginBottom: i < tips.length - 1 ? 11 : 0,
+                        fontSize: 14, color: "rgba(255,255,255,.62)", lineHeight: 1.65,
+                    }}>
+                        <span style={{ color: "#ff4fd8", fontWeight: 800, flexShrink: 0 }}>→</span>
+                        {tip}
+                    </li>
+                ))}
+            </ul>
+        </div>
+                    </section >
 
-                    {/* ══ CATEGORY SPOTLIGHT ════════════════════════════════════════════ */}
-                    <section style={{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
+    {/* ══ CATEGORY SPOTLIGHT ════════════════════════════════════════════ */ }
+    < section style = {{ maxWidth: 820, margin: "0 auto 64px", padding: "0 20px" }}>
                         <h2 style={{
                             fontFamily: "'Syne',sans-serif", fontSize: "clamp(20px,3.5vw,30px)",
                             fontWeight: 800, color: "#fff", textAlign: "center", margin: "0 0 12px",
@@ -686,52 +587,52 @@ export default function NepaliBioForInstagramPage() {
                                 </button>
                             ))}
                         </div>
-                    </section>
+                    </section >
 
-                    {/* ══ FAQ ═══════════════════════════════════════════════════════════ */}
-                    <section
-                        style={{ maxWidth: 820, margin: "0 auto 80px", padding: "0 20px" }}
-                        itemScope itemType="https://schema.org/FAQPage"
-                    >
-                        <h2 style={{
-                            fontFamily: "'Syne',sans-serif", fontSize: "clamp(22px,4vw,34px)",
-                            fontWeight: 800, color: "#fff", textAlign: "center", margin: "0 0 32px",
-                        }}>
-                            अक्सर सोधिने प्रश्नहरू (FAQ)
-                        </h2>
-                        {faqs.map((f, i) => <FaqItem key={i} q={f.q} a={f.a} idx={i} />)}
-                    </section>
+    {/* ══ FAQ ═══════════════════════════════════════════════════════════ */ }
+    < section
+style = {{ maxWidth: 820, margin: "0 auto 80px", padding: "0 20px" }}
+                        itemScope itemType = "https://schema.org/FAQPage"
+    >
+    <h2 style={{
+        fontFamily: "'Syne',sans-serif", fontSize: "clamp(22px,4vw,34px)",
+        fontWeight: 800, color: "#fff", textAlign: "center", margin: "0 0 32px",
+    }}>
+        अक्सर सोधिने प्रश्नहरू (FAQ)
+    </h2>
+{ faqs.map((f, i) => <FaqItem key={i} q={f.q} a={f.a} idx={i} />) }
+                    </section >
 
-                    {/* ══ FOOTER SEO BLOCK ══════════════════════════════════════════════ */}
-                    <footer style={{
-                        borderTop: "1px solid rgba(255,255,255,.055)",
-                        padding: "44px 20px",
-                        textAlign: "center",
+    {/* ══ FOOTER SEO BLOCK ══════════════════════════════════════════════ */ }
+    < footer style = {{
+    borderTop: "1px solid rgba(255,255,255,.055)",
+        padding: "44px 20px",
+            textAlign: "center",
                     }}>
-                        {/* Logo / Brand */}
-                        <div style={{
-                            fontFamily: "'Syne',sans-serif", fontSize: 22, fontWeight: 800,
-                            background: "linear-gradient(135deg,#ff4fd8,#8b5cf6)",
-                            WebkitBackgroundClip: "text", backgroundClip: "text",
-                            WebkitTextFillColor: "transparent", marginBottom: 16,
+    {/* Logo / Brand */ }
+    < div style = {{
+    fontFamily: "'Syne',sans-serif", fontSize: 22, fontWeight: 800,
+        background: "linear-gradient(135deg,#ff4fd8,#8b5cf6)",
+            WebkitBackgroundClip: "text", backgroundClip: "text",
+                WebkitTextFillColor: "transparent", marginBottom: 16,
                         }}>
-                            BiosStyle 🏔️
-                        </div>
+    BiosStyle 🏔️
+                        </div >
 
-                        <p style={{
-                            fontSize: 13.5, color: "rgba(255,255,255,.3)", lineHeight: 1.75,
-                            maxWidth: 580, margin: "0 auto 12px",
-                        }}>
-                            हाम्रो <strong style={{ color: "rgba(255,255,255,.45)" }}>nepali bio for instagram</strong> collection regular update हुन्छ।{" "}
-                            Best nepali bio for instagram for boy, nepali bio for instagram for girl,{" "}
-                            attitude bio for instagram in nepali — सब कुरा{" "}
-                            <strong style={{ color: "rgba(255,255,255,.45)" }}>BiosStyle.com</strong> मा free मा पाइन्छ।
-                        </p>
+    <p style={{
+        fontSize: 13.5, color: "rgba(255,255,255,.3)", lineHeight: 1.75,
+        maxWidth: 580, margin: "0 auto 12px",
+    }}>
+        हाम्रो <strong style={{ color: "rgba(255,255,255,.45)" }}>nepali bio for instagram</strong> collection regular update हुन्छ।{" "}
+        Best nepali bio for instagram for boy, nepali bio for instagram for girl,{" "}
+        attitude bio for instagram in nepali — सब कुरा{" "}
+        <strong style={{ color: "rgba(255,255,255,.45)" }}>BiosStyle.com</strong> मा free मा पाइन्छ।
+    </p>
 
-                    </footer>
+                    </footer >
 
-                </div>
-            </div>
+                </div >
+            </div >
         </>
     );
 }
