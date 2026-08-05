@@ -1,14 +1,14 @@
 ﻿import dynamic from "next/dynamic";
 import { pageMetadata } from "./data";
 
-const SadBioClient = dynamic(() => import("./BioPageClient"), { ssr: false });
+const SadBioClient = dynamic(() => import("./BioPageClient"));
 
 export const metadata = {
     title: pageMetadata.title,
     description: pageMetadata.description,
-     alternates: {
+    alternates: {
         canonical: pageMetadata.canonical,
-      },
+    },
     keywords: pageMetadata.keywords ?? "sad bio for instagram in hindi, hindi bio, sad instagram bio, hindi quotes",
 };
 

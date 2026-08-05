@@ -57,13 +57,7 @@ export default function SwagAttitudeClient() {
 
                 <div className="masonry" style={{ columnGap: "1rem" }}>
                     {filtered.map((b: any) => (
-                        <article key={b.id} data-id={b.id} ref={(el) => {
-                            if (el) {
-                                cardRefs.current.set(b.id, el);
-                            } else {
-                                cardRefs.current.delete(b.id);
-                            }
-                        }} className={`bio-card`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)", borderRadius: 12, padding: 18 }}>
+                        <article key={b.id} data-id={b.id} ref={attachCardRef(b.id)} className={`bio-card`} style={{ display: "inline-block", width: "100%", marginBottom: 16, background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)", borderRadius: 12, padding: 18 }}>
                             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                                 <div>
                                     <div style={{ fontSize: 14.5, lineHeight: 1.6 }}>{b.text}</div>
@@ -80,7 +74,7 @@ export default function SwagAttitudeClient() {
                     <h3>FAQ</h3>
                     <div>{GIRL_ATTITUDE_FAQ.map((f: any, i: number) => (<div key={i}><strong>{f.q}</strong><p>{f.a}</p></div>))}</div>
                 </section>
-            </main>
-        </div>
+            </main >
+        </div >
     );
 }
