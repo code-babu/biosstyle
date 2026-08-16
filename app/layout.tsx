@@ -28,7 +28,6 @@ export const metadata: Metadata = {
     canonical: "/",
   },
 
-
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     siteName: "BiosStyle",
     title: "BiosStyle – Instagram Bio, Captions & Username Ideas",
     description:
-      "Discover thousands of Instagram bios for girls and boys, stylish captions, unique usernames, aesthetic DPs, and attitude bios. Copy, paste, and stand out!"
+      "Discover thousands of Instagram bios for girls and boys, stylish captions, unique usernames, aesthetic DPs, and attitude bios. Copy, paste, and stand out!",
   },
   robots: {
     index: true,
@@ -59,7 +58,6 @@ export const metadata: Metadata = {
   creator: "BiosStyle",
   publisher: "BiosStyle",
 
-
   category: "social media, lifestyle, instagram tools",
 };
 
@@ -69,11 +67,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <head>
         <script
           type="application/ld+json"
@@ -89,8 +83,7 @@ export default function RootLayout({
                 "@type": "SearchAction",
                 target: {
                   "@type": "EntryPoint",
-                  urlTemplate:
-                    "https://www.biosstyle.com/search?q={search_term_string}",
+                  urlTemplate: "https://www.biosstyle.com/search?q={search_term_string}",
                 },
                 "query-input": "required name=search_term_string",
               },

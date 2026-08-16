@@ -20,8 +20,17 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
   data,
   className,
 }) => {
-  const { hero, categories, tips, faqs, relatedPages, seoIntro, contentType = "bio", accentColor = "pink" } = data;
-  
+  const {
+    hero,
+    categories,
+    tips,
+    faqs,
+    relatedPages,
+    seoIntro,
+    contentType = "bio",
+    accentColor = "pink",
+  } = data;
+
   const [activeTab, setActiveTab] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const { isCopied, copy } = useCopy(1800);
@@ -74,7 +83,12 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
   }, [activeTab, activeCategory, categories, searchQuery]);
 
   return (
-    <div className={cn("min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white", className)}>
+    <div
+      className={cn(
+        "min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white",
+        className
+      )}
+    >
       {/* 1. Hero Section */}
       <PageHero
         badge={hero.badge}
@@ -101,8 +115,17 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
             <div className="text-sm text-zinc-400">
               Showing <span className="font-bold text-white">{displayedItems.length}</span>{" "}
-              {contentType === "bio" ? "bios" : contentType === "caption" ? "captions" : "usernames"}
-              {activeCategory && <span> in <span className="text-fuchsia-300 font-semibold">{activeCategory.title}</span></span>}
+              {contentType === "bio"
+                ? "bios"
+                : contentType === "caption"
+                  ? "captions"
+                  : "usernames"}
+              {activeCategory && (
+                <span>
+                  {" "}
+                  in <span className="text-fuchsia-300 font-semibold">{activeCategory.title}</span>
+                </span>
+              )}
             </div>
 
             <div className="relative w-full sm:w-72">
@@ -149,7 +172,8 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
             <Sparkles className="w-10 h-10 text-zinc-600 mx-auto mb-3" />
             <h3 className="font-display text-lg font-bold text-zinc-300 mb-1">No matches found</h3>
             <p className="text-sm text-zinc-500 max-w-sm mx-auto mb-4">
-              We couldn&apos;t find any {contentType} matching &quot;{searchQuery}&quot;. Try a different keyword.
+              We couldn&apos;t find any {contentType} matching &quot;{searchQuery}&quot;. Try a
+              different keyword.
             </p>
             <button
               type="button"
@@ -170,8 +194,16 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
                   <Lightbulb className="w-3.5 h-3.5" />
                   <span>Pro Tips</span>
                 </div>
-                <h2 id="tips-heading" className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2">
-                  How to Pick the Best {contentType === "bio" ? "Instagram Bio" : contentType === "caption" ? "Caption" : "Username"}
+                <h2
+                  id="tips-heading"
+                  className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2"
+                >
+                  How to Pick the Best{" "}
+                  {contentType === "bio"
+                    ? "Instagram Bio"
+                    : contentType === "caption"
+                      ? "Caption"
+                      : "Username"}
                 </h2>
                 <p className="text-sm text-zinc-400 max-w-lg mx-auto">
                   Simple strategies to stand out and attract genuine engagement.
@@ -185,7 +217,9 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
                     className="rounded-2xl border border-white/[0.06] bg-white/[0.03] p-5 transition-colors hover:border-white/15"
                   >
                     <div className="text-2xl mb-3">{tip.icon || "💡"}</div>
-                    <h3 className="font-display text-base font-bold text-white mb-2">{tip.title}</h3>
+                    <h3 className="font-display text-base font-bold text-white mb-2">
+                      {tip.title}
+                    </h3>
                     <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">{tip.text}</p>
                   </div>
                 ))}
@@ -199,7 +233,10 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
           <section aria-labelledby="seo-heading" className="my-16">
             <div className="rounded-3xl border border-white/[0.08] bg-white/[0.02] p-6 sm:p-10 backdrop-blur-md">
               {seoIntro.title && (
-                <h2 id="seo-heading" className="font-display text-xl sm:text-2xl font-bold text-white mb-4">
+                <h2
+                  id="seo-heading"
+                  className="font-display text-xl sm:text-2xl font-bold text-white mb-4"
+                >
                   {seoIntro.title}
                 </h2>
               )}

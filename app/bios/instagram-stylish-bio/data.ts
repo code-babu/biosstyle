@@ -1,7 +1,4 @@
-import {
-  bioCategories,
-  faqs,
-} from "@/data/instagram-stylish-bio-data";
+import { bioCategories, faqs } from "@/data/instagram-stylish-bio-data";
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
@@ -81,10 +78,30 @@ export const pageData: CollectionPageData = {
     answer: f.a,
   })),
   relatedPages: [
-    { href: "/bios/instagram-bio-for-boys", title: "Instagram Bio for Boys", emoji: "👑", description: "Attitude, swag, and VIP bios." },
-    { href: "/bios/instagram-bio-for-girls", title: "Instagram Bio for Girls", emoji: "👸", description: "Aesthetic, cute, and sassy bios." },
-    { href: "/usernames/stylish-instagram-usernames", title: "Stylish Usernames", emoji: "✨", description: "Fancy and aesthetic username ideas." },
-    { href: "/bios/nepali-bio-for-instagram", title: "Nepali Bio for Instagram", emoji: "🏔️", description: "Authentic Nepali bios and quotes." },
+    {
+      href: "/bios/instagram-bio-for-boys",
+      title: "Instagram Bio for Boys",
+      emoji: "👑",
+      description: "Attitude, swag, and VIP bios.",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Instagram Bio for Girls",
+      emoji: "👸",
+      description: "Aesthetic, cute, and sassy bios.",
+    },
+    {
+      href: "/usernames/stylish-instagram-usernames",
+      title: "Stylish Usernames",
+      emoji: "✨",
+      description: "Fancy and aesthetic username ideas.",
+    },
+    {
+      href: "/bios/nepali-bio-for-instagram",
+      title: "Nepali Bio for Instagram",
+      emoji: "🏔️",
+      description: "Authentic Nepali bios and quotes.",
+    },
   ],
   seoIntro: {
     title: "How to Create a Stylish Instagram Bio",
@@ -113,11 +130,13 @@ export const jsonLd = {
     "@type": "ItemList",
     name: "Instagram Stylish Bio",
     numberOfItems: categories.reduce((sum, c) => sum + c.items.length, 0),
-    itemListElement: categories.flatMap((c) => c.items).map((item, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: item.text,
-    })),
+    itemListElement: categories
+      .flatMap((c) => c.items)
+      .map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.text,
+      })),
   },
 };
 

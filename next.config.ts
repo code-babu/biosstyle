@@ -6,8 +6,8 @@ const nextConfig: NextConfig = {
     return [
       // Remove trailing slashes - redirect /path/ to /path
       {
-        source: '/:path+/',
-        destination: '/:path+',
+        source: "/:path+/",
+        destination: "/:path+",
         permanent: true,
       },
     ];

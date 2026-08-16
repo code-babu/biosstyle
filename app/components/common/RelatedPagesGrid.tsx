@@ -21,7 +21,10 @@ export const RelatedPagesGrid: React.FC<RelatedPagesGridProps> = ({
   if (!relatedPages || relatedPages.length === 0) return null;
 
   return (
-    <section aria-labelledby="related-heading" className={cn("py-12 max-w-5xl mx-auto px-4", className)}>
+    <section
+      aria-labelledby="related-heading"
+      className={cn("py-12 max-w-5xl mx-auto px-4", className)}
+    >
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-3 py-1 text-xs font-semibold text-cyan-300 mb-3">
           <Compass className="w-3.5 h-3.5" />

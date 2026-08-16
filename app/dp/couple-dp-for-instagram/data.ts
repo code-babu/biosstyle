@@ -45,7 +45,9 @@ export const pageData: DPGalleryPageData = {
     category: [
       item.label.toLowerCase().includes("sunset") ? "sunset" : "",
       item.label.toLowerCase().includes("neon") ? "neon" : "",
-      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower") ? "floral" : "",
+      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower")
+        ? "floral"
+        : "",
       item.label.toLowerCase().includes("moon") ? "moonlit" : "",
     ].filter(Boolean),
     isNew: index < 2,
@@ -81,10 +83,30 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   relatedPages: [
-    { href: "/dp/love-dp-for-instagram", title: "Love DP for Instagram", emoji: "💖", description: "Romantic love profile pictures" },
-    { href: "/captions/instagram-captions-for-couples", title: "Couple Captions", emoji: "✨", description: "Cute & romantic couple captions" },
-    { href: "/dp/aesthetic-dp-for-instagram", title: "Aesthetic DP", emoji: "🌸", description: "Aesthetic profile pictures" },
-    { href: "/bios/instagram-bio-for-girls", title: "Instagram Bio for Girls", emoji: "👑", description: "Matching bios" },
+    {
+      href: "/dp/love-dp-for-instagram",
+      title: "Love DP for Instagram",
+      emoji: "💖",
+      description: "Romantic love profile pictures",
+    },
+    {
+      href: "/captions/instagram-captions-for-couples",
+      title: "Couple Captions",
+      emoji: "✨",
+      description: "Cute & romantic couple captions",
+    },
+    {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP",
+      emoji: "🌸",
+      description: "Aesthetic profile pictures",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Instagram Bio for Girls",
+      emoji: "👑",
+      description: "Matching bios",
+    },
   ],
   seoIntro: {
     title: "Celebrate Your Relationship with Romantic Couple DPs",

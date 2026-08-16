@@ -43,10 +43,18 @@ export const pageData: DPGalleryPageData = {
     alt: `Instagram Hijab DP — ${item.label} modest aesthetic profile picture`,
     keyword: item.keyword,
     category: [
-      item.label.toLowerCase().includes("aesthetic") || item.label.toLowerCase().includes("coffee") ? "aesthetic" : "",
-      item.label.toLowerCase().includes("flower") || item.label.toLowerCase().includes("leaves") ? "floral" : "",
-      item.label.toLowerCase().includes("street") || item.label.toLowerCase().includes("fashion") ? "street" : "",
-      item.label.toLowerCase().includes("dark") || item.label.toLowerCase().includes("moody") ? "moody" : "",
+      item.label.toLowerCase().includes("aesthetic") || item.label.toLowerCase().includes("coffee")
+        ? "aesthetic"
+        : "",
+      item.label.toLowerCase().includes("flower") || item.label.toLowerCase().includes("leaves")
+        ? "floral"
+        : "",
+      item.label.toLowerCase().includes("street") || item.label.toLowerCase().includes("fashion")
+        ? "street"
+        : "",
+      item.label.toLowerCase().includes("dark") || item.label.toLowerCase().includes("moody")
+        ? "moody"
+        : "",
     ].filter(Boolean),
     isNew: index < 5,
     isTrending: index === 0 || index === 2,
@@ -81,10 +89,30 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   relatedPages: [
-    { href: "/dp/instagram-dp-for-girls", title: "Instagram DP for Girls", emoji: "🌸", description: "Complete girls DP collection" },
-    { href: "/dp/aesthetic-dp-for-instagram", title: "Aesthetic DP", emoji: "✨", description: "Pastel & minimal profile pictures" },
-    { href: "/bios/instagram-bio-for-girls", title: "Instagram Bio for Girls", emoji: "👑", description: "Matching bios for girls" },
-    { href: "/usernames/instagram-username-for-girls", title: "Username for Girls", emoji: "🌸", description: "Cute & aesthetic usernames" },
+    {
+      href: "/dp/instagram-dp-for-girls",
+      title: "Instagram DP for Girls",
+      emoji: "🌸",
+      description: "Complete girls DP collection",
+    },
+    {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP",
+      emoji: "✨",
+      description: "Pastel & minimal profile pictures",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Instagram Bio for Girls",
+      emoji: "👑",
+      description: "Matching bios for girls",
+    },
+    {
+      href: "/usernames/instagram-username-for-girls",
+      title: "Username for Girls",
+      emoji: "🌸",
+      description: "Cute & aesthetic usernames",
+    },
   ],
   seoIntro: {
     title: "Graceful & Aesthetic Hijab DPs for Instagram",

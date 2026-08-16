@@ -43,7 +43,12 @@ export const ContentCard: React.FC<ContentCardProps> = ({
       aria-label={`Copy: ${item.text}`}
     >
       {/* Top Meta: Tags / Category / Vibe / Language */}
-      <div className={cn("flex flex-wrap items-center gap-1.5 mb-3 w-full", item.isOneWord ? "justify-center" : "justify-between")}>
+      <div
+        className={cn(
+          "flex flex-wrap items-center gap-1.5 mb-3 w-full",
+          item.isOneWord ? "justify-center" : "justify-between"
+        )}
+      >
         <div className="flex flex-wrap items-center gap-1.5">
           {item.vibe && (
             <span className="rounded-full bg-white/[0.06] border border-white/[0.08] px-2.5 py-0.5 text-[10px] font-semibold text-zinc-300 uppercase tracking-wider">
@@ -64,12 +69,7 @@ export const ContentCard: React.FC<ContentCardProps> = ({
 
         {/* Desktop Quick Copy Trigger */}
         <div className="hidden sm:block">
-          <CopyButton
-            isCopied={isCopied}
-            onCopy={onCopy}
-            accent={accent}
-            size="sm"
-          />
+          <CopyButton isCopied={isCopied} onCopy={onCopy} accent={accent} size="sm" />
         </div>
       </div>
 
@@ -81,8 +81,8 @@ export const ContentCard: React.FC<ContentCardProps> = ({
             item.isOneWord
               ? "font-display text-2xl sm:text-3xl font-extrabold text-gradient-neon my-2"
               : contentType === "username"
-              ? "font-mono text-base sm:text-lg font-bold text-zinc-100"
-              : "font-sans text-sm sm:text-base text-zinc-200 whitespace-pre-line"
+                ? "font-mono text-base sm:text-lg font-bold text-zinc-100"
+                : "font-sans text-sm sm:text-base text-zinc-200 whitespace-pre-line"
           )}
         >
           {item.text}
@@ -91,13 +91,20 @@ export const ContentCard: React.FC<ContentCardProps> = ({
         {/* Meaning or Translation if available */}
         {(item.meaning || item.translation) && (
           <p className="mt-2 text-xs text-zinc-400 italic">
-            {contentType === "username" ? item.meaning || item.translation : `— ${item.translation}`}
+            {contentType === "username"
+              ? item.meaning || item.translation
+              : `— ${item.translation}`}
           </p>
         )}
       </div>
 
       {/* Footer / Mobile Copy Button & Tags */}
-      <div className={cn("mt-4 pt-3 border-t border-white/[0.05] flex items-center justify-between gap-2 w-full", item.isOneWord ? "justify-center" : "")}>
+      <div
+        className={cn(
+          "mt-4 pt-3 border-t border-white/[0.05] flex items-center justify-between gap-2 w-full",
+          item.isOneWord ? "justify-center" : ""
+        )}
+      >
         <div className="flex flex-wrap items-center gap-1">
           {item.tags?.slice(0, 3).map((tag, i) => (
             <span key={i} className="text-[11px] text-zinc-400">
@@ -108,12 +115,7 @@ export const ContentCard: React.FC<ContentCardProps> = ({
 
         {/* Mobile / Fallback Copy Button */}
         <div className="sm:hidden">
-          <CopyButton
-            isCopied={isCopied}
-            onCopy={onCopy}
-            accent={accent}
-            size="sm"
-          />
+          <CopyButton isCopied={isCopied} onCopy={onCopy} accent={accent} size="sm" />
         </div>
       </div>
     </article>

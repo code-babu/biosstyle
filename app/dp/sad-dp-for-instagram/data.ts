@@ -43,10 +43,18 @@ export const pageData: DPGalleryPageData = {
     alt: `Sad DP for Instagram — ${item.label} moody profile picture`,
     keyword: item.keyword,
     category: [
-      item.label.toLowerCase().includes("rain") || item.label.toLowerCase().includes("night") ? "rainy" : "",
-      item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("heartbreak") ? "neon" : "",
-      item.label.toLowerCase().includes("shadow") || item.label.toLowerCase().includes("rose") ? "shadow" : "",
-      item.label.toLowerCase().includes("winter") || item.label.toLowerCase().includes("silence") ? "winter" : "",
+      item.label.toLowerCase().includes("rain") || item.label.toLowerCase().includes("night")
+        ? "rainy"
+        : "",
+      item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("heartbreak")
+        ? "neon"
+        : "",
+      item.label.toLowerCase().includes("shadow") || item.label.toLowerCase().includes("rose")
+        ? "shadow"
+        : "",
+      item.label.toLowerCase().includes("winter") || item.label.toLowerCase().includes("silence")
+        ? "winter"
+        : "",
     ].filter(Boolean),
     isNew: index < 3,
     isTrending: index === 0 || index === 1,
@@ -81,10 +89,30 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   relatedPages: [
-    { href: "/bios/sad-bio-instagram-in-hindi", title: "Sad Bio in Hindi", emoji: "🌧️", description: "Emotional Hindi bios" },
-    { href: "/usernames/sad-instagram-usernames", title: "Sad Usernames", emoji: "💧", description: "Poetic sad handles" },
-    { href: "/dp/aesthetic-dp-for-instagram", title: "Aesthetic DP", emoji: "✨", description: "Aesthetic profile pictures" },
-    { href: "/dp/instagram-dp-for-girls", title: "Instagram DP for Girls", emoji: "🌸", description: "Girls DP collection" },
+    {
+      href: "/bios/sad-bio-instagram-in-hindi",
+      title: "Sad Bio in Hindi",
+      emoji: "🌧️",
+      description: "Emotional Hindi bios",
+    },
+    {
+      href: "/usernames/sad-instagram-usernames",
+      title: "Sad Usernames",
+      emoji: "💧",
+      description: "Poetic sad handles",
+    },
+    {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP",
+      emoji: "✨",
+      description: "Aesthetic profile pictures",
+    },
+    {
+      href: "/dp/instagram-dp-for-girls",
+      title: "Instagram DP for Girls",
+      emoji: "🌸",
+      description: "Girls DP collection",
+    },
   ],
   seoIntro: {
     title: "Poetic & Moody Sad DPs for Instagram",

@@ -1,35 +1,30 @@
-import * as React from "react"
-import { useRef } from "react"
-import { motion } from "framer-motion"
-import {
-  Copy,
-  ChevronLeft,
-  ChevronRight,
-  Quote,
-} from "lucide-react"
-import { toast } from "sonner"
-import { POPULAR_CAPTIONS } from "@/data/content"
+import * as React from "react";
+import { useRef } from "react";
+import { motion } from "framer-motion";
+import { Copy, ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import { toast } from "sonner";
+import { POPULAR_CAPTIONS } from "@/data/content";
 
 const PopularCaptions: React.FC = () => {
-  const scroller = useRef<HTMLDivElement | null>(null)
+  const scroller = useRef<HTMLDivElement | null>(null);
 
   const scrollBy = (dir: number): void => {
-    if (!scroller.current) return
+    if (!scroller.current) return;
 
     scroller.current.scrollBy({
       left: dir * 320,
       behavior: "smooth",
-    })
-  }
+    });
+  };
 
   const copy = async (text: string): Promise<void> => {
     try {
-      await navigator.clipboard.writeText(text)
-      toast.success("Caption copied ✨")
+      await navigator.clipboard.writeText(text);
+      toast.success("Caption copied ✨");
     } catch {
-      toast.error("Could not copy.")
+      toast.error("Could not copy.");
     }
-  }
+  };
 
   return (
     <section
@@ -39,20 +34,15 @@ const PopularCaptions: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-pink-400 mb-3">
-              Swipe & copy
-            </p>
+            <p className="text-xs uppercase tracking-[0.2em] text-pink-400 mb-3">Swipe & copy</p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-              Popular{" "}
-              <span className="text-gradient-neon">
-                Instagram Captions
-              </span>
+              Popular <span className="text-gradient-neon">Instagram Captions</span>
             </h2>
 
             <p className="mt-3 text-sm text-zinc-400 max-w-xl">
-              Aesthetic captions for Instagram, self love captions,
-              saree captions, nature & best friend lines.
+              Aesthetic captions for Instagram, self love captions, saree captions, nature & best
+              friend lines.
             </p>
           </div>
 
@@ -95,13 +85,11 @@ const PopularCaptions: React.FC = () => {
               data-testid={`caption-card-${i}`}
             >
               <div
-                className={`relative h-[260px] rounded-3xl p-6 overflow-hidden bg-gradient-to-br ${c.color || "from-purple-600 to-fuchsia-600"
-                  } shadow-[0_10px_40px_rgba(0,0,0,0.45)]`}
+                className={`relative h-[260px] rounded-3xl p-6 overflow-hidden bg-gradient-to-br ${
+                  c.color || "from-purple-600 to-fuchsia-600"
+                } shadow-[0_10px_40px_rgba(0,0,0,0.45)]`}
               >
-                <div
-                  className="absolute inset-0 bg-black/35"
-                  aria-hidden="true"
-                />
+                <div className="absolute inset-0 bg-black/35" aria-hidden="true" />
 
                 <div className="absolute -bottom-6 -right-6 opacity-20">
                   <Quote className="w-32 h-32 text-white" />
@@ -112,9 +100,7 @@ const PopularCaptions: React.FC = () => {
                     {c.tag}
                   </span>
 
-                  <p className="mt-auto font-display text-xl leading-snug text-white">
-                    {c.text}
-                  </p>
+                  <p className="mt-auto font-display text-xl leading-snug text-white">{c.text}</p>
 
                   <button
                     data-testid={`caption-copy-${i}`}
@@ -131,7 +117,7 @@ const PopularCaptions: React.FC = () => {
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default PopularCaptions
+export default PopularCaptions;

@@ -19,16 +19,49 @@ export const rawCategories: UsernameCategory[] = [
     id: "boy-attitude",
     label: "Boy Attitude",
     emoji: "😎",
-    description: "Username for Instagram for boy attitude — confident, sharp, and unmistakably bold.",
+    description:
+      "Username for Instagram for boy attitude — confident, sharp, and unmistakably bold.",
     usernames: [
-      { username: "king.of.havoc", meaning: "Owns the chaos and rules it with attitude.", tags: ["king", "chaos", "bold"] },
-      { username: "iron.savage", meaning: "A tough, relentless energy with a savage edge.", tags: ["tough", "savage", "relentless"] },
-      { username: "no.mercy.mode", meaning: "Attitude that never softens — always on mission.", tags: ["ruthless", "mode", "focused"] },
-      { username: "venom.reign", meaning: "Deadly confidence with the power of a ruler.", tags: ["deadly", "royal", "confidence"] },
-      { username: "swagger.iron", meaning: "Cool style fused with hard strength.", tags: ["swagger", "strength", "cool"] },
-      { username: "bulletproof.x", meaning: "Nothing gets through — attitude built to last.", tags: ["protected", "strong", "resilient"] },
-      { username: "maverick.riot", meaning: "A rebel with wild energy and fearless attitude.", tags: ["rebel", "wild", "fearless"] },
-      { username: "solo.throne", meaning: "Sits alone at the top — powerful independent attitude.", tags: ["independent", "royal", "alone"] },
+      {
+        username: "king.of.havoc",
+        meaning: "Owns the chaos and rules it with attitude.",
+        tags: ["king", "chaos", "bold"],
+      },
+      {
+        username: "iron.savage",
+        meaning: "A tough, relentless energy with a savage edge.",
+        tags: ["tough", "savage", "relentless"],
+      },
+      {
+        username: "no.mercy.mode",
+        meaning: "Attitude that never softens — always on mission.",
+        tags: ["ruthless", "mode", "focused"],
+      },
+      {
+        username: "venom.reign",
+        meaning: "Deadly confidence with the power of a ruler.",
+        tags: ["deadly", "royal", "confidence"],
+      },
+      {
+        username: "swagger.iron",
+        meaning: "Cool style fused with hard strength.",
+        tags: ["swagger", "strength", "cool"],
+      },
+      {
+        username: "bulletproof.x",
+        meaning: "Nothing gets through — attitude built to last.",
+        tags: ["protected", "strong", "resilient"],
+      },
+      {
+        username: "maverick.riot",
+        meaning: "A rebel with wild energy and fearless attitude.",
+        tags: ["rebel", "wild", "fearless"],
+      },
+      {
+        username: "solo.throne",
+        meaning: "Sits alone at the top — powerful independent attitude.",
+        tags: ["independent", "royal", "alone"],
+      },
     ],
   },
   {
@@ -37,30 +70,95 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "👑",
     description: "Username for Instagram for girl attitude — fierce, stylish, and unapologetic.",
     usernames: [
-      { username: "queen.noapology", meaning: "Unapologetic energy with royal self-respect.", tags: ["royal", "bold", "unfiltered"] },
-      { username: "cold.and.chic", meaning: "Reserved attitude wrapped in fashionable confidence.", tags: ["reserved", "fashionable", "cool"] },
-      { username: "venomous.rose", meaning: "Dangerous beauty that still looks stunning.", tags: ["dangerous", "beautiful", "sharp"] },
-      { username: "lethal.luxe", meaning: "High-end style with a dangerous edge.", tags: ["luxury", "dangerous", "attitude"] },
-      { username: "blunt.queen", meaning: "Says it straight and does it with power.", tags: ["direct", "powerful", "regal"] },
-      { username: "fatal.femme", meaning: "Poisonous charm with attitude to match.", tags: ["seductive", "dangerous", "bold"] },
-      { username: "not.yours.tho", meaning: "A one-line attitude statement for a strong girl handle.", tags: ["statement", "independence", "savage"] },
-      { username: "frosted.thorn", meaning: "Soft beauty with a sharp boundary.", tags: ["soft", "sharp", "attitude"] },
+      {
+        username: "queen.noapology",
+        meaning: "Unapologetic energy with royal self-respect.",
+        tags: ["royal", "bold", "unfiltered"],
+      },
+      {
+        username: "cold.and.chic",
+        meaning: "Reserved attitude wrapped in fashionable confidence.",
+        tags: ["reserved", "fashionable", "cool"],
+      },
+      {
+        username: "venomous.rose",
+        meaning: "Dangerous beauty that still looks stunning.",
+        tags: ["dangerous", "beautiful", "sharp"],
+      },
+      {
+        username: "lethal.luxe",
+        meaning: "High-end style with a dangerous edge.",
+        tags: ["luxury", "dangerous", "attitude"],
+      },
+      {
+        username: "blunt.queen",
+        meaning: "Says it straight and does it with power.",
+        tags: ["direct", "powerful", "regal"],
+      },
+      {
+        username: "fatal.femme",
+        meaning: "Poisonous charm with attitude to match.",
+        tags: ["seductive", "dangerous", "bold"],
+      },
+      {
+        username: "not.yours.tho",
+        meaning: "A one-line attitude statement for a strong girl handle.",
+        tags: ["statement", "independence", "savage"],
+      },
+      {
+        username: "frosted.thorn",
+        meaning: "Soft beauty with a sharp boundary.",
+        tags: ["soft", "sharp", "attitude"],
+      },
     ],
   },
   {
     id: "indian-boy",
     label: "Indian Boy Attitude",
     emoji: "🇮🇳",
-    description: "Stylish attitude usernames for Instagram for boy Indian — proud, modern, and bold.",
+    description:
+      "Stylish attitude usernames for Instagram for boy Indian — proud, modern, and bold.",
     usernames: [
-      { username: "desi.rogue", meaning: "South Asian energy with rebellious style.", tags: ["desi", "rebel", "bold"] },
-      { username: "shershah.mode", meaning: "Lion-heart attitude with warrior pride.", tags: ["punjabi", "warrior", "proud"] },
-      { username: "punjab.untamed", meaning: "Cultural roots meet wild confidence.", tags: ["punjabi", "wild", "confident"] },
-      { username: "mumbai.maverick", meaning: "City grit plus independent attitude.", tags: ["city", "independent", "attitude"] },
-      { username: "royal.ka.bhai", meaning: "Royal brother — attitude with cultural pride.", tags: ["royal", "cultural", "pride"] },
-      { username: "badnaam.badhan", meaning: "Known for attitude, not apologies.", tags: ["famous", "attitude", "bold"] },
-      { username: "kali.ka.raftaar", meaning: "Dark speed — fast, powerful, and intense.", tags: ["fast", "intense", "dark"] },
-      { username: "street.sher", meaning: "Lion of the street with fearless swagger.", tags: ["street", "lion", "fearless"] },
+      {
+        username: "desi.rogue",
+        meaning: "South Asian energy with rebellious style.",
+        tags: ["desi", "rebel", "bold"],
+      },
+      {
+        username: "shershah.mode",
+        meaning: "Lion-heart attitude with warrior pride.",
+        tags: ["punjabi", "warrior", "proud"],
+      },
+      {
+        username: "punjab.untamed",
+        meaning: "Cultural roots meet wild confidence.",
+        tags: ["punjabi", "wild", "confident"],
+      },
+      {
+        username: "mumbai.maverick",
+        meaning: "City grit plus independent attitude.",
+        tags: ["city", "independent", "attitude"],
+      },
+      {
+        username: "royal.ka.bhai",
+        meaning: "Royal brother — attitude with cultural pride.",
+        tags: ["royal", "cultural", "pride"],
+      },
+      {
+        username: "badnaam.badhan",
+        meaning: "Known for attitude, not apologies.",
+        tags: ["famous", "attitude", "bold"],
+      },
+      {
+        username: "kali.ka.raftaar",
+        meaning: "Dark speed — fast, powerful, and intense.",
+        tags: ["fast", "intense", "dark"],
+      },
+      {
+        username: "street.sher",
+        meaning: "Lion of the street with fearless swagger.",
+        tags: ["street", "lion", "fearless"],
+      },
     ],
   },
   {
@@ -69,14 +167,46 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "🖤",
     description: "Attitude Instagram username ideas that are savage, cold, and unforgettable.",
     usernames: [
-      { username: "broken.promise", meaning: "A warning handle that sounds dangerous and unapologetic.", tags: ["dangerous", "warning", "cold"] },
-      { username: "ghosted.king", meaning: "Haunting presence with royal distance.", tags: ["ghost", "royal", "distant"] },
-      { username: "muted.havoc", meaning: "Quiet chaos — dangerous without shouting.", tags: ["quiet", "dangerous", "bold"] },
-      { username: "vexed.victor", meaning: "A victor who is still irritated — strong and stylish.", tags: ["victorious", "bold"] },
-      { username: "toxic.glow", meaning: "Attractive danger with luminous energy.", tags: ["toxic", "attractive", "distinct"] },
-      { username: "binary.rebel", meaning: "Two-state attitude with no middle ground.", tags: ["rebel", "extreme", "modern"] },
-      { username: "frozen.fury", meaning: "Cold rage tempered into controlled force.", tags: ["cold", "furious", "controlled"] },
-      { username: "royal.rage", meaning: "Noble anger with an unbeatable edge.", tags: ["regal", "angry", "strong"] },
+      {
+        username: "broken.promise",
+        meaning: "A warning handle that sounds dangerous and unapologetic.",
+        tags: ["dangerous", "warning", "cold"],
+      },
+      {
+        username: "ghosted.king",
+        meaning: "Haunting presence with royal distance.",
+        tags: ["ghost", "royal", "distant"],
+      },
+      {
+        username: "muted.havoc",
+        meaning: "Quiet chaos — dangerous without shouting.",
+        tags: ["quiet", "dangerous", "bold"],
+      },
+      {
+        username: "vexed.victor",
+        meaning: "A victor who is still irritated — strong and stylish.",
+        tags: ["victorious", "bold"],
+      },
+      {
+        username: "toxic.glow",
+        meaning: "Attractive danger with luminous energy.",
+        tags: ["toxic", "attractive", "distinct"],
+      },
+      {
+        username: "binary.rebel",
+        meaning: "Two-state attitude with no middle ground.",
+        tags: ["rebel", "extreme", "modern"],
+      },
+      {
+        username: "frozen.fury",
+        meaning: "Cold rage tempered into controlled force.",
+        tags: ["cold", "furious", "controlled"],
+      },
+      {
+        username: "royal.rage",
+        meaning: "Noble anger with an unbeatable edge.",
+        tags: ["regal", "angry", "strong"],
+      },
     ],
   },
   {
@@ -85,14 +215,46 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "⚡",
     description: "Short attitude Instagram usernames that are easy to tag and instantly memorable.",
     usernames: [
-      { username: "bad.boy.x", meaning: "Compact bad boy attitude with a modern twist.", tags: ["short", "bold", "modern"] },
-      { username: "fierce.q", meaning: "A one-word power statement with sharp tone.", tags: ["strong", "short", "attitude"] },
-      { username: "no.hype", meaning: "Direct attitude with zero exaggeration.", tags: ["direct", "minimal", "confident"] },
-      { username: "icy.gal", meaning: "Cool, distant, and absolutely stylish.", tags: ["cool", "short", "fashion"] },
-      { username: "void.x", meaning: "Mysterious attitude in two characters.", tags: ["mysterious", "short", "edgy"] },
-      { username: "she.burns", meaning: "Brief, fierce, and impossible to ignore.", tags: ["brief", "fierce", "bold"] },
-      { username: "royal.no", meaning: "A commanding rejection that still feels luxe.", tags: ["luxury", "direct", "stylish"] },
-      { username: "wild.bae", meaning: "Short, playful, and full of attitude.", tags: ["short", "playful", "wild"] },
+      {
+        username: "bad.boy.x",
+        meaning: "Compact bad boy attitude with a modern twist.",
+        tags: ["short", "bold", "modern"],
+      },
+      {
+        username: "fierce.q",
+        meaning: "A one-word power statement with sharp tone.",
+        tags: ["strong", "short", "attitude"],
+      },
+      {
+        username: "no.hype",
+        meaning: "Direct attitude with zero exaggeration.",
+        tags: ["direct", "minimal", "confident"],
+      },
+      {
+        username: "icy.gal",
+        meaning: "Cool, distant, and absolutely stylish.",
+        tags: ["cool", "short", "fashion"],
+      },
+      {
+        username: "void.x",
+        meaning: "Mysterious attitude in two characters.",
+        tags: ["mysterious", "short", "edgy"],
+      },
+      {
+        username: "she.burns",
+        meaning: "Brief, fierce, and impossible to ignore.",
+        tags: ["brief", "fierce", "bold"],
+      },
+      {
+        username: "royal.no",
+        meaning: "A commanding rejection that still feels luxe.",
+        tags: ["luxury", "direct", "stylish"],
+      },
+      {
+        username: "wild.bae",
+        meaning: "Short, playful, and full of attitude.",
+        tags: ["short", "playful", "wild"],
+      },
     ],
   },
   {
@@ -101,14 +263,46 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "🌑",
     description: "Instagram username attitude ideas with dark, moody, and mysterious energy.",
     usernames: [
-      { username: "nocturnal.saint", meaning: "A rebel who lives after dark with a twisted purity.", tags: ["dark", "mysterious", "rebel"] },
-      { username: "rascal.shadow", meaning: "Playful troublemaker with a dark edge.", tags: ["playful", "dark", "edge"] },
-      { username: "midnight.lash", meaning: "Sharp attitude born from late night intensity.", tags: ["night", "sharp", "intense"] },
-      { username: "void.queen", meaning: "Royal mystery with infinite depth.", tags: ["royal", "mysterious", "depth"] },
-      { username: "ashen.vengeance", meaning: "Cool revenge energy with a calm surface.", tags: ["vengeance", "cool", "dark"] },
-      { username: "sable.fury", meaning: "Black elegance combined with burning anger.", tags: ["elegant", "angry", "dark"] },
-      { username: "cryptic.luxe", meaning: "High-end mystery that feels expensive and closed-off.", tags: ["luxury", "mystery", "closed"] },
-      { username: "oblivion.bite", meaning: "Dark disappearance with a sharp aftertaste.", tags: ["dark", "sharp", "moody"] },
+      {
+        username: "nocturnal.saint",
+        meaning: "A rebel who lives after dark with a twisted purity.",
+        tags: ["dark", "mysterious", "rebel"],
+      },
+      {
+        username: "rascal.shadow",
+        meaning: "Playful troublemaker with a dark edge.",
+        tags: ["playful", "dark", "edge"],
+      },
+      {
+        username: "midnight.lash",
+        meaning: "Sharp attitude born from late night intensity.",
+        tags: ["night", "sharp", "intense"],
+      },
+      {
+        username: "void.queen",
+        meaning: "Royal mystery with infinite depth.",
+        tags: ["royal", "mysterious", "depth"],
+      },
+      {
+        username: "ashen.vengeance",
+        meaning: "Cool revenge energy with a calm surface.",
+        tags: ["vengeance", "cool", "dark"],
+      },
+      {
+        username: "sable.fury",
+        meaning: "Black elegance combined with burning anger.",
+        tags: ["elegant", "angry", "dark"],
+      },
+      {
+        username: "cryptic.luxe",
+        meaning: "High-end mystery that feels expensive and closed-off.",
+        tags: ["luxury", "mystery", "closed"],
+      },
+      {
+        username: "oblivion.bite",
+        meaning: "Dark disappearance with a sharp aftertaste.",
+        tags: ["dark", "sharp", "moody"],
+      },
     ],
   },
   {
@@ -117,14 +311,46 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "💎",
     description: "Stylish attitude Instagram usernames with premium, polished, and confident tone.",
     usernames: [
-      { username: "velvet.hate", meaning: "Soft material meets hard rejection — high-fashion attitude.", tags: ["luxury", "bold", "attitude"] },
-      { username: "golden.grit", meaning: "Refined edge with unmistakable strength.", tags: ["luxury", "strength", "polished"] },
-      { username: "crown.savage", meaning: "Royalty that is also ruthless.", tags: ["royal", "ruthless", "stylish"] },
-      { username: "graphite.ego", meaning: "Sleek metallic mood with self-assured energy.", tags: ["sleek", "ego", "modern"] },
-      { username: "chrome.fury", meaning: "Shiny surface hiding intense fire.", tags: ["metallic", "intense", "cool"] },
-      { username: "jet.noir", meaning: "Deep black tone with cinematic attitude.", tags: ["cinematic", "black", "moody"] },
-      { username: "diamond.dread", meaning: "Expensive danger that still feels polished.", tags: ["expensive", "danger", "polished"] },
-      { username: "silk.rebel", meaning: "Soft luxury with without compromise rebellion.", tags: ["soft", "rebel", "luxury"] },
+      {
+        username: "velvet.hate",
+        meaning: "Soft material meets hard rejection — high-fashion attitude.",
+        tags: ["luxury", "bold", "attitude"],
+      },
+      {
+        username: "golden.grit",
+        meaning: "Refined edge with unmistakable strength.",
+        tags: ["luxury", "strength", "polished"],
+      },
+      {
+        username: "crown.savage",
+        meaning: "Royalty that is also ruthless.",
+        tags: ["royal", "ruthless", "stylish"],
+      },
+      {
+        username: "graphite.ego",
+        meaning: "Sleek metallic mood with self-assured energy.",
+        tags: ["sleek", "ego", "modern"],
+      },
+      {
+        username: "chrome.fury",
+        meaning: "Shiny surface hiding intense fire.",
+        tags: ["metallic", "intense", "cool"],
+      },
+      {
+        username: "jet.noir",
+        meaning: "Deep black tone with cinematic attitude.",
+        tags: ["cinematic", "black", "moody"],
+      },
+      {
+        username: "diamond.dread",
+        meaning: "Expensive danger that still feels polished.",
+        tags: ["expensive", "danger", "polished"],
+      },
+      {
+        username: "silk.rebel",
+        meaning: "Soft luxury with without compromise rebellion.",
+        tags: ["soft", "rebel", "luxury"],
+      },
     ],
   },
   {
@@ -133,14 +359,46 @@ export const rawCategories: UsernameCategory[] = [
     emoji: "✦",
     description: "Attitude Instagram username ideas with fresh word pairings and uncommon energy.",
     usernames: [
-      { username: "feral.lit", meaning: "Untamed energy with a modern spark.", tags: ["untamed", "modern", "fresh"] },
-      { username: "thorned.silk", meaning: "Danger wrapped in smooth elegance.", tags: ["danger", "elegant", "unique"] },
-      { username: "neon.misfit", meaning: "Bright outsider energy for bold personalities.", tags: ["bright", "outsider", "bold"] },
-      { username: "glitched.god", meaning: "Digital attitude with powerful confidence.", tags: ["digital", "strong", "unique"] },
-      { username: "acid.lux", meaning: "Harsh edge softened by luxury intent.", tags: ["edge", "luxury", "attitude"] },
-      { username: "specter.swag", meaning: "Ghostly cool with effortless presence.", tags: ["ghostly", "cool", "swag"] },
-      { username: "ruthless.fable", meaning: "A story of power told without compromise.", tags: ["story", "power", "attitude"] },
-      { username: "fury.rose", meaning: "Soft image with sharp, emotional intensity.", tags: ["soft", "intense", "floral"] },
+      {
+        username: "feral.lit",
+        meaning: "Untamed energy with a modern spark.",
+        tags: ["untamed", "modern", "fresh"],
+      },
+      {
+        username: "thorned.silk",
+        meaning: "Danger wrapped in smooth elegance.",
+        tags: ["danger", "elegant", "unique"],
+      },
+      {
+        username: "neon.misfit",
+        meaning: "Bright outsider energy for bold personalities.",
+        tags: ["bright", "outsider", "bold"],
+      },
+      {
+        username: "glitched.god",
+        meaning: "Digital attitude with powerful confidence.",
+        tags: ["digital", "strong", "unique"],
+      },
+      {
+        username: "acid.lux",
+        meaning: "Harsh edge softened by luxury intent.",
+        tags: ["edge", "luxury", "attitude"],
+      },
+      {
+        username: "specter.swag",
+        meaning: "Ghostly cool with effortless presence.",
+        tags: ["ghostly", "cool", "swag"],
+      },
+      {
+        username: "ruthless.fable",
+        meaning: "A story of power told without compromise.",
+        tags: ["story", "power", "attitude"],
+      },
+      {
+        username: "fury.rose",
+        meaning: "Soft image with sharp, emotional intensity.",
+        tags: ["soft", "intense", "floral"],
+      },
     ],
   },
 ];
@@ -237,10 +495,30 @@ export const pageData: CollectionPageData = {
     },
   ],
   relatedPages: [
-    { href: "/usernames/instagram-usernames-for-boys", title: "Instagram Usernames for Boys", emoji: "🌙", description: "Hustle and king handles for boys" },
-    { href: "/usernames/instagram-username-for-girls", title: "Instagram Username for Girls", emoji: "🌸", description: "Cute and attitude handles for girls" },
-    { href: "/usernames/aesthetic-instagram-usernames", title: "Aesthetic Usernames", emoji: "✨", description: "Soft and moody handles" },
-    { href: "/bios/instagram-bio-for-boys-attitude", title: "Attitude Bio for Boys", emoji: "🔥", description: "Matching attitude bios for boys" },
+    {
+      href: "/usernames/instagram-usernames-for-boys",
+      title: "Instagram Usernames for Boys",
+      emoji: "🌙",
+      description: "Hustle and king handles for boys",
+    },
+    {
+      href: "/usernames/instagram-username-for-girls",
+      title: "Instagram Username for Girls",
+      emoji: "🌸",
+      description: "Cute and attitude handles for girls",
+    },
+    {
+      href: "/usernames/aesthetic-instagram-usernames",
+      title: "Aesthetic Usernames",
+      emoji: "✨",
+      description: "Soft and moody handles",
+    },
+    {
+      href: "/bios/instagram-bio-for-boys-attitude",
+      title: "Attitude Bio for Boys",
+      emoji: "🔥",
+      description: "Matching attitude bios for boys",
+    },
   ],
   seoIntro: {
     title: "How to Pick the Ultimate Attitude Username for Instagram",
@@ -269,11 +547,13 @@ export const jsonLd = {
     "@type": "ItemList",
     name: "Attitude Instagram Usernames",
     numberOfItems: categories.reduce((sum, c) => sum + c.items.length, 0),
-    itemListElement: categories.flatMap((c) => c.items).map((item, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: item.text,
-    })),
+    itemListElement: categories
+      .flatMap((c) => c.items)
+      .map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.text,
+      })),
   },
 };
 

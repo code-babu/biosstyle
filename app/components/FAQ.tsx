@@ -1,11 +1,11 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from '@/components/ui/accordion';
-import { FAQS } from '@/data/content';
+} from "@/components/ui/accordion";
+import { FAQS } from "@/data/content";
 
 export const FAQ = () => {
   return (
@@ -21,7 +21,7 @@ export const FAQ = () => {
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-50px' }}
+          viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.5 }}
           className="glass rounded-3xl p-3 sm:p-5"
         >

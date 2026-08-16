@@ -42,7 +42,7 @@ export function useCopy(timeout: number = 1800): UseCopyReturn {
         }, timeout);
 
         return true;
-      } catch (err) {
+      } catch {
         toast.error("Failed to copy. Please try again.");
         return false;
       }
@@ -50,10 +50,7 @@ export function useCopy(timeout: number = 1800): UseCopyReturn {
     [timeout]
   );
 
-  const isCopied = useCallback(
-    (id: string | number): boolean => copiedId === id,
-    [copiedId]
-  );
+  const isCopied = useCallback((id: string | number): boolean => copiedId === id, [copiedId]);
 
   return { copiedId, copy, isCopied };
 }

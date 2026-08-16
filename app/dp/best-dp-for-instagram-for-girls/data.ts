@@ -43,10 +43,18 @@ export const pageData: DPGalleryPageData = {
     alt: `Best DP for Instagram for Girls — ${item.label} HD avatar`,
     keyword: item.keyword,
     category: [
-      item.label.toLowerCase().includes("golden") || item.label.toLowerCase().includes("sunset") ? "golden" : "",
-      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower") ? "floral" : "",
-      item.label.toLowerCase().includes("minimal") || item.label.toLowerCase().includes("chic") ? "chic" : "",
-      item.label.toLowerCase().includes("pink") || item.label.toLowerCase().includes("glam") ? "glam" : "",
+      item.label.toLowerCase().includes("golden") || item.label.toLowerCase().includes("sunset")
+        ? "golden"
+        : "",
+      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower")
+        ? "floral"
+        : "",
+      item.label.toLowerCase().includes("minimal") || item.label.toLowerCase().includes("chic")
+        ? "chic"
+        : "",
+      item.label.toLowerCase().includes("pink") || item.label.toLowerCase().includes("glam")
+        ? "glam"
+        : "",
     ].filter(Boolean),
     isNew: index < 4,
     isTrending: index === 0 || index === 1,
@@ -86,10 +94,30 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   relatedPages: [
-    { href: "/dp/instagram-dp-for-girls", title: "Instagram DP for Girls", emoji: "🌸", description: "Complete girls DP collection" },
-    { href: "/dp/aesthetic-dp-for-instagram", title: "Aesthetic DP", emoji: "✨", description: "Pastel and minimal DPs" },
-    { href: "/dp/instagram-cute-dp", title: "Cute Instagram DP", emoji: "🧸", description: "Cute & sweet profile pictures" },
-    { href: "/bios/instagram-bio-for-girls", title: "Instagram Bio for Girls", emoji: "👑", description: "Matching bios for girls" },
+    {
+      href: "/dp/instagram-dp-for-girls",
+      title: "Instagram DP for Girls",
+      emoji: "🌸",
+      description: "Complete girls DP collection",
+    },
+    {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP",
+      emoji: "✨",
+      description: "Pastel and minimal DPs",
+    },
+    {
+      href: "/dp/instagram-cute-dp",
+      title: "Cute Instagram DP",
+      emoji: "🧸",
+      description: "Cute & sweet profile pictures",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Instagram Bio for Girls",
+      emoji: "👑",
+      description: "Matching bios for girls",
+    },
   ],
   seoIntro: {
     title: "How to Choose the Best Instagram DP for Girls",

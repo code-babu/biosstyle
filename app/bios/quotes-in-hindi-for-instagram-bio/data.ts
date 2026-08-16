@@ -1,7 +1,4 @@
-import {
-  QUOTES,
-  CATEGORIES,
-} from "@/data/quotes-in-hindi-for-instagram-bio";
+import { QUOTES, CATEGORIES } from "@/data/quotes-in-hindi-for-instagram-bio";
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {

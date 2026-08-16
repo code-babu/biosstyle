@@ -1,12 +1,12 @@
-import * as React from "react"
-import Link from "next/link"
-import Image from "next/image"
+import * as React from "react";
+import Link from "next/link";
+import Image from "next/image";
 
 const slug = (s: string): string =>
   s
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "")
+    .replace(/^-|-$/g, "");
 
 // Bios — unchanged
 const TRENDING_BIOS: [string, string][] = [
@@ -20,7 +20,7 @@ const TRENDING_BIOS: [string, string][] = [
   ["Sad Bio in Hindi", "/bios/sad-bio-instagram-in-hindi"],
   ["Nepali Bio for Instagram", "/bios/nepali-bio-for-instagram"],
   ["Instagram Stylish Bio", "/bios/instagram-stylish-bio"],
-]
+];
 
 // Captions — unchanged
 const POPULAR_CAPTIONS: [string, string][] = [
@@ -34,7 +34,7 @@ const POPULAR_CAPTIONS: [string, string][] = [
   ["Aesthetic Captions", "/captions/aesthetic-captions-for-instagram"],
   ["Nature Captions", "/captions/nature-captions-for-instagram"],
   ["Couple Instagram Captions", "/captions/instagram-captions-for-couples"],
-]
+];
 
 // Usernames — explicit hrefs matching live routes
 const STYLISH_USERNAMES: [string, string][] = [
@@ -45,7 +45,7 @@ const STYLISH_USERNAMES: [string, string][] = [
   ["Stylish Usernames", "/usernames/stylish-instagram-usernames"],
   ["Unique Usernames", "/usernames/unique-instagram-usernames"],
   ["Sad Usernames", "/usernames/sad-instagram-usernames"],
-]
+];
 
 // DP — explicit hrefs matching live routes
 const DP_LINKS: [string, string][] = [
@@ -57,7 +57,7 @@ const DP_LINKS: [string, string][] = [
   ["Hijab DP", "/dp/instagram-hijab-dp"],
   ["Love DP", "/dp/love-dp-for-instagram"],
   ["Sad DP", "/dp/sad-dp-for-instagram"],
-]
+];
 
 const Footer: React.FC = () => {
   return (
@@ -67,17 +67,18 @@ const Footer: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-12">
-
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center">
-                <div
-                  data-testid="logo-link"
-                  className="flex items-center gap-2 shrink-0 group"
-                >
+                <div data-testid="logo-link" className="flex items-center gap-2 shrink-0 group">
                   <div className="relative w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center shadow-[0_0_20px_rgba(255,79,216,0.5)] group-hover:scale-110 transition-transform">
-                    <Image src="/logo/transparent-logo.png" alt="BiosStyle Logo" width={32} height={32} />
+                    <Image
+                      src="/logo/transparent-logo.png"
+                      alt="BiosStyle Logo"
+                      width={32}
+                      height={32}
+                    />
                   </div>
                 </div>
               </div>
@@ -87,16 +88,14 @@ const Footer: React.FC = () => {
             </Link>
 
             <p className="mt-4 text-sm text-zinc-400 max-w-xs">
-              Trending Instagram bios, captions, usernames, fonts & DP
-              — built for fast-scrolling Gen-Z creators.
+              Trending Instagram bios, captions, usernames, fonts & DP — built for fast-scrolling
+              Gen-Z creators.
             </p>
           </div>
 
           {/* Trending Bios */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">
-              Trending Bios
-            </h4>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">Trending Bios</h4>
             <ul className="space-y-2">
               {TRENDING_BIOS.map(([label, href]) => (
                 <li key={href}>
@@ -114,9 +113,7 @@ const Footer: React.FC = () => {
 
           {/* Popular Captions */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">
-              Popular Captions
-            </h4>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">Popular Captions</h4>
             <ul className="space-y-2">
               {POPULAR_CAPTIONS.map(([label, href]) => (
                 <li key={href}>
@@ -154,9 +151,7 @@ const Footer: React.FC = () => {
 
           {/* DP */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">
-              DP
-            </h4>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">DP</h4>
             <ul className="space-y-2">
               {DP_LINKS.map(([label, href]) => (
                 <li key={href}>
@@ -171,26 +166,32 @@ const Footer: React.FC = () => {
               ))}
             </ul>
           </div>
-
         </div>
 
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-zinc-500">
-            © {new Date().getFullYear()} biosstyle. All trademarks
-            belong to their respective owners. Not affiliated with
-            Instagram.
+            © {new Date().getFullYear()} biosstyle. All trademarks belong to their respective
+            owners. Not affiliated with Instagram.
           </p>
 
           <div className="flex items-center gap-4 text-xs text-zinc-500">
-            <Link href="/about" className="hover:text-white transition-colors">About</Link>
-            <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>
-            <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
-            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms</Link>
+            <Link href="/about" className="hover:text-white transition-colors">
+              About
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
+              Contact
+            </Link>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy
+            </Link>
+            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
+              Terms
+            </Link>
           </div>
         </div>
       </div>
     </footer>
-  )
-}
+  );
+};
 
-export default Footer
+export default Footer;

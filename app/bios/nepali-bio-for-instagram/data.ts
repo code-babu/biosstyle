@@ -1,9 +1,4 @@
-import {
-  nepaliBios,
-  bioCategories as sourceCategories,
-  pageSEO,
-  faqs,
-} from "@/data/nepaliBioData";
+import { nepaliBios, bioCategories as sourceCategories, pageSEO, faqs } from "@/data/nepaliBioData";
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
@@ -88,10 +83,30 @@ export const pageData: CollectionPageData = {
     answer: f.a,
   })),
   relatedPages: [
-    { href: "/bios/instagram-bio-shayari-hindi", title: "Instagram Bio Shayari", emoji: "📜", description: "Hindi shayari and poetic bio lines." },
-    { href: "/bios/quotes-in-hindi-for-instagram-bio", title: "Quotes in Hindi for Bio", emoji: "✨", description: "Inspirational Hindi bio quotes." },
-    { href: "/bios/instagram-bio-for-boys", title: "Instagram Bio for Boys", emoji: "👑", description: "Cool and stylish bios for boys." },
-    { href: "/bios/instagram-bio-for-girls", title: "Instagram Bio for Girls", emoji: "👸", description: "Cute and attitude bios for girls." },
+    {
+      href: "/bios/instagram-bio-shayari-hindi",
+      title: "Instagram Bio Shayari",
+      emoji: "📜",
+      description: "Hindi shayari and poetic bio lines.",
+    },
+    {
+      href: "/bios/quotes-in-hindi-for-instagram-bio",
+      title: "Quotes in Hindi for Bio",
+      emoji: "✨",
+      description: "Inspirational Hindi bio quotes.",
+    },
+    {
+      href: "/bios/instagram-bio-for-boys",
+      title: "Instagram Bio for Boys",
+      emoji: "👑",
+      description: "Cool and stylish bios for boys.",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Instagram Bio for Girls",
+      emoji: "👸",
+      description: "Cute and attitude bios for girls.",
+    },
   ],
   seoIntro: {
     title: "Best Nepali Bio Ideas for Instagram Profiles",

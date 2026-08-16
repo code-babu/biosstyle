@@ -103,11 +103,13 @@ export const jsonLd = {
     "@type": "ItemList",
     name: "Attitude Bio for Instagram for Girl",
     numberOfItems: categories.reduce((sum, c) => sum + c.items.length, 0),
-    itemListElement: categories.flatMap((c) => c.items).map((item, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: item.text,
-    })),
+    itemListElement: categories
+      .flatMap((c) => c.items)
+      .map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.text,
+      })),
   },
 };
 

@@ -36,21 +36,23 @@ const categoryAccentMap: Record<string, AccentColor> = {
   "Indian Wedding": "pink",
 };
 
-const categories: ContentCategory[] = CAPTION_CATEGORIES.filter((c) => c.key !== "All").map((cat) => ({
-  id: cat.key.toLowerCase().replace(/\s+/g, "-"),
-  title: cat.label,
-  emoji: cat.emoji,
-  description: cat.description,
-  accent: categoryAccentMap[cat.key] || "pink",
-  items: INSTAGRAM_CAPTIONS.filter((c) => c.category === cat.key).map((item) => ({
-    id: `tag-${item.id}`,
-    text: `${item.caption}\n\n${item.hashtags.join(" ")}`,
-    category: item.category.toLowerCase(),
-    vibe: item.vibe,
-    tags: item.hashtags,
-    language: item.language,
-  })),
-}));
+const categories: ContentCategory[] = CAPTION_CATEGORIES.filter((c) => c.key !== "All").map(
+  (cat) => ({
+    id: cat.key.toLowerCase().replace(/\s+/g, "-"),
+    title: cat.label,
+    emoji: cat.emoji,
+    description: cat.description,
+    accent: categoryAccentMap[cat.key] || "pink",
+    items: INSTAGRAM_CAPTIONS.filter((c) => c.category === cat.key).map((item) => ({
+      id: `tag-${item.id}`,
+      text: `${item.caption}\n\n${item.hashtags.join(" ")}`,
+      category: item.category.toLowerCase(),
+      vibe: item.vibe,
+      tags: item.hashtags,
+      language: item.language,
+    })),
+  })
+);
 
 export const pageData: CollectionPageData = {
   meta: pageMetadata,

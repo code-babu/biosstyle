@@ -1,72 +1,57 @@
-import * as React from "react"
-import { useState } from "react"
-import { motion } from "framer-motion"
-import {
-  Copy,
-  Heart,
-  Check,
-  ArrowRight,
-} from "lucide-react"
-import { toast } from "sonner"
-import { TRENDING_BIOS } from "@/data/content"
+import * as React from "react";
+import { useState } from "react";
+import { motion } from "framer-motion";
+import { Copy, Heart, Check, ArrowRight } from "lucide-react";
+import { toast } from "sonner";
+import { TRENDING_BIOS } from "@/data/content";
 
 type Bio = {
-  category: string
-  text: string
-  keyword: string
-}
+  category: string;
+  text: string;
+  keyword: string;
+};
 
 const TrendingBios: React.FC = () => {
-  const [copiedIdx, setCopiedIdx] = useState<number | null>(null)
-  const [saved, setSaved] = useState<Set<number>>(new Set())
+  const [copiedIdx, setCopiedIdx] = useState<number | null>(null);
+  const [saved, setSaved] = useState<Set<number>>(new Set());
 
-  const copy = async (
-    text: string,
-    i: number
-  ): Promise<void> => {
+  const copy = async (text: string, i: number): Promise<void> => {
     try {
-      await navigator.clipboard.writeText(text)
-      setCopiedIdx(i)
-      toast.success("Bio copied to clipboard ✨")
+      await navigator.clipboard.writeText(text);
+      setCopiedIdx(i);
+      toast.success("Bio copied to clipboard ✨");
 
-      setTimeout(() => setCopiedIdx(null), 1500)
+      setTimeout(() => setCopiedIdx(null), 1500);
     } catch {
-      toast.error("Could not copy. Please try again.")
+      toast.error("Could not copy. Please try again.");
     }
-  }
+  };
 
   const toggleSave = (i: number): void => {
     setSaved((s) => {
-      const n = new Set(s)
-
-      n.has(i) ? n.delete(i) : n.add(i)
-
-      return n
-    })
-  }
+      const n = new Set(s);
+      if (n.has(i)) {
+        n.delete(i);
+      } else {
+        n.add(i);
+      }
+      return n;
+    });
+  };
 
   return (
-    <section
-      data-testid="trending-bios"
-      className="relative py-16 sm:py-20 lg:py-28"
-    >
+    <section data-testid="trending-bios" className="relative py-16 sm:py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3">
-              Hot right now
-            </p>
+            <p className="text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3">Hot right now</p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-              Trending{" "}
-              <span className="text-gradient-neon">
-                Instagram Bios
-              </span>
+              Trending <span className="text-gradient-neon">Instagram Bios</span>
             </h2>
 
             <p className="mt-3 text-sm text-zinc-400 max-w-xl">
-              Hand-picked attitude bios, VIP bios and Instagram
-              stylish bio lines — tap to copy.
+              Hand-picked attitude bios, VIP bios and Instagram stylish bio lines — tap to copy.
             </p>
           </div>
         </div>
@@ -97,10 +82,9 @@ const TrendingBios: React.FC = () => {
                   className="w-8 h-8 rounded-full hover:bg-white/10 flex items-center justify-center transition-colors"
                 >
                   <Heart
-                    className={`w-4 h-4 transition-colors ${saved.has(i)
-                      ? "text-fuchsia-400 fill-fuchsia-400"
-                      : "text-zinc-400"
-                      }`}
+                    className={`w-4 h-4 transition-colors ${
+                      saved.has(i) ? "text-fuchsia-400 fill-fuchsia-400" : "text-zinc-400"
+                    }`}
                   />
                 </button>
               </div>
@@ -110,9 +94,7 @@ const TrendingBios: React.FC = () => {
               </p>
 
               <div className="mt-5 flex items-center justify-between">
-                <span className="text-[10px] text-zinc-500">
-                  {b.keyword}
-                </span>
+                <span className="text-[10px] text-zinc-500">{b.keyword}</span>
 
                 <button
                   data-testid={`bio-copy-${i}`}
@@ -143,7 +125,7 @@ const TrendingBios: React.FC = () => {
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default TrendingBios
+export default TrendingBios;

@@ -1,27 +1,17 @@
-"use client"
+"use client";
 
-import * as React from "react"
-import { motion } from "framer-motion"
-import { Search, Sparkles, ArrowRight } from "lucide-react"
-import Marquee from "react-fast-marquee"
-import { HERO_CHIPS } from "@/data/content"
-import Image from "next/image"
+import * as React from "react";
+import { motion } from "framer-motion";
+import { Sparkles } from "lucide-react";
+import Marquee from "react-fast-marquee";
+import { HERO_CHIPS } from "@/data/content";
+import Image from "next/image";
 
 const Hero: React.FC = () => {
-
-
-
-
   return (
-    <section
-      data-testid="hero-section"
-      className="relative pt-28 sm:pt-36 pb-20 overflow-hidden"
-    >
+    <section data-testid="hero-section" className="relative pt-28 sm:pt-36 pb-20 overflow-hidden">
       {/* Background glow */}
-      <div
-        className="absolute inset-0 bg-neon-radial pointer-events-none"
-        aria-hidden="true"
-      />
+      <div className="absolute inset-0 bg-neon-radial pointer-events-none" aria-hidden="true" />
       <div
         className="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-fuchsia-500/10 blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -37,13 +27,7 @@ const Hero: React.FC = () => {
             ease: "easeInOut",
           }}
         >
-          <Image
-            src="/logo/bs-logo.png"
-            alt="BiosStyle Logo"
-            width={200}
-            height={200}
-            priority
-          />
+          <Image src="/logo/bs-logo.png" alt="BiosStyle Logo" width={200} height={200} priority />
         </motion.div>
       </div>
 
@@ -61,9 +45,7 @@ const Hero: React.FC = () => {
           <div className="w-8 h-8 rounded-full bg-neon-gradient" />
           <div>
             <div className="text-xs font-semibold">@aesthetic.aura</div>
-            <div className="text-[10px] text-zinc-400">
-              ✨ Sun-kissed soul
-            </div>
+            <div className="text-[10px] text-zinc-400">✨ Sun-kissed soul</div>
           </div>
         </div>
       </motion.div>
@@ -109,24 +91,14 @@ const Hero: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.15 }}
           className="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto"
         >
-          Explore trending{" "}
-          <span className="text-zinc-200">Instagram bio for boys</span>,{" "}
-          <span className="text-zinc-200">Instagram bio for girls</span>,
-          aesthetic captions, stylish usernames, Instagram fonts, and viral
-          copy-paste ideas.
+          Explore trending <span className="text-zinc-200">Instagram bio for boys</span>,{" "}
+          <span className="text-zinc-200">Instagram bio for girls</span>, aesthetic captions,
+          stylish usernames, Instagram fonts, and viral copy-paste ideas.
         </motion.p>
-
-        
 
         {/* Trending chips */}
         <div className="mt-10 -mx-4">
-          <Marquee
-            gradient
-            gradientColor="#0a0a0a"
-            gradientWidth={80}
-            speed={35}
-            pauseOnHover
-          >
+          <Marquee gradient gradientColor="#0a0a0a" gradientWidth={80} speed={35} pauseOnHover>
             {HERO_CHIPS.map((c, i: number) => (
               <span
                 key={i}
@@ -140,7 +112,7 @@ const Hero: React.FC = () => {
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default Hero
+export default Hero;

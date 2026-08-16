@@ -47,9 +47,13 @@ export const pageData: DPGalleryPageData = {
     category: [
       item.label.toLowerCase().includes("minimal") ? "minimal" : "",
       item.label.toLowerCase().includes("sunset") ? "sunset" : "",
-      item.label.toLowerCase().includes("luxury") || item.label.toLowerCase().includes("gold") ? "luxury" : "",
+      item.label.toLowerCase().includes("luxury") || item.label.toLowerCase().includes("gold")
+        ? "luxury"
+        : "",
       item.label.toLowerCase().includes("vintage") ? "vintage" : "",
-      item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("city") ? "neon" : "",
+      item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("city")
+        ? "neon"
+        : "",
     ].filter(Boolean),
     isNew: index < 3,
     isTrending: index === 0 || index === 2,
@@ -94,10 +98,30 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   relatedPages: [
-    { href: "/dp/instagram-dp-for-girls", title: "Instagram DP for Girls", emoji: "🌸", description: "Cute and stylish girls DPs" },
-    { href: "/dp/best-dp-for-instagram-for-girls", title: "Best DP for Girls", emoji: "✨", description: "Top curated girl profile pictures" },
-    { href: "/dp/instagram-cute-dp", title: "Cute Instagram DP", emoji: "🧸", description: "Pastel and sweet cute DPs" },
-    { href: "/bios/instagram-stylish-bio", title: "Stylish Bio for Instagram", emoji: "💎", description: "Matching stylish bios" },
+    {
+      href: "/dp/instagram-dp-for-girls",
+      title: "Instagram DP for Girls",
+      emoji: "🌸",
+      description: "Cute and stylish girls DPs",
+    },
+    {
+      href: "/dp/best-dp-for-instagram-for-girls",
+      title: "Best DP for Girls",
+      emoji: "✨",
+      description: "Top curated girl profile pictures",
+    },
+    {
+      href: "/dp/instagram-cute-dp",
+      title: "Cute Instagram DP",
+      emoji: "🧸",
+      description: "Pastel and sweet cute DPs",
+    },
+    {
+      href: "/bios/instagram-stylish-bio",
+      title: "Stylish Bio for Instagram",
+      emoji: "💎",
+      description: "Matching stylish bios",
+    },
   ],
   seoIntro: {
     title: "Why an Aesthetic DP Transforms Your Instagram Profile",

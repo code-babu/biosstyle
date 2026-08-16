@@ -1,37 +1,31 @@
-import * as React from "react"
-import { motion } from "framer-motion"
-import { Download, ImageIcon } from "lucide-react"
-import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/data/dpallery"
+import * as React from "react";
+import { motion } from "framer-motion";
+import { Download, ImageIcon } from "lucide-react";
+import Image from "next/image";
+import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/data/dpallery";
 
-const compareDpItems = (a: { url: string }, b: { url: string }) =>
-  a.url.localeCompare(b.url)
+const compareDpItems = (a: { url: string }, b: { url: string }) => a.url.localeCompare(b.url);
 
 const DPGallery: React.FC = () => {
   const galleryItems = React.useMemo(
     () => [...COUPLE_DP, ...INSTA_DP_FOR_GIRLS].sort(compareDpItems),
     []
-  )
+  );
 
   return (
-    <section
-      data-testid="dp-gallery"
-      className="relative py-16 sm:py-20 lg:py-28"
-    >
+    <section data-testid="dp-gallery" className="relative py-16 sm:py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-pink-400 mb-3">
-              Pinterest style
-            </p>
+            <p className="text-xs uppercase tracking-[0.2em] text-pink-400 mb-3">Pinterest style</p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-              Trending{" "}
-              <span className="text-gradient-neon">Instagram DP Ideas</span>
+              Trending <span className="text-gradient-neon">Instagram DP Ideas</span>
             </h2>
 
             <p className="mt-3 text-sm text-zinc-400 max-w-xl">
-              Aesthetic dp for Instagram, couple dp, anime dp, black dp & soft
-              girl dp — saved by 12k+ creators.
+              Aesthetic dp for Instagram, couple dp, anime dp, black dp & soft girl dp — saved by
+              12k+ creators.
             </p>
           </div>
         </div>
@@ -47,14 +41,13 @@ const DPGallery: React.FC = () => {
               className="mb-4 break-inside-avoid"
               data-testid={`dp-card-${i}`}
             >
-              <div
-                className={`group relative ${g.h} rounded-2xl overflow-hidden bg-zinc-900`}
-              >
-                <img
+              <div className={`group relative ${g.h} rounded-2xl overflow-hidden bg-zinc-900`}>
+                <Image
                   src={g.url}
                   alt={`${g.label} - ${g.keyword}`}
-                  loading="lazy"
-                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.06] transition-transform duration-500"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover group-hover:scale-[1.06] transition-transform duration-500"
                 />
 
                 <div
@@ -65,9 +58,7 @@ const DPGallery: React.FC = () => {
                 <div className="absolute inset-x-0 bottom-0 p-4 flex items-end justify-between">
                   <div>
                     <div className="text-xs text-zinc-300/80">{g.keyword}</div>
-                    <div className="font-display font-semibold text-base text-white">
-                      {g.label}
-                    </div>
+                    <div className="font-display font-semibold text-base text-white">{g.label}</div>
                   </div>
 
                   <button
@@ -88,7 +79,7 @@ const DPGallery: React.FC = () => {
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default DPGallery
+export default DPGallery;

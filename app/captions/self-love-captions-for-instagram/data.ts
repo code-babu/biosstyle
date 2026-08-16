@@ -1,10 +1,4 @@
-import {
-  selfLoveCaptions,
-  captionCategories,
-  mainPageSEO,
-  mainFAQs,
-  internalLinks,
-} from "@/data/Selflovedata";
+import { selfLoveCaptions, captionCategories, mainFAQs, internalLinks } from "@/data/Selflovedata";
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {

@@ -38,23 +38,25 @@ const categoryAccentMap: Record<string, AccentColor> = {
   "Hindi Songs": "pink",
 };
 
-const categories: ContentCategory[] = AESTHETIC_CATEGORIES.filter((c) => c.key !== "All").map((cat) => ({
-  id: cat.key.toLowerCase().replace(/\s+/g, "-"),
-  title: cat.label,
-  emoji: cat.emoji,
-  description: cat.description,
-  accent: categoryAccentMap[cat.key] || "purple",
-  items: AESTHETIC_CAPTIONS.filter((c) => c.category === cat.key).map((item) => ({
-    id: `aes-${item.id}`,
-    text: item.text,
-    translation: item.translation,
-    category: item.category.toLowerCase(),
-    vibe: item.vibe,
-    isOneWord: item.isOneWord,
-    isShort: item.isShort,
-    language: item.language,
-  })),
-}));
+const categories: ContentCategory[] = AESTHETIC_CATEGORIES.filter((c) => c.key !== "All").map(
+  (cat) => ({
+    id: cat.key.toLowerCase().replace(/\s+/g, "-"),
+    title: cat.label,
+    emoji: cat.emoji,
+    description: cat.description,
+    accent: categoryAccentMap[cat.key] || "purple",
+    items: AESTHETIC_CAPTIONS.filter((c) => c.category === cat.key).map((item) => ({
+      id: `aes-${item.id}`,
+      text: item.text,
+      translation: item.translation,
+      category: item.category.toLowerCase(),
+      vibe: item.vibe,
+      isOneWord: item.isOneWord,
+      isShort: item.isShort,
+      language: item.language,
+    })),
+  })
+);
 
 export const pageData: CollectionPageData = {
   meta: pageMetadata,

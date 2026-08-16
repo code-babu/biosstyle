@@ -87,10 +87,30 @@ export const pageData: CollectionPageData = {
     answer: f.a,
   })),
   relatedPages: [
-    { href: "/bios/quotes-in-hindi-for-instagram-bio", title: "Quotes in Hindi for Bio", emoji: "✨", description: "Inspirational and motivational Hindi quotes." },
-    { href: "/bios/sad-bio-instagram-in-hindi", title: "Sad Bio in Hindi", emoji: "🥀", description: "Heartbroken and emotional Hindi bios." },
-    { href: "/bios/instagram-bio-for-boys", title: "Bio for Boys", emoji: "👑", description: "Cool and stylish bios for boys." },
-    { href: "/bios/instagram-bio-for-girls", title: "Bio for Girls", emoji: "👸", description: "Cute and attitude bios for girls." },
+    {
+      href: "/bios/quotes-in-hindi-for-instagram-bio",
+      title: "Quotes in Hindi for Bio",
+      emoji: "✨",
+      description: "Inspirational and motivational Hindi quotes.",
+    },
+    {
+      href: "/bios/sad-bio-instagram-in-hindi",
+      title: "Sad Bio in Hindi",
+      emoji: "🥀",
+      description: "Heartbroken and emotional Hindi bios.",
+    },
+    {
+      href: "/bios/instagram-bio-for-boys",
+      title: "Bio for Boys",
+      emoji: "👑",
+      description: "Cool and stylish bios for boys.",
+    },
+    {
+      href: "/bios/instagram-bio-for-girls",
+      title: "Bio for Girls",
+      emoji: "👸",
+      description: "Cute and attitude bios for girls.",
+    },
   ],
   seoIntro: {
     title: "Best Hindi Shayari for Instagram Bios & Profiles",

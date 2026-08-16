@@ -14,7 +14,10 @@ interface PageHeroProps {
   ctaLabel?: string;
 }
 
-const badgeAccentStyles: Record<AccentColor, { border: string; bg: string; dot: string; text: string; shadow: string }> = {
+const badgeAccentStyles: Record<
+  AccentColor,
+  { border: string; bg: string; dot: string; text: string; shadow: string }
+> = {
   pink: {
     border: "border-fuchsia-500/30",
     bg: "bg-fuchsia-500/10",
@@ -80,7 +83,13 @@ export const PageHero: React.FC<PageHeroProps> = ({
       />
 
       {/* Pill Badge */}
-      <div className={cn("mb-5 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 backdrop-blur-md", styles.border, styles.bg)}>
+      <div
+        className={cn(
+          "mb-5 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 backdrop-blur-md",
+          styles.border,
+          styles.bg
+        )}
+      >
         <span className={cn("h-2 w-2 rounded-full animate-pulse", styles.dot)} />
         <span className={cn("text-xs font-bold tracking-wide uppercase font-sans", styles.text)}>
           {badge}

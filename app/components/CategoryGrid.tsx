@@ -1,17 +1,14 @@
-"use client"
+"use client";
 
-import * as React from "react"
-import { motion } from "framer-motion"
-import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
-import { CATEGORIES } from "@/data/content"
+import * as React from "react";
+import { motion } from "framer-motion";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { CATEGORIES } from "@/data/content";
 
 const CategoryGrid: React.FC = () => {
   return (
-    <section
-      data-testid="category-grid"
-      className="relative py-16 sm:py-20 lg:py-28"
-    >
+    <section data-testid="category-grid" className="relative py-16 sm:py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
           <div>
@@ -20,22 +17,18 @@ const CategoryGrid: React.FC = () => {
             </p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
-              Everything for your{" "}
-              <span className="text-gradient-neon">
-                Instagram aesthetic
-              </span>
+              Everything for your <span className="text-gradient-neon">Instagram aesthetic</span>
             </h2>
           </div>
 
           <p className="text-sm text-zinc-400 max-w-sm">
-            From attitude bios for boys to aesthetic captions and stylish
-            usernames — pick a vibe.
+            From attitude bios for boys to aesthetic captions and stylish usernames — pick a vibe.
           </p>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
           {CATEGORIES.map((c, i: number) => {
-            const Icon = c.icon
+            const Icon = c.icon;
 
             return (
               <motion.div
@@ -59,10 +52,7 @@ const CategoryGrid: React.FC = () => {
                     <div
                       className={`w-11 h-11 rounded-xl bg-gradient-to-br ${c.gradient} flex items-center justify-center shadow-lg`}
                     >
-                      <Icon
-                        className="w-5 h-5 text-white"
-                        strokeWidth={2.25}
-                      />
+                      <Icon className="w-5 h-5 text-white" strokeWidth={2.25} />
                     </div>
                     {/* 
                     <span className="text-[10px] uppercase tracking-wider text-zinc-500 glass px-2 py-1 rounded-full">
@@ -81,12 +71,12 @@ const CategoryGrid: React.FC = () => {
                   <ArrowUpRight className="relative mt-5 w-5 h-5 text-zinc-500 group-hover:text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
                 </Link>
               </motion.div>
-            )
+            );
           })}
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default CategoryGrid
+export default CategoryGrid;

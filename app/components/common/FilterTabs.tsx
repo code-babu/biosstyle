@@ -21,11 +21,15 @@ interface FilterTabsProps {
 
 const tabActiveStyles: Record<AccentColor, string> = {
   pink: "bg-gradient-to-r from-[#ff4fd8] to-[#8b5cf6] text-white shadow-[0_0_20px_rgba(255,79,216,0.4)] border-transparent",
-  purple: "bg-gradient-to-r from-[#8b5cf6] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(139,92,246,0.4)] border-transparent",
+  purple:
+    "bg-gradient-to-r from-[#8b5cf6] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(139,92,246,0.4)] border-transparent",
   cyan: "bg-gradient-to-r from-[#06b6d4] to-[#8b5cf6] text-white shadow-[0_0_20px_rgba(6,182,212,0.4)] border-transparent",
-  mixed: "bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(255,79,216,0.4)] border-transparent",
-  amber: "bg-gradient-to-r from-[#f59e0b] to-[#ec4899] text-white shadow-[0_0_20px_rgba(245,158,11,0.4)] border-transparent",
-  emerald: "bg-gradient-to-r from-[#10b981] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(16,185,129,0.4)] border-transparent",
+  mixed:
+    "bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(255,79,216,0.4)] border-transparent",
+  amber:
+    "bg-gradient-to-r from-[#f59e0b] to-[#ec4899] text-white shadow-[0_0_20px_rgba(245,158,11,0.4)] border-transparent",
+  emerald:
+    "bg-gradient-to-r from-[#10b981] to-[#06b6d4] text-white shadow-[0_0_20px_rgba(16,185,129,0.4)] border-transparent",
 };
 
 export const FilterTabs: React.FC<FilterTabsProps> = ({
