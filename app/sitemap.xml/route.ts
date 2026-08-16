@@ -1,4 +1,3 @@
-import { NAV_LINKS } from "@/lib/siteContent";
 import {
   COUPLE_DP,
   INSTA_DP_FOR_GIRLS,
@@ -11,6 +10,83 @@ import {
 
 const SITE_URL = "https://www.biosstyle.com";
 const DEFAULT_PAGE_IMAGE = "/og-image/biosstyle-og-image.webp";
+
+interface SitemapRoute {
+  path: string;
+  changefreq: "daily" | "weekly" | "monthly";
+  priority: number;
+}
+
+const ALL_ROUTES: SitemapRoute[] = [
+  // ── Core / Hub Routes ──
+  { path: "", changefreq: "daily", priority: 1.0 },
+  { path: "/bios", changefreq: "daily", priority: 0.9 },
+  { path: "/captions", changefreq: "daily", priority: 0.9 },
+  { path: "/usernames", changefreq: "daily", priority: 0.9 },
+  { path: "/dp", changefreq: "daily", priority: 0.9 },
+  { path: "/search", changefreq: "daily", priority: 0.8 },
+
+  // ── Bios Sub-Pages (10 routes) ──
+  { path: "/bios/instagram-bio-for-girls", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-for-boys", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-for-boys-attitude", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-for-girls-attitude", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-shayari-hindi", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/instagram-stylish-bio", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/nepali-bio-for-instagram", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/quotes-in-hindi-for-instagram-bio", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/sad-bio-instagram-in-hindi", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/swag-attitude-bio-for-instagram-for-girl", changefreq: "weekly", priority: 0.8 },
+
+  // ── Captions Sub-Pages (10 routes) ──
+  { path: "/captions/aesthetic-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
+  { path: "/captions/hashtag-caption-for-instagram", changefreq: "weekly", priority: 0.8 },
+  { path: "/captions/instagram-captions-for-couples", changefreq: "weekly", priority: 0.85 },
+  { path: "/captions/instagram-captions-for-girls", changefreq: "weekly", priority: 0.85 },
+  { path: "/captions/instagram-captions-for-girls-attitude", changefreq: "weekly", priority: 0.85 },
+  {
+    path: "/captions/instagram-captions-for-girls-traditional",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+  { path: "/captions/nature-captions-for-instagram", changefreq: "weekly", priority: 0.8 },
+  { path: "/captions/self-love-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
+  {
+    path: "/captions/self-love-captions-for-instagram-for-girl",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+  {
+    path: "/captions/self-love-captions-in-hindi-for-instagram",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+
+  // ── Usernames Sub-Pages (7 routes) ──
+  { path: "/usernames/aesthetic-instagram-usernames", changefreq: "weekly", priority: 0.85 },
+  { path: "/usernames/attitude-instagram-usernames", changefreq: "weekly", priority: 0.85 },
+  { path: "/usernames/instagram-username-for-girls", changefreq: "weekly", priority: 0.85 },
+  { path: "/usernames/instagram-usernames-for-boys", changefreq: "weekly", priority: 0.85 },
+  { path: "/usernames/sad-instagram-usernames", changefreq: "weekly", priority: 0.8 },
+  { path: "/usernames/stylish-instagram-usernames", changefreq: "weekly", priority: 0.85 },
+  { path: "/usernames/unique-instagram-usernames", changefreq: "weekly", priority: 0.85 },
+
+  // ── DP Sub-Pages (8 routes) ──
+  { path: "/dp/aesthetic-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/best-dp-for-instagram-for-girls", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/couple-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/instagram-cute-dp", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/instagram-dp-for-girls", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/instagram-hijab-dp", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/love-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/sad-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
+
+  // ── Info / Legal Routes (4 routes) ──
+  { path: "/about", changefreq: "monthly", priority: 0.5 },
+  { path: "/contact", changefreq: "monthly", priority: 0.5 },
+  { path: "/privacy-policy", changefreq: "monthly", priority: 0.3 },
+  { path: "/terms-and-conditions", changefreq: "monthly", priority: 0.3 },
+];
 
 const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {
   "/dp/aesthetic-dp-for-instagram": AESTHETIC_DP_FOR_INSTAGRAM.map((img) => ({
@@ -55,131 +131,7 @@ const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: stri
   })),
 };
 
-const BIOSCATEGORIES = [
-  {
-    href: "/bios/instagram-bio-for-girls",
-  },
-  {
-    href: "/bios/instagram-bio-for-boys",
-  },
-  {
-    href: "/bios/instagram-bio-for-boys-attitude",
-  },
-  {
-    href: "/bios/instagram-bio-for-girls-attitude",
-  },
-  {
-    href: "/bios/instagram-bio-shayari-hindi",
-  },
-  {
-    href: "/bios/nepali-bio-for-instagram",
-  },
-  {
-    href: "/bios/instagram-stylish-bio",
-  },
-  {
-    href: "/bios/quotes-in-hindi-for-instagram-bio",
-  },
-  {
-    href: "/bios/sad-bio-instagram-in-hindi",
-  },
-  {
-    href: "/bios/swag-attitude-bio-for-instagram-for-girl",
-  },
-];
-
-const CAPTIONSCATEGORIES = [
-  {
-    href: "/captions/instagram-captions-for-girls",
-  },
-  {
-    href: "/captions/instagram-captions-for-girls-attitude",
-  },
-  {
-    href: "/captions/instagram-captions-for-girls-traditional",
-  },
-  {
-    href: "/captions/self-love-captions-for-instagram",
-  },
-  {
-    href: "/captions/self-love-captions-for-instagram-for-girl",
-  },
-  {
-    href: "/captions/self-love-captions-in-hindi-for-instagram",
-  },
-  {
-    href: "/captions/hashtag-caption-for-instagram",
-  },
-  {
-    href: "/captions/aesthetic-captions-for-instagram",
-  },
-  {
-    href: "/captions/nature-captions-for-instagram",
-  },
-  {
-    href: "/captions/instagram-captions-for-couples",
-  },
-];
-
-const DP_CATEGORIES = [
-  {
-    href: "/dp/aesthetic-dp-for-instagram",
-  },
-  {
-    href: "/dp/best-dp-for-instagram-for-girls",
-  },
-  {
-    href: "/dp/couple-dp-for-instagram",
-  },
-  {
-    href: "/dp/instagram-cute-dp",
-  },
-  {
-    href: "/dp/instagram-dp-for-girls",
-  },
-  {
-    href: "/dp/instagram-hijab-dp",
-  },
-  {
-    href: "/dp/love-dp-for-instagram",
-  },
-  {
-    href: "/dp/sad-dp-for-instagram",
-  },
-];
-
-const USERNAME_CATEGORIES = [
-  {
-    href: "/usernames/instagram-username-for-girls",
-  },
-  {
-    href: "/usernames/instagram-usernames-for-boys",
-  },
-  {
-    href: "/usernames/aesthetic-instagram-usernames",
-  },
-  {
-    href: "/usernames/attitude-instagram-usernames",
-  },
-  {
-    href: "/usernames/stylish-instagram-usernames",
-  },
-  {
-    href: "/usernames/unique-instagram-usernames",
-  },
-  {
-    href: "/usernames/sad-instagram-usernames",
-  },
-];
-
-const Pages = [
-  { href: "/contact" },
-  { href: "/about" },
-  { href: "/privacy-policy" },
-  { href: "/terms-and-conditions" },
-];
-
-function escapeXml(unsafe: string) {
+function escapeXml(unsafe: string): string {
   return unsafe
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
@@ -188,51 +140,49 @@ function escapeXml(unsafe: string) {
     .replace(/'/g, "&apos;");
 }
 
-export async function GET() {
-  const urls = new Set<string>();
-  urls.add(`${SITE_URL}/`);
+export async function GET(): Promise<Response> {
+  const lastmod = new Date().toISOString().split("T")[0]; // YYYY-MM-DD standard format
 
-  Pages.forEach((p: { href: string }) => urls.add(`${SITE_URL}${p.href}`));
-  NAV_LINKS.forEach((l: { href: string }) => urls.add(`${SITE_URL}${l.href}`));
-  BIOSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
-  CAPTIONSCATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
-  DP_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
-  USERNAME_CATEGORIES.forEach((c: { href: string }) => urls.add(`${SITE_URL}${c.href}`));
+  let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
+  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
 
-  let xml = `<?xml version="1.0" encoding="UTF-8"?>`;
-  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">`;
-
-  for (const url of urls) {
-    const path = url.replace(SITE_URL, "");
-    const pageImages = DP_PAGE_IMAGES[path] || [
+  for (const route of ALL_ROUTES) {
+    const fullUrl = `${SITE_URL}${route.path}`;
+    const pageImages = DP_PAGE_IMAGES[route.path] || [
       {
         url: DEFAULT_PAGE_IMAGE,
-        caption: `BiosStyle image for ${path || "/"} page`,
-        title: "BiosStyle page image",
+        caption: `BiosStyle Instagram Bio & Captions — ${route.path ? route.path.replace(/^\//, "").replace(/-/g, " ") : "Home"}`,
+        title: "BiosStyle — Instagram Bios, Captions, Usernames & DP",
       },
     ];
 
-    xml += `<url>`;
-    xml += `<loc>${url}</loc>`;
-    xml += `<lastmod>${new Date().toISOString()}</lastmod>`;
+    xml += `  <url>\n`;
+    xml += `    <loc>${fullUrl}</loc>\n`;
+    xml += `    <lastmod>${lastmod}</lastmod>\n`;
+    xml += `    <changefreq>${route.changefreq}</changefreq>\n`;
+    xml += `    <priority>${route.priority.toFixed(2)}</priority>\n`;
 
     for (const pageImage of pageImages) {
-      xml += `<image:image>`;
-      xml += `<image:loc>${escapeXml(`${SITE_URL}${pageImage.url}`)}</image:loc>`;
-      xml += `<image:caption>${escapeXml(pageImage.caption)}</image:caption>`;
-      xml += `<image:title>${escapeXml(pageImage.title)}</image:title>`;
-      xml += `</image:image>`;
+      const imgUrl = pageImage.url.startsWith("http")
+        ? pageImage.url
+        : `${SITE_URL}${pageImage.url.startsWith("/") ? "" : "/"}${pageImage.url}`;
+
+      xml += `    <image:image>\n`;
+      xml += `      <image:loc>${escapeXml(imgUrl)}</image:loc>\n`;
+      xml += `      <image:caption>${escapeXml(pageImage.caption)}</image:caption>\n`;
+      xml += `      <image:title>${escapeXml(pageImage.title)}</image:title>\n`;
+      xml += `    </image:image>\n`;
     }
 
-    xml += `</url>`;
+    xml += `  </url>\n`;
   }
 
   xml += `</urlset>`;
 
   return new Response(xml, {
     headers: {
-      "Content-Type": "application/xml",
-      "Cache-Control": "s-maxage=3600, stale-while-revalidate=86400",
+      "Content-Type": "application/xml; charset=utf-8",
+      "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400",
     },
   });
 }
