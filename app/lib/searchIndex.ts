@@ -6,7 +6,7 @@ import {
   SAD_DP_FOR_INSTAGRAM,
   INSTAGRAM_CUTE_DP,
   LOVE_DP_FOR_INSTAGRAM,
-} from "@/data/dpallery";
+} from "@/dp/data";
 
 export interface SearchResultItem {
   id: string;

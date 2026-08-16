@@ -1,3 +1,665 @@
+export const heroContent = {
+  badge: "300+ Bios · Updated 2026",
+  heading: "Instagram Bio for Boys",
+  subheading:
+    "The most complete collection of stylish, attitude-packed, and impressive Instagram bios for boys — copy, paste, dominate.",
+  stats: [
+    { value: "300+", label: "Unique Bios" },
+    { value: "15+", label: "Categories" },
+    { value: "2026", label: "Fresh & Updated" },
+  ],
+};
+
+export type BioCategory = {
+  id: string;
+  title: string; // used in H2/H3      — keyword-rich
+  description: string; // 1-2 lines for intro text — keyword placement
+  emoji: string;
+  accent: "pink" | "purple" | "cyan" | "mixed";
+  bios: BioEntry[];
+};
+
+export type BioEntry = {
+  id: string;
+  text: string;
+  tags: string[];
+  lang?: "en" | "hi" | "pa" | "mr" | "gu";
+  emoji?: boolean;
+};
+
+export const attitudeBios: BioCategory = {
+  id: "attitude",
+  title: "Attitude Bio for Instagram Boys",
+  description:
+    "These attitude Instagram bios for boys say exactly what you are — no apologies, no filters. Pick one that matches your energy.",
+  emoji: "🔥",
+  accent: "pink",
+  bios: [
+    {
+      id: "att-01",
+      text: "I don't follow trends. I set them. 👑",
+      tags: ["attitude", "cool", "short"],
+    },
+    {
+      id: "att-02",
+      text: "Born to express, not to impress. 🖤",
+      tags: ["attitude", "savage"],
+    },
+    {
+      id: "att-03",
+      text: "My silence is my attitude. Deal with it.",
+      tags: ["attitude", "savage"],
+    },
+    {
+      id: "att-04",
+      text: "I'm not anti-social. I'm selectively social. 😏",
+      tags: ["attitude", "cool"],
+    },
+    {
+      id: "att-05",
+      text: "Lions don't lose sleep over the opinions of sheep. 🦁",
+      tags: ["attitude", "motivational"],
+    },
+    {
+      id: "att-06",
+      text: "Too busy levelling up to look back. ⚡",
+      tags: ["attitude", "motivational"],
+    },
+    {
+      id: "att-07",
+      text: "I hustle in silence. Let success make the noise. 💰",
+      tags: ["attitude", "swag"],
+    },
+    {
+      id: "att-08",
+      text: "Underestimate me. That'll be fun. 😈",
+      tags: ["attitude", "savage"],
+    },
+    {
+      id: "att-09",
+      text: "My vibe is too exclusive for everyone to understand. ✨",
+      tags: ["attitude", "vip"],
+    },
+    {
+      id: "att-10",
+      text: "I know my worth. No discount. 💎",
+      tags: ["attitude", "vip"],
+    },
+    {
+      id: "att-11",
+      text: "Rare breed. Limited edition. Not for everyone. 🔒",
+      tags: ["attitude", "vip"],
+    },
+    {
+      id: "att-12",
+      text: "Walking like I own the place — because I do. 👟",
+      tags: ["attitude", "swag"],
+    },
+  ],
+};
+
+export const stylishBios: BioCategory = {
+  id: "stylish",
+  title: "Stylish Instagram Bio for Boys with Font",
+  description:
+    "Level up your profile with a stylish Instagram bio for boys that stands out in every font and every mood.",
+  emoji: "✨",
+  accent: "purple",
+  bios: [
+    {
+      id: "sty-01",
+      text: "𝓗𝓾𝓼𝓽𝓵𝓮 𝓲𝓷 𝓼𝓲𝓵𝓮𝓷𝓬𝓮 💜",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-02",
+      text: "ᴠɪᴘ ᴍɪɴᴅꜱᴇᴛ ᴏɴʟʏ 👑",
+      tags: ["stylish", "font", "vip"],
+    },
+    {
+      id: "sty-03",
+      text: "𝕯𝖗𝖊𝖆𝖒𝖊𝖗 | 𝕯𝖔𝖊𝖗 | 𝕯𝖔𝖒𝖎𝖓𝖆𝖙𝖔𝖗 ⚡",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-04",
+      text: "ꜱᴛᴀʀꜱ ᴄᴀɴ'ᴛ ꜱʜɪɴᴇ ᴡɪᴛʜᴏᴜᴛ ᴅᴀʀᴋɴᴇꜱꜱ 🌌",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-05",
+      text: "𝐅𝐞𝐚𝐫 𝐧𝐨𝐭𝐡𝐢𝐧𝐠. 𝐂𝐫𝐞𝐚𝐭𝐞 𝐞𝐯𝐞𝐫𝐲𝐭𝐡𝐢𝐧𝐠. 🎯",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-06",
+      text: "𝘊𝘩𝘢𝘴𝘪𝘯𝘨 𝘨𝘳𝘦𝘢𝘵𝘯𝘦𝘴𝘴 𝘸𝘩𝘪𝘭𝘦 𝘵𝘩𝘦𝘺 𝘴𝘭𝘦𝘦𝘱 💤",
+      tags: ["stylish", "font", "motivational"],
+    },
+    {
+      id: "sty-07",
+      text: "𝓜𝓪𝓭𝓮 𝓯𝓻𝓸𝓶 𝓼𝓽𝓪𝓻𝓭𝓾𝓼𝓽 ✨",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-08",
+      text: "ʙʀᴏᴋᴇɴ ᴄʀᴀʏᴏɴs ꜱᴛɪʟʟ ᴄᴏʟᴏᴜʀ 🎨",
+      tags: ["stylish", "font", "broken"],
+    },
+    {
+      id: "sty-09",
+      text: "𝕷𝖎𝖛𝖎𝖓𝖌 𝖒𝖞 𝖘𝖙𝖔𝖗𝖞 𝖔𝖓 𝖒𝖞 𝖙𝖊𝖗𝖒𝖘 🖤",
+      tags: ["stylish", "font"],
+    },
+    {
+      id: "sty-10",
+      text: "𝐁𝐨𝐫𝐧 𝐭𝐨 𝐬𝐭𝐚𝐧𝐝 𝐨𝐮𝐭 👁️",
+      tags: ["stylish", "font", "short"],
+    },
+    {
+      id: "sty-11",
+      text: "Instagram VIP ✅ | Not for sale 💎 | Original since birth",
+      tags: ["stylish", "vip"],
+    },
+    {
+      id: "sty-12",
+      text: "𝓡𝓮𝓪𝓵 𝓸𝓷𝓮𝓼 𝓭𝓸𝓷'𝓽 𝓷𝓮𝓮𝓭 𝓪𝓹𝓹𝓻𝓸𝓿𝓪𝓵. 🔥",
+      tags: ["stylish", "font", "attitude"],
+    },
+  ],
+};
+
+export const twoLineBios: BioCategory = {
+  id: "two-line",
+  title: "2 Line Bio for Instagram for Boys",
+  description:
+    "Short on space, big on impact. These 2 line bios for Instagram for boys pack a punch in just two lines.",
+  emoji: "⚡",
+  accent: "cyan",
+  bios: [
+    {
+      id: "2l-01",
+      text: "Chasing dreams, not people.\nFuture belongs to those who believe. 🌠",
+      tags: ["2line", "motivational"],
+    },
+    {
+      id: "2l-02",
+      text: "Not perfect but original.\nJust a boy with big dreams. 🎯",
+      tags: ["2line", "simple"],
+    },
+    {
+      id: "2l-03",
+      text: "Silent moves, loud results.\nWatch me. 👀",
+      tags: ["2line", "attitude"],
+    },
+    {
+      id: "2l-04",
+      text: "Too real for fake people.\nToo rare for ordinary life. 💫",
+      tags: ["2line", "attitude"],
+    },
+    {
+      id: "2l-05",
+      text: "Creating the life I used to dream about.\nOne day at a time. 🌅",
+      tags: ["2line", "motivational"],
+    },
+    {
+      id: "2l-06",
+      text: "Single and not looking.\nBusy building an empire. 👑",
+      tags: ["2line", "single", "attitude"],
+    },
+    {
+      id: "2l-07",
+      text: "Work hard, stay humble, glow different.\nBorn to win. 🏆",
+      tags: ["2line", "motivational"],
+    },
+    {
+      id: "2l-08",
+      text: "They called it a phase.\nI called it a lifestyle. 🖤",
+      tags: ["2line", "attitude", "swag"],
+    },
+    {
+      id: "2l-09",
+      text: "Self-made. Self-paid. Self-motivated.\nNo cap. 💪",
+      tags: ["2line", "swag"],
+    },
+    {
+      id: "2l-10",
+      text: "Less talking, more doing.\nThe grind never stops. ⚙️",
+      tags: ["2line", "motivational"],
+    },
+  ],
+};
+
+export const swagBios: BioCategory = {
+  id: "swag",
+  title: "Swag & Cool Bio for Instagram Boys",
+  description:
+    "Turn heads with a swag bio for Instagram that reflects your cool, no-filter personality.",
+  emoji: "😎",
+  accent: "mixed",
+  bios: [
+    {
+      id: "swg-01",
+      text: "Drip or drown. 💧 Zero regrets.",
+      tags: ["swag", "cool"],
+    },
+    {
+      id: "swg-02",
+      text: "Ice in my veins, fire in my soul. 🧊🔥",
+      tags: ["swag", "cool"],
+    },
+    {
+      id: "swg-03",
+      text: "Paid, made and unbothered. 💸",
+      tags: ["swag"],
+    },
+    {
+      id: "swg-04",
+      text: "Fresh cut. Fresh fit. Fresh mindset. ✂️",
+      tags: ["swag", "cool"],
+    },
+    {
+      id: "swg-05",
+      text: "On my worst day I still look good. 😤",
+      tags: ["swag", "attitude"],
+    },
+    {
+      id: "swg-06",
+      text: "Living my story, not your expectation. 🎬",
+      tags: ["swag", "cool"],
+    },
+    {
+      id: "swg-07",
+      text: "Savage by nature. Gentleman by choice. 🎩",
+      tags: ["swag", "savage"],
+    },
+    {
+      id: "swg-08",
+      text: "Main character energy. Always. 🎯",
+      tags: ["swag", "cool"],
+    },
+    {
+      id: "swg-09",
+      text: "Not a player, I just crush a lot. 😏",
+      tags: ["swag", "love"],
+    },
+    {
+      id: "swg-10",
+      text: "Dangerous when bored. 😈",
+      tags: ["swag", "attitude"],
+    },
+    {
+      id: "swg-11",
+      text: "Smells like hustle, looks like success. 💼",
+      tags: ["swag", "motivational"],
+    },
+    {
+      id: "swg-12",
+      text: "Built different. Wired different. It shows. ⚡",
+      tags: ["swag", "cool"],
+    },
+  ],
+};
+
+export const motivationalBios: BioCategory = {
+  id: "motivational",
+  title: "Motivational Bio for Instagram Boys",
+  description:
+    "Let your profile speak your ambition. These motivational bios for Instagram for boys inspire at first glance.",
+  emoji: "💪",
+  accent: "purple",
+  bios: [
+    {
+      id: "mot-01",
+      text: "Every day is a second chance. Use it. 🌅",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-02",
+      text: "Small progress is still progress. Keep going. 🚀",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-03",
+      text: "Dream bigger than your fears. 🌌",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-04",
+      text: "The grind is the glory. 🏋️",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-05",
+      text: "Work until your bank account looks like a phone number. 📱",
+      tags: ["motivational", "swag"],
+    },
+    {
+      id: "mot-06",
+      text: "One life. One shot. No regrets. 🎯",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-07",
+      text: "Built on setbacks. Powered by comebacks. 💪",
+      tags: ["motivational"],
+    },
+    {
+      id: "mot-08",
+      text: "Success is the only revenge. 💰",
+      tags: ["motivational", "attitude"],
+    },
+  ],
+};
+
+export const hindiBios: BioCategory = {
+  id: "hindi",
+  title: "Instagram Bio for Boys in Hindi",
+  description:
+    "अपने Instagram profile को एक अलग पहचान दो। ये Instagram bio for boys in Hindi हैं एकदम desi attitude के साथ।",
+  emoji: "🇮🇳",
+  accent: "pink",
+  bios: [
+    {
+      id: "hi-01",
+      text: "जो दिखता है वो बिकता है, जो होता है वो टिकता है। 🔥",
+      tags: ["hindi", "attitude"],
+      lang: "hi",
+    },
+    {
+      id: "hi-02",
+      text: "मेरे बारे में राय मत दो, औकात नहीं है तुम्हारी। 😎",
+      tags: ["hindi", "attitude"],
+      lang: "hi",
+    },
+    {
+      id: "hi-03",
+      text: "खामोश रहना भी एक जवाब है। 🤫",
+      tags: ["hindi", "attitude", "2line"],
+      lang: "hi",
+    },
+    {
+      id: "hi-04",
+      text: "सपने बड़े हैं, नींद छोटी है। ⚡",
+      tags: ["hindi", "motivational"],
+      lang: "hi",
+    },
+    {
+      id: "hi-05",
+      text: "पर्दे के पीछे मेहनत होती है, स्टेज पर शोहरत। 🎯",
+      tags: ["hindi", "motivational"],
+      lang: "hi",
+    },
+    {
+      id: "hi-06",
+      text: "अपनी औकात याद रखना — वो मैं तय करता हूँ। 👑",
+      tags: ["hindi", "attitude"],
+      lang: "hi",
+    },
+    {
+      id: "hi-07",
+      text: "जिसने खुद को पहचान लिया, उसे दुनिया पहचानती है। 💎",
+      tags: ["hindi", "motivational"],
+      lang: "hi",
+    },
+    {
+      id: "hi-08",
+      text: "Attitude मेरा जन्मजात है, सीखा नहीं। 🖤",
+      tags: ["hindi", "attitude"],
+      lang: "hi",
+    },
+  ],
+};
+
+export const simpleBios: BioCategory = {
+  id: "simple",
+  title: "Simple & Short Bio for Instagram Boys",
+  description:
+    "Sometimes less is more. These simple bios for Instagram for boys are clean, crisp, and unforgettable.",
+  emoji: "🎯",
+  accent: "cyan",
+  bios: [
+    {
+      id: "sim-01",
+      text: "Just vibing. 🎵",
+      tags: ["simple", "short"],
+    },
+    {
+      id: "sim-02",
+      text: "Be yourself — everyone else is taken. ✌️",
+      tags: ["simple"],
+    },
+    {
+      id: "sim-03",
+      text: "Explorer. Creator. Dreamer. 🌍",
+      tags: ["simple", "short"],
+    },
+    {
+      id: "sim-04",
+      text: "Living my best life. 🌴",
+      tags: ["simple"],
+    },
+    {
+      id: "sim-05",
+      text: "Coffee + goals = me. ☕",
+      tags: ["simple", "short"],
+    },
+    {
+      id: "sim-06",
+      text: "Good vibes only. No negativity allowed. 🌊",
+      tags: ["simple"],
+    },
+    {
+      id: "sim-07",
+      text: "Dad's pride. Mom's world. 🤍",
+      tags: ["simple", "love"],
+    },
+    {
+      id: "sim-08",
+      text: "Student by day. Dreamer by night. 🌙",
+      tags: ["simple", "school"],
+    },
+    {
+      id: "sim-09",
+      text: "Foodie | Traveller | Human 🌏",
+      tags: ["simple"],
+    },
+    {
+      id: "sim-10",
+      text: "Work hard, stay humble. 🙏",
+      tags: ["simple", "motivational"],
+    },
+  ],
+};
+
+export const savageBios: BioCategory = {
+  id: "savage",
+  title: "Savage & Bad Boy Bio for Instagram",
+  description:
+    "Dark, raw, unbothered. The best savage bio for Instagram for boys who don't play by the rules.",
+  emoji: "😈",
+  accent: "pink",
+  bios: [
+    {
+      id: "sav-01",
+      text: "I don't have haters. I have fans who don't know it yet. 😈",
+      tags: ["savage", "attitude"],
+    },
+    {
+      id: "sav-02",
+      text: "Delete negativity. Block fake love. Upgrade yourself. 🔒",
+      tags: ["savage"],
+    },
+    {
+      id: "sav-03",
+      text: "I'm the villain in somebody's story and I'm okay with that. 🖤",
+      tags: ["savage", "badboy"],
+    },
+    {
+      id: "sav-04",
+      text: "Your opinion of me doesn't pay my bills. 💸",
+      tags: ["savage", "attitude"],
+    },
+    {
+      id: "sav-05",
+      text: "Not heartless. Just using my heart less. ❄️",
+      tags: ["savage", "broken"],
+    },
+    {
+      id: "sav-06",
+      text: "Ice cold. Stone cold. Can't be bought. 🧊",
+      tags: ["savage", "badboy"],
+    },
+    {
+      id: "sav-07",
+      text: "Plot twist: I was the main character all along. 🎬",
+      tags: ["savage", "cool"],
+    },
+    {
+      id: "sav-08",
+      text: "Catch flights, not feelings. ✈️",
+      tags: ["savage"],
+    },
+  ],
+};
+
+// ─────────────────────────────────────────────
+//  CATEGORY 9 — LOVE / ROMANTIC  (1K KW)
+// ─────────────────────────────────────────────
+export const loveBios: BioCategory = {
+  id: "love",
+  title: "Instagram Bio for Boys Love",
+  description:
+    "Because real boys feel deeply. These love Instagram bios for boys are honest, romantic, and real.",
+  emoji: "❤️",
+  accent: "pink",
+  bios: [
+    {
+      id: "lov-01",
+      text: "Her smile is my favourite notification. 🔔❤️",
+      tags: ["love", "romantic"],
+    },
+    {
+      id: "lov-02",
+      text: "In a world full of trends, I want to remain a classic. 🌹",
+      tags: ["love", "stylish"],
+    },
+    {
+      id: "lov-03",
+      text: "My heart speaks in poetry. 📜",
+      tags: ["love", "romantic"],
+    },
+    {
+      id: "lov-04",
+      text: "Single but not available for drama. 🙅",
+      tags: ["love", "single"],
+    },
+    {
+      id: "lov-05",
+      text: "Falling in love with the life I'm building. 🏗️❤️",
+      tags: ["love", "motivational"],
+    },
+    {
+      id: "lov-06",
+      text: "You can find me where the music meets the heart. 🎶",
+      tags: ["love", "cool"],
+    },
+  ],
+};
+
+// ─────────────────────────────────────────────
+//  ALL CATEGORIES EXPORT
+// ─────────────────────────────────────────────
+export const allCategories: BioCategory[] = [
+  attitudeBios,
+  stylishBios,
+  twoLineBios,
+  swagBios,
+  motivationalBios,
+  hindiBios,
+  simpleBios,
+  savageBios,
+  loveBios,
+];
+
+// ─────────────────────────────────────────────
+//  FAQ — Targets "People also ask" SERP feature
+// ─────────────────────────────────────────────
+export const faqItems = [
+  {
+    id: "faq-01",
+    question: "What is the best Instagram bio for boys in 2025?",
+    answer:
+      "The best Instagram bio for boys in 2025 combines attitude, originality, and a bit of swag. Short lines like 'Born to stand out' or stylish font bios like '𝓗𝓾𝓼𝓽𝓵𝓮 𝓲𝓷 𝓼𝓲𝓵𝓮𝓷𝓬𝓮 💜' perform best. Choose one that reflects your real personality.",
+  },
+  {
+    id: "faq-02",
+    question: "How do I write an attitude bio for Instagram for boys?",
+    answer:
+      "An impressive attitude bio for Instagram for boys should be brief (1–3 lines), confident, and memorable. Avoid clichés. Use power words, neon emojis, and stylish fonts. Examples: 'I don't follow trends. I set them. 👑' or 'My silence is my attitude.'",
+  },
+  {
+    id: "faq-03",
+    question: "What are some cool 2 line bios for Instagram for boys?",
+    answer:
+      "Cool 2 line bios pair a bold first line with a punchy second. Try: 'Silent moves, loud results. / Watch me. 👀' or 'Chasing dreams, not people. / Future belongs to those who believe. 🌠'",
+  },
+  {
+    id: "faq-04",
+    question: "How to use stylish fonts in Instagram bio for boys?",
+    answer:
+      "Copy the stylish bio text directly from our list — the special Unicode characters are Instagram-compatible. Just paste them straight into your Instagram bio editor and they'll display with the custom font style.",
+  },
+  {
+    id: "faq-05",
+    question: "Are Hindi bios good for Instagram profiles?",
+    answer:
+      "Absolutely. Instagram bio for boys in Hindi connects deeply with Indian audiences and shows cultural authenticity. Lines like 'खामोश रहना भी एक जवाब है' carry powerful attitude that English sometimes can't match.",
+  },
+];
+
+// ─────────────────────────────────────────────
+//  SEO CONTENT BLOCKS  (for body copy — keyword density)
+// ─────────────────────────────────────────────
+export const seoIntro = {
+  heading: "Why Your Instagram Bio for Boys Matters More Than You Think",
+  paragraphs: [
+    "Your Instagram bio is the first thing anyone sees when they visit your profile — and for boys, it's the single line between a follow and a pass. A strong bio for Instagram for boys communicates your personality, attitude, and vibe in under 150 characters. Whether you want to look impressive, cool, or just brutally honest, the right words make all the difference.",
+    "We've curated over 300 of the best Instagram bios for boys across every style — from attitude-packed one-liners to stylish font bios, from swag-heavy quotes to simple, clean lines. Every bio here is copy-paste ready, fresh for 2025, and built to make your profile impossible to scroll past.",
+  ],
+};
+
+export const seoTips = {
+  heading: "Tips to Pick the Right Bio for Your Instagram Profile",
+  tips: [
+    {
+      icon: "🎯",
+      title: "Match Your Vibe",
+      body: "An impressive Instagram bio for boys works only when it feels authentic. If you're chill, pick a cool or simple bio. If you're competitive, go for motivational or attitude bios.",
+    },
+    {
+      icon: "✏️",
+      title: "Keep It Under 150 Characters",
+      body: "Instagram shows only 150 characters in your bio. The best bio for Instagram for boys is punchy, clear, and doesn't get cut off. Our 2 line bios are optimised for exactly this limit.",
+    },
+    {
+      icon: "😎",
+      title: "Add 1–2 Emojis",
+      body: "Emojis act as visual anchors. A good swag bio for Instagram boy with the right emoji looks polished and stands out in search results and suggested profiles.",
+    },
+    {
+      icon: "🔠",
+      title: "Try Stylish Fonts",
+      body: "A VIP bio for Instagram for boys using Unicode stylish fonts immediately signals that you put effort into your profile. Copy from our stylish font section and paste directly.",
+    },
+    {
+      icon: "🔄",
+      title: "Change It Seasonally",
+      body: "The best Instagram bios for boys in 2025 are timely. Update your bio every few months to reflect where you are in life — new achievements, new goals, new attitude.",
+    },
+  ],
+};
+
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {

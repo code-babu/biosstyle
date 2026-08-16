@@ -1,4 +1,4 @@
-import { INSTA_DP_FOR_GIRLS } from "@/data/dpallery";
+import { INSTA_DP_FOR_GIRLS } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

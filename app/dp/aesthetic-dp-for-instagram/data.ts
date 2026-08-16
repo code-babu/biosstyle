@@ -1,4 +1,4 @@
-import { AESTHETIC_DP_FOR_INSTAGRAM } from "@/data/dpallery";
+import { AESTHETIC_DP_FOR_INSTAGRAM } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

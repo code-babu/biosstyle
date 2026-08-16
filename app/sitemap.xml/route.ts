@@ -1,11 +1,13 @@
-import { NAV_LINKS } from "@/data/content";
+import { NAV_LINKS } from "@/lib/siteContent";
 import {
   COUPLE_DP,
   INSTA_DP_FOR_GIRLS,
   INSTA_HIJAB_DP,
   AESTHETIC_DP_FOR_INSTAGRAM,
   SAD_DP_FOR_INSTAGRAM,
-} from "@/data/dpallery";
+  INSTAGRAM_CUTE_DP,
+  LOVE_DP_FOR_INSTAGRAM,
+} from "@/dp/data";
 
 const SITE_URL = "https://www.biosstyle.com";
 const DEFAULT_PAGE_IMAGE = "/og-image/biosstyle-og-image.webp";
@@ -26,7 +28,7 @@ const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: stri
     caption: img.label,
     title: img.keyword || img.label,
   })),
-  "/dp/instagram-cute-dp": INSTA_DP_FOR_GIRLS.map((img) => ({
+  "/dp/instagram-cute-dp": INSTAGRAM_CUTE_DP.map((img) => ({
     url: img.url,
     caption: img.label,
     title: img.keyword || img.label,
@@ -41,7 +43,7 @@ const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: stri
     caption: img.label,
     title: img.keyword || img.label,
   })),
-  "/dp/love-dp-for-instagram": INSTA_DP_FOR_GIRLS.map((img) => ({
+  "/dp/love-dp-for-instagram": LOVE_DP_FOR_INSTAGRAM.map((img) => ({
     url: img.url,
     caption: img.label,
     title: img.keyword || img.label,

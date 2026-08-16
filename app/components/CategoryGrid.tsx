@@ -4,7 +4,7 @@ import * as React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { CATEGORIES } from "@/data/content";
+import { CATEGORIES } from "@/lib/siteContent";
 
 const CategoryGrid: React.FC = () => {
   return (

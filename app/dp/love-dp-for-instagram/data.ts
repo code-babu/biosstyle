@@ -1,4 +1,4 @@
-import { LOVE_DP_FOR_INSTAGRAM } from "@/data/dpallery";
+import { LOVE_DP_FOR_INSTAGRAM } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

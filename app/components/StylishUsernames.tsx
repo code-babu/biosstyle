@@ -1,9 +1,11 @@
+"use client";
+
 import * as React from "react";
 import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { RefreshCw, Copy, Shuffle, Check } from "lucide-react";
 import { toast } from "sonner";
-import { USERNAMES, USERNAME_CATEGORIES } from "@/data/content";
+import { USERNAMES, USERNAME_CATEGORIES } from "@/lib/siteContent";
 
 type Username = {
   name: string;

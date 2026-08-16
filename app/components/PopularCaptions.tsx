@@ -1,9 +1,11 @@
+"use client";
+
 import * as React from "react";
 import { useRef } from "react";
 import { motion } from "framer-motion";
 import { Copy, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { toast } from "sonner";
-import { POPULAR_CAPTIONS } from "@/data/content";
+import { POPULAR_CAPTIONS } from "@/lib/siteContent";
 
 const PopularCaptions: React.FC = () => {
   const scroller = useRef<HTMLDivElement | null>(null);

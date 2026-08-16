@@ -1,9 +1,11 @@
+"use client";
+
 import * as React from "react";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Copy, Heart, Check, ArrowRight } from "lucide-react";
 import { toast } from "sonner";
-import { TRENDING_BIOS } from "@/data/content";
+import { TRENDING_BIOS } from "@/lib/siteContent";
 
 type Bio = {
   category: string;

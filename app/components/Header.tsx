@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Search, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { NAV_LINKS } from "@/data/content";
+import { NAV_LINKS } from "@/lib/siteContent";
 import Image from "next/image";
 
 const Header: React.FC = () => {

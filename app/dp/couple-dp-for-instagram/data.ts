@@ -1,4 +1,4 @@
-import { COUPLE_DP } from "@/data/dpallery";
+import { COUPLE_DP } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

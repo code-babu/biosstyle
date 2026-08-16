@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 import {
   Accordion,
@@ -5,7 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { FAQS } from "@/data/content";
+import { FAQS } from "@/lib/siteContent";
 
 export const FAQ = () => {
   return (

@@ -12,7 +12,7 @@ import {
   captionTips,
   captionRelatedLinks,
   type CaptionPage,
-} from "@/data/captionHubData";
+} from "./data";
 
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {

@@ -4,7 +4,7 @@ import * as React from "react";
 import { motion } from "framer-motion";
 import { Sparkles } from "lucide-react";
 import Marquee from "react-fast-marquee";
-import { HERO_CHIPS } from "@/data/content";
+import { HERO_CHIPS } from "@/lib/siteContent";
 import Image from "next/image";
 
 const Hero: React.FC = () => {

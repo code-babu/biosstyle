@@ -1,4 +1,4 @@
-import { INSTA_HIJAB_DP } from "@/data/dpallery";
+import { INSTA_HIJAB_DP } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

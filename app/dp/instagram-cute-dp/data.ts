@@ -1,4 +1,4 @@
-import { INSTAGRAM_CUTE_DP } from "@/data/dpallery";
+import { INSTAGRAM_CUTE_DP } from "@/dp/data";
 import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {

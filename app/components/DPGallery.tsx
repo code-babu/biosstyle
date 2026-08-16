@@ -1,8 +1,10 @@
+"use client";
+
 import * as React from "react";
 import { motion } from "framer-motion";
 import { Download, ImageIcon } from "lucide-react";
 import Image from "next/image";
-import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/data/dpallery";
+import { COUPLE_DP, INSTA_DP_FOR_GIRLS } from "@/dp/data";
 
 const compareDpItems = (a: { url: string }, b: { url: string }) => a.url.localeCompare(b.url);
 

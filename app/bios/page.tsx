@@ -8,7 +8,7 @@ import {
   howToWriteBio,
   relatedLinks,
   type BioPage,
-} from "@/data/bioHubData";
+} from "./data";
 
 export const metadata: Metadata = {
   title: "Instagram Bio Copy Paste – 1000+ Stylish Bios",
