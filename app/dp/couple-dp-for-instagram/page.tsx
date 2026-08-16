@@ -1,34 +1,51 @@
 import type { Metadata } from "next";
-import CoupleDPClient from "./CoupleDPClient";
+import { DPGalleryTemplate } from "@/components/common/DPGalleryTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { generateDPGalleryJsonLd, generateDPFaqJsonLd } from "@/lib/dpSchema";
+import { pageData } from "./data";
 
 export const metadata: Metadata = {
-    title: "Couple DP for Instagram 2026 – Romantic Couple Profile Pictures",
-    description:
-        "Explore the best couple DP for Instagram — romantic couple profile pictures, matching avatar pairs, stylish partner DPs, and beautiful love portraits. Free HD downloads for Instagram & WhatsApp.",
-    alternates: {
-        canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
-    },
-    openGraph: {
-        title: "Couple DP for Instagram 2026 – Romantic Couple Profile Pictures",
-        description:
-            "Discover romantic couple DPs for Instagram. Cute matching DPs, partner photos, and love-worthy profile pictures for couples.",
-        type: "website",
-        url: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
-    },
-    keywords: [
-        "couple dp for instagram",
-        "couple dp",
-        "instagram couple dp",
-        "romantic couple dp",
-        "match dp",
-        "partner dp",
-        "love couple dp",
-        "couple profile picture",
-        "couple avatar",
-        "instagram couple profile",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+    images: [
+      {
+        url: `https://www.biosstyle.com${pageData.images[0]?.url || "/logo/logo.png"}`,
+        width: 800,
+        height: 800,
+        alt: pageData.meta.title,
+      },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function Page() {
-    return <CoupleDPClient />;
+export default function CoupleDPForInstagramPage() {
+  const jsonLd = generateDPGalleryJsonLd(pageData);
+  const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
+
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="dp-gallery-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="dp-faq-jsonld" />
+      <DPGalleryTemplate data={pageData} />
+    </>
+  );
 }

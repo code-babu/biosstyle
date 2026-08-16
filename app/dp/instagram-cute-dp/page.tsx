@@ -1,33 +1,51 @@
 import type { Metadata } from "next";
-import CuteDPClient from "./CuteDPClient";
+import { DPGalleryTemplate } from "@/components/common/DPGalleryTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { generateDPGalleryJsonLd, generateDPFaqJsonLd } from "@/lib/dpSchema";
+import { pageData } from "./data";
 
 export const metadata: Metadata = {
-    title: "Instagram Cute DP 2026 – Adorable, Beautiful & Playful Girl DPs",
-    description:
-        "Explore 50+ best cute Instagram DP for girls – adorable girl dp, charming portraits, playful close-ups, and beautiful smiling DPs. Free HD cute girl DP for Instagram & WhatsApp.",
-    alternates: {
-        canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
-    },
-    openGraph: {
-        title: "Instagram Cute DP 2026 – Adorable, Beautiful & Playful Girl DPs",
-        description:
-            "Find the best cute Instagram DP for girls. Adorable, charming, playful, and beautiful DPs — all free HD.",
-        type: "website",
-        url: "https://www.biosstyle.com/dp/instagram-cute-dp",
-    },
-    keywords: [
-        "instagram cute dp",
-        "cute girl dp",
-        "cute instagram dp for girls",
-        "adorable girl dp",
-        "cute dp for instagram",
-        "playful girl dp",
-        "beautiful cute dp",
-        "charming girl dp",
-        "cute girl pic for dp",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+    images: [
+      {
+        url: `https://www.biosstyle.com${pageData.images[0]?.url || "/logo/logo.png"}`,
+        width: 800,
+        height: 800,
+        alt: pageData.meta.title,
+      },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function Page() {
-    return <CuteDPClient />;
+export default function InstagramCuteDPPage() {
+  const jsonLd = generateDPGalleryJsonLd(pageData);
+  const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
+
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="dp-gallery-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="dp-faq-jsonld" />
+      <DPGalleryTemplate data={pageData} />
+    </>
+  );
 }

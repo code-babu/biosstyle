@@ -1,34 +1,51 @@
 import type { Metadata } from "next";
-import HijabDPClient from "./HijabDPClient";
+import { DPGalleryTemplate } from "@/components/common/DPGalleryTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { generateDPGalleryJsonLd, generateDPFaqJsonLd } from "@/lib/dpSchema";
+import { pageData } from "./data";
 
 export const metadata: Metadata = {
-    title: "Instagram Hijab DP 2026 – Stylish & Elegant Hijab Profile Pictures",
-    description:
-        "Discover the best Instagram hijab DP collection for girls — elegant hijab profile pictures, modest fashion DPs, stylish hijab portraits, and beautiful hijab avatars. Free HD downloads for Instagram & WhatsApp.",
-    alternates: {
-        canonical: "https://www.biosstyle.com/dp/instagram-hijab-dp",
-    },
-    openGraph: {
-        title: "Instagram Hijab DP 2026 – Stylish & Elegant Hijab Profile Pictures",
-        description:
-            "Explore the best hijab DPs for Instagram. Elegant, stylish, modest, and beautiful profile pictures for girls in hijab.",
-        type: "website",
-        url: "https://www.biosstyle.com/dp/instagram-hijab-dp",
-    },
-    keywords: [
-        "instagram hijab dp",
-        "hijab dp",
-        "hijab profile picture",
-        "girls hijab dp",
-        "stylish hijab dp",
-        "hijab dp for instagram",
-        "beautiful hijab dp",
-        "hijab girl pic",
-        "modest hijab avatar",
-        "trendy hijab dp",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+    images: [
+      {
+        url: `https://www.biosstyle.com${pageData.images[0]?.url || "/logo/logo.png"}`,
+        width: 800,
+        height: 800,
+        alt: pageData.meta.title,
+      },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function Page() {
-    return <HijabDPClient />;
+export default function InstagramHijabDPPage() {
+  const jsonLd = generateDPGalleryJsonLd(pageData);
+  const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
+
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="dp-gallery-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="dp-faq-jsonld" />
+      <DPGalleryTemplate data={pageData} />
+    </>
+  );
 }

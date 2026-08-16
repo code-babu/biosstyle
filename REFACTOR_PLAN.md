@@ -115,19 +115,20 @@ Instead of writing 300–500 lines of repetitive React code for each of the 30+ 
 
 ---
 
-### Chunk 5: DP Gallery Pillar Refactor (8+ Sub-pages)
-**Goal:** Build a clean `DPCollectionTemplate` with responsive image sizing (`next/image`), blur placeholders, instant download, and ImageObject schema.
-
-* Refactor routes under `app/dp/`:
-  * `aesthetic-dp-for-instagram`
-  * `best-dp-for-instagram-for-girls`
-  * `couple-dp-for-instagram`
-  * `instagram-cute-dp`
-  * `instagram-dp-for-girls`
-  * `instagram-hijab-dp`
-  * `love-dp-for-instagram`
-  * `sad-dp-for-instagram`
-  * `dp/page.tsx` (DP Hub)
+### Chunk 5: DP Gallery Pillar Refactor (8+ Sub-pages) [COMPLETED]
+- [x] Build `DPGalleryTemplate.tsx` with Image SEO, live Instagram circular profile simulator, instant HD download, and lightbox zoom
+- [x] Create `generateDPGalleryJsonLd` with Schema.org `ImageGallery` and `ImageObject` (license, creditText, contentUrl, thumbnailUrl)
+- [x] Refactor `app/dp/aesthetic-dp-for-instagram` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/best-dp-for-instagram-for-girls` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/couple-dp-for-instagram` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/instagram-cute-dp` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/instagram-dp-for-girls` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/instagram-hijab-dp` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/love-dp-for-instagram` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Refactor `app/dp/sad-dp-for-instagram` to Server Component with Metadata & ImageGallery JSON-LD
+- [x] Standardize `app/dp/page.tsx` (DP Hub)
+- [x] Remove 8 obsolete `*DPClient.tsx` files and legacy `app/components/dp/` components
+- [x] Verify strict typing & zero build/lint regressions (`tsc --noEmit`)
 
 ---
 

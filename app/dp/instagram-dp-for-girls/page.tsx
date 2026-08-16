@@ -1,34 +1,51 @@
 import type { Metadata } from "next";
-import GirlsDPClient from "./GirlsDPClient";
+import { DPGalleryTemplate } from "@/components/common/DPGalleryTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { generateDPGalleryJsonLd, generateDPFaqJsonLd } from "@/lib/dpSchema";
+import { pageData } from "./data";
 
 export const metadata: Metadata = {
-    title: "Instagram Girls DP 2026 – Beautiful & Stylish Girl Profile Pictures",
-    description:
-        "Explore 50+ best Instagram girls DP – beautiful girl profile pictures, stylish girl DPs, confident girl portraits, and elegant female avatars. Free HD girls DP for Instagram & WhatsApp.",
-    alternates: {
-        canonical: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
-    },
-    openGraph: {
-        title: "Instagram Girls DP 2026 – Beautiful & Stylish Girl Profile Pictures",
-        description:
-            "Find the best Instagram girls DP. Beautiful, stylish, confident, and elegant girl DPs — all free HD.",
-        type: "website",
-        url: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
-    },
-    keywords: [
-        "instagram girls dp",
-        "girls dp",
-        "girls profile picture",
-        "beautiful girl dp",
-        "instagram dp for girls",
-        "stylish girl dp",
-        "girl dp for instagram",
-        "confident girl dp",
-        "elegant girl picture",
-        "girls dp for instagram",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+    images: [
+      {
+        url: `https://www.biosstyle.com${pageData.images[0]?.url || "/logo/logo.png"}`,
+        width: 800,
+        height: 800,
+        alt: pageData.meta.title,
+      },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function Page() {
-    return <GirlsDPClient />;
+export default function InstagramDPForGirlsPage() {
+  const jsonLd = generateDPGalleryJsonLd(pageData);
+  const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
+
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="dp-gallery-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="dp-faq-jsonld" />
+      <DPGalleryTemplate data={pageData} />
+    </>
+  );
 }

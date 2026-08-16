@@ -1,34 +1,51 @@
 import type { Metadata } from "next";
-import AestheticDPClient from "./AestheticDPClient";
+import { DPGalleryTemplate } from "@/components/common/DPGalleryTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { generateDPGalleryJsonLd, generateDPFaqJsonLd } from "@/lib/dpSchema";
+import { pageData } from "./data";
 
 export const metadata: Metadata = {
-    title: "Aesthetic DP for Instagram 2026 – Trendy & Stylish Profile Pictures",
-    description:
-        "Explore the best aesthetic DP for Instagram — trendy profile pictures, stylish girl avatars, pastel DPs, and beautiful portrait aesthetics. Free HD downloads for Instagram & WhatsApp.",
-    alternates: {
-        canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
-    },
-    openGraph: {
-        title: "Aesthetic DP for Instagram 2026 – Trendy & Stylish Profile Pictures",
-        description:
-            "Discover aesthetic DPs for Instagram. Trendy, stylish, and beautiful profile pictures for girls.",
-        type: "website",
-        url: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
-    },
-    keywords: [
-        "aesthetic dp for instagram",
-        "aesthetic dp",
-        "instagram aesthetic dp",
-        "aesthetic profile picture",
-        "trendy dp for instagram",
-        "stylish dp",
-        "aesthetic girl dp",
-        "beautiful profile picture",
-        "aesthetic instagram avatar",
-        "instagram aesthetic profile",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+    images: [
+      {
+        url: `https://www.biosstyle.com${pageData.images[0]?.url || "/logo/logo.png"}`,
+        width: 800,
+        height: 800,
+        alt: pageData.meta.title,
+      },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function Page() {
-    return <AestheticDPClient />;
+export default function AestheticDPForInstagramPage() {
+  const jsonLd = generateDPGalleryJsonLd(pageData);
+  const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
+
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="dp-gallery-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="dp-faq-jsonld" />
+      <DPGalleryTemplate data={pageData} />
+    </>
+  );
 }
