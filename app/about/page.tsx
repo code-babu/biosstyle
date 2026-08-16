@@ -1,549 +1,275 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import {
+  Sparkles,
+  Heart,
+  ShieldCheck,
+  Zap,
+  Users,
+  Compass,
+  Quote,
+  Image as ImageIcon,
+  ArrowRight,
+} from "lucide-react";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
 
-// ─── Advanced Next.js SEO Metadata ───────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "About Us — Instagram Bio for Girls, Boys & More | BiosStyle",
+  title: "About Us — 50,000+ Instagram Bios, Captions, Usernames & DP | BiosStyle",
   description:
-    "BiosStyle is your free resource for Instagram bio for girls, Instagram bio for boys, Instagram fonts, captions, DPs, usernames and more. Learn who we are and what we build.",
+    "Learn about BiosStyle — the world's leading free resource for trending Instagram bios, aesthetic captions, stylish usernames, and HD profile picture DPs. Updated for 2026.",
   keywords: [
+    "about BiosStyle",
     "instagram bio for girls",
     "instagram bio for boys",
-    "instagram fonts",
     "instagram captions",
     "instagram dp",
-    "instagram username",
-    "about BiosStyle",
+    "instagram usernames",
   ],
   alternates: { canonical: "https://www.biosstyle.com/about" },
   openGraph: {
-    title: "About BiosStyle — Instagram Bio, Fonts & Caption Tools",
+    title: "About BiosStyle — Free Instagram Bios, Captions & DPs",
     description:
-      "The free platform for Instagram bio for girls and boys, stylish fonts, captions, DPs and usernames. Learn about our mission and team.",
+      "BiosStyle provides over 50,000+ curated Instagram bios, viral captions, aesthetic usernames, and HD profile pictures.",
     url: "https://www.biosstyle.com/about",
     type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "About BiosStyle — Instagram Bio for Girls, Boys & More",
-    description:
-      "Free tools for Instagram bio for girls, Instagram bio for boys, fonts, DPs, captions, and usernames.",
+    siteName: "BiosStyle",
   },
 };
 
-// ─── Internal link maps (from the provided site structure) ────────────────────
-const BIO_LINKS = [
-  { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls" },
-  { href: "/bios/instagram-bio-for-boys", label: "Instagram Bio for Boys" },
-  { href: "/bios/instagram-bio-for-boys-attitude", label: "Attitude Bio for Boys" },
-  { href: "/bios/instagram-bio-for-girls-attitude", label: "Attitude Bio for Girls" },
-  { href: "/bios/instagram-stylish-bio", label: "Stylish Instagram Bio" },
-  { href: "/bios/sad-bio-instagram-in-hindi", label: "Sad Bio in Hindi" },
+const STATS = [
+  { value: "50,000+", label: "Curated Lines", icon: Sparkles },
+  { value: "4 Pillars", label: "Bios, Captions, Names, DP", icon: Compass },
+  { value: "100%", label: "Free & No Sign-up", icon: Heart },
+  { value: "Instant", label: "1-Click Copy", icon: Zap },
 ];
 
-const CAPTION_LINKS = [
-  { href: "/captions/instagram-captions-for-girls", label: "Captions for Girls" },
-  { href: "/captions/aesthetic-captions-for-instagram", label: "Aesthetic Captions" },
-  { href: "/captions/self-love-captions-for-instagram", label: "Self Love Captions" },
-  { href: "/captions/nature-captions-for-instagram", label: "Nature Captions" },
-  { href: "/captions/instagram-captions-for-couples", label: "Couple Captions" },
+const PILLARS = [
+  {
+    title: "Instagram Bios",
+    desc: "From attitude and VIP styles to soft girl aesthetics and Hindi shayari — discover 10,000+ bios crafted to make your profile unmissable.",
+    icon: Sparkles,
+    href: "/bios",
+    gradient: "from-pink-500/20 via-purple-500/10 to-transparent",
+    border: "border-pink-500/30",
+    badge: "10 Sub-Categories",
+  },
+  {
+    title: "Instagram Captions",
+    desc: "Pair your reels and photo dumps with savage one-liners, self-love affirmations, romantic couple lines, and nature poetry.",
+    icon: Quote,
+    href: "/captions",
+    gradient: "from-cyan-500/20 via-blue-500/10 to-transparent",
+    border: "border-cyan-500/30",
+    badge: "10 Curated Themes",
+  },
+  {
+    title: "Stylish Usernames",
+    desc: "Stand out on the Explore feed with aesthetic, cool, attitude-rich, and rare Instagram handles before someone else takes them.",
+    icon: Users,
+    href: "/usernames",
+    gradient: "from-purple-500/20 via-violet-500/10 to-transparent",
+    border: "border-purple-500/30",
+    badge: "7 Style Guides",
+  },
+  {
+    title: "HD Profile Pictures (DP)",
+    desc: "Browse and download aesthetic, hidden-face, cute, couple, and sad HD profile pictures with built-in Instagram profile simulator.",
+    icon: ImageIcon,
+    href: "/dp",
+    gradient: "from-fuchsia-500/20 via-rose-500/10 to-transparent",
+    border: "border-fuchsia-500/30",
+    badge: "8 HD Galleries",
+  },
 ];
 
-const DP_LINKS = [
-  { href: "/dp/instagram-dp-for-girls", label: "Instagram DP for Girls" },
-  { href: "/dp/couple-dp-for-instagram", label: "Couple DP" },
-  { href: "/dp/aesthetic-dp-for-instagram", label: "Aesthetic DP" },
-  { href: "/dp/sad-dp-for-instagram", label: "Sad DP" },
+const VALUES = [
+  {
+    icon: Zap,
+    title: "Effortless Experience",
+    desc: "No registrations, no intrusive paywalls, and no complicated steps. Every bio and caption is ready to copy with a single tap.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Trend Accuracy",
+    desc: "Our creative team continuously tracks viral Instagram and TikTok micro-trends to keep every collection fresh for 2026.",
+  },
+  {
+    icon: Sparkles,
+    title: "Aesthetic Excellence",
+    desc: "Every line is formatted with balanced spacing, curated Unicode symbols, and emojis that render perfectly across iOS and Android.",
+  },
 ];
 
-const USERNAME_LINKS = [
-  { href: "/usernames/instagram-username-for-girls", label: "Username for Girls" },
-  { href: "/usernames/instagram-usernames-for-boys", label: "Username for Boys" },
-  { href: "/usernames/aesthetic-instagram-usernames", label: "Aesthetic Usernames" },
-];
-
-// ─── Shared style tokens (matching site theme) ────────────────────────────────
-const grad = "linear-gradient(135deg,#ff4fd8 0%,#8b5cf6 50%,#06b6d4 100%)";
-const gradText: React.CSSProperties = {
-  background: grad,
-  WebkitBackgroundClip: "text",
-  WebkitTextFillColor: "transparent",
-  backgroundClip: "text",
+const aboutJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  name: "About BiosStyle",
+  description:
+    "BiosStyle is the ultimate free creator hub for Instagram bios, captions, usernames, and profile picture DP galleries.",
+  url: "https://www.biosstyle.com/about",
+  publisher: {
+    "@type": "Organization",
+    name: "BiosStyle",
+    url: "https://www.biosstyle.com",
+    logo: "https://www.biosstyle.com/logo/biosstyle-logo.webp",
+  },
 };
 
-// ─── Sub-components ───────────────────────────────────────────────────────────
-function SectionCard({
-  emoji,
-  title,
-  desc,
-  links,
-}: {
-  emoji: string;
-  title: string;
-  desc: string;
-  links: { href: string; label: string }[];
-}) {
-  return (
-    <div
-      style={{
-        background: "rgba(255,255,255,0.025)",
-        border: "1px solid rgba(255,255,255,0.07)",
-        borderRadius: "1.25rem",
-        padding: "1.6rem 1.75rem",
-      }}
-    >
-      <div style={{ fontSize: "1.75rem", marginBottom: "0.6rem" }}>{emoji}</div>
-      <h3
-        style={{
-          fontFamily: "'Outfit',system-ui,sans-serif",
-          fontSize: "1.1rem",
-          fontWeight: 800,
-          color: "#e0e0f8",
-          margin: "0 0 0.5rem",
-        }}
-      >
-        {title}
-      </h3>
-      <p style={{ color: "#80809a", fontSize: "0.85rem", lineHeight: 1.7, margin: "0 0 1rem" }}>
-        {desc}
-      </p>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
-        {links.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            style={{
-              background: "rgba(255,255,255,0.05)",
-              border: "1px solid rgba(255,255,255,0.09)",
-              borderRadius: "999px",
-              color: "#c4b5fd",
-              fontSize: "0.72rem",
-              fontWeight: 600,
-              padding: "4px 12px",
-              textDecoration: "none",
-              transition: "background 0.2s",
-            }}
-          >
-            {l.label} →
-          </Link>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function ValueCard({ icon, title, body }: { icon: string; title: string; body: string }) {
-  return (
-    <div
-      style={{
-        background: "rgba(255,255,255,0.025)",
-        border: "1px solid rgba(255,255,255,0.07)",
-        borderRadius: "1rem",
-        padding: "1.3rem 1.4rem",
-      }}
-    >
-      <div style={{ fontSize: "1.4rem", marginBottom: "0.5rem" }}>{icon}</div>
-      <h3
-        style={{
-          fontFamily: "'Outfit',system-ui,sans-serif",
-          fontSize: "0.95rem",
-          fontWeight: 700,
-          color: "#e0e0f8",
-          margin: "0 0 0.4rem",
-        }}
-      >
-        {title}
-      </h3>
-      <p style={{ color: "#70708a", fontSize: "0.83rem", lineHeight: 1.65, margin: 0 }}>{body}</p>
-    </div>
-  );
-}
-
-// ─── Page ─────────────────────────────────────────────────────────────────────
 export default function AboutPage() {
   return (
-    <main
-      style={{
-        minHeight: "100vh",
-        background: "#0a0a0a",
-        color: "#fff",
-        fontFamily: "'Manrope',system-ui,sans-serif",
-        overflowX: "hidden",
-      }}
-    >
-      {/* ambient glow */}
+    <main className="min-h-screen bg-[#0a0a0a] text-white pt-24 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+      <JsonLdScript data={aboutJsonLd} />
+
+      {/* Ambient background glows */}
       <div
-        aria-hidden
-        style={{
-          position: "fixed",
-          inset: 0,
-          pointerEvents: "none",
-          zIndex: 0,
-          background:
-            "radial-gradient(ellipse 65% 50% at 10% 5%, rgba(255,79,216,0.10) 0%, transparent 60%), radial-gradient(ellipse 55% 45% at 90% 8%, rgba(6,182,212,0.08) 0%, transparent 55%), radial-gradient(ellipse 50% 45% at 50% 97%, rgba(139,92,246,0.09) 0%, transparent 60%)",
-        }}
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-gradient-to-br from-pink-500/15 via-purple-600/15 to-cyan-500/10 blur-[130px] rounded-full"
       />
 
-      <div style={{ position: "relative", zIndex: 1 }}>
-        {/* ══ HERO ══ */}
-        <section
-          style={{
-            textAlign: "center",
-            padding: "4rem 1.25rem 3rem",
-            maxWidth: "820px",
-            margin: "0 auto",
-          }}
-        >
-          <div
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.45rem",
-              background: "rgba(255,79,216,0.10)",
-              border: "1px solid rgba(255,79,216,0.25)",
-              borderRadius: "999px",
-              padding: "5px 18px",
-              fontSize: "0.74rem",
-              fontWeight: 700,
-              color: "#f9a8d4",
-              letterSpacing: "0.07em",
-              marginBottom: "1.5rem",
-              textTransform: "uppercase",
-            }}
-          >
-            ✦ Free · No Login · No Ads
+      <div className="max-w-5xl mx-auto relative z-10">
+        {/* Hero Section */}
+        <section className="text-center mb-16 sm:mb-20">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-300 text-xs font-semibold uppercase tracking-wider mb-6">
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>Empowering Instagram Creators</span>
           </div>
 
-          <h1
-            style={{
-              fontFamily: "'Outfit',system-ui,sans-serif",
-              fontSize: "clamp(2rem,5.5vw,3.6rem)",
-              fontWeight: 900,
-              lineHeight: 1.1,
-              letterSpacing: "-0.025em",
-              margin: "0 0 1.1rem",
-            }}
-          >
-            <span style={gradText}>Your Instagram toolkit.</span>
-            <br />
-            <span style={{ color: "#f0f0f8" }}>Built with zero compromise.</span>
+          <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-white mb-6 leading-tight">
+            Crafting the Perfect First Impression on{" "}
+            <span className="text-gradient-neon">Instagram</span>
           </h1>
 
-          <p
-            style={{
-              color: "#8888a8",
-              fontSize: "clamp(0.93rem,2.3vw,1.07rem)",
-              lineHeight: 1.73,
-              maxWidth: "600px",
-              margin: "0 auto 2.5rem",
-            }}
-          >
-            BiosStyle is a free platform built for one purpose: giving every Instagram user — from
-            the girl crafting her first{" "}
-            <strong style={{ color: "#f9a8d4" }}>Instagram bio for girls</strong> to the boy looking
-            for an attitude line — the exact content they need, instantly.
+          <p className="text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+            BiosStyle is the free creative platform built to help you express your identity, elevate
+            your aesthetic, and find the perfect words for your bio, captions, and profile photos.
+          </p>
+
+          {/* Stats Bar */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12">
+            {STATS.map((stat, i) => {
+              const Icon = stat.icon;
+              return (
+                <div
+                  key={i}
+                  className="rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md p-5 text-center transition-all hover:border-white/20 hover:bg-white/[0.05]"
+                >
+                  <Icon className="w-5 h-5 text-pink-400 mx-auto mb-2" />
+                  <div className="font-display text-2xl sm:text-3xl font-extrabold text-white">
+                    {stat.value}
+                  </div>
+                  <div className="text-xs text-zinc-400 font-medium mt-1">{stat.label}</div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Mission Section */}
+        <section className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-white/[0.01] p-8 sm:p-12 mb-16 backdrop-blur-sm">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-white mb-4">
+            Our Mission: Words That Match Your Vibe
+          </h2>
+          <p className="text-zinc-300 text-sm sm:text-base leading-relaxed mb-4">
+            Your Instagram profile is your digital storefront. Within three seconds of landing on
+            your page, visitors make an impression based on your username, display picture, and bio.
+          </p>
+          <p className="text-zinc-400 text-sm sm:text-base leading-relaxed">
+            We started BiosStyle with a simple belief: finding unique, viral, and authentic lines
+            should not take hours of scrolling. We organize, format, and continuously update
+            thousands of ideas across every mood, language, and aesthetic vibe so you can copy and
+            shine instantly.
           </p>
         </section>
 
-        {/* ══ MISSION ══ */}
-        <section style={{ maxWidth: "820px", margin: "0 auto 4rem", padding: "0 1.25rem" }}>
-          <div
-            style={{
-              background: "rgba(255,255,255,0.025)",
-              border: "1px solid rgba(255,255,255,0.07)",
-              borderRadius: "1.35rem",
-              padding: "2.25rem 2.5rem",
-            }}
-          >
-            <h2
-              style={{
-                fontFamily: "'Outfit',system-ui,sans-serif",
-                fontSize: "1.5rem",
-                fontWeight: 800,
-                color: "#e0e0f8",
-                margin: "0 0 1rem",
-              }}
-            >
-              Why we built BiosStyle
+        {/* What We Offer Grid */}
+        <section className="mb-16">
+          <div className="text-center mb-10">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
+              Explore Our 4 Content Pillars
             </h2>
-            <p
-              style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: "0 0 1rem" }}
-            >
-              Every day, over{" "}
-              <strong style={{ color: "#c4b5fd" }}>
-                450,000 people search for an Instagram bio for girls
-              </strong>{" "}
-              and another{" "}
-              <strong style={{ color: "#c4b5fd" }}>
-                300,000 search for an Instagram bio for boys
-              </strong>
-              . They land on pages full of ads, pop-ups, and low-quality copy-paste lists that
-              haven&apos;t been updated since 2019. We decided to build something better.
+            <p className="text-zinc-400 text-sm max-w-lg mx-auto">
+              Everything you need to style your entire social media presence in one place.
             </p>
-            <p
-              style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: "0 0 1rem" }}
-            >
-              BiosStyle started as a simple bio collection and grew into a full Instagram content
-              toolkit — covering bios, captions, display pictures, usernames,{" "}
-              <strong style={{ color: "#c4b5fd" }}>Instagram fonts</strong> and font style tools,
-              highlight covers, and more. Every piece of content is hand-crafted, categorized by
-              mood and intent, and updated regularly.
-            </p>
-            <p style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: 0 }}>
-              Our AI-powered generators take it further — giving you personalized output based on
-              your vibe, not a random list. The result: a platform where the right content finds you
-              in under 30 seconds, for free, forever.
-            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {PILLARS.map((pillar, i) => {
+              const Icon = pillar.icon;
+              return (
+                <Link
+                  key={i}
+                  href={pillar.href}
+                  className={`group rounded-3xl border ${pillar.border} bg-gradient-to-br ${pillar.gradient} p-7 backdrop-blur-md transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_10px_30px_rgba(0,0,0,0.5)] flex flex-col justify-between`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-white">
+                        <Icon className="w-6 h-6" />
+                      </div>
+                      <span className="text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 text-white/90 border border-white/15">
+                        {pillar.badge}
+                      </span>
+                    </div>
+
+                    <h3 className="font-display text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors">
+                      {pillar.title}
+                    </h3>
+                    <p className="text-zinc-400 text-sm leading-relaxed mb-6">{pillar.desc}</p>
+                  </div>
+
+                  <div className="inline-flex items-center gap-2 text-xs font-semibold text-pink-400 group-hover:text-pink-300">
+                    <span>Browse Collection</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </section>
 
-        {/* ══ WHAT WE COVER ══ */}
-        <section style={{ maxWidth: "960px", margin: "0 auto 4rem", padding: "0 1.25rem" }}>
-          <div style={{ textAlign: "center", marginBottom: "2rem" }}>
-            <h2
-              style={{
-                fontFamily: "'Outfit',system-ui,sans-serif",
-                fontSize: "clamp(1.5rem,3.5vw,2.2rem)",
-                fontWeight: 800,
-                margin: "0 0 0.5rem",
-                letterSpacing: "-0.015em",
-              }}
-            >
-              Everything we cover
-            </h2>
-            <p style={{ color: "#60608a", fontSize: "0.88rem", margin: 0 }}>
-              Six content verticals. Thousands of free resources. One clean experience.
-            </p>
-          </div>
-
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fill,minmax(280px,1fr))",
-              gap: "1rem",
-            }}
-          >
-            <SectionCard
-              emoji="✍️"
-              title="Instagram Bios"
-              desc="Our biggest vertical — 10+ bio pages covering girls, boys, attitude, stylish, Hindi shayari, Nepali, sad, and VIP bios. Every bio is copy-ready in one click."
-              links={BIO_LINKS}
-            />
-            <SectionCard
-              emoji="📝"
-              title="Instagram Captions"
-              desc="Captions for every mood: aesthetic, nature, self-love, couple, traditional, attitude, and more. Organized so you always find the right tone for the right photo."
-              links={CAPTION_LINKS}
-            />
-            <SectionCard
-              emoji="📸"
-              title="Instagram DPs"
-              desc="Profile picture ideas for girls, couples, aesthetic, sad, hijab, love, and more. Every DP page includes composition tips, editing styles, and copy-ready concepts."
-              links={DP_LINKS}
-            />
-            <SectionCard
-              emoji="@"
-              title="Instagram Usernames"
-              desc="Username ideas for girls and boys across aesthetic, attitude, sad, unique, savage, Indian, and English styles. With a free AI generator for personalized ideas."
-              links={USERNAME_LINKS}
-            />
-          </div>
-        </section>
-
-        {/* ══ OUR VALUES ══ */}
-        <section style={{ maxWidth: "960px", margin: "0 auto 4rem", padding: "0 1.25rem" }}>
-          <h2
-            style={{
-              fontFamily: "'Outfit',system-ui,sans-serif",
-              fontSize: "clamp(1.4rem,3vw,2rem)",
-              fontWeight: 800,
-              margin: "0 0 1.5rem",
-              textAlign: "center",
-              letterSpacing: "-0.01em",
-            }}
-          >
-            How we work
+        {/* Our Values */}
+        <section className="rounded-3xl border border-white/10 bg-white/[0.02] p-8 sm:p-12 mb-16">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-white text-center mb-10">
+            Why Creators Choose BiosStyle
           </h2>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fill,minmax(240px,1fr))",
-              gap: "0.85rem",
-            }}
-          >
-            <ValueCard
-              icon="🆓"
-              title="Always Free"
-              body="Every bio, caption, username, and tool on BiosStyle is free. No paywall, no account required, no credit card. We make it free because Instagram content should be accessible to everyone."
-            />
-            <ValueCard
-              icon="✍️"
-              title="Hand-Crafted Content"
-              body="Unlike scraped or AI-dumped lists, every bio and caption we publish is written, categorized, and reviewed by a real person. Quality over quantity."
-            />
-            <ValueCard
-              icon="🔄"
-              title="Regularly Updated"
-              body="Instagram culture evolves fast. We update our content monthly — removing outdated bios, adding trend-relevant captions, and expanding category coverage based on real search data."
-            />
-            <ValueCard
-              icon="🚫"
-              title="Zero Ads in Content"
-              body="We don't place ads inside bio lists or caption collections. The content pages are clean. We keep the experience distraction-free because that's what we'd want ourselves."
-            />
-            <ValueCard
-              icon="🤖"
-              title="AI That Helps, Not Replaces"
-              body="Our AI generators create personalized suggestions based on your input. They're assistants, not replacements — every generated output can be edited, refined, and made yours."
-            />
-            <ValueCard
-              icon="🌍"
-              title="Built for South Asia & Beyond"
-              body="A significant portion of our audience is from India, Pakistan, Nepal, and Bangladesh. We build specific content for Hindi, Urdu, Punjabi, and Nepali Instagram users alongside English content."
-            />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {VALUES.map((val, i) => {
+              const Icon = val.icon;
+              return (
+                <div key={i} className="text-center sm:text-left">
+                  <div className="w-10 h-10 rounded-xl bg-pink-500/10 border border-pink-500/20 text-pink-400 flex items-center justify-center mb-4 mx-auto sm:mx-0">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-display text-lg font-bold text-white mb-2">{val.title}</h3>
+                  <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">{val.desc}</p>
+                </div>
+              );
+            })}
           </div>
         </section>
 
-        {/* ══ TEAM ══ */}
-        <section style={{ maxWidth: "820px", margin: "0 auto 4rem", padding: "0 1.25rem" }}>
-          <div
-            style={{
-              background: "rgba(255,255,255,0.025)",
-              border: "1px solid rgba(255,255,255,0.07)",
-              borderRadius: "1.35rem",
-              padding: "2.25rem 2.5rem",
-            }}
-          >
-            <h2
-              style={{
-                fontFamily: "'Outfit',system-ui,sans-serif",
-                fontSize: "1.45rem",
-                fontWeight: 800,
-                color: "#e0e0f8",
-                margin: "0 0 1rem",
-              }}
+        {/* Bottom CTA */}
+        <section className="text-center rounded-3xl border border-pink-500/30 bg-gradient-to-r from-pink-500/10 via-purple-600/10 to-cyan-500/10 p-8 sm:p-12 backdrop-blur-md">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
+            Ready to Upgrade Your Profile?
+          </h2>
+          <p className="text-zinc-400 text-sm max-w-md mx-auto mb-6">
+            Find your next attitude bio, aesthetic caption, or cute DP right now in one click.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/bios"
+              className="px-6 py-3 rounded-full bg-neon-gradient text-white text-xs sm:text-sm font-semibold shadow-[0_0_20px_rgba(255,79,216,0.35)] hover:scale-[1.03] transition-transform"
             >
-              Who builds this
-            </h2>
-            <p
-              style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: "0 0 1rem" }}
+              Browse Bios
+            </Link>
+            <Link
+              href="/captions"
+              className="px-6 py-3 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 text-white text-xs sm:text-sm font-semibold backdrop-blur-md transition-all"
             >
-              BiosStyle is built by a small team of content creators, SEO specialists, and
-              developers who use Instagram daily. We started noticing that every time we searched
-              for something like &quot;
-              <strong style={{ color: "#c4b5fd" }}>instagram bio for boys</strong>&quot; or &quot;
-              <strong style={{ color: "#c4b5fd" }}>instagram fonts</strong>&quot;, the results were
-              either outdated, ad-stuffed, or completely generic.
-            </p>
-            <p
-              style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: "0 0 1rem" }}
-            >
-              So we built the resource we wished existed. The one where every bio has a reason
-              behind it, every caption is tagged by mood, every username has a meaning — and where
-              an AI generator can give you personalized options when none of the pre-written ones
-              feel quite right.
-            </p>
-            <p style={{ color: "#80809a", lineHeight: 1.8, fontSize: "0.94rem", margin: 0 }}>
-              We&apos;re a small team and we keep it that way intentionally. Small teams ship
-              faster, maintain quality better, and stay closer to what users actually need.
-            </p>
-          </div>
-        </section>
-
-        {/* ══ CTA ══ */}
-        <section
-          style={{
-            textAlign: "center",
-            padding: "2rem 1.25rem 5rem",
-            maxWidth: "600px",
-            margin: "0 auto",
-          }}
-        >
-          <div
-            style={{
-              background:
-                "radial-gradient(ellipse 80% 60% at 50% 50%, rgba(139,92,246,0.12) 0%, transparent 70%)",
-              borderRadius: "1.5rem",
-              padding: "2.5rem 2rem",
-            }}
-          >
-            <h2
-              style={{
-                fontFamily: "'Outfit',system-ui,sans-serif",
-                fontSize: "1.5rem",
-                fontWeight: 800,
-                margin: "0 0 0.75rem",
-              }}
-            >
-              Start exploring <span style={gradText}>BiosStyle</span>
-            </h2>
-            <p
-              style={{
-                color: "#70708a",
-                fontSize: "0.89rem",
-                lineHeight: 1.7,
-                margin: "0 0 1.5rem",
-              }}
-            >
-              Jump straight into the content — no account needed, no onboarding, nothing to install.
-            </p>
-            <div
-              style={{
-                display: "flex",
-                gap: "0.75rem",
-                justifyContent: "center",
-                flexWrap: "wrap",
-              }}
-            >
-              <Link
-                href="/bios/instagram-bio-for-girls"
-                style={{
-                  background: grad,
-                  borderRadius: "0.85rem",
-                  color: "#fff",
-                  display: "inline-block",
-                  fontSize: "0.88rem",
-                  fontWeight: 700,
-                  padding: "0.78rem 1.6rem",
-                  textDecoration: "none",
-                }}
-              >
-                Bio for Girls →
-              </Link>
-              <Link
-                href="/bios/instagram-bio-for-boys"
-                style={{
-                  background: "rgba(255,255,255,0.07)",
-                  border: "1px solid rgba(255,255,255,0.12)",
-                  borderRadius: "0.85rem",
-                  color: "#e0e0f8",
-                  display: "inline-block",
-                  fontSize: "0.88rem",
-                  fontWeight: 700,
-                  padding: "0.78rem 1.6rem",
-                  textDecoration: "none",
-                }}
-              >
-                Bio for Boys →
-              </Link>
-            </div>
-            <p style={{ color: "#50508a", fontSize: "0.75rem", marginTop: "1.25rem" }}>
-              Questions?{" "}
-              <Link href="/contact" style={{ color: "#c4b5fd", textDecoration: "none" }}>
-                Contact us
-              </Link>
-              {" · "}
-              <Link href="/privacy-policy" style={{ color: "#c4b5fd", textDecoration: "none" }}>
-                Privacy Policy
-              </Link>
-              {" · "}
-              <Link
-                href="/terms-and-conditions"
-                style={{ color: "#c4b5fd", textDecoration: "none" }}
-              >
-                Terms of Use
-              </Link>
-            </p>
+              Explore Captions
+            </Link>
           </div>
         </section>
       </div>
