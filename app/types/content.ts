@@ -1,0 +1,78 @@
+export type AccentColor = "pink" | "purple" | "cyan" | "mixed" | "amber" | "emerald";
+
+export type StatItem = {
+  label: string;
+  value: string;
+};
+
+export type FaqItem = {
+  question: string;
+  answer: string;
+};
+
+export type TipItem = {
+  title: string;
+  text: string;
+  icon?: string;
+};
+
+export type RelatedPage = {
+  title: string;
+  href: string;
+  emoji?: string;
+  description?: string;
+  badge?: string;
+};
+
+export type ContentItem = {
+  id: string | number;
+  text: string;
+  tags?: string[];
+  category?: string;
+  vibe?: string;
+  translation?: string;
+  meaning?: string;
+  author?: string;
+  isOneWord?: boolean;
+  isShort?: boolean;
+  language?: "English" | "Hindi" | "Hinglish" | "Nepali" | string;
+};
+
+export type ContentCategory = {
+  id: string;
+  title: string;
+  description?: string;
+  emoji?: string;
+  accent?: AccentColor;
+  items: ContentItem[];
+};
+
+export type SeoIntroSection = {
+  title?: string;
+  badge?: string;
+  paragraphs: string[];
+};
+
+export type CollectionPageData = {
+  meta: {
+    title: string;
+    description: string;
+    canonical: string;
+    keywords?: string[];
+    lastModified?: string;
+  };
+  hero: {
+    badge: string;
+    titlePrimary: string;
+    titleSecondary: string;
+    subheading: string;
+    stats: StatItem[];
+  };
+  categories: ContentCategory[];
+  tips?: TipItem[];
+  faqs: FaqItem[];
+  relatedPages: RelatedPage[];
+  seoIntro?: SeoIntroSection;
+  contentType?: "bio" | "caption" | "username";
+  accentColor?: AccentColor;
+};

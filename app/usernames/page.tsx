@@ -97,8 +97,8 @@ function Card({ page, priority }: { page: typeof usernamePages[number]; priority
 
     return (
         <Link
-            href={`/usernames/${page.slug}/`}
-            className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/7 bg-white/3 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1"
+            href={`/usernames/${page.slug}`}
+            className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/[0.07] bg-white/[0.03] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1"
             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             aria-label={`Explore ${page.title} collection`}
         >

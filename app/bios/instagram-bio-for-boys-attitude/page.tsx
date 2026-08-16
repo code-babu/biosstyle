@@ -1,29 +1,39 @@
-﻿import type { Metadata } from "next";
-import { pageMetadata } from "./data";
-import AttitudeBioForBoysClient from "./BioPageClient";
+import type { Metadata } from "next";
+import { ContentCollectionTemplate } from "@/components/common/ContentCollectionTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { pageData, jsonLd, faqJsonLd } from "./data";
 
 export const metadata: Metadata = {
-    title: pageMetadata.title,
-    description: pageMetadata.description,
-    keywords: pageMetadata.keywords,
-    alternates: {
-        canonical: pageMetadata.canonical,
-    },
-    openGraph: {
-        title: pageMetadata.title,
-        description: pageMetadata.description,
-        url: pageMetadata.canonical,
-        type: "website",
-        siteName: "BiosStyle",
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: pageMetadata.title,
-        description: pageMetadata.description,
-    },
-    robots: "index, follow",
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function InstagramBioForBoysAttitudePage() {
-    return <AttitudeBioForBoysClient />;
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="webpage-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="faq-jsonld" />
+      <ContentCollectionTemplate data={pageData} />
+    </>
+  );
 }

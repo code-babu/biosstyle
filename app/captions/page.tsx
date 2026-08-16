@@ -55,7 +55,7 @@ function CaptionCard({ page, featured }: { page: CaptionPage; featured?: boolean
 
     return (
         <Link
-            href={`/captions/${page.slug}/`}
+            href={`/captions/${page.slug}`}
             className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/[0.07] bg-white/[0.03] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1"
             style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             aria-label={`Explore ${page.title}`}

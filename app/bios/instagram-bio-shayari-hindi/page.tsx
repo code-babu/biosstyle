@@ -1,29 +1,39 @@
-﻿import type { Metadata } from "next";
-import { pageMetadata } from "./data";
-import InstagramBioShayariHindiClient from "./BioPageClient";
+import type { Metadata } from "next";
+import { ContentCollectionTemplate } from "@/components/common/ContentCollectionTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { pageData, jsonLd, faqJsonLd } from "./data";
 
 export const metadata: Metadata = {
-  title: pageMetadata.title,
-  description: pageMetadata.description,
-  keywords: pageMetadata.keywords,
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
   alternates: {
-    canonical: pageMetadata.canonical,
+    canonical: pageData.meta.canonical,
   },
   openGraph: {
-    title: pageMetadata.title,
-    description: pageMetadata.description,
-    url: pageMetadata.canonical,
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
     type: "website",
     siteName: "BiosStyle",
   },
   twitter: {
     card: "summary_large_image",
-    title: pageMetadata.title,
-    description: pageMetadata.description,
+    title: pageData.meta.title,
+    description: pageData.meta.description,
   },
-  robots: "index, follow",
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function InstagramBioShayariHindiPage() {
-  return <InstagramBioShayariHindiClient />;
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="webpage-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="faq-jsonld" />
+      <ContentCollectionTemplate data={pageData} />
+    </>
+  );
 }

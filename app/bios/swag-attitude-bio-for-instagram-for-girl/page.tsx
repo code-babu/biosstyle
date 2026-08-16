@@ -1,16 +1,39 @@
-﻿import dynamic from "next/dynamic";
-import { pageMetadata } from "./data";
+import type { Metadata } from "next";
+import { ContentCollectionTemplate } from "@/components/common/ContentCollectionTemplate";
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+import { pageData, jsonLd, faqJsonLd } from "./data";
 
-const SwagClient = dynamic(() => import("./BioPageClient"));
-
-export const metadata = {
-    title: pageMetadata.title,
-    description: pageMetadata.description,
-    alternates: {
-        canonical: pageMetadata.canonical,
-    },
+export const metadata: Metadata = {
+  title: pageData.meta.title,
+  description: pageData.meta.description,
+  keywords: pageData.meta.keywords,
+  alternates: {
+    canonical: pageData.meta.canonical,
+  },
+  openGraph: {
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+    url: pageData.meta.canonical,
+    type: "website",
+    siteName: "BiosStyle",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageData.meta.title,
+    description: pageData.meta.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function SwagAttitudeBioForInstagramGirlPage() {
-    return <SwagClient />;
+export default function SwagAttitudeBioForInstagramForGirlPage() {
+  return (
+    <>
+      <JsonLdScript data={jsonLd} id="webpage-jsonld" />
+      <JsonLdScript data={faqJsonLd} id="faq-jsonld" />
+      <ContentCollectionTemplate data={pageData} />
+    </>
+  );
 }
