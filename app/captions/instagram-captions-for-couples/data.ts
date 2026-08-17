@@ -438,24 +438,34 @@ export const FAQ: { q: string; a: string }[] = [
 
 export const RELATED_CATEGORIES = [
   {
+    href: "/dp/couple-dp-for-instagram",
+    label: "Matching Couple DP",
+    emoji: "💑",
+  },
+  {
+    href: "/dp/love-dp-for-instagram",
+    label: "Love DP Avatars",
+    emoji: "💖",
+  },
+  {
     href: "/captions/instagram-captions-for-girls",
     label: "Captions for Girls",
     emoji: "👑",
   },
   {
-    href: "/captions/instagram-captions-for-girls-attitude",
-    label: "Attitude Captions",
-    emoji: "💅",
+    href: "/captions/aesthetic-captions-for-instagram",
+    label: "Aesthetic Captions",
+    emoji: "🎨",
   },
   {
-    href: "/captions/instagram-captions-for-girls-traditional",
-    label: "Traditional Captions",
+    href: "/bios/instagram-bio-for-girls",
+    label: "Bio for Girls",
     emoji: "🌸",
   },
   {
-    href: "/captions/self-love-captions-for-instagram",
-    label: "Self Love Captions",
-    emoji: "💖",
+    href: "/bios/instagram-bio-for-boys",
+    label: "Bio for Boys",
+    emoji: "👦",
   },
   {
     href: "/captions/self-love-captions-for-instagram-for-girl",

@@ -6,6 +6,8 @@ import { FilterTabs, type TabItem } from "./FilterTabs";
 import { ContentCard } from "./ContentCard";
 import { FaqSection } from "./FaqSection";
 import { RelatedPagesGrid } from "./RelatedPagesGrid";
+import { JsonLdScript } from "./JsonLdScript";
+import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
 import { Search, Sparkles, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
@@ -34,6 +36,8 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
   const [activeTab, setActiveTab] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const { isCopied, copy } = useCopy(1800);
+
+  const jsonLd = useMemo(() => generateCollectionJsonLd(data), [data]);
 
   // Compute tabs including "All"
   const tabs: TabItem[] = useMemo(() => {
@@ -89,6 +93,8 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
         className
       )}
     >
+      <JsonLdScript data={jsonLd} id="collection-graph-schema" />
+
       {/* 1. Hero Section */}
       <PageHero
         badge={hero.badge}

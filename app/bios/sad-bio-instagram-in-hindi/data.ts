@@ -371,18 +371,12 @@ export const SAD_BIOS: SadBio[] = [
 // ── Related internal pages ────────────────────────────────────────────────────
 
 export const RELATED_PAGES = [
-  {
-    href: "/bios/quotes-in-hindi-for-instagram-bio",
-    label: "Quotes in Hindi for Instagram Bio",
-    emoji: "✨",
-  },
-  { href: "/bios/instagram-bio-shayari-hindi", label: "Instagram Bio Shayari Hindi", emoji: "📜" },
+  { href: "/dp/sad-dp-for-instagram", label: "Sad DP for Instagram", emoji: "🥀" },
+  { href: "/usernames/sad-instagram-usernames", label: "Sad Instagram Usernames", emoji: "🌧️" },
+  { href: "/bios/instagram-bio-shayari-hindi", label: "Hindi Shayari for Bio", emoji: "📜" },
+  { href: "/bios/quotes-in-hindi-for-instagram-bio", label: "Hindi Quotes for Bio", emoji: "✨" },
   { href: "/bios/instagram-bio-for-girls", label: "Instagram Bio for Girls", emoji: "🌸" },
   { href: "/bios/instagram-bio-for-boys", label: "Instagram Bio for Boys", emoji: "🔥" },
-  { href: "/bios/instagram-bio-for-girls-attitude", label: "Girls Attitude Bio", emoji: "👑" },
-  { href: "/bios/instagram-bio-for-boys-attitude", label: "Boys Attitude Bio", emoji: "⚡" },
-  { href: "/bios/nepali-bio-for-instagram", label: "Nepali Bio for Instagram", emoji: "🏔️" },
-  { href: "/bios/instagram-stylish-bio", label: "Stylish Instagram Bio", emoji: "💫" },
 ];
 
 // ── FAQ ───────────────────────────────────────────────────────────────────────

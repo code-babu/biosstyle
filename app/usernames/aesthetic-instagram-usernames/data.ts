@@ -548,28 +548,34 @@ export const pageData: CollectionPageData = {
   ],
   relatedPages: [
     {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP for Instagram",
+      emoji: "📸",
+      description: "HD aesthetic profile pictures",
+    },
+    {
+      href: "/captions/aesthetic-captions-for-instagram",
+      title: "Aesthetic Captions",
+      emoji: "🎨",
+      description: "Dreamy & poetic captions",
+    },
+    {
       href: "/usernames/instagram-username-for-girls",
-      title: "Instagram Username for Girls",
+      title: "Username for Girls",
       emoji: "🌸",
-      description: "Complete girls-focused username collection",
+      description: "Girls username collection",
     },
     {
       href: "/usernames/instagram-usernames-for-boys",
-      title: "Instagram Usernames for Boys",
+      title: "Usernames for Boys",
       emoji: "🌙",
-      description: "Stylish and attitude usernames for boys",
+      description: "Boys username collection",
     },
     {
-      href: "/usernames/attitude-instagram-usernames",
-      title: "Attitude Instagram Usernames",
-      emoji: "😎",
-      description: "Bold and savage handles",
-    },
-    {
-      href: "/usernames/stylish-instagram-usernames",
-      title: "Stylish Instagram Usernames",
+      href: "/bios/instagram-stylish-bio",
+      title: "Instagram Stylish Bio",
       emoji: "✨",
-      description: "Classy and creative usernames",
+      description: "Stylish bios & fonts",
     },
   ],
   seoIntro: {

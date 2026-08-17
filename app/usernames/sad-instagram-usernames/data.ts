@@ -366,6 +366,12 @@ export const pageData: CollectionPageData = {
   ],
   relatedPages: [
     {
+      href: "/dp/sad-dp-for-instagram",
+      title: "Sad DP for Instagram",
+      emoji: "🥀",
+      description: "Moody & emotional profile pictures",
+    },
+    {
       href: "/bios/sad-bio-instagram-in-hindi",
       title: "Sad Bio in Hindi",
       emoji: "🌧️",

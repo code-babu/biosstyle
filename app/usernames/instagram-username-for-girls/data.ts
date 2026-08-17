@@ -417,6 +417,12 @@ export const pageData: CollectionPageData = {
   ],
   relatedPages: [
     {
+      href: "/dp/instagram-dp-for-girls",
+      title: "Instagram DP for Girls",
+      emoji: "👸",
+      description: "Aesthetic & cute profile pictures",
+    },
+    {
       href: "/usernames/aesthetic-instagram-usernames",
       title: "Aesthetic Usernames",
       emoji: "✨",
