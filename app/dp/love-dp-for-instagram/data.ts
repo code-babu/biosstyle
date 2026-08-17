@@ -3,14 +3,15 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Love DP for Instagram (2026) – 50+ Romantic, Rose & Sunset Heart Avatars",
+    title: "50+ Love DP for Instagram – Romantic Heart Avatars [HD]",
     description:
-      "Explore 50+ romantic love DP for Instagram in HD. Rose romance, sunset silhouettes, fairy lights, neon hearts, vintage love letters, and moonlit profile pictures for Instagram & WhatsApp.",
+      "Download 50+ romantic love DP for Instagram in HD. Rose romance, sunset silhouettes, fairy lights, neon hearts & romantic profile pictures.",
     keywords: [
       "love dp for instagram",
       "romantic love dp",
       "love dp",
       "instagram love dp",
+      "dp for love",
       "rose love dp",
       "romantic profile picture",
     ],

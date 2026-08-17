@@ -95,25 +95,28 @@ function DPCard({
 }
 
 export const metadata: Metadata = {
-  title: "Instagram DP Hub 2026 – Browse All DP Categories",
+  title: "Instagram DP (2026) – 1000+ Best Profile Pictures [HD]",
   description:
-    "Discover the Instagram DP hub with all DP categories — aesthetic, cute, couple, hijab, love, sad, and best picks. Free HD profile pictures for girls.",
+    "Download 1000+ trending Instagram DPs for girls and boys in HD. Aesthetic, cute, couple matching, hijab, love, and sad profile pictures with free 1-click download.",
+  alternates: {
+    canonical: "https://www.biosstyle.com/dp",
+  },
   openGraph: {
-    title: "Instagram DP Hub 2026 – Browse All DP Categories",
+    title: "Instagram DP (2026) – 1000+ Best Profile Pictures [HD]",
     description:
-      "Explore all Instagram DP categories in one place. Find aesthetic, cute, couple, hijab, love, sad and best girl DPs with free downloads.",
+      "Explore all Instagram DP categories in one place. Find aesthetic, cute, couple, hijab, love, sad and best girl DPs with free HD downloads.",
     type: "website",
     url: "https://www.biosstyle.com/dp",
   },
   keywords: [
-    "instagram dp hub",
-    "dp categories",
+    "instagram dp",
     "aesthetic dp for instagram",
+    "dp for instagram",
+    "best dp for instagram for girl",
     "cute dp for instagram",
     "couple dp for instagram",
-    "hijab dp",
+    "instagram hijab dp",
     "sad dp for instagram",
-    "best dp for instagram for girls",
     "instagram dp gallery",
   ],
 };

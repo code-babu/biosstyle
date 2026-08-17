@@ -3,14 +3,15 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Sad DP for Instagram (2026) – 50+ Rainy, Moody & Heartbroken Profile Pictures",
+    title: "50+ Sad DP for Instagram – Moody & Broken Heart [HD]",
     description:
-      "Explore 50+ sad DP for Instagram in HD. Rainy night portraits, neon heartbreak, rose shadows, winter silence, and quiet reflection avatars for Instagram & WhatsApp.",
+      "Download 50+ sad DP for Instagram in HD. Rainy night portraits, heartbreak moods, lonely shadows, dark aesthetic & quiet reflection profile pictures.",
     keywords: [
       "sad dp for instagram",
       "sad dp",
       "instagram sad dp",
       "sad profile picture",
+      "insta sad dp",
       "rainy sad dp",
       "heartbreak dp instagram",
     ],

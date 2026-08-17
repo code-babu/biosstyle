@@ -309,8 +309,10 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
               {filteredImages.map((img, index) => {
                 const isLiked = likedIds[img.id];
                 return (
-                  <article
+                  <figure
                     key={img.id || index}
+                    itemScope
+                    itemType="https://schema.org/ImageObject"
                     className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/[0.08] bg-white/[0.02] backdrop-blur-md transition-all duration-300 hover:border-fuchsia-500/40 hover:shadow-[0_0_35px_rgba(255,79,216,0.15)] hover:-translate-y-1"
                   >
                     {/* Top Aspect Ratio Image Container */}
@@ -320,8 +322,10 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                     >
                       <Image
                         src={img.url}
-                        alt={img.alt || img.label}
+                        alt={img.alt || `${img.label} - HD Instagram Profile Picture DP`}
+                        title={img.label}
                         fill
+                        itemProp="contentUrl"
                         priority={index < 4}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
                         className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -329,15 +333,15 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
 
                       {/* Top Badges */}
                       <div className="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none z-10">
-                        <span className="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10 text-[10px] font-bold text-white tracking-wider uppercase">
-                          HD
+                        <span className="px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-bold text-white tracking-wider uppercase shadow-sm">
+                          HD 4K Free
                         </span>
 
                         {/* Favorite Button */}
                         <button
                           onClick={(e) => handleLike(img.id, e)}
-                          className="pointer-events-auto w-8 h-8 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white hover:text-pink-400 transition-colors"
-                          aria-label="Save to favorites"
+                          className="pointer-events-auto w-8 h-8 rounded-full bg-black/70 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:text-pink-400 transition-colors shadow-sm"
+                          aria-label={`Save ${img.label} to favorites`}
                         >
                           <Heart
                             className={cn(
@@ -350,15 +354,15 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
 
                       {/* Quote Overlay if present */}
                       {img.quote && (
-                        <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/40 to-transparent">
-                          <p className="text-xs text-white/90 font-medium line-clamp-2 italic">
+                        <div className="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                          <p className="text-xs text-white/95 font-medium line-clamp-2 italic">
                             &ldquo;{img.quote}&rdquo;
                           </p>
                         </div>
                       )}
 
-                      {/* Hover Overlay Action Bar */}
-                      <div className="absolute inset-0 bg-black/60 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-3 p-4 z-20">
+                      {/* Hover Overlay Action Bar (Desktop Quick Jump) */}
+                      <div className="absolute inset-0 bg-black/60 backdrop-blur-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden sm:flex flex-col items-center justify-center gap-3 p-4 z-20">
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
@@ -378,11 +382,11 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                               e.stopPropagation();
                               handleDownload(img);
                             }}
-                            className="flex-1 py-2 px-3 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-fuchsia-500/20"
+                            className="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-fuchsia-600 to-purple-600 hover:from-fuchsia-500 hover:to-purple-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-fuchsia-500/20"
                             title="Download HD WebP"
                           >
                             <Download className="w-3.5 h-3.5" />
-                            <span>Download</span>
+                            <span>Download HD</span>
                           </button>
 
                           <button
@@ -416,36 +420,46 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                       </div>
                     </div>
 
-                    {/* Card Footer & SEO Text */}
-                    <div className="p-3.5 flex flex-col justify-between flex-1 gap-2 border-t border-white/[0.05]">
+                    {/* Semantic Figcaption & Visible Action Bar */}
+                    <figcaption className="p-3.5 flex flex-col justify-between flex-1 gap-2.5 border-t border-white/[0.06] bg-white/[0.01]">
                       <div>
-                        <h3 className="font-semibold text-sm text-white group-hover:text-fuchsia-300 transition-colors line-clamp-1">
+                        <h3
+                          itemProp="name"
+                          className="font-bold text-sm text-white group-hover:text-fuchsia-300 transition-colors line-clamp-1"
+                        >
                           {img.label}
                         </h3>
-                        <p className="text-[11px] text-zinc-400 line-clamp-1 mt-0.5">
+                        <p
+                          itemProp="description"
+                          className="text-[11px] text-zinc-400 line-clamp-1 mt-0.5"
+                        >
                           {img.keyword}
                         </p>
                       </div>
 
-                      {/* Mobile Action Buttons */}
-                      <div className="flex items-center justify-between gap-2 pt-2 border-t border-white/[0.04] sm:hidden">
-                        <button
-                          onClick={() => setPreviewImage(img)}
-                          className="flex items-center gap-1 text-[11px] font-semibold text-zinc-300 hover:text-white"
-                        >
-                          <Eye className="w-3.5 h-3.5 text-fuchsia-400" />
-                          <span>Preview</span>
-                        </button>
+                      {/* Always Visible 1-Tap Action Buttons (Desktop & Mobile) */}
+                      <div className="flex items-center gap-2 pt-1">
                         <button
                           onClick={() => handleDownload(img)}
-                          className="flex items-center gap-1 text-[11px] font-bold text-fuchsia-400 hover:text-fuchsia-300"
+                          className="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-fuchsia-600/90 to-purple-600/90 hover:from-fuchsia-500 hover:to-purple-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-sm active:scale-95"
+                          aria-label={`Download ${img.label} in HD`}
                         >
-                          <Download className="w-3.5 h-3.5" />
-                          <span>Save HD</span>
+                          <Download className="w-3.5 h-3.5 shrink-0" />
+                          <span>Download HD</span>
+                        </button>
+
+                        <button
+                          onClick={() => setPreviewImage(img)}
+                          className="py-2 px-2.5 rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.1] text-zinc-300 hover:text-white font-medium text-xs flex items-center justify-center gap-1 transition-all"
+                          title="Simulate Instagram Profile Preview"
+                          aria-label="Preview in Instagram Profile"
+                        >
+                          <Eye className="w-3.5 h-3.5 text-fuchsia-400" />
+                          <span className="hidden xs:inline sm:hidden md:inline">Preview</span>
                         </button>
                       </div>
-                    </div>
-                  </article>
+                    </figcaption>
+                  </figure>
                 );
               })}
             </div>

@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Instagram DP for Girls (2026) – Cute, Hidden Face, Aesthetic & Beautiful Photos",
+    title: "Instagram DP for Girls – 100+ Cute & Aesthetic [HD]",
     description:
-      "Browse 100+ best Instagram DP for girls in HD. Cute girl DP, hidden face aesthetic, simple DP, golden glow portraits, and stylish avatars for Instagram & WhatsApp.",
+      "Download 100+ best Instagram DP for girls in HD. Cute girl DP, hidden face aesthetic, simple profile pictures & golden glow portraits.",
     keywords: [
       "instagram dp for girls",
       "girls dp for instagram",
@@ -13,7 +13,7 @@ export const pageData: DPGalleryPageData = {
       "girl dp for instagram",
       "instagram dp for girls hidden face",
       "cute girl pic for dp instagram",
-      "beautiful girl dp for instagram",
+      "trending instagram dp for girls",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
   },

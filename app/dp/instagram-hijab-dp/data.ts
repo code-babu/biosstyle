@@ -3,16 +3,17 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Instagram Hijab DP (2026) – 65+ Beautiful, Aesthetic & Elegant Hijabi Avatars",
+    title: "65+ Instagram Hijab DP – Aesthetic & Modest [HD]",
     description:
-      "Explore 65+ beautiful Instagram hijab DP in HD. Aesthetic hijab portraits, street fashion, coffee aesthetic, white flowers, and modest girl profile pictures for Instagram & WhatsApp.",
+      "Download 65+ beautiful Instagram hijab DP in HD for free. Aesthetic shadow portraits, Islamic heritage, coffee vibes, street style & modest profile pictures.",
     keywords: [
       "instagram hijab dp",
       "hijab dp for instagram",
-      "aesthetic hijab dp",
-      "beautiful hijab dp",
-      "hijabi profile picture",
+      "hijab girl dp aesthetic",
+      "aesthetic hijab girl shadow",
+      "islamic dp girl hijab for instagram",
       "modest girl dp instagram",
+      "beautiful hijab dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-hijab-dp",
   },
@@ -32,33 +33,66 @@ export const pageData: DPGalleryPageData = {
   categories: [
     { id: "all", label: "All Hijab DPs", count: INSTA_HIJAB_DP.length },
     { id: "aesthetic", label: "Aesthetic & Coffee" },
+    { id: "shadow", label: "Shadow & Silhouette" },
+    { id: "islamic", label: "Islamic Heritage" },
     { id: "floral", label: "White Flowers & Nature" },
     { id: "street", label: "Street Fashion" },
     { id: "moody", label: "Dark Moody" },
   ],
-  images: INSTA_HIJAB_DP.map((item, index) => ({
-    id: `hijab-dp-${index + 1}`,
-    url: item.url,
-    label: item.label,
-    alt: `Instagram Hijab DP — ${item.label} modest aesthetic profile picture`,
-    keyword: item.keyword,
-    category: [
-      item.label.toLowerCase().includes("aesthetic") || item.label.toLowerCase().includes("coffee")
+  images: INSTA_HIJAB_DP.map((item, index) => {
+    const lbl = item.label.toLowerCase();
+    const categories = [
+      lbl.includes("aesthetic") ||
+      lbl.includes("coffee") ||
+      lbl.includes("minimal") ||
+      lbl.includes("beige")
         ? "aesthetic"
         : "",
-      item.label.toLowerCase().includes("flower") || item.label.toLowerCase().includes("leaves")
+      lbl.includes("shadow") ||
+      lbl.includes("silhouette") ||
+      lbl.includes("sunset") ||
+      lbl.includes("window")
+        ? "shadow"
+        : "",
+      lbl.includes("islamic") ||
+      lbl.includes("mosque") ||
+      lbl.includes("heritage") ||
+      lbl.includes("palace")
+        ? "islamic"
+        : "",
+      lbl.includes("flower") ||
+      lbl.includes("leaves") ||
+      lbl.includes("garden") ||
+      lbl.includes("blossom") ||
+      lbl.includes("park")
         ? "floral"
         : "",
-      item.label.toLowerCase().includes("street") || item.label.toLowerCase().includes("fashion")
+      lbl.includes("street") ||
+      lbl.includes("fashion") ||
+      lbl.includes("city") ||
+      lbl.includes("mall")
         ? "street"
         : "",
-      item.label.toLowerCase().includes("dark") || item.label.toLowerCase().includes("moody")
+      lbl.includes("dark") ||
+      lbl.includes("moody") ||
+      lbl.includes("night") ||
+      lbl.includes("rain") ||
+      lbl.includes("black")
         ? "moody"
         : "",
-    ].filter(Boolean),
-    isNew: index < 5,
-    isTrending: index === 0 || index === 2,
-  })),
+    ].filter(Boolean);
+
+    return {
+      id: `hijab-dp-${index + 1}`,
+      url: item.url,
+      label: item.label,
+      alt: `${item.label} — Instagram Hijab DP aesthetic modest profile picture`,
+      keyword: item.keyword || "Instagram hijab DP aesthetic",
+      category: categories.length > 0 ? categories : ["aesthetic"],
+      isNew: index < 5,
+      isTrending: index === 0 || index === 2 || index === 7,
+    };
+  }),
   tips: [
     {
       icon: "🧕",

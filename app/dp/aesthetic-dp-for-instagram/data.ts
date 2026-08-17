@@ -3,17 +3,17 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Aesthetic DP for Instagram (2026) – 50+ Trendy, Pastel & Minimal Profile Pictures",
+    title: "50+ Aesthetic DP for Instagram [Free HD Download]",
     description:
-      "Download 50+ aesthetic DP for Instagram in HD. Minimalist beige, sunset silhouettes, luxury gold, neon city, pastel clouds, and vintage portraits for Instagram & WhatsApp.",
+      "Download 50+ aesthetic DP for Instagram in HD. Minimalist beige, dark aesthetic, sunset silhouettes, luxury gold, neon city & vintage profile pictures.",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",
       "instagram aesthetic dp",
-      "aesthetic profile picture",
-      "trendy dp for instagram",
-      "aesthetic girl dp",
-      "aesthetic avatar for instagram",
+      "aesthetic insta dp",
+      "aesthetic dp black",
+      "dark dp aesthetic",
+      "best aesthetic dp for instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
   },
@@ -32,32 +32,45 @@ export const pageData: DPGalleryPageData = {
   },
   categories: [
     { id: "all", label: "All Aesthetic DPs", count: AESTHETIC_DP_FOR_INSTAGRAM.length },
+    { id: "black", label: "Black & Dark Aesthetic" },
     { id: "minimal", label: "Minimalist & Beige" },
     { id: "sunset", label: "Sunset & Silhouette" },
     { id: "luxury", label: "Luxury & Gold" },
     { id: "vintage", label: "Vintage & Retro" },
     { id: "neon", label: "Neon & City" },
   ],
-  images: AESTHETIC_DP_FOR_INSTAGRAM.map((item, index) => ({
-    id: `aes-dp-${index + 1}`,
-    url: item.url,
-    label: item.label,
-    alt: `Aesthetic DP for Instagram — ${item.label} HD portrait profile picture`,
-    keyword: item.keyword,
-    category: [
-      item.label.toLowerCase().includes("minimal") ? "minimal" : "",
-      item.label.toLowerCase().includes("sunset") ? "sunset" : "",
-      item.label.toLowerCase().includes("luxury") || item.label.toLowerCase().includes("gold")
-        ? "luxury"
+  images: AESTHETIC_DP_FOR_INSTAGRAM.map((item, index) => {
+    const lbl = item.label.toLowerCase();
+    const categories = [
+      lbl.includes("black") ||
+      lbl.includes("dark") ||
+      lbl.includes("moody") ||
+      lbl.includes("shadow")
+        ? "black"
         : "",
-      item.label.toLowerCase().includes("vintage") ? "vintage" : "",
-      item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("city")
-        ? "neon"
+      lbl.includes("minimal") ||
+      lbl.includes("beige") ||
+      lbl.includes("white") ||
+      lbl.includes("clean")
+        ? "minimal"
         : "",
-    ].filter(Boolean),
-    isNew: index < 3,
-    isTrending: index === 0 || index === 2,
-  })),
+      lbl.includes("sunset") || lbl.includes("golden") || lbl.includes("glow") ? "sunset" : "",
+      lbl.includes("luxury") || lbl.includes("gold") || lbl.includes("emerald") ? "luxury" : "",
+      lbl.includes("vintage") || lbl.includes("retro") || lbl.includes("rose") ? "vintage" : "",
+      lbl.includes("neon") || lbl.includes("city") || lbl.includes("lights") ? "neon" : "",
+    ].filter(Boolean);
+
+    return {
+      id: `aes-dp-${index + 1}`,
+      url: item.url,
+      label: item.label,
+      alt: `${item.label} — Aesthetic DP for Instagram HD profile picture`,
+      keyword: item.keyword || "Aesthetic DP for Instagram HD",
+      category: categories.length > 0 ? categories : ["minimal"],
+      isNew: index < 3,
+      isTrending: index === 0 || index === 2 || index === 4,
+    };
+  }),
   tips: [
     {
       icon: "🎨",

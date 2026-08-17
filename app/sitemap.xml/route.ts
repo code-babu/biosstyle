@@ -91,43 +91,43 @@ const ALL_ROUTES: SitemapRoute[] = [
 const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {
   "/dp/aesthetic-dp-for-instagram": AESTHETIC_DP_FOR_INSTAGRAM.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Aesthetic DP for Instagram free HD download`,
+    title: `${img.label} - Aesthetic DP for Instagram`,
   })),
   "/dp/best-dp-for-instagram-for-girls": INSTA_DP_FOR_GIRLS.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Best DP for Instagram for Girls HD profile picture`,
+    title: `${img.label} - Best DP for Instagram for Girls`,
   })),
   "/dp/couple-dp-for-instagram": COUPLE_DP.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Couple DP for Instagram matching partner avatar`,
+    title: `${img.label} - Matching Couple DP for Instagram`,
   })),
   "/dp/instagram-cute-dp": INSTAGRAM_CUTE_DP.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Cute DP for Instagram sweet pastel avatar`,
+    title: `${img.label} - Instagram Cute DP`,
   })),
   "/dp/instagram-dp-for-girls": INSTA_DP_FOR_GIRLS.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Instagram DP for Girls cute & aesthetic photo`,
+    title: `${img.label} - Instagram DP for Girls`,
   })),
   "/dp/instagram-hijab-dp": INSTA_HIJAB_DP.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Instagram Hijab DP aesthetic modest profile picture`,
+    title: `${img.label} - Instagram Hijab DP`,
   })),
   "/dp/love-dp-for-instagram": LOVE_DP_FOR_INSTAGRAM.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Love DP for Instagram romantic heart avatar`,
+    title: `${img.label} - Love DP for Instagram`,
   })),
   "/dp/sad-dp-for-instagram": SAD_DP_FOR_INSTAGRAM.map((img) => ({
     url: img.url,
-    caption: img.label,
-    title: img.keyword || img.label,
+    caption: `${img.label} - Sad DP for Instagram moody heartbreak profile picture`,
+    title: `${img.label} - Sad DP for Instagram`,
   })),
 };
 

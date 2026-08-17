@@ -3,15 +3,16 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Couple DP for Instagram (2026) – Romantic, Cute & Aesthetic Matching Avatars",
+    title: "50+ Matching Couple DP for Instagram [HD Download]",
     description:
-      "Download romantic couple DP for Instagram in HD. Sunset love, rooftop romance, neon vibes, blooming floral, and moonlit matching couple profile pictures.",
+      "Download 50+ matching couple DP for Instagram & WhatsApp in HD. Sunset love silhouettes, rooftop romance, cute partner avatars & same DP for couples.",
     keywords: [
       "couple dp for instagram",
-      "romantic couple dp",
-      "cute couple dp for instagram",
+      "couple same dp for instagram",
       "matching couple dp instagram",
-      "couple profile pictures",
+      "romantic couple matching dp",
+      "cute couple dp for instagram",
+      "couple insta dp",
       "love dp for instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
@@ -31,28 +32,33 @@ export const pageData: DPGalleryPageData = {
   },
   categories: [
     { id: "all", label: "All Couple DPs", count: COUPLE_DP.length },
+    { id: "matching", label: "Matching Pairs & Same DP" },
     { id: "sunset", label: "Sunset & Silhouette" },
     { id: "neon", label: "Neon & Urban" },
     { id: "floral", label: "Floral & Nature" },
     { id: "moonlit", label: "Moonlit & Night" },
   ],
-  images: COUPLE_DP.map((item, index) => ({
-    id: `couple-dp-${index + 1}`,
-    url: item.url,
-    label: item.label,
-    alt: `Couple DP for Instagram — ${item.label} romantic matching profile picture`,
-    keyword: item.keyword,
-    category: [
-      item.label.toLowerCase().includes("sunset") ? "sunset" : "",
-      item.label.toLowerCase().includes("neon") ? "neon" : "",
-      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower")
-        ? "floral"
-        : "",
-      item.label.toLowerCase().includes("moon") ? "moonlit" : "",
-    ].filter(Boolean),
-    isNew: index < 2,
-    isTrending: index === 0,
-  })),
+  images: COUPLE_DP.map((item, index) => {
+    const lbl = item.label.toLowerCase();
+    const categories = [
+      lbl.includes("sunset") || lbl.includes("silhouette") ? "sunset" : "",
+      lbl.includes("neon") || lbl.includes("rooftop") ? "neon" : "",
+      lbl.includes("bloom") || lbl.includes("flower") || lbl.includes("floral") ? "floral" : "",
+      lbl.includes("moon") || lbl.includes("night") ? "moonlit" : "",
+      lbl.includes("classic") || lbl.includes("love") || lbl.includes("sunset") ? "matching" : "",
+    ].filter(Boolean);
+
+    return {
+      id: `couple-dp-${index + 1}`,
+      url: item.url,
+      label: item.label,
+      alt: `${item.label} — Couple DP for Instagram romantic matching profile picture`,
+      keyword: item.keyword || "Couple DP for Instagram matching pair",
+      category: categories.length > 0 ? categories : ["matching"],
+      isNew: index < 2,
+      isTrending: index === 0 || index === 1,
+    };
+  }),
   tips: [
     {
       icon: "💑",

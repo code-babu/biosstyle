@@ -3,13 +3,14 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Best DP for Instagram for Girls (2026) – Top Curated Cute & Stylish Avatars",
+    title: "Best DP for Instagram for Girls – 100+ HD Photos",
     description:
-      "Explore 50+ best DP for Instagram for girls. Hand-picked cute girl profile pictures, hidden face aesthetics, golden glow portraits, and stylish fashion avatars for Instagram & WhatsApp.",
+      "Download 100+ best DP for Instagram for girls in HD. Cute girl profile pictures, hidden face aesthetics, golden glow portraits & stylish fashion avatars.",
     keywords: [
       "best dp for instagram for girls",
       "best dp for girls",
       "instagram dp for girls best",
+      "best dp for instagram for girl",
       "cute best dp for girls",
       "stylish dp for instagram for girls",
       "girls profile picture best",
