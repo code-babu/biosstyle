@@ -562,9 +562,9 @@ export const GIRL_ATTITUDE_TIPS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Swag Attitude Bio for Instagram for Girl (2026) – 50+ Savage & Queen Bios",
+  title: "150+ Swag Attitude Bio for Instagram for Girls [Queen]",
   description:
-    "Find the best swag attitude bio for Instagram for girl. 50+ savage, queen attitude, baddie, classy, and boss girl bios in English, Hindi & Hinglish. Copy in one click.",
+    "Find 150+ best swag attitude bios for Instagram for girls. Savage, queen attitude, baddie & boss girl lines in English & Hindi. Copy in 1 click.",
   keywords: [
     "swag attitude bio for instagram for girl",
     "swag bio for girls instagram",

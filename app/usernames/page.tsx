@@ -5,9 +5,9 @@ import Link from "next/link";
 
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Instagram Usernames Hub — Best Username Ideas & Collections",
+  title: "Instagram Usernames (2026) – 1000+ Best Ideas [Copy]",
   description:
-    "Browse curated Instagram username collections: aesthetic, attitude, stylish, unique, sad and more. Find the perfect handle for your profile.",
+    "Browse 1000+ curated Instagram usernames: aesthetic, attitude, stylish, unique, boys, girls & sad handles ready to copy in 1 click.",
   alternates: { canonical: "https://www.biosstyle.com/usernames" },
 };
 

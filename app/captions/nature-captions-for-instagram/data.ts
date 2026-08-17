@@ -2,9 +2,9 @@
 // biosstyle.com — Nature Captions for Instagram
 
 export const META = {
-  title: "200+ Best Nature Captions for Instagram (2025) – Short, Beautiful & Unique",
+  title: "200+ Nature Captions for Instagram (Short & Aesthetic)",
   description:
-    "Find the perfect caption for Instagram nature posts — short nature captions, nature love captions, captions for girls, boys, photography, waterfall, river, travel, Hindi, Marathi & more. Updated 2025.",
+    "Find the best nature captions for Instagram — short nature lines, nature love captions for girls & boys, photography, waterfalls & travel quotes. Updated 2026.",
   canonical: "https://www.biosstyle.com/captions/nature-captions-for-instagram",
   keywords: [
     "caption for instagram nature",

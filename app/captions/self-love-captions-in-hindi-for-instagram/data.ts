@@ -392,9 +392,9 @@ export const internalLinks = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Self Love Captions in Hindi for Instagram (2026) – 100+ Hindi & Punjabi Lines",
+  title: "100+ Self Love Captions in Hindi for Instagram (हिंदी)",
   description:
-    "Best self love captions in Hindi for Instagram — attitude, motivational, deep, funny & Punjabi self love captions ready to copy in one click.",
+    "Best self love captions in Hindi & Punjabi for Instagram — attitude, motivational, deep & healing quotes ready to copy in 1 click.",
   keywords: [
     "self love captions in hindi for instagram",
     "panjabi self love captions for instagram",

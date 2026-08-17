@@ -400,9 +400,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Aesthetic Instagram Usernames (2026) — 72+ Ideas for Girls, Boys & Soft Style",
+  title: "150+ Aesthetic Instagram Usernames for Girls & Boys",
   description:
-    "Aesthetic Instagram usernames for girls, boys, short handles, soft vibes, K-pop, and grunge styles. Explore 72+ creative username ideas ready to copy.",
+    "150+ aesthetic Instagram usernames for girls, boys, short handles, soft vibes, K-pop & grunge styles. Copy ready in 1 click.",
   keywords: [
     "aesthetic username for instagram",
     "aesthetic username for instagram for boy",

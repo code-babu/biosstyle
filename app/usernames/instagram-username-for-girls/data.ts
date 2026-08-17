@@ -326,9 +326,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Instagram Username for Girls (2026) — 150+ Aesthetic, Attitude & Cute Ideas",
+  title: "150+ Instagram Username for Girls (Aesthetic & Cute)",
   description:
-    "Find the best Instagram username for girls. 150+ aesthetic, attitude, classy, cute, unique, sad, short, and Desi Indian girl usernames ready to copy.",
+    "Find 150+ best Instagram usernames for girls. Aesthetic, attitude, classy, cute & unique handles ready to copy in 1 click.",
   keywords: [
     "instagram username for girls",
     "instagram usernames for girls",

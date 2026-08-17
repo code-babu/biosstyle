@@ -495,9 +495,9 @@ export const internalLinks = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Self Love Captions for Instagram for Girl (2026) – 200+ Queen, Baddie & Soft Lines",
+  title: "200+ Self Love Captions for Instagram for Girls [Queen]",
   description:
-    "Best self love captions for Instagram for girls — short, queen energy, baddie, soft girl, and healing captions ready to copy in one click.",
+    "Best self love captions for Instagram for girls — short, queen energy, baddie, soft girl, and healing captions ready to copy in 1 click.",
   keywords: [
     "self love captions for instagram for girl",
     "short self love captions for instagram for girl",

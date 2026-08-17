@@ -472,12 +472,12 @@ export const nepaliBios: NepaliBioItem[] = [
 ];
 
 export const pageSEO = {
-  title: "Nepali Bio for Instagram | 500+ Best नेपाली Instagram Bio 2026",
+  title: "500+ Nepali Bio for Instagram (नेपाली Bio Copy)",
   description:
-    "Best nepali bio for instagram — 500+ attitude, love, sad, funny, stylish Nepali bios. Copy गर्नुस् एक click मा। Nepali instagram bio for boys, girls, shayari page र pride bios सब यहाँ छन्।",
+    "Best nepali bio for instagram — 500+ attitude, love, sad, funny & stylish Nepali bios. Copy in 1 click for boys, girls, shayari & Nepali pride profiles.",
   keywords:
     "nepali bio for instagram, instagram bio nepali, nepali bio for instagram for boy, nepali bio for instagram for girl, best nepali bio for instagram, attitude bio for instagram in nepali, funny nepali bio for instagram, nepali stylish bio",
-  canonical: "https://www.biosstyle.com/nepali-bio-for-instagram",
+  canonical: "https://www.biosstyle.com/bios/nepali-bio-for-instagram",
   ogImage: "https://www.biosstyle.com/og-nepali-bio.jpg",
 };
 

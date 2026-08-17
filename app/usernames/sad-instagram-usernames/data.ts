@@ -276,9 +276,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Sad Instagram Usernames (2026) — 50+ Poetic, Moody & Rainy Ideas",
+  title: "100+ Sad Instagram Usernames for Girls & Boys",
   description:
-    "Sad Instagram usernames for girls, boys, poetic styles, grunge aesthetics, and melancholy vibes. 50+ curated sad handles ready to copy.",
+    "100+ sad Instagram usernames for girls and boys. Poetic handles, grunge aesthetics & melancholy vibes ready to copy in 1 click.",
   keywords: [
     "sad instagram usernames",
     "sad username for instagram",

@@ -1332,7 +1332,7 @@ export const CAPTION_FAQ = [
   },
   {
     q: "How many hashtags should I use in an Instagram caption?",
-    a: "Instagram recommends 3-5 highly relevant hashtags for best reach in 2025. However, up to 10-15 niche-specific hashtags can still work well. Avoid spamming 30 hashtags — it looks inauthentic and can reduce engagement. Every caption and hashtag set in our collection is curated for balance.",
+    a: "Instagram recommends 3-5 highly relevant hashtags for best reach in 2026. However, up to 10-15 niche-specific hashtags can still work well. Avoid spamming 30 hashtags — it looks inauthentic and can reduce engagement. Every caption and hashtag set in our collection is curated for balance.",
   },
   {
     q: "Should I put hashtags in the caption or in the comments on Instagram?",
@@ -1372,7 +1372,7 @@ export const CAPTION_TIPS = [
   {
     icon: "🔢",
     title: "3–10 Hashtags Is the Sweet Spot",
-    text: "In 2025, Instagram recommends 3–5 hashtags per post. Up to 10 niche hashtags still work well. More than 15 can look spammy. Quality over quantity every time.",
+    text: "In 2026, Instagram recommends 3–5 hashtags per post. Up to 10 niche hashtags still work well. More than 15 can look spammy. Quality over quantity every time.",
   },
   {
     icon: "🌍",

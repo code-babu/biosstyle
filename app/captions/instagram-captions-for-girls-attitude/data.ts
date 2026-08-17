@@ -209,9 +209,9 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Attitude Captions for Instagram for Girl (2026) – 96+ Savage & Queen Lines",
+  title: "150+ Attitude Captions for Instagram for Girls [Queen]",
   description:
-    "Find the best attitude captions for Instagram for girls. 96+ savage, queen energy, boss girl, unbothered, and sassy lines ready to copy in one click.",
+    "Find 150+ best attitude captions for Instagram for girls. Savage, queen energy, boss girl & unbothered lines ready to copy in 1 click.",
   keywords: [
     "attitude captions for instagram for girl",
     "attitude captions for girls",

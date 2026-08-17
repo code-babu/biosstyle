@@ -259,9 +259,9 @@ export const relatedPages: RelatedPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Attitude Bio for Instagram for Girl – 96+ Queen, Swag & Savage Bios (2026)",
+  title: "150+ Attitude Bio for Instagram for Girls [Queen]",
   description:
-    "Find the best attitude bio for Instagram for girl. 96+ queen energy, swag, savage, independent, and stylish bios for girls — copy in one click.",
+    "Find 150+ best attitude bios for Instagram for girls. Queen energy, swag, savage, independent & stylish bios ready to copy in 1 click.",
   keywords: [
     "attitude bio for instagram for girl",
     "bio for instagram for girls attitude",

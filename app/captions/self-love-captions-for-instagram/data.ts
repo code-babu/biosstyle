@@ -722,15 +722,16 @@ export const internalLinks = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Self Love Captions for Instagram (2026) – 500+ Short, Savage & Aesthetic",
+  title: "500+ Self Love Captions for Instagram (Short & Savage)",
   description:
-    "Best self love captions for Instagram — 500+ short, savage, aesthetic, funny & motivational captions. Copy in one click.",
+    "Best self love captions for Instagram — 500+ short, savage, aesthetic, funny & motivational captions. Copy in 1 click for instant post engagement.",
   keywords: [
     "self love captions for instagram",
     "short self love captions for instagram",
     "savage self love captions for instagram",
     "instagram captions for self love",
     "caption for self love on instagram",
+    "self love caption for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/captions/self-love-captions-for-instagram",
   lastModified: "2026-05-29",

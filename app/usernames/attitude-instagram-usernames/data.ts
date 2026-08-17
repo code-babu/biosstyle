@@ -404,9 +404,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Attitude Instagram Usernames (2026) — 72+ Savage, Bad Boy & Queen Ideas",
+  title: "150+ Attitude Instagram Usernames for Boys & Girls",
   description:
-    "Attitude Instagram usernames for boys, girls, Indian boys, savage styles, and dark aesthetic handles. 72+ curated attitude username ideas ready to copy.",
+    "150+ attitude Instagram usernames for boys and girls. Savage handles, bad boy styles, queen energy & dark aesthetic ideas ready to copy in 1 click.",
   keywords: [
     "attitude instagram usernames",
     "attitude username for instagram for boy",

@@ -269,16 +269,17 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Traditional Captions for Instagram for Girl (2026) – Saree, Kurti, Lehenga & Festive",
+  title: "150+ Traditional Look Captions for Instagram (Girls)",
   description:
-    "100+ traditional captions for Instagram for girls. Saree, kurti, lehenga, suit, Navratri, Diwali, Eid, and ethnic outfit captions ready to copy in one click.",
+    "150+ best traditional look captions for Instagram for girls. Saree, kurti, lehenga, Diwali, Navratri & ethnic outfit captions ready to copy in 1 click.",
   keywords: [
     "traditional captions for instagram for girl",
+    "captions for traditional look for girl",
+    "traditional look captions for instagram for girl",
     "saree captions for instagram",
+    "caption for traditional look for girl",
     "kurti captions for instagram for girl",
     "lehenga captions for instagram for girl",
-    "traditional look captions for instagram",
-    "ethnic captions for instagram",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls-traditional",
   lastModified: "2026-05-29",

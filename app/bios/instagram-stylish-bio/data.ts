@@ -468,9 +468,9 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Stylish Bio – 500+ Cool Bios for Boys & Girls (2026)",
+  title: "500+ Instagram Stylish Bio for Boys & Girls [Fonts]",
   description:
-    "Find the best Instagram stylish bio ideas for boys and girls. Browse 500+ bios, copy fancy symbols, and generate cool fonts for your bio instantly.",
+    "Find 500+ best Instagram stylish bios for boys and girls. Fancy symbols, VIP fonts & aesthetic one-liners ready to copy in 1 click.",
   keywords: [
     "instagram stylish bio",
     "stylish instagram bio",

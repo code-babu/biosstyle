@@ -1,11 +1,11 @@
 // bioHubData.ts — Bio Hub Page Content & SEO Data
 
 export const bioHubMeta = {
-  title: "Instagram Bio – 1000+ Stylish Bios for Boys & Girls | BiosStyle",
+  title: "Instagram Bio (2026) – 1000+ Best Copy Paste",
   description:
     "Find the best Instagram bio for boys, girls, attitude, aesthetic, shayari & Hindi. 1000+ stylish bios — copy & paste instantly. No login needed. Updated weekly.",
-  canonical: "https://www.biosstyle.com/bios/",
-  ogTitle: "Instagram Bio Collection – Copy & Paste 1000+ Stylish Bios",
+  canonical: "https://www.biosstyle.com/bios",
+  ogTitle: "Instagram Bio (2026) – 1000+ Best Copy Paste",
   ogDescription:
     "Explore 1000+ Instagram bios for boys, girls, attitude, aesthetic, shayari, Nepali & more. Fresh, stylish, and ready to copy. No login required.",
   ogImage: "https://www.biosstyle.com/images/bio-hub-og.jpg",
@@ -15,7 +15,7 @@ export const bioHubMeta = {
     name: "Instagram Bio Hub – Stylish Bios for Boys & Girls",
     description:
       "Explore the largest collection of Instagram bios for boys, girls, attitude, aesthetic, shayari, Nepali, and more. 1000+ bios, free to copy-paste.",
-    url: "https://www.biosstyle.com/bios/",
+    url: "https://www.biosstyle.com/bios",
     publisher: {
       "@type": "Organization",
       name: "BiosStyle",

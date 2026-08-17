@@ -276,9 +276,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Stylish Instagram Usernames (2026) — 50+ Classy, Urban & Editorial Ideas",
+  title: "150+ Stylish Instagram Usernames for Girls & Boys",
   description:
-    "Stylish Instagram usernames for classy profiles, urban streetwear, artsy handles, and editorial high-fashion aesthetics. 50+ ideas ready to copy.",
+    "150+ stylish Instagram usernames for classy profiles, urban streetwear, artsy handles & editorial fashion vibes ready to copy in 1 click.",
   keywords: [
     "stylish instagram usernames",
     "stylish username for instagram",

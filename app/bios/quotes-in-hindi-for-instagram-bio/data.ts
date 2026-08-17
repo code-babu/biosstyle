@@ -631,9 +631,9 @@ export function buildStyles() {
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Quotes in Hindi for Instagram Bio (2026) – 250+ Best Hindi Bio Quotes",
+  title: "300+ Quotes in Hindi for Instagram Bio [Copy Paste]",
   description:
-    "Find the best quotes in Hindi for Instagram bio. 250+ attitude, motivational, love, sad, and life quotes in Hindi with English translation. Copy in one click.",
+    "Find 300+ best quotes in Hindi for Instagram bio. Attitude, motivational, love & life quotes with English meaning. Free 1-tap copy paste for 2026.",
   keywords: [
     "quotes in hindi for instagram bio",
     "hindi quotes for instagram bio",

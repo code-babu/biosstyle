@@ -1150,9 +1150,9 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Aesthetic Captions for Instagram (2026) – 100+ Boys, Girls, Short & One Word",
+  title: "200+ Aesthetic Captions for Instagram (Short & One Word)",
   description:
-    "Aesthetic captions for Instagram for boys, girls, flower, friends, Hindi songs, short, one word, sun, and savage vibes. 100+ original captions ready to copy.",
+    "Aesthetic captions for Instagram for boys, girls, flowers, Hindi songs, short & one word lines. 200+ original aesthetic captions ready to copy in 1 click.",
   keywords: [
     "aesthetic captions for instagram",
     "aesthetic instagram captions",

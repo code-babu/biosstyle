@@ -257,9 +257,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "Instagram Usernames for Boys (2026) — 150+ Attitude, Aesthetic & Cool Ideas",
+  title: "150+ Instagram Usernames for Boys (Attitude & Cool)",
   description:
-    "Find the best Instagram usernames for boys. 150+ attitude, king, aesthetic, cool, Desi Indian, sigma hustle, gaming, and short usernames ready to copy.",
+    "Find 150+ best Instagram usernames for boys. Attitude, king, aesthetic, cool, Desi Indian & sigma hustle handles ready to copy in 1 click.",
   keywords: [
     "instagram usernames for boys",
     "instagram username for boys",

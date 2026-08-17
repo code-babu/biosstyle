@@ -16,9 +16,8 @@ import {
 
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Cool Love Captions for Instagram - Free Copy & Paste",
-  description:
-    "Find cool love captions for Instagram. Browse 500+ free copy-paste captions for girls—attitude, aesthetic, self-love, nature & more. No login.",
+  title: captionHubMeta.title,
+  description: captionHubMeta.description,
   alternates: { canonical: captionHubMeta.canonical },
   openGraph: {
     title: captionHubMeta.ogTitle,
@@ -169,20 +168,20 @@ export default function CaptionHubPage() {
 
             {/* H1 */}
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
-              Cool{" "}
+              Trending{" "}
               <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                Love Captions
+                Instagram Captions
               </span>{" "}
-              for Instagram
+              (2026)
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Discover the perfect{" "}
-              <strong className="text-white/80 font-semibold">cool Instagram captions</strong> and{" "}
-              <strong className="text-white/80 font-semibold">love captions for girls</strong> —
-              attitude, self love, aesthetic, traditional, nature, Hindi, and more. Every caption is
-              free to <strong className="text-white/80 font-semibold">copy and paste</strong>{" "}
-              instantly. No login required.
+              Discover 1000+ top-rated{" "}
+              <strong className="text-white/80 font-semibold">Instagram captions</strong> for girls
+              and boys — attitude, self love, aesthetic, traditional, nature, Hindi & romantic
+              lines. Free to{" "}
+              <strong className="text-white/80 font-semibold">1-click copy and paste</strong>{" "}
+              directly into your posts.
             </p>
 
             {/* Quick nav — all 10 real categories */}

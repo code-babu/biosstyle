@@ -2,9 +2,9 @@
 // biosstyle.com — Couple Captions for Instagram
 
 export const META = {
-  title: "200+ Best Couple Captions for Instagram (2025) – Cute, Funny & Romantic",
+  title: "200+ Couple Captions for Instagram (Cute & Romantic)",
   description:
-    "Find the perfect couple captions for Instagram — short, funny, romantic, wedding, beach, travel, Hindi & more. Updated 2025 collection for every couple photo.",
+    "Find the best couple captions for Instagram — short, funny, romantic, wedding, travel & Hindi lines. Updated 2026 collection for every couple photo.",
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-couples",
   keywords: [
     "instagram captions for couples",

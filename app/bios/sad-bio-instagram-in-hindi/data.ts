@@ -438,9 +438,9 @@ export const SAD_BIO_TIPS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Sad Bio for Instagram in Hindi (2026) – 180+ Emotional & Broken Heart Bios",
+  title: "180+ Sad Bio for Instagram in Hindi (Emotional & दर्द)",
   description:
-    "Sad bio for Instagram in Hindi — 180+ emotional, broken heart, alone, dard, and breakup bios in Hindi with English translations. Copy-paste ready for 2026.",
+    "Sad bio for Instagram in Hindi — 180+ emotional, broken heart, alone & dard lines with English meaning. Copy-paste ready for 2026.",
   keywords: [
     "sad bio for instagram in hindi",
     "sad bio instagram in hindi",

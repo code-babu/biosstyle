@@ -8,14 +8,14 @@ import DPGallery from "@/components/DPGallery";
 import FAQ from "@/components/FAQ";
 
 export const metadata: Metadata = {
-  title: "BiosStyle — 50,000+ Trending Instagram Bios, Captions, Usernames & DP",
+  title: "BiosStyle – 50,000+ Instagram Bios, Captions & DP [HD]",
   description:
     "Explore trending Instagram bios for girls & boys, aesthetic captions, stylish usernames, and HD profile picture DPs. Instant 1-click copy & free downloads.",
   alternates: {
     canonical: "https://www.biosstyle.com",
   },
   openGraph: {
-    title: "BiosStyle — 50,000+ Trending Instagram Bios, Captions, Usernames & DP",
+    title: "BiosStyle – 50,000+ Instagram Bios, Captions & DP [HD]",
     description:
       "Explore trending Instagram bios for girls & boys, aesthetic captions, stylish usernames, and HD profile picture DPs.",
     url: "https://www.biosstyle.com",

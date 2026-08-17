@@ -655,7 +655,7 @@ export const seoTips = {
     {
       icon: "🔄",
       title: "Change It Seasonally",
-      body: "The best Instagram bios for boys in 2025 are timely. Update your bio every few months to reflect where you are in life — new achievements, new goals, new attitude.",
+      body: "The best Instagram bios for boys in 2026 are timely. Update your bio every few months to reflect where you are in life — new achievements, new goals, new attitude.",
     },
   ],
 };
@@ -663,9 +663,9 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio for Boys – 300+ Stylish, Attitude & Swag Bios (2026)",
+  title: "300+ Instagram Bio for Boys (Attitude & Swag)",
   description:
-    "Find the best Instagram bio for boys with attitude, stylish fonts, swag lines, and motivational one-liners. Copy-paste ready Instagram bios for boys in 2026.",
+    "Find 300+ best Instagram bios for boys — attitude, stylish fonts, swag lines & motivational one-liners. Free 1-tap copy-paste for boys in 2026.",
   keywords: [
     "Instagram bio for boys",
     "bio for boys Instagram",
