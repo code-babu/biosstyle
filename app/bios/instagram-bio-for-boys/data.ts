@@ -669,6 +669,8 @@ export const pageMetadata = {
   keywords: [
     "Instagram bio for boys",
     "bio for boys Instagram",
+    "wolf bio for instagram",
+    "lone wolf bio for instagram",
     "swag bio for boys",
     "attitude bio for boys",
     "stylish bio for boys",
@@ -929,6 +931,56 @@ const rawCategories: ContentCategory[] = [
         text: "नाम एक दिन ऐसा बनाएंगे कि गूगल भी सर्च करेगा। 🚀",
         tags: ["hindi", "motivational"],
         language: "Hindi",
+      },
+    ],
+  },
+  {
+    id: "lone-wolf",
+    title: "Wolf & Lone Wolf Bios",
+    description:
+      "Wolf bio for Instagram & lone wolf attitude bio lines for boys who walk alone with fearless king energy.",
+    emoji: "🐺",
+    accent: "purple",
+    items: [
+      {
+        id: "wolf-01",
+        text: "Lone wolf. No pack needed. Full moon optional. 🐺🌕",
+        tags: ["wolf", "lone wolf", "attitude"],
+      },
+      {
+        id: "wolf-02",
+        text: "The wolf on the hill is never as hungry as the wolf climbing the hill. 🏔️🐺",
+        tags: ["wolf", "motivational", "hustle"],
+      },
+      {
+        id: "wolf-03",
+        text: "Better to walk alone as a wolf than follow the sheep. 🦁🐺",
+        tags: ["lone wolf", "attitude", "savage"],
+      },
+      {
+        id: "wolf-04",
+        text: "Silent steps. Deadly focus. True lone wolf energy. 🐾⚡",
+        tags: ["wolf", "attitude", "cool"],
+      },
+      {
+        id: "wolf-05",
+        text: "A wolf doesn't lose sleep over the opinion of sheep. 🐺🔥",
+        tags: ["wolf", "attitude", "savage"],
+      },
+      {
+        id: "wolf-06",
+        text: "Hunt in silence. Feast in private. 🐺🥩",
+        tags: ["lone wolf", "hustle", "motivational"],
+      },
+      {
+        id: "wolf-07",
+        text: "Loyal to my goals, ruthless to my doubts. 🐺🎯",
+        tags: ["wolf", "motivational"],
+      },
+      {
+        id: "wolf-08",
+        text: "Not lost in the forest. I am the ruler of the woods. 🌲🐺",
+        tags: ["wolf", "vip", "attitude"],
       },
     ],
   },

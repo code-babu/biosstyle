@@ -397,20 +397,69 @@ export const rawCategories: UsernameCategory[] = [
       },
     ],
   },
+  {
+    id: "urdu-shayari",
+    label: "Urdu & Shayari",
+    emoji: "📜",
+    description: "Aesthetic Urdu and Shayari usernames for Instagram with soulful, poetic meaning.",
+    usernames: [
+      {
+        username: "nazm.aurora",
+        meaning: "Poetic Urdu verse combined with glowing dawn light.",
+        tags: ["shayari", "urdu", "poetry"],
+      },
+      {
+        username: "khayaal.e.shab",
+        meaning: "Late-night thoughts and romantic reflection.",
+        tags: ["urdu", "aesthetic", "shayari"],
+      },
+      {
+        username: "afsaana.noir",
+        meaning: "A story or romance wrapped in moody tones.",
+        tags: ["urdu", "aesthetic", "poetic"],
+      },
+      {
+        username: "sukoon.drift",
+        meaning: "Deep inner peace and serene aesthetic energy.",
+        tags: ["urdu", "peace", "aesthetic"],
+      },
+      {
+        username: "shayari.e.dil",
+        meaning: "Heartfelt poetry in a classic Urdu handle.",
+        tags: ["shayari", "urdu", "romantic"],
+      },
+      {
+        username: "mehfil.e.noor",
+        meaning: "A gathering of divine light and poetic elegance.",
+        tags: ["urdu", "light", "shayari"],
+      },
+      {
+        username: "rubaiyat.rose",
+        meaning: "Poetic verse paired with delicate beauty.",
+        tags: ["shayari", "poetry", "urdu"],
+      },
+      {
+        username: "alvida.bloom",
+        meaning: "A bittersweet poetic farewell blooming with grace.",
+        tags: ["urdu", "emotional", "aesthetic"],
+      },
+    ],
+  },
 ];
 
 export const pageMetadata = {
   title: "150+ Aesthetic Instagram Usernames for Girls & Boys",
   description:
-    "150+ aesthetic Instagram usernames for girls, boys, short handles, soft vibes, K-pop & grunge styles. Copy ready in 1 click.",
+    "150+ aesthetic Instagram usernames for girls, boys, short handles, soft vibes, Urdu shayari & grunge styles. Copy ready in 1 click.",
   keywords: [
     "aesthetic username for instagram",
+    "shayari usernames for instagram",
+    "urdu aesthetic usernames",
     "aesthetic username for instagram for boy",
     "aesthetic usernames for instagram for girl",
     "instagram username for girls aesthetic",
     "short aesthetic usernames for instagram",
     "soft aesthetic usernames for instagram",
-    "grunge aesthetic usernames for instagram",
   ],
   canonical: "https://www.biosstyle.com/usernames/aesthetic-instagram-usernames",
   lastModified: "2026-05-29",
@@ -425,6 +474,7 @@ const categoryAccentMap: Record<string, AccentColor> = {
   kpop: "pink",
   grunge: "purple",
   rare: "amber",
+  "urdu-shayari": "amber",
 };
 
 const categories: ContentCategory[] = rawCategories.map((cat) => ({
