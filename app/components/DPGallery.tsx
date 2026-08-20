@@ -63,13 +63,38 @@ const DPGallery: React.FC = () => {
                     <div className="font-display font-semibold text-base text-white">{g.label}</div>
                   </div>
 
-                  <button
-                    data-testid={`dp-save-${i}`}
-                    className="opacity-0 group-hover:opacity-100 transition-opacity inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-black text-xs font-semibold hover:scale-105"
-                  >
-                    <Download className="w-3.5 h-3.5" />
-                    Save
-                  </button>
+                  <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        const pageUrl = `${window.location.origin}/dp`;
+                        const imgUrl = `${window.location.origin}${g.url}`;
+                        const desc = `${g.label} – ${g.keyword}. Download HD on BiosStyle #InstagramDP #AestheticDP #BiosStyle`;
+                        window.open(
+                          `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(pageUrl)}&media=${encodeURIComponent(imgUrl)}&description=${encodeURIComponent(desc)}`,
+                          "_blank",
+                          "noopener,noreferrer,width=750,height=600"
+                        );
+                      }}
+                      title="Pin to Pinterest"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#E60023] hover:bg-[#c9001f] text-white text-xs font-semibold hover:scale-105 transition-all shadow-md shadow-red-900/30"
+                    >
+                      <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                      </svg>
+                      Pin
+                    </button>
+
+                    <a
+                      href={g.url}
+                      download
+                      data-testid={`dp-save-${i}`}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-black text-xs font-semibold hover:scale-105 transition-all"
+                    >
+                      <Download className="w-3.5 h-3.5" />
+                      Save
+                    </a>
+                  </div>
                 </div>
 
                 <div className="absolute top-3 right-3 w-8 h-8 rounded-full glass-strong flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">

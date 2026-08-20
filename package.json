@@ -9,7 +9,9 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "pinterest:publish": "tsx scripts/pinterest-publish.ts",
+    "pinterest:dry-run": "tsx scripts/pinterest-publish.ts --dry-run"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [

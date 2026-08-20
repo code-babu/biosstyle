@@ -126,6 +126,17 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
     setTimeout(() => setCopiedId(null), 2000);
   };
 
+  // Pin to Pinterest
+  const handlePinterestPin = (img: DPImageItem, e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
+    const pageUrl =
+      typeof window !== "undefined" ? window.location.href : "https://www.biosstyle.com/dp";
+    const imgUrl = `https://www.biosstyle.com${img.url}`;
+    const desc = `${img.label} – ${img.keyword}. Free HD download on BiosStyle #InstagramDP #AestheticDP #BiosStyle`;
+    const pinUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(pageUrl)}&media=${encodeURIComponent(imgUrl)}&description=${encodeURIComponent(desc)}`;
+    window.open(pinUrl, "_blank", "noopener,noreferrer,width=750,height=600");
+  };
+
   // Toggle Like
   const handleLike = (id: string, e: React.MouseEvent) => {
     e.stopPropagation();
@@ -337,19 +348,33 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                           HD 4K Free
                         </span>
 
-                        {/* Favorite Button */}
-                        <button
-                          onClick={(e) => handleLike(img.id, e)}
-                          className="pointer-events-auto w-8 h-8 rounded-full bg-black/70 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:text-pink-400 transition-colors shadow-sm"
-                          aria-label={`Save ${img.label} to favorites`}
-                        >
-                          <Heart
-                            className={cn(
-                              "w-4 h-4 transition-transform",
-                              isLiked ? "fill-pink-500 text-pink-500 scale-110" : "text-white"
-                            )}
-                          />
-                        </button>
+                        <div className="flex items-center gap-1.5 pointer-events-auto">
+                          {/* Pin to Pinterest Quick Button */}
+                          <button
+                            onClick={(e) => handlePinterestPin(img, e)}
+                            className="w-8 h-8 rounded-full bg-black/70 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:bg-[#E60023] hover:border-[#E60023] transition-all shadow-sm group/pin"
+                            title="Save to Pinterest"
+                            aria-label={`Save ${img.label} to Pinterest`}
+                          >
+                            <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                              <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                            </svg>
+                          </button>
+
+                          {/* Favorite Button */}
+                          <button
+                            onClick={(e) => handleLike(img.id, e)}
+                            className="w-8 h-8 rounded-full bg-black/70 backdrop-blur-md border border-white/15 flex items-center justify-center text-white hover:text-pink-400 transition-colors shadow-sm"
+                            aria-label={`Save ${img.label} to favorites`}
+                          >
+                            <Heart
+                              className={cn(
+                                "w-4 h-4 transition-transform",
+                                isLiked ? "fill-pink-500 text-pink-500 scale-110" : "text-white"
+                              )}
+                            />
+                          </button>
+                        </div>
                       </div>
 
                       {/* Quote Overlay if present */}
@@ -362,13 +387,13 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                       )}
 
                       {/* Hover Overlay Action Bar (Desktop Quick Jump) */}
-                      <div className="absolute inset-0 bg-black/60 backdrop-blur-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden sm:flex flex-col items-center justify-center gap-3 p-4 z-20">
+                      <div className="absolute inset-0 bg-black/60 backdrop-blur-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden sm:flex flex-col items-center justify-center gap-2.5 p-4 z-20">
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
                             setPreviewImage(img);
                           }}
-                          className="w-full py-2.5 px-4 rounded-xl bg-white text-black font-bold text-xs flex items-center justify-center gap-2 hover:bg-zinc-100 transition-all shadow-lg"
+                          className="w-full py-2 px-3 rounded-xl bg-white text-black font-bold text-xs flex items-center justify-center gap-2 hover:bg-zinc-100 transition-all shadow-lg"
                         >
                           <svg className="w-4 h-4 text-pink-600 fill-current" viewBox="0 0 24 24">
                             <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
@@ -387,6 +412,17 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                           >
                             <Download className="w-3.5 h-3.5" />
                             <span>Download HD</span>
+                          </button>
+
+                          <button
+                            onClick={(e) => handlePinterestPin(img, e)}
+                            className="p-2 rounded-xl bg-[#E60023] hover:bg-[#c9001f] text-white transition-all shadow-md shadow-red-900/30"
+                            title="Pin to Pinterest"
+                            aria-label="Pin to Pinterest"
+                          >
+                            <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                              <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                            </svg>
                           </button>
 
                           <button
@@ -446,6 +482,18 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                         >
                           <Download className="w-3.5 h-3.5 shrink-0" />
                           <span>Download HD</span>
+                        </button>
+
+                        <button
+                          onClick={(e) => handlePinterestPin(img, e)}
+                          className="py-2 px-2.5 rounded-xl bg-[#E60023]/90 hover:bg-[#E60023] text-white font-semibold text-xs flex items-center justify-center gap-1 transition-all shadow-sm active:scale-95"
+                          title="Save to Pinterest"
+                          aria-label="Save to Pinterest"
+                        >
+                          <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                          </svg>
+                          <span className="hidden xs:inline">Pin</span>
                         </button>
 
                         <button
@@ -609,6 +657,16 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
               </button>
 
               <button
+                onClick={() => handlePinterestPin(previewImage)}
+                className="w-full py-2.5 rounded-xl bg-[#E60023] hover:bg-[#c9001f] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-md shadow-red-900/30 transition-all"
+              >
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                </svg>
+                <span>Save to Pinterest</span>
+              </button>
+
+              <button
                 onClick={() => handleCopyLink(previewImage)}
                 className="w-full py-2.5 rounded-xl border border-white/10 bg-white/[0.04] text-zinc-300 hover:text-white font-semibold text-xs flex items-center justify-center gap-2 transition-all"
               >
@@ -636,6 +694,17 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
               <span className="text-zinc-400">{filteredImages[lightboxIndex].label}</span>
             </div>
             <div className="flex items-center gap-2">
+              <button
+                onClick={() => handlePinterestPin(filteredImages[lightboxIndex])}
+                className="px-3 py-1.5 rounded-lg bg-[#E60023] hover:bg-[#c9001f] text-white text-xs font-bold flex items-center gap-1.5 transition-all shadow-md shadow-red-900/30"
+                title="Save to Pinterest"
+              >
+                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                </svg>
+                <span>Pin</span>
+              </button>
+
               <button
                 onClick={() => handleDownload(filteredImages[lightboxIndex])}
                 className="px-3 py-1.5 rounded-lg bg-fuchsia-600 text-white text-xs font-bold flex items-center gap-1.5 hover:bg-fuchsia-500"

@@ -59,6 +59,9 @@ export const metadata: Metadata = {
   publisher: "BiosStyle",
 
   category: "social media, lifestyle, instagram tools",
+  other: {
+    "p:domain_verify": "f921ba7012b4e7a9978fb211b5fec86f",
+  },
 };
 
 export default function RootLayout({
