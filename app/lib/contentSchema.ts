@@ -9,7 +9,6 @@ import type { CollectionPageData } from "@/types/content";
  */
 export function generateCollectionJsonLd(data: CollectionPageData) {
   const canonical = data.meta.canonical;
-  const isBios = canonical.includes("/bios");
   const isCaptions = canonical.includes("/captions");
   const isUsernames = canonical.includes("/usernames");
   const isDP = canonical.includes("/dp");
