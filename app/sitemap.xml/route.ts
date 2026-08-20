@@ -20,6 +20,12 @@ interface SitemapRoute {
 const ALL_ROUTES: SitemapRoute[] = [
   // ── Core / Hub Routes ──
   { path: "", changefreq: "daily", priority: 1.0 },
+  { path: "/tools", changefreq: "daily", priority: 0.95 },
+  { path: "/tools/instagram-video-downloader", changefreq: "daily", priority: 0.95 },
+  { path: "/tools/instagram-reel-downloader", changefreq: "daily", priority: 0.95 },
+  { path: "/tools/instagram-photo-downloader", changefreq: "weekly", priority: 0.9 },
+  { path: "/tools/instagram-story-saver", changefreq: "weekly", priority: 0.9 },
+  { path: "/tools/instagram-audio-downloader", changefreq: "weekly", priority: 0.9 },
   { path: "/bios", changefreq: "daily", priority: 0.9 },
   { path: "/captions", changefreq: "daily", priority: 0.9 },
   { path: "/usernames", changefreq: "daily", priority: 0.9 },

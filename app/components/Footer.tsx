@@ -54,9 +54,18 @@ const DP_LINKS: [string, string][] = [
   ["Couple DP", "/dp/couple-dp-for-instagram"],
   ["Cute DP", "/dp/instagram-cute-dp"],
   ["DP for Girls", "/dp/instagram-dp-for-girls"],
-  ["Hijab DP", "/dp/instagram-hijab-dp"],
   ["Love DP", "/dp/love-dp-for-instagram"],
   ["Sad DP", "/dp/sad-dp-for-instagram"],
+];
+
+// Tools — explicit hrefs
+const TOOLS_LINKS: [string, string][] = [
+  ["Video Downloader", "/tools/instagram-video-downloader"],
+  ["Reel Downloader", "/tools/instagram-reel-downloader"],
+  ["Photo Downloader", "/tools/instagram-photo-downloader"],
+  ["Story Saver", "/tools/instagram-story-saver"],
+  ["Audio Downloader", "/tools/instagram-audio-downloader"],
+  ["All Free Tools", "/tools"],
 ];
 
 const Footer: React.FC = () => {
@@ -151,9 +160,27 @@ const Footer: React.FC = () => {
 
           {/* DP */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">DP</h4>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">DP Collection</h4>
             <ul className="space-y-2">
               {DP_LINKS.map(([label, href]) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    data-testid={`footer-link-${slug(label)}`}
+                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Free Tools */}
+          <div>
+            <h4 className="font-display font-semibold text-sm text-white mb-3">Free Tools</h4>
+            <ul className="space-y-2">
+              {TOOLS_LINKS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}

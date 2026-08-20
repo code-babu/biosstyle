@@ -7,10 +7,12 @@ export interface NavLink {
 }
 
 export const NAV_LINKS: NavLink[] = [
+  { label: "Downloader", href: "/tools/instagram-video-downloader" },
   { label: "Bios", href: "/bios" },
   { label: "Captions", href: "/captions" },
   { label: "Usernames", href: "/usernames" },
   { label: "DP", href: "/dp" },
+  { label: "Tools", href: "/tools" },
 ];
 
 export const HERO_CHIPS = [

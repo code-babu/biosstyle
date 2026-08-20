@@ -9,6 +9,7 @@ import { RelatedPagesGrid } from "./RelatedPagesGrid";
 import { JsonLdScript } from "./JsonLdScript";
 import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
+import { ToolPromoBanner } from "@/components/tools/ToolPromoBanner";
 import { Search, Sparkles, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
 import { cn } from "@/lib/utils";
@@ -233,6 +234,9 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
             </div>
           </section>
         )}
+
+        {/* In-Content Creator Tools Funnel */}
+        <ToolPromoBanner />
 
         {/* 5. Editorial SEO Content Block (Topical Authority for Google) */}
         {seoIntro && seoIntro.paragraphs && seoIntro.paragraphs.length > 0 && (
