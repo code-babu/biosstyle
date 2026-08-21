@@ -1,16 +1,28 @@
 /**
  * Instagram Public Media Scraper Engine
+ * Supports Reels, Videos, Photos, and Carousels (Albums)
  * Uses multi-tier extraction strategies:
- * 1. SnapSave / Rapid Extractor Engine (High-speed, 1080p HD, No Login Required)
+ * 1. SnapSave / Rapid Extractor Engine (High-speed, Multi-item Carousel & HD Support)
  * 2. Instagram Embed / Polaris Page Parser
  * 3. OpenGraph Bot Parser (Googlebot/Facebookbot)
  */
+
+export interface MediaItem {
+  id?: string;
+  url: string;
+  posterUrl?: string;
+  mediaType: "video" | "image";
+  quality?: string;
+  proxyDownloadUrl?: string;
+  filename?: string;
+}
 
 export interface ScrapedInstagramMedia {
   success: boolean;
   shortcode: string;
   videoUrl?: string;
   posterUrl?: string;
+  items?: MediaItem[];
   title?: string;
   caption?: string;
   author?: {
@@ -47,7 +59,7 @@ export function cleanCdnUrl(rawUrl?: string | null): string | undefined {
     .replace(/\\\//g, "/")
     .replace(/\\/g, "");
 
-  // If URL has double encoded ampersands
+  // Remove any remaining repeated entity encodings
   while (cleaned.includes("&amp;")) {
     cleaned = cleaned.replace(/&amp;/g, "&");
   }
@@ -56,7 +68,7 @@ export function cleanCdnUrl(rawUrl?: string | null): string | undefined {
 }
 
 /**
- * Decodes SnapSave obfuscated response
+ * Decodes SnapSave obfuscated JavaScript response
  */
 function decodeSnapApp(args: string[]): string {
   const [h, , n, t, e] = args;
@@ -106,28 +118,8 @@ function decodeSnapApp(args: string[]): string {
   }
 }
 
-function getEncodedSnapApp(data: string): string[] {
-  const part1 = data.split("decodeURIComponent(escape(r))}(")[1];
-  if (!part1) throw new Error("Could not find obfuscated data");
-  const part2 = part1.split("))")[0];
-  return part2.split(",").map((v) => v.replace(/"/g, "").trim());
-}
-
-function getDecodedSnapSave(data: string): string {
-  const alertMatch = data
-    .split('document.querySelector("#alert").innerHTML = "')?.[1]
-    ?.split('";')?.[0]
-    ?.trim();
-  if (alertMatch) throw new Error(alertMatch);
-  const part = data.split('getElementById("download-section").innerHTML = "')[1];
-  if (!part) throw new Error("Could not extract download section");
-  return part
-    .split('"; document.getElementById("inputData").remove(); ')[0]
-    .replace(/\\(\\)?/g, "");
-}
-
 /**
- * Strategy 1: SnapSave / Rapid Extraction
+ * Strategy 1: SnapSave / Rapid Multi-item Extraction
  */
 async function scrapeFromSnapSave(shortcode: string): Promise<ScrapedInstagramMedia | null> {
   try {
@@ -156,24 +148,55 @@ async function scrapeFromSnapSave(shortcode: string): Promise<ScrapedInstagramMe
     if (!res.ok) return null;
     const rawText = await res.text();
 
-    const encoded = getEncodedSnapApp(rawText);
-    const decoded = decodeSnapApp(encoded);
-    const html = getDecodedSnapSave(decoded);
+    if (!rawText || !rawText.includes("decodeURIComponent(escape(r))}(")) {
+      return null;
+    }
 
-    // Extract download link (prefer direct token payload url if available, else rapid link)
-    const linkRegex = /href=["'](https?:\/\/[^"']+)["'][^>]*>(.*?)<\/a>/gi;
-    let videoUrl: string | undefined;
-    let match;
+    const part1 = rawText.split("decodeURIComponent(escape(r))}(")[1];
+    if (!part1) return null;
+    const part2 = part1.split("))")[0];
+    if (!part2) return null;
+    const args = part2.split(",").map((v) => v.replace(/"/g, "").trim());
 
-    while ((match = linkRegex.exec(html)) !== null) {
-      const href = match[1];
-      const text = match[2].replace(/<[^>]+>/g, "").trim();
-      if (
-        /download\s*video/i.test(text) ||
-        /download\s*photo/i.test(text) ||
-        href.includes("token=")
-      ) {
-        // Try decoding JWT token for direct Instagram CDN link
+    const decodedJs = decodeSnapApp(args);
+    if (!decodedJs || !decodedJs.includes('getElementById("download-section").innerHTML = "')) {
+      return null;
+    }
+
+    const html = decodedJs
+      .split('getElementById("download-section").innerHTML = "')[1]
+      ?.split('"; document.getElementById("inputData").remove(); ')[0]
+      ?.replace(/\\(\\)?/g, "");
+
+    if (!html) return null;
+
+    // Parse all download-items blocks (supports single videos, single photos, and carousel galleries)
+    const items: MediaItem[] = [];
+    const itemRegex =
+      /<div\s+class=["']download-items["'][^>]*>([\s\S]*?)(?=<div\s+class=["']download-items["']|$|<div\s+class=["']col["'])/gi;
+    let match: RegExpExecArray | null;
+    let itemIndex = 1;
+
+    while ((match = itemRegex.exec(html)) !== null) {
+      const block = match[1];
+
+      // Extract thumbnail
+      const imgMatch = block.match(/<img[^>]+src=["']([^"']+)["']/i);
+      let thumbUrl: string | undefined = imgMatch ? cleanCdnUrl(imgMatch[1]) : undefined;
+
+      // Extract download link and label
+      const linkMatch = block.match(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+      if (!linkMatch) continue;
+
+      const href = linkMatch[1];
+      const linkText = linkMatch[2].replace(/<[^>]+>/g, "").trim();
+
+      let directUrl = cleanCdnUrl(href) || href;
+      let isVideo =
+        /icon-dlvideo/i.test(block) || /download\s*video/i.test(linkText) || href.includes(".mp4");
+
+      // Check if href contains token with original URL
+      if (href.includes("token=")) {
         try {
           const urlObj = new URL(href);
           const token = urlObj.searchParams.get("token");
@@ -182,54 +205,81 @@ async function scrapeFromSnapSave(shortcode: string): Promise<ScrapedInstagramMe
               Buffer.from(token.split(".")[1], "base64").toString("utf-8")
             );
             if (payload && payload.url) {
-              videoUrl = cleanCdnUrl(payload.url);
+              directUrl = cleanCdnUrl(payload.url) || payload.url;
+              if (payload.url.includes(".mp4") || payload.filename?.endsWith(".mp4")) {
+                isVideo = true;
+              } else if (
+                payload.url.includes(".jpg") ||
+                payload.url.includes(".jpeg") ||
+                payload.url.includes(".webp")
+              ) {
+                isVideo = false;
+              }
             }
           }
         } catch {
-          // fallback to raw href
+          // Fallback to cleaned direct URL
         }
-
-        if (!videoUrl) {
-          videoUrl = cleanCdnUrl(href);
-        }
-        break;
       }
-    }
 
-    // Extract thumbnail
-    const imgMatch = html.match(/<img[^>]+src=["']([^"']+)["']/i);
-    let posterUrl: string | undefined;
-    if (imgMatch && imgMatch[1]) {
-      const rawThumb = imgMatch[1];
-      try {
-        const urlObj = new URL(rawThumb);
-        const token = urlObj.searchParams.get("token");
-        if (token) {
-          const payload = JSON.parse(Buffer.from(token.split(".")[1], "base64").toString("utf-8"));
-          if (payload && payload.url) {
-            posterUrl = cleanCdnUrl(payload.url);
+      // Check if thumbUrl contains token with original thumbnail URL
+      if (thumbUrl && thumbUrl.includes("token=")) {
+        try {
+          const urlObj = new URL(thumbUrl);
+          const token = urlObj.searchParams.get("token");
+          if (token) {
+            const payload = JSON.parse(
+              Buffer.from(token.split(".")[1], "base64").toString("utf-8")
+            );
+            if (payload && payload.url) {
+              thumbUrl = cleanCdnUrl(payload.url) || payload.url;
+            }
           }
+        } catch {
+          // Fallback
         }
-      } catch {
-        // fallback
       }
-      if (!posterUrl) {
-        posterUrl = cleanCdnUrl(rawThumb);
-      }
+
+      const mediaType: "video" | "image" = isVideo ? "video" : "image";
+      const ext = isVideo ? "mp4" : "jpg";
+
+      items.push({
+        id: `${shortcode}_${itemIndex}`,
+        url: directUrl,
+        posterUrl: thumbUrl || (isVideo ? undefined : directUrl),
+        mediaType,
+        quality: isVideo ? "1080p HD Video" : "High-Resolution Photo",
+        filename: `instagram_${shortcode}_${itemIndex}.${ext}`,
+      });
+
+      itemIndex++;
     }
 
-    if (videoUrl || posterUrl) {
+    if (items.length === 0) return null;
+
+    if (items.length === 1) {
+      const single = items[0];
       return {
         success: true,
         shortcode,
-        videoUrl,
-        posterUrl,
-        quality: "1080p Full HD",
-        mediaType: videoUrl ? "video" : "image",
+        videoUrl: single.mediaType === "video" ? single.url : undefined,
+        posterUrl: single.posterUrl || single.url,
+        items,
+        quality: single.mediaType === "video" ? "1080p Full HD" : "High-Resolution HD Photo",
+        mediaType: single.mediaType,
       };
     }
 
-    return null;
+    // Carousel with multiple items
+    return {
+      success: true,
+      shortcode,
+      posterUrl: items[0].posterUrl || items[0].url,
+      videoUrl: items.find((i) => i.mediaType === "video")?.url,
+      items,
+      quality: `Carousel Album (${items.length} items)`,
+      mediaType: "carousel",
+    };
   } catch (err) {
     console.warn("SnapSave scraper tier error:", err);
     return null;
@@ -317,8 +367,18 @@ async function scrapeFromEmbed(shortcode: string): Promise<ScrapedInstagramMedia
         posterUrl: posterUrl || undefined,
         caption: caption || undefined,
         author: { username: username || undefined },
-        quality: "1080p HD",
+        quality: "1080p HD Video",
         mediaType: "video",
+        items: [
+          {
+            id: `${shortcode}_1`,
+            url: videoUrl,
+            posterUrl: posterUrl || undefined,
+            mediaType: "video",
+            quality: "1080p HD Video",
+            filename: `instagram_${shortcode}.mp4`,
+          },
+        ],
       };
     }
 
@@ -329,8 +389,18 @@ async function scrapeFromEmbed(shortcode: string): Promise<ScrapedInstagramMedia
         posterUrl,
         caption: caption || undefined,
         author: { username: username || undefined },
-        quality: "High Quality",
+        quality: "High-Resolution HD Photo",
         mediaType: "image",
+        items: [
+          {
+            id: `${shortcode}_1`,
+            url: posterUrl,
+            posterUrl,
+            mediaType: "image",
+            quality: "High-Resolution HD Photo",
+            filename: `instagram_${shortcode}.jpg`,
+          },
+        ],
       };
     }
 
@@ -378,16 +448,48 @@ async function scrapeFromOpenGraph(shortcode: string): Promise<ScrapedInstagramM
     const videoUrl = cleanCdnUrl(rawVideo);
     const posterUrl = cleanCdnUrl(rawPoster);
 
-    if (videoUrl || posterUrl) {
+    if (videoUrl) {
       return {
         success: true,
         shortcode,
-        videoUrl: videoUrl || undefined,
+        videoUrl,
         posterUrl: posterUrl || undefined,
         title: ogTitle?.[1] || undefined,
         caption: ogDesc?.[1] || undefined,
-        quality: "1080p HD",
-        mediaType: videoUrl ? "video" : "image",
+        quality: "1080p HD Video",
+        mediaType: "video",
+        items: [
+          {
+            id: `${shortcode}_1`,
+            url: videoUrl,
+            posterUrl: posterUrl || undefined,
+            mediaType: "video",
+            quality: "1080p HD Video",
+            filename: `instagram_${shortcode}.mp4`,
+          },
+        ],
+      };
+    }
+
+    if (posterUrl) {
+      return {
+        success: true,
+        shortcode,
+        posterUrl,
+        title: ogTitle?.[1] || undefined,
+        caption: ogDesc?.[1] || undefined,
+        quality: "High-Resolution HD Photo",
+        mediaType: "image",
+        items: [
+          {
+            id: `${shortcode}_1`,
+            url: posterUrl,
+            posterUrl,
+            mediaType: "image",
+            quality: "High-Resolution HD Photo",
+            filename: `instagram_${shortcode}.jpg`,
+          },
+        ],
       };
     }
 
@@ -402,9 +504,9 @@ async function scrapeFromOpenGraph(shortcode: string): Promise<ScrapedInstagramM
  * Master Scraper Function with multi-tier failover
  */
 export async function scrapeInstagramMedia(shortcode: string): Promise<ScrapedInstagramMedia> {
-  // Strategy 1: SnapSave / Rapid Extractor
+  // Strategy 1: SnapSave Multi-item Extractor
   const snapResult = await scrapeFromSnapSave(shortcode);
-  if (snapResult && (snapResult.videoUrl || snapResult.posterUrl)) {
+  if (snapResult && (snapResult.videoUrl || snapResult.posterUrl || snapResult.items?.length)) {
     return snapResult;
   }
 
@@ -424,6 +526,7 @@ export async function scrapeInstagramMedia(shortcode: string): Promise<ScrapedIn
     success: false,
     shortcode,
     mediaType: "video",
-    error: "Unable to fetch video. Please make sure the post is public and the link is correct.",
+    error:
+      "Unable to fetch this Instagram media. Please ensure the account is public and the link is active.",
   };
 }

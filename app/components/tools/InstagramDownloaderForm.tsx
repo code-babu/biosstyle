@@ -4,10 +4,21 @@ import React, { useState } from "react";
 import { Sparkles, Clipboard, ArrowRight, Loader2, X, AlertCircle } from "lucide-react";
 import { DownloadResultCard } from "./DownloadResultCard";
 
+export interface MediaItem {
+  id?: string;
+  url: string;
+  posterUrl?: string;
+  mediaType: "video" | "image";
+  quality?: string;
+  proxyDownloadUrl?: string;
+  filename?: string;
+}
+
 export interface DownloadResultData {
   shortcode: string;
   videoUrl?: string;
   posterUrl?: string;
+  items?: MediaItem[];
   title?: string;
   caption?: string;
   author?: {
@@ -30,7 +41,7 @@ interface InstagramDownloaderFormProps {
 
 export const InstagramDownloaderForm: React.FC<InstagramDownloaderFormProps> = ({
   toolType = "video",
-  placeholderText = "Paste Instagram link (e.g. https://www.instagram.com/reel/...)",
+  placeholderText = "Paste Instagram link (e.g. https://www.instagram.com/reel/... or /p/...)",
   buttonLabel = "Download",
 }) => {
   const [url, setUrl] = useState<string>("");
@@ -77,7 +88,7 @@ export const InstagramDownloaderForm: React.FC<InstagramDownloaderFormProps> = (
       if (!response.ok || !data.success) {
         setError(
           data.error ||
-            "Unable to download this video. Please make sure the account is public and try again."
+            "Unable to download this media. Please make sure the account is public and try again."
         );
         return;
       }
@@ -180,8 +191,8 @@ export const InstagramDownloaderForm: React.FC<InstagramDownloaderFormProps> = (
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
               100% Free & Unlimited
             </span>
-            <span className="hidden sm:inline-block">Supports 1080p HD & MP4</span>
-            <span>No Watermark</span>
+            <span className="hidden sm:inline-block">Supports Reels, Photos & Carousels</span>
+            <span>Original HD Quality</span>
           </div>
         </form>
 
