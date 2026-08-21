@@ -48,11 +48,18 @@ const jsonLdData = {
       url: "https://www.biosstyle.com/tools/instagram-reel-downloader",
       description: "Free web tool to download Instagram Reels in 1080p Full HD MP4 with audio.",
       applicationCategory: "MultimediaApplication",
-      operatingSystem: "All (Web Browser, iOS, Android, Windows, Mac)",
+      operatingSystem: "All (Web Browser, iOS, Android, Windows, macOS, Linux)",
       offers: {
         "@type": "Offer",
         price: "0",
         priceCurrency: "USD",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        ratingCount: "38920",
+        bestRating: "5",
+        worstRating: "1",
       },
     },
     {

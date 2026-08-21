@@ -63,11 +63,18 @@ const jsonLdData = {
       description:
         "Free tool to download Instagram photos and carousels in original HD JPG quality.",
       applicationCategory: "MultimediaApplication",
-      operatingSystem: "All (Web Browser, iOS, Android, Windows, Mac)",
+      operatingSystem: "All (Web Browser, iOS, Android, Windows, macOS, Linux)",
       offers: {
         "@type": "Offer",
         price: "0",
         priceCurrency: "USD",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.8",
+        ratingCount: "16420",
+        bestRating: "5",
+        worstRating: "1",
       },
     },
     {

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Film, Video, Music, UserCheck, Sparkles, ArrowRight, BookOpen, Smile } from "lucide-react";
 
+import { JsonLdScript } from "@/components/common/JsonLdScript";
+
 export const metadata: Metadata = {
   title: "Free Instagram Tools – Video Downloader, Reel Saver & Bio Generators (2026)",
   description:
@@ -16,6 +18,15 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "BiosStyle",
   },
+};
+
+const toolsJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Free Instagram Tools Hub",
+  url: "https://www.biosstyle.com/tools",
+  description:
+    "All-in-one suite of free Instagram creator tools including video downloaders, reel savers, photo downloaders, and audio extractors.",
 };
 
 export default function ToolsIndexPage() {
@@ -79,66 +90,69 @@ export default function ToolsIndexPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-12 pb-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto text-center mb-14">
-        <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-4 py-1.5 backdrop-blur-md mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />
-          <span className="text-xs font-bold tracking-wide uppercase text-fuchsia-300">
-            Free Creator Tools Suite
-          </span>
+    <>
+      <JsonLdScript data={toolsJsonLd} id="tools-hub-jsonld" />
+      <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-12 pb-24 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto text-center mb-14">
+          <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-4 py-1.5 backdrop-blur-md mb-6">
+            <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />
+            <span className="text-xs font-bold tracking-wide uppercase text-fuchsia-300">
+              Free Creator Tools Suite
+            </span>
+          </div>
+
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight mb-5">
+            <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+              Free Instagram Tools
+            </span>
+            <br />
+            <span className="text-white">Downloaders, Savers & Generators</span>
+          </h1>
+
+          <p className="mx-auto max-w-2xl text-base sm:text-lg text-zinc-400 leading-relaxed">
+            High-performance online utilities built for Instagram creators, influencers, and users.
+            100% free, no app required, and unlimited use.
+          </p>
         </div>
 
-        <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight mb-5">
-          <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-            Free Instagram Tools
-          </span>
-          <br />
-          <span className="text-white">Downloaders, Savers & Generators</span>
-        </h1>
-
-        <p className="mx-auto max-w-2xl text-base sm:text-lg text-zinc-400 leading-relaxed">
-          High-performance online utilities built for Instagram creators, influencers, and users.
-          100% free, no app required, and unlimited use.
-        </p>
-      </div>
-
-      <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {tools.map((tool) => {
-          const Icon = tool.icon;
-          return (
-            <Link
-              key={tool.title}
-              href={tool.href}
-              className="group relative rounded-3xl border border-white/[0.08] bg-white/[0.02] p-7 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.05] hover:shadow-2xl hover:shadow-fuchsia-950/30 flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-5">
-                  <div
-                    className={`inline-flex rounded-2xl bg-gradient-to-tr ${tool.accent} p-3.5 text-white shadow-lg`}
-                  >
-                    <Icon className="w-6 h-6" />
+        <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {tools.map((tool) => {
+            const Icon = tool.icon;
+            return (
+              <Link
+                key={tool.title}
+                href={tool.href}
+                className="group relative rounded-3xl border border-white/[0.08] bg-white/[0.02] p-7 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.05] hover:shadow-2xl hover:shadow-fuchsia-950/30 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-5">
+                    <div
+                      className={`inline-flex rounded-2xl bg-gradient-to-tr ${tool.accent} p-3.5 text-white shadow-lg`}
+                    >
+                      <Icon className="w-6 h-6" />
+                    </div>
+                    {tool.badge && (
+                      <span className="rounded-full bg-white/[0.06] border border-white/10 px-3 py-1 text-xs font-bold text-zinc-300">
+                        {tool.badge}
+                      </span>
+                    )}
                   </div>
-                  {tool.badge && (
-                    <span className="rounded-full bg-white/[0.06] border border-white/10 px-3 py-1 text-xs font-bold text-zinc-300">
-                      {tool.badge}
-                    </span>
-                  )}
+
+                  <h2 className="font-display text-lg font-bold text-white group-hover:text-fuchsia-300 transition-colors mb-2.5">
+                    {tool.title}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">{tool.desc}</p>
                 </div>
 
-                <h2 className="font-display text-lg font-bold text-white group-hover:text-fuchsia-300 transition-colors mb-2.5">
-                  {tool.title}
-                </h2>
-                <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">{tool.desc}</p>
-              </div>
-
-              <div className="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between text-xs font-bold text-zinc-300 group-hover:text-white transition-colors">
-                <span>Launch Tool</span>
-                <ArrowRight className="w-4 h-4 text-fuchsia-400 group-hover:translate-x-1.5 transition-transform" />
-              </div>
-            </Link>
-          );
-        })}
-      </div>
-    </main>
+                <div className="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between text-xs font-bold text-zinc-300 group-hover:text-white transition-colors">
+                  <span>Launch Tool</span>
+                  <ArrowRight className="w-4 h-4 text-fuchsia-400 group-hover:translate-x-1.5 transition-transform" />
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </main>
+    </>
   );
 }

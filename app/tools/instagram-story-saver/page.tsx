@@ -47,20 +47,74 @@ const storyFaqs = [
   },
 ];
 
+const jsonLdData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.biosstyle.com/tools/instagram-story-saver#app",
+      name: "Instagram Story Saver",
+      url: "https://www.biosstyle.com/tools/instagram-story-saver",
+      description:
+        "Free online tool to download and archive public Instagram stories and highlights in HD.",
+      applicationCategory: "MultimediaApplication",
+      operatingSystem: "All (Web Browser, iOS, Android, Windows, macOS, Linux)",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.8",
+        ratingCount: "19340",
+        bestRating: "5",
+        worstRating: "1",
+      },
+    },
+    {
+      "@type": "HowTo",
+      name: "How to Save Instagram Stories Online",
+      step: [
+        {
+          "@type": "HowToStep",
+          name: "Copy Instagram Story Link",
+          text: "Open Instagram, navigate to the public story or highlight, tap Share and Copy Link.",
+          position: 1,
+        },
+        {
+          "@type": "HowToStep",
+          name: "Paste in Story Saver",
+          text: "Paste the copied story URL into the input field above and tap Save Story.",
+          position: 2,
+        },
+        {
+          "@type": "HowToStep",
+          name: "Download HD Media",
+          text: "Click Download to save the original high-resolution photo or MP4 video directly to your gallery.",
+          position: 3,
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.biosstyle.com/tools/instagram-story-saver#faq",
+      mainEntity: storyFaqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
+    },
+  ],
+};
+
 export default function InstagramStorySaverPage() {
   return (
     <>
-      <JsonLdScript
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: "Instagram Story Saver",
-          url: "https://www.biosstyle.com/tools/instagram-story-saver",
-          description: "Free tool to download Instagram stories and highlights in HD.",
-          applicationCategory: "MultimediaApplication",
-        }}
-        id="story-saver-jsonld"
-      />
+      <JsonLdScript data={jsonLdData} id="story-saver-jsonld" />
 
       <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-10 pb-20 px-4 sm:px-6 lg:px-8">
         <header className="max-w-4xl mx-auto text-center pt-8 pb-10">

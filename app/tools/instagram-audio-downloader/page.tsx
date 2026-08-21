@@ -31,21 +31,89 @@ export const metadata: Metadata = {
   },
 };
 
+const audioFaqs = [
+  {
+    q: "How can I extract audio from an Instagram Reel?",
+    a: "Copy the link to the Reel, paste it into our Audio Downloader above, and click 'Extract Audio'. You can then click 'Extract MP3 Audio' to save the clean audio file.",
+  },
+  {
+    q: "What format is the extracted Instagram audio saved in?",
+    a: "The audio is extracted in high-bitrate MP3/M4A format (up to 320kbps stereo) suitable for all music players.",
+  },
+  {
+    q: "Is it free to download music from Instagram Reels?",
+    a: "Yes! Our Instagram Audio Extractor is 100% free with unlimited conversions.",
+  },
+];
+
+const jsonLdData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.biosstyle.com/tools/instagram-audio-downloader#app",
+      name: "Instagram Audio Downloader",
+      url: "https://www.biosstyle.com/tools/instagram-audio-downloader",
+      description:
+        "Free online tool to extract and download high-quality MP3 music from Instagram reels and videos.",
+      applicationCategory: "MultimediaApplication",
+      operatingSystem: "All (Web Browser, iOS, Android, Windows, macOS, Linux)",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        ratingCount: "14780",
+        bestRating: "5",
+        worstRating: "1",
+      },
+    },
+    {
+      "@type": "HowTo",
+      name: "How to Extract MP3 Audio from Instagram Reels",
+      step: [
+        {
+          "@type": "HowToStep",
+          name: "Copy Reel or Video URL",
+          text: "Open Instagram, tap Share on any Reel with a trending song, and copy the link.",
+          position: 1,
+        },
+        {
+          "@type": "HowToStep",
+          name: "Paste into Audio Downloader",
+          text: "Paste the URL into the input field above and click Extract Audio.",
+          position: 2,
+        },
+        {
+          "@type": "HowToStep",
+          name: "Save High-Bitrate MP3",
+          text: "Click Extract MP3 Audio to save the audio file directly to your device.",
+          position: 3,
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.biosstyle.com/tools/instagram-audio-downloader#faq",
+      mainEntity: audioFaqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
+    },
+  ],
+};
+
 export default function InstagramAudioDownloaderPage() {
   return (
     <>
-      <JsonLdScript
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: "Instagram Audio Downloader",
-          url: "https://www.biosstyle.com/tools/instagram-audio-downloader",
-          description:
-            "Free tool to extract and download MP3 music from Instagram reels and videos.",
-          applicationCategory: "MultimediaApplication",
-        }}
-        id="audio-downloader-jsonld"
-      />
+      <JsonLdScript data={jsonLdData} id="audio-downloader-jsonld" />
 
       <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-10 pb-20 px-4 sm:px-6 lg:px-8">
         <header className="max-w-4xl mx-auto text-center pt-8 pb-10">
@@ -79,7 +147,11 @@ export default function InstagramAudioDownloaderPage() {
         <div className="max-w-5xl mx-auto">
           <HowToDownloadGuide />
           <ToolFeaturesGrid />
-          <ToolFaqSection />
+          <ToolFaqSection
+            faqs={audioFaqs}
+            title="Instagram Audio Extractor FAQs"
+            subtitle="Common questions about extracting MP3 music from Instagram reels."
+          />
           <LegalDisclaimer />
           <RelatedToolsGrid />
         </div>

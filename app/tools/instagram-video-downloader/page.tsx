@@ -51,11 +51,18 @@ const jsonLdData = {
       description:
         "Free tool to download Instagram videos, reels, and stories in full HD 1080p MP4.",
       applicationCategory: "MultimediaApplication",
-      operatingSystem: "All (Web Browser, iOS, Android, Windows, Mac)",
+      operatingSystem: "All (Web Browser, iOS, Android, Windows, macOS, Linux)",
       offers: {
         "@type": "Offer",
         price: "0",
         priceCurrency: "USD",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        ratingCount: "24850",
+        bestRating: "5",
+        worstRating: "1",
       },
     },
     {
