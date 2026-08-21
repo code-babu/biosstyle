@@ -1,25 +1,38 @@
 import { NextRequest, NextResponse } from "next/server";
+import { cleanCdnUrl } from "@/lib/instagram/scraper";
 
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
-    const mediaUrl = searchParams.get("url");
+    const rawMediaUrl = searchParams.get("url");
     const filename = searchParams.get("filename") || "instagram_video.mp4";
 
-    if (!mediaUrl) {
+    if (!rawMediaUrl) {
       return NextResponse.json(
         { success: false, error: "Missing media URL parameter." },
         { status: 400 }
       );
     }
 
-    // Security check: ensure URL is from Instagram/Facebook CDN
+    const mediaUrl = cleanCdnUrl(rawMediaUrl);
+    if (!mediaUrl) {
+      return NextResponse.json(
+        { success: false, error: "Invalid media URL provided." },
+        { status: 400 }
+      );
+    }
+
+    // Security check: ensure URL is from Instagram/Facebook CDN or trusted mirror
     const allowedHosts = [
       "cdninstagram.com",
       "fbcdn.net",
       "instagram.com",
       "fna.fbcdn.net",
       "scontent.cdninstagram.com",
+      "rapidcdn.app",
+      "d.rapidcdn.app",
+      "snapsave.app",
+      "fbcdn.com",
     ];
 
     let isValidHost = false;
@@ -43,8 +56,9 @@ export async function GET(req: NextRequest) {
     const response = await fetch(mediaUrl, {
       headers: {
         "User-Agent":
-          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
         Referer: "https://www.instagram.com/",
+        Accept: "*/*",
       },
     });
 
