@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import CategoryGrid from "@/components/CategoryGrid";
+import { HomeDownloaderHighlight } from "@/components/HomeDownloaderHighlight";
 import TrendingBios from "@/components/TrendingBios";
 import PopularCaptions from "@/components/PopularCaptions";
 import StylishUsernames from "@/components/StylishUsernames";
@@ -30,6 +31,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <CategoryGrid />
+        <HomeDownloaderHighlight />
         <TrendingBios />
         <PopularCaptions />
         <StylishUsernames />

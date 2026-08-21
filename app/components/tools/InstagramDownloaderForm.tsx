@@ -37,14 +37,16 @@ interface InstagramDownloaderFormProps {
   toolType?: "video" | "reel" | "story" | "audio" | "photo";
   placeholderText?: string;
   buttonLabel?: string;
+  initialUrl?: string;
 }
 
 export const InstagramDownloaderForm: React.FC<InstagramDownloaderFormProps> = ({
   toolType = "video",
   placeholderText = "Paste Instagram link (e.g. https://www.instagram.com/reel/... or /p/...)",
   buttonLabel = "Download",
+  initialUrl = "",
 }) => {
-  const [url, setUrl] = useState<string>("");
+  const [url, setUrl] = useState<string>(initialUrl);
   const [isLoading, setIsLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<DownloadResultData | null>(null);
