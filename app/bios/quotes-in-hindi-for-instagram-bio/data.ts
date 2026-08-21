@@ -1303,7 +1303,7 @@ export const RELATED_PAGES: RelatedCategoryLink[] = [
 // ─── Page Metadata ──────────────────────────────────────────────────────────
 
 export const pageMetadata = {
-  title: "350+ Best Quotes for Instagram Bio in Hindi (2026) – Top Hindi Lines for Insta Bio",
+  title: "350+ Best Quotes for Instagram Bio in Hindi (2026)",
   description:
     "Discover 350+ best quotes for Instagram bio in Hindi with English meaning. Find royal attitude status, motivational hustle, true love, and top hindi lines for insta bio. Free 1-click copy paste!",
   keywords: [

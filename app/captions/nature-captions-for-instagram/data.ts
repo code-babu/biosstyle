@@ -600,7 +600,7 @@ export const RELATED_BIOS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "200+ Best Nature Captions for Instagram (2026) – Short, Beautiful & Unique",
+  title: "200+ Best Nature Captions for Instagram (2026)",
   description:
     "Find the perfect caption for Instagram nature posts — short nature captions, photography, waterfall, river, travel, Hindi, and Marathi lines. Updated 2026.",
   keywords: [

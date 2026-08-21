@@ -545,7 +545,7 @@ export const RELATED_BIOS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "200+ Best Couple Captions for Instagram (2026) – Cute, Funny & Romantic",
+  title: "200+ Best Couple Captions for Instagram (2026)",
   description:
     "Find the perfect couple captions for Instagram — short, funny, romantic, wedding, beach, travel, and Hindi. Updated 2026 collection for every couple photo.",
   keywords: [

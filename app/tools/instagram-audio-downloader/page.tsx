@@ -8,7 +8,7 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Audio Downloader – Extract & Download Reel Music to MP3 (Free)",
+  title: "Instagram Audio Downloader – Extract MP3 Music Free",
   description:
     "Free online Instagram Audio Downloader. Extract and download high-quality MP3 audio tracks and trending background music from any Instagram Reel or Video in 1-click.",
   keywords: [
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-audio-downloader",
   },
   openGraph: {
-    title: "Instagram Audio Downloader – Extract Reel Music to MP3",
+    title: "Instagram Audio Downloader – Extract MP3 Music Free",
     description:
       "Extract and save trending background audio from any Instagram Reel in high-bitrate MP3.",
     url: "https://www.biosstyle.com/tools/instagram-audio-downloader",

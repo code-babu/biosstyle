@@ -1419,7 +1419,7 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Hashtag Caption for Instagram (2026) – Travel, Wedding, Gym & Aesthetic",
+  title: "Hashtag Captions for Instagram (2026) – Top Tags",
   description:
     "120+ hashtag captions for Instagram with viral hashtags. Travel, wedding, gym, friends, couples, sad, boy, and girl captions ready to copy.",
   keywords: [

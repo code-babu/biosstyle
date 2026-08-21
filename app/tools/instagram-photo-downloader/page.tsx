@@ -8,7 +8,7 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Photo Downloader – Download High-Res Instagram Photos (Free)",
+  title: "Instagram Photo Downloader – Save HD Photos Free",
   description:
     "Free online Instagram Photo Downloader. Download full-resolution original Instagram photos, carousels, and profile pictures in high-quality JPG. 100% free and fast.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-photo-downloader",
   },
   openGraph: {
-    title: "Instagram Photo Downloader – Download High-Res Instagram Photos (Free)",
+    title: "Instagram Photo Downloader – Save HD Photos Free",
     description:
       "Download full-resolution photos, carousels, and image posts from Instagram directly to your device.",
     url: "https://www.biosstyle.com/tools/instagram-photo-downloader",

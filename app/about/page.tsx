@@ -14,7 +14,7 @@ import {
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "About Us — 50,000+ Instagram Bios, Captions, Usernames & DP | BiosStyle",
+  title: "About Us — 50,000+ Instagram Bios & Tools | BiosStyle",
   description:
     "Learn about BiosStyle — the world's leading free resource for trending Instagram bios, aesthetic captions, stylish usernames, and HD profile picture DPs. Updated for 2026.",
   keywords: [

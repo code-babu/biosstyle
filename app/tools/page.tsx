@@ -5,14 +5,14 @@ import { Film, Video, Music, UserCheck, Sparkles, ArrowRight, BookOpen, Smile } 
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Free Instagram Tools – Video Downloader, Reel Saver & Bio Generators (2026)",
+  title: "Free Instagram Tools – Downloaders & Bio Generators",
   description:
     "Explore our free collection of online Instagram tools. Download videos and reels in 1080p HD, save stories, extract MP3 audio, and generate aesthetic bios and captions.",
   alternates: {
     canonical: "https://www.biosstyle.com/tools",
   },
   openGraph: {
-    title: "Free Instagram Tools – Video Downloader, Reel Saver & Bio Generators (2026)",
+    title: "Free Instagram Tools – Downloaders & Bio Generators",
     description: "All-in-one suite of free Instagram creator tools.",
     url: "https://www.biosstyle.com/tools",
     type: "website",

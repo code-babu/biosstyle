@@ -8,7 +8,7 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Story Saver – Download Instagram Stories & Highlights Online",
+  title: "Instagram Story Saver – Download Stories & Highlights",
   description:
     "Free online Instagram Story Saver. Download and save public Instagram stories and highlights anonymously in full HD MP4/JPG before they expire. Fast & 100% free.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-story-saver",
   },
   openGraph: {
-    title: "Instagram Story Saver – Download Instagram Stories & Highlights Online",
+    title: "Instagram Story Saver – Download Stories & Highlights",
     description:
       "Save public Instagram stories and highlights in high-definition video or photo format before 24 hours expire.",
     url: "https://www.biosstyle.com/tools/instagram-story-saver",
