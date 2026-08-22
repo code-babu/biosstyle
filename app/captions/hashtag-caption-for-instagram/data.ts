@@ -1323,71 +1323,49 @@ export const INSTAGRAM_CAPTIONS: InstagramCaption[] = [
   },
 ];
 
-// ── FAQ ───────────────────────────────────────────────────────────────────────
-
 export const CAPTION_FAQ = [
   {
-    q: "What is the best hashtag caption for Instagram?",
-    a: "The best hashtag caption for Instagram combines a punchy, relatable caption with 5-10 niche-relevant hashtags. The caption should match the mood of the photo — travel, gym, wedding, or friends — while hashtags expand your reach. Avoid generic hashtags like #love or #photo that have billions of posts. Our collection gives you ready-made caption + hashtag combos for every category.",
+    q: "What is the best hashtag caption for instagram in 2026?",
+    a: "The best hashtag caption for instagram combines an engaging one-liner with 5–8 targeted hashtags. Choosing a relevant caption with hashtag for instagram ensures your content connects emotionally while ranking across Explore feeds.",
   },
   {
-    q: "How many hashtags should I use in an Instagram caption?",
-    a: "Instagram recommends 3-5 highly relevant hashtags for best reach in 2026. However, up to 10-15 niche-specific hashtags can still work well. Avoid spamming 30 hashtags — it looks inauthentic and can reduce engagement. Every caption and hashtag set in our collection is curated for balance.",
+    q: "How do I choose the right caption with hashtag for instagram?",
+    a: "Select a caption with hashtag for instagram that matches your post niche — travel, weddings, fitness, or friends. Pairing high-relevance hashtags with punchy copy delivers the highest reach.",
   },
   {
-    q: "Should I put hashtags in the caption or in the comments on Instagram?",
-    a: "Both work! Putting hashtags directly in the caption is the most common method — it's immediate. Posting them in the first comment keeps your caption clean. Either way, Instagram treats them identically for discovery. Our caption and hashtag combos work perfectly in either location.",
+    q: "Should I put hashtags in the caption or the first comment?",
+    a: "Both work effectively! Placing your caption with hashtag for instagram directly in the post body gives immediate search indexing on Instagram.",
   },
   {
-    q: "What are the best travel captions for Instagram with hashtags?",
-    a: "The best travel captions for Instagram with hashtags are specific to your destination type — beach, mountains, city, or backpacking. Avoid overused phrases like 'wanderlust'; try more specific hashtags like #mountainsofinstagram or #beachvibes. Our travel section has 8+ ready-to-use travel captions with hashtags for every vibe.",
+    q: "How many hashtags should a hashtag caption for instagram contain?",
+    a: "Instagram recommends 3–5 niche hashtags per post in 2026. A balanced hashtag caption for instagram keeps your post looking clean and authentic.",
   },
   {
-    q: "What are good Instagram captions for gym with hashtags?",
-    a: "Great gym captions with hashtags should be short, punchy, and motivational. Pair a powerful line like 'Sweat now. Shine later.' with hashtags like #gymlife #fitness #beastmode for maximum reach. Our gym section has 7 caption + hashtag combos covering motivation, humor, and lifestyle.",
-  },
-  {
-    q: "What are the best wedding captions for Instagram with hashtags?",
-    a: "The best wedding captions for Instagram with hashtags range from romantic ('Two hearts, one forever') to funny ('Today I marry my best friend — bless their soul'). For Indian weddings, Hinglish captions with hashtags like #indianwedding #haldi #sangeet perform best. We cover both western weddings and Indian wedding captions with hashtags.",
-  },
-  {
-    q: "What are cool hashtag captions for Instagram for boys?",
-    a: "Cool hashtag captions for Instagram boys should reflect attitude, swag, or hustle. Lines like 'Born to stand out. Trained to take over.' paired with hashtags like #attitude #daringboy #boldboy perform well. Our Boy section has 7 captions covering attitude, motivation, and desi swag.",
+    q: "Are these caption with hashtag for instagram sets free to copy?",
+    a: "Yes! Every single hashtag caption for instagram and caption with hashtag for instagram set in our collection is 100% free to copy in 1 click.",
   },
 ];
-
-// ── Tips ─────────────────────────────────────────────────────────────────────
 
 export const CAPTION_TIPS = [
   {
     icon: "🎯",
-    title: "Use Niche Hashtags",
-    text: "Big hashtags (#love, #photooftheday) have billions of posts — your content drowns. Use medium hashtags with 100K–2M posts for maximum visibility. All hashtags in our collection are niche-optimised.",
+    title: "Use Targeted Niche Hashtags",
+    text: "Avoid oversaturated generic tags. A caption with hashtag for instagram targeting medium search volume yields the best discovery.",
   },
   {
     icon: "✍️",
-    title: "Caption First, Hashtags Second",
-    text: "Write your caption to connect emotionally. Add hashtags after to extend reach. Never let hashtag strategy overpower your caption's voice — the best caption and hashtag combo feels natural.",
+    title: "Write Engaging Copy First",
+    text: "Ensure your hashtag caption for instagram connects emotionally with your followers before adding discoverability tags.",
   },
   {
     icon: "🔢",
-    title: "3–10 Hashtags Is the Sweet Spot",
-    text: "In 2026, Instagram recommends 3–5 hashtags per post. Up to 10 niche hashtags still work well. More than 15 can look spammy. Quality over quantity every time.",
+    title: "Keep Tag Count Balanced",
+    text: "Aim for 3–8 hyper-relevant tags per caption with hashtag for instagram to maintain a clean aesthetic.",
   },
   {
-    icon: "🌍",
-    title: "Match Language to Audience",
-    text: "Posting for Indian audiences? Hinglish captions with Hindi + English hashtags get significantly better engagement. Our collection covers English, Hindi, and Hinglish for every category.",
-  },
-  {
-    icon: "📍",
-    title: "Always Add Location Tags",
-    text: "Pairing your caption + hashtags with a location tag can triple your content's discoverability. For travel posts especially, location + hashtags + caption is the perfect triple combo.",
-  },
-  {
-    icon: "📋",
+    icon: "🔄",
     title: "Rotate Your Hashtag Sets",
-    text: "Using the same hashtags every post can trigger Instagram's shadow filter. Rotate between different hashtag sets from the same category. Our collection gives you multiple options per category.",
+    text: "Regularly rotate between different sets of hashtag caption for instagram templates to maximize algorithmic reach.",
   },
 ];
 
@@ -1419,13 +1397,12 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Hashtag Captions for Instagram (2026) – Top Tags",
+  title: "120+ Hashtag Captions for Instagram – Best Viral Tags & Captions (2026)",
   description:
-    "120+ hashtag captions for Instagram with viral hashtags. Travel, wedding, gym, friends, couples, sad, boy, and girl captions ready to copy.",
+    "Discover 120+ best hashtag caption for instagram ideas. Copy trending caption with hashtag for instagram sets for travel, weddings, gym, friends & couples.",
   keywords: [
     "hashtag caption for instagram",
-    "hashtags captions for instagram",
-    "caption and hashtag for instagram",
+    "caption with hashtag for instagram",
     "travel captions for instagram with hashtags",
     "wedding captions for instagram with hashtags",
     "gym captions for instagram with hashtags",
@@ -1470,9 +1447,9 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "120+ Hashtag Captions · Updated 2026",
     titlePrimary: "Hashtag Captions",
-    titleSecondary: "for Instagram",
+    titleSecondary: "for Instagram (Viral Tags)",
     subheading:
-      "Level up your reach with 120+ trending captions and viral hashtags for travel, weddings, gym, friends, couples, and reels.",
+      "Boost your reach with 120+ trending hashtag caption for instagram ideas — copy ready-to-use caption with hashtag for instagram sets for travel, gym, weddings, and reels.",
     stats: [
       { value: `${INSTAGRAM_CAPTIONS.length}+`, label: "Captions" },
       { value: `${categories.length}`, label: "Categories" },
@@ -1495,10 +1472,10 @@ export const pageData: CollectionPageData = {
     emoji: r.emoji,
   })),
   seoIntro: {
-    title: "How to Use Hashtags and Captions Together for Maximum Reach",
+    title: "How to Use a Caption with Hashtag for Instagram Growth",
     paragraphs: [
-      "Pairing a compelling caption with high-volume, relevant hashtags gives Instagram's algorithm the exact signals it needs to recommend your post on the Explore page.",
-      "Explore 120+ caption and hashtag pairings across Travel, Weddings, Gym workouts, Friends, and Royal Enfield posts. Copy both caption and hashtags with a single tap.",
+      "Pairing a compelling hashtag caption for instagram with high-relevance hashtags gives the algorithm clear discovery signals to recommend your post to targeted viewers.",
+      "Browse 120+ caption with hashtag for instagram pairings across Travel, Weddings, Gym workouts, Friends, and Royal Enfield posts. Tap to copy in 1 click.",
     ],
   },
   contentType: "caption",

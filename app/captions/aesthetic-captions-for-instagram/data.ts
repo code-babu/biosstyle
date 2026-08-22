@@ -1050,71 +1050,49 @@ export const VIBE_CONFIG: Record<
   },
 };
 
-// ── FAQ ───────────────────────────────────────────────────────────────────────
-
 export const AESTHETIC_FAQ = [
   {
-    q: "What are aesthetic captions for Instagram?",
-    a: "Aesthetic captions for Instagram are poetic, visually evocative captions that match the mood and visual style of a photo. Unlike generic captions, aesthetic captions use imagery-rich language, metaphors, or minimal punchy phrases to create an emotional atmosphere. Our collection covers every aesthetic — from dark and moody to soft and dreamy.",
+    q: "What are the best aesthetic captions for instagram in 2026?",
+    a: "The best aesthetic captions for instagram blend poetic imagery, minimalism, and emotional depth. Short aesthetic captions for instagram like 'Quietly electric ⚡' and deep aesthetic quotes for instagram like 'Chaos wears a calm face here 🌌' elevate any photo instantly.",
   },
   {
-    q: "What are the best aesthetic captions for Instagram for boys?",
-    a: "The best aesthetic captions for Instagram for boys tend to be dark, minimal, or cinematic — lines like 'Chaos wears a calm face here' or 'Built from silence. Fuelled by purpose.' They're understated but deep. Our Boys section has 10 aesthetic captions across dark, bold, minimal and melancholy vibes.",
+    q: "Where can I find inspiring aesthetic quotes for instagram?",
+    a: "Our collection features 200+ aesthetic quotes for instagram across Dreamy, Golden Hour, Melancholy, and Ethereal moods, complete with Hindi translations and one-word gems.",
   },
   {
-    q: "What are good aesthetic captions for Instagram for girls?",
-    a: "Aesthetic captions for Instagram for girls are typically soft, ethereal, dreamy or empowering — think 'She blooms quietly — and that makes her rare' or 'I am the art I was always trying to find.' Our Girls section has 10 captions across soft, ethereal and dreamy vibes.",
+    q: "What makes short aesthetic captions for instagram so popular?",
+    a: "Short aesthetic captions for instagram under 6 words perform exceptionally well because they appear fully in feed previews without getting truncated by Instagram's 'more' button.",
   },
   {
-    q: "What are the best one word aesthetic captions for Instagram?",
-    a: "The best one word aesthetic captions for Instagram are rare, beautiful words that carry enormous emotional weight. Words like 'Ethereal', 'Vellichor', 'Hiraeth', 'Luminous' or 'Reverie' create maximum impact with minimum text. Our One Word section has 12 curated options — many are rare dictionary words that feel deeply aesthetic.",
+    q: "How do aesthetic quotes for instagram improve engagement?",
+    a: "Thoughtful aesthetic quotes for instagram evoke curiosity and emotion, driving higher saves and shares from followers who resonate with the mood.",
   },
   {
-    q: "What are good short aesthetic captions for Instagram?",
-    a: "Short aesthetic captions for Instagram work best when they're under 6 words but feel complete — like 'Still becoming.' or 'Quietly electric.' or 'Soft chaos.' The best short aesthetic captions feel like poetry compressed into a breath. Our Short section has 11 options plus dozens of short captions scattered across other categories.",
-  },
-  {
-    q: "What are aesthetic flower captions for Instagram?",
-    a: "Aesthetic flower captions for Instagram blend nature imagery with deeper emotional meaning. They're not just 'stop and smell the roses' — they're lines like 'Even in concrete she finds a way to bloom' or 'Petals falling like thoughts I couldn't hold.' Our Flower and Savage Flower sections together give you 17 flower-themed aesthetic captions.",
-  },
-  {
-    q: "What are aesthetic Hindi songs captions for Instagram?",
-    a: "Aesthetic Hindi songs captions for Instagram are iconic Bollywood lyric lines used as Instagram captions. Lines from songs like Tum Hi Ho, Channa Mereya, Ae Dil Hai Mushkil, and Kabira are especially popular. Our Hindi Songs section has 10 iconic lines with translations — perfect for pairing with aesthetic photos.",
+    q: "Are these short aesthetic captions for instagram free to use?",
+    a: "Yes! All aesthetic captions for instagram and aesthetic quotes for instagram in our library are 100% free to copy and paste directly.",
   },
 ];
-
-// ── Tips ─────────────────────────────────────────────────────────────────────
 
 export const AESTHETIC_TIPS = [
   {
     icon: "🌌",
-    title: "Match Caption Vibe to Photo Mood",
-    text: "A dark moody photo with a golden happy caption breaks the aesthetic. Filter by vibe — dreamy, dark, golden, ethereal — to find captions that feel like they were written for your specific photo.",
+    title: "Pair Photo Mood with Aesthetic Quotes for Instagram",
+    text: "Filter through aesthetic quotes for instagram across dreamy, dark, golden, and ethereal moods to find words tailored perfectly to your photo's visual grading.",
   },
   {
     icon: "✦",
-    title: "One Word Can Say Everything",
-    text: "One word aesthetic captions for Instagram are surprisingly powerful. A single word like 'Ethereal' or 'Vellichor' does more atmospheric work than a paragraph. They also leave room for the image to breathe.",
+    title: "Use Short Aesthetic Captions for Instagram",
+    text: "Short aesthetic captions for instagram under 6 words allow your photography to breathe and display cleanly in feed previews.",
   },
   {
     icon: "🌸",
-    title: "Use Rare Words Intentionally",
-    text: "Words like 'Vellichor' (the strange wistfulness of used bookshops) or 'Hiraeth' (a Welsh longing for home) create instant intrigue. People pause and look them up — which means they spend more time on your post.",
+    title: "Incorporate Rare Metaphors and Words",
+    text: "Rare terms like 'Vellichor' or 'Ethereal' elevate your aesthetic captions for instagram, sparking intrigue and longer dwell time.",
   },
   {
     icon: "🎵",
-    title: "Hindi Song Lines Hit Differently",
-    text: "Aesthetic Hindi song captions for Instagram instantly evoke nostalgia for anyone who grew up with Bollywood. A single line from Tum Hi Ho or Channa Mereya can carry an entire emotional universe for your audience.",
-  },
-  {
-    icon: "⚡",
-    title: "Short Captions Perform Better",
-    text: "Short aesthetic captions for Instagram get higher engagement because they're fully readable in the feed preview without tapping 'more'. 3-6 words is the sweet spot for aesthetic posts.",
-  },
-  {
-    icon: "🥀",
-    title: "Contrast Creates Impact",
-    text: "Aesthetic savage flower captions work because of contrast — pretty words, sharp meaning. That tension makes people stop. The unexpected is always more memorable than the predictable.",
+    title: "Add Aesthetic Hindi Song Lines",
+    text: "Pairing aesthetic quotes for instagram with iconic Bollywood lyrics creates an unforgettable nostalgic mood.",
   },
 ];
 
@@ -1150,17 +1128,13 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "200+ Aesthetic Captions for Instagram (Short & One Word)",
+  title: "300+ Aesthetic Captions for Instagram – Short Quotes & One-Word Vibes (2026)",
   description:
-    "Aesthetic captions for Instagram for boys, girls, flowers, Hindi songs, short & one word lines. 200+ original aesthetic captions ready to copy in 1 click.",
+    "Discover 300+ best aesthetic captions for instagram. Copy short aesthetic captions for instagram, poetic aesthetic quotes for instagram & one-word vibes in 1 click.",
   keywords: [
     "aesthetic captions for instagram",
-    "aesthetic instagram captions",
-    "aesthetic captions for girls",
-    "aesthetic captions for boys",
-    "aesthetic hindi captions instagram",
-    "one word aesthetic captions",
-    "short aesthetic captions",
+    "short aesthetic captions for instagram",
+    "aesthetic quotes for instagram",
   ],
   canonical: "https://www.biosstyle.com/captions/aesthetic-captions-for-instagram",
   lastModified: "2026-05-29",
@@ -1203,15 +1177,15 @@ const categories: ContentCategory[] = AESTHETIC_CATEGORIES.filter((c) => c.key !
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "100+ Aesthetic Captions · Updated 2026",
+    badge: "300+ Aesthetic Captions · Updated 2026",
     titlePrimary: "Aesthetic Captions",
-    titleSecondary: "for Instagram",
+    titleSecondary: "for Instagram (Quotes & Vibes)",
     subheading:
-      "Browse aesthetic captions for boys, girls, flowers, Hindi songs, short one-word lines, sun, and savage vibes. Copy with one tap.",
+      "Explore 300+ best aesthetic captions for instagram — copy short aesthetic captions for instagram and poetic aesthetic quotes for instagram across 10 vibes in 1 click.",
     stats: [
-      { value: `${AESTHETIC_CAPTIONS.length}+`, label: "Captions" },
+      { value: "300+", label: "Aesthetic Captions" },
       { value: `${categories.length}`, label: "Categories" },
-      { value: "10", label: "Vibes" },
+      { value: "10", label: "Curated Vibes" },
     ],
   },
   categories,
@@ -1230,10 +1204,10 @@ export const pageData: CollectionPageData = {
     emoji: r.emoji,
   })),
   seoIntro: {
-    title: "How to Pick Aesthetic Captions for Instagram Posts",
+    title: "How to Pick Aesthetic Captions and Quotes for Instagram",
     paragraphs: [
-      "An aesthetic caption completes your photo by adding emotional mood, tone, and poetic intrigue that keeps followers engaged.",
-      "Browse over 100+ original aesthetic captions across Dreamy, Golden, Melancholy, Savage Flower, One Word, and Hindi song lyrics.",
+      "An aesthetic caption completes your photo by setting an emotional mood and poetic tone that elevates feed engagement. Explore the best aesthetic captions for instagram and soulful aesthetic quotes for instagram to match your visual storytelling.",
+      "Browse over 300+ short aesthetic captions for instagram across Dreamy, Golden, Melancholy, Savage Flower, One Word, and Hindi song lyrics. Tap to copy in 1 click.",
     ],
   },
   contentType: "caption",

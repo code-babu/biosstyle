@@ -21,7 +21,8 @@ export const generalCaptionCategories: CaptionCategory[] = [
     id: "attitude",
     title: "Attitude Captions",
     emoji: "😤",
-    description: "Attitude captions for Instagram for girl — bold, savage, unbothered",
+    description:
+      "Bold instagram captions for girls attitude featuring savage, classy, and queen energy one-liners.",
     captions: [
       "She's a vibe you can't replicate. 🔥",
       "Too glam to give a damn. 💅",
@@ -621,31 +622,26 @@ export const captionTips = [
   },
 ];
 
-// ─── FAQs ─────────────────────────────────────────────────────────────────────
 export const mainFaqs = [
   {
-    q: "What are the best Instagram captions for girls?",
-    a: "The best Instagram captions for girls depend on the mood and photo context. For selfies: 'I woke up like this. Intentionally. 🌅'. For attitude: 'She's a vibe you can't replicate 🔥'. For self-love: 'Learning to love the girl in the mirror first 🪞💕'. The key is matching the caption energy to the post energy — cohesion is what makes a caption actually work.",
+    q: "What are the best instagram captions for girls in 2026?",
+    a: "The best instagram captions for girls blend authentic personality with a clear visual vibe. From savage instagram captions for girls attitude to soft self-love quotes, lines like 'She remembered who she was and the game changed ♟️' and 'Too glam to give a damn 💅' consistently drive the highest engagement.",
   },
   {
-    q: "How long should a caption for Instagram for girls be?",
-    a: "Instagram captions can be up to 2,200 characters, but shorter performs better in most cases. For selfies and fashion posts: 1–3 lines. For storytelling or personal posts: 5–10 lines is fine. The key rule: make the first line so compelling they want to tap 'more'.",
+    q: "How do I choose captions for instagram for girls?",
+    a: "To select captions for instagram for girls, look at the energy of your photo. For selfie posts, choose short attitude lines; for aesthetic photos, go with thoughtful self-love quotes. Browse our 10+ categories above for instant 1-click copy.",
   },
   {
-    q: "What are good short captions for Instagram for girls?",
-    a: "Great short captions for Instagram for girls include: 'Main character 🎬', 'Just a vibe ⚡', 'In my era ✨', 'Her story. Her rules. 📖', 'Not available 📵'. These work because they say a lot with very little — which takes more skill than a long caption.",
+    q: "Where can I find bold instagram captions for girls attitude?",
+    a: "Our Attitude Captions section features 30+ fierce instagram captions for girls attitude designed to highlight queen energy, independence, and unapologetic self-worth.",
   },
   {
-    q: "What are the best self love captions for Instagram for girls?",
-    a: "The best self love captions for Instagram for girl include: 'Learning to love the girl in the mirror first 🪞💕', 'She deserved the love she kept giving away 💌', 'Healing, growing, glowing — all at once 🌿✨', 'The most important opinion of me is my own 🙋‍♀️'. Self-love captions perform best when they feel personal, not generic.",
+    q: "How long should captions for instagram for girls be?",
+    a: "While Instagram allows up to 2,200 characters, top-performing captions for instagram for girls are 1 to 3 punchy lines that hook viewers before the 'more' fold.",
   },
   {
-    q: "How to write a caption for Instagram post for girls?",
-    a: "To write a great caption for Instagram for girls: (1) Look at the photo and ask: what's the energy? (2) Write a hook line that captures that energy. (3) Add a supporting line or emoji if needed. (4) Close with a punchline, question, or call-to-action. (5) Add hashtags at the very end. The best captions take 5 minutes but look effortless.",
-  },
-  {
-    q: "What are Instagram captions for girls in Hindi?",
-    a: "Popular Hindi captions for Instagram for girls include shayari-style lines like 'जो बिखरा था, वो मैं ही था — जो सँवरा है, वो भी मैं हूँ 🌸' or attitude lines like 'मेरी personality copy नहीं होती 💅'. Browse our Hindi-inspired captions section for more ready-to-copy options.",
+    q: "Are these best instagram captions for girls free to copy?",
+    a: "Yes! Every single quote in our best instagram captions for girls collection is 100% free to copy and paste directly into your Instagram feed posts and Reels.",
   },
 ];
 
@@ -708,16 +704,14 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "200+ Instagram Captions for Girls (Attitude & Cute)",
+  title: "300+ Instagram Captions for Girls – Best Attitude, Cute & Aesthetic (2026)",
   description:
-    "Find 200+ best Instagram captions for girls. Attitude, self-love, classy, aesthetic & cute lines ready to copy in 1 click.",
+    "Discover 300+ best instagram captions for girls. Explore fierce instagram captions for girls attitude, captions for instagram for girls & aesthetic lines with 1-click copy.",
   keywords: [
     "instagram captions for girls",
-    "captions for girls instagram",
-    "attitude captions for instagram for girl",
-    "self love captions for instagram for girl",
-    "aesthetic captions for girls",
-    "classy instagram captions for girls",
+    "instagram captions for girls attitude",
+    "best instagram captions for girls",
+    "captions for instagram for girls",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls",
   lastModified: "2026-05-29",
@@ -750,13 +744,13 @@ const categories: ContentCategory[] = generalCaptionCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "150+ Ready-to-Copy Captions · Updated 2026",
+    badge: "300+ Ready-to-Copy Captions · Updated 2026",
     titlePrimary: "Instagram Captions",
     titleSecondary: "for Girls",
     subheading:
-      "Find the best captions for your selfies, outfits, aesthetic photos, and reels — attitude, self-love, classy, aesthetic, and sassy lines ready to copy.",
+      "Find the best instagram captions for girls — explore bold instagram captions for girls attitude, aesthetic self-love quotes, and captions for instagram for girls ready to copy.",
     stats: [
-      { value: "150+", label: "Girl Captions" },
+      { value: "300+", label: "Girl Captions" },
       { value: `${categories.length}`, label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],
@@ -778,10 +772,10 @@ export const pageData: CollectionPageData = {
     description: s.description,
   })),
   seoIntro: {
-    title: "How to Choose the Perfect Instagram Caption for Girls",
+    title: "How to Choose the Best Instagram Captions for Girls",
     paragraphs: [
-      "A caption transforms an ordinary photo into a high-engagement post. Whether you're feeling classy, fiercely independent, or softly aesthetic, the right words resonate with your followers.",
-      "Explore 150+ Instagram captions for girls across Attitude, Self Love, Classy, Aesthetic, Sassy, and Nature vibes. Copy any line with one tap.",
+      "A great caption transforms an ordinary photo into a high-engagement post. Finding the best instagram captions for girls and bold instagram captions for girls attitude ensures your posts resonate with followers and stop the scroll.",
+      "Explore 300+ captions for instagram for girls across Attitude, Self Love, Classy, Aesthetic, Sassy, and Nature vibes. Copy any line with 1 click.",
     ],
   },
   contentType: "caption",
