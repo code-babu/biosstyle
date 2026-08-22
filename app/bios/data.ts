@@ -1,20 +1,20 @@
 // bioHubData.ts — Bio Hub Page Content & SEO Data
 
 export const bioHubMeta = {
-  title: "Instagram Bio (2026) – 1000+ Best Copy Paste",
+  title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios & Copypasta",
   description:
-    "Find the best Instagram bio for boys, girls, attitude, aesthetic, shayari & Hindi. 1000+ stylish bios — copy & paste instantly. No login needed. Updated weekly.",
+    "Free Instagram bio copy and paste hub with 1000+ stylish bios for boys, girls, attitude, Hindi & aesthetic profiles. Use our Instagram bio generator & copypasta templates.",
   canonical: "https://www.biosstyle.com/bios",
-  ogTitle: "Instagram Bio (2026) – 1000+ Best Copy Paste",
+  ogTitle: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios",
   ogDescription:
-    "Explore 1000+ Instagram bios for boys, girls, attitude, aesthetic, shayari, Nepali & more. Fresh, stylish, and ready to copy. No login required.",
+    "Explore 1000+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
   ogImage: "https://www.biosstyle.com/images/bio-hub-og.jpg",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Instagram Bio Hub – Stylish Bios for Boys & Girls",
+    name: "Instagram Bio Copy Paste Hub – 1000+ Stylish Bios",
     description:
-      "Explore the largest collection of Instagram bios for boys, girls, attitude, aesthetic, shayari, Nepali, and more. 1000+ bios, free to copy-paste.",
+      "Explore 1000+ ready-to-use Instagram bio copy and paste templates, copypasta formatting, and Instagram bio generator styles for boys and girls.",
     url: "https://www.biosstyle.com/bios",
     publisher: {
       "@type": "Organization",
@@ -98,115 +98,13 @@ export const bioPages: BioPage[] = [
       "instagram bio for boys stylish",
       "instagram bio for boys stylish font",
       "impressive instagram bio for boys",
-      "instagram vip bio for boy",
-      "bio for instagram boys",
-      "boys instagram bio",
-      "2 line bio for instagram for boy",
-      "bio for instagram for boy attitude in hindi",
-      "instagram bio for school boy",
-    ],
-  },
-
-  // ── Tier 2: 22k–100k ─────────────────────────────────────────────────────
-  {
-    slug: "instagram-bio-for-boys-attitude",
-    title: "Attitude Bio for Boys",
-    shortTitle: "Boys Attitude Bio",
-    description:
-      "Bold, savage, and unapologetically alpha — the best attitude Instagram bio for boys. VIP vibes, swag lines, and king-energy bios that make your profile unforgettable.",
-    badge: "74K searches",
-    volume: 74000,
-    gradient: "purple",
-    emoji: "🔥",
-    previewBios: [
-      "🔥 My silence is my attitude · read it",
-      "😤 Kings don't explain themselves to peasants",
-      "💥 Born to win · trained to fight · built different",
-    ],
-    tags: [
-      "attitude bio for instagram for boys",
+      "vip instagram bio for boys",
       "instagram bio for boys attitude",
-      "bio for instagram for boy attitude",
-      "swag attitude bio for instagram for boy",
-      "instagram vip bio for boy",
-      "attitude instagram bio boys",
-    ],
-  },
-  {
-    slug: "instagram-bio-for-girls-attitude",
-    title: "Attitude Bio for Girls",
-    shortTitle: "Girls Attitude Bio",
-    description:
-      "Swag attitude bio for instagram for girl — fierce, fabulous, and full of personality. Bold bios that scream queen energy and unapologetic confidence.",
-    badge: "74K searches",
-    volume: 74000,
-    gradient: "pink",
-    emoji: "👸",
-    previewBios: [
-      "👸 Too glam to give a damn · swag is my religion",
-      "💄 Fierce by nature · classy by choice",
-      "🖤 Not here to impress · here to express",
-    ],
-    tags: [
-      "attitude bio for instagram for girl",
-      "instagram bio for girls attitude",
-      "swag attitude bio for instagram for girl",
-      "cool instagram bio for girls",
-      "bio for instagram for girls attitude",
-    ],
-  },
-  {
-    slug: "instagram-bio-shayari-hindi",
-    title: "Instagram Bio Shayari in Hindi",
-    shortTitle: "Hindi Shayari Bio",
-    description:
-      "Best Instagram bio shayari in Hindi — romantic, sad, motivational, and attitude shayari lines. Quotes in Hindi for instagram bio that touch the soul.",
-    badge: "40K+ searches",
-    volume: 40500,
-    gradient: "pink",
-    emoji: "🌹",
-    previewBios: [
-      "🌹 दिल से दिल्ली · चाय + किताबें · ज़िन्दगी मेरी मर्ज़ी",
-      "✨ खामोशी में भी बात होती है · बस सुनना आना चाहिए",
-      "🔥 शेर हूँ मैं · पिंजरे में नहीं · खुले आसमान में",
-    ],
-    tags: [
-      "instagram bio shayari hindi",
-      "instagram bio shayari",
-      "sad bio for instagram in hindi",
-      "quotes in hindi for instagram bio",
-      "instagram bio quotes in hindi",
-      "bio quotes for instagram in hindi",
-      "motivation bio for instagram in hindi",
-      "rajputana bio for instagram in hindi",
-      "instagram bio hindi",
-      "mahadev bio for instagram in hindi",
-      "bio for instagram for boy attitude in hindi",
-      "best hindi lines for instagram bio",
-      "best quotes for instagram bio in hindi",
-    ],
-  },
-  {
-    slug: "nepali-bio-for-instagram",
-    title: "Nepali Bio for Instagram",
-    shortTitle: "Nepali Bio",
-    description:
-      "Best Nepali bio for Instagram — attitude, love, sad, and stylish bios in Nepali language. Represent your culture with pride on your Instagram profile.",
-    badge: "33K searches",
-    volume: 33100,
-    gradient: "cyan",
-    emoji: "🏔️",
-    previewBios: [
-      "🏔️ नेपाली हुँ · गर्व छ · सधैं शान्त",
-      "🌄 हिमालय को छोरो · मन पहाड जस्तो",
-      "🇳🇵 Simple Nepali · big dreams · proud heart",
-    ],
-    tags: [
-      "nepali bio for instagram",
-      "instagram bio in nepali",
-      "nepali instagram bio",
-      "nepali attitude bio for instagram",
-      "best nepali bio for instagram",
+      "attitude bio for boys",
+      "cool bio for boys",
+      "attitude instagram bio",
+      "2 line bio for instagram for boy",
+      "instagram bio quotes for boys",
     ],
   },
   {
@@ -214,87 +112,188 @@ export const bioPages: BioPage[] = [
     title: "Instagram Stylish Bio",
     shortTitle: "Stylish Bio",
     description:
-      "Stand out with a stylish Instagram bio — unique fonts, cool symbols, and creative layouts. The best stylish bio for instagram boys and girls who want to make an impression.",
-    badge: "33K searches",
-    volume: 33100,
+      "Unique stylish bio fonts, aesthetic symbols, fancy borders, and cool bio text. 500+ stylish bios designed to stand out on any profile.",
+    badge: "110K searches",
+    volume: 110000,
     gradient: "multi",
-    emoji: "𝔽",
+    emoji: "✨",
     previewBios: [
-      "𝓢𝓽𝔂𝓵𝓲𝓼𝓱 · 𝓑𝓸𝓵𝓭 · 𝓤𝓷𝓲𝓺𝓾𝓮",
-      "ᴄᴏᴏʟ ғᴏɴᴛ · sᴛʏʟɪsʜ ᴠɪʙᴇ · ᴄᴏᴘʏ ʀᴇᴀᴅʏ",
-      "【Ｎｅｏｎ　Ｓｔｙｌｅ】· ｆｏｒ ｙｏｕｒ ＩＧ ｂｉｏ",
+      "✦ 𝒲𝑒𝓁𝒸𝑜𝓂𝑒 𝓉𝑜 𝓂𝓎 𝓌𝑜𝓇𝓁𝒹 ✦",
+      "⚡ ʟɪᴠɪɴɢ ᴏɴ ᴍʏ ᴏᴡɴ ᴛᴇʀᴍꜱ ⚡",
+      "★彡[ᴠ.ɪ.ᴘ ᴀᴄᴄᴏᴜɴᴛ]彡★",
     ],
     tags: [
       "instagram stylish bio",
-      "instagram bio font",
-      "instagram bio font style",
+      "stylish bio for instagram",
       "instagram bio style",
-      "instagram bio font style for boy",
-      "instagram bio for boys stylish font",
-      "instagram bio for girls stylish font",
-      "instagram bio for girls stylish",
-      "bio for instagram for girl in stylish font",
-      "instagram bio stylish",
+      "instagram bio stylish font",
+      "stylish instagram bio",
       "instagram style bio",
+      "cool bio for instagram",
+      "instagram bio fonts",
+      "fancy bio for instagram",
+      "instagram vip bio stylish font",
+    ],
+  },
+
+  // ── Tier 2: 22k–100k ──────────────────────────────────────────────────────
+  {
+    slug: "instagram-bio-for-boys-attitude",
+    title: "Boys Attitude Bio",
+    shortTitle: "Boys Attitude Bio",
+    description:
+      "200+ attitude bios for boys — savage, bold, short attitude lines, and king status bios. The ultimate attitude bio for instagram boys collection.",
+    badge: "74K searches",
+    volume: 74000,
+    gradient: "purple",
+    emoji: "🔥",
+    previewBios: [
+      "🔥 My silence is my attitude · deal with it",
+      "🕶️ Not everyone's cup of tea · I'm single malt",
+      "⚡ I don't follow rules · I set them",
+    ],
+    tags: [
+      "instagram bio for boys attitude",
+      "attitude bio for instagram",
+      "instagram attitude bio",
+      "instagram bio attitude",
+      "bio for instagram for boy attitude",
+      "attitude bio for boys",
+      "savage bio for instagram",
+      "bad boy bio for instagram",
+      "royal attitude bio for instagram",
+    ],
+  },
+  {
+    slug: "instagram-bio-shayari-hindi",
+    title: "Instagram Bio Shayari Hindi",
+    shortTitle: "Hindi Shayari Bio",
+    description:
+      "400+ Hindi shayari bios for Instagram — romantic, motivational, attitude, and sad shayari in Devanagari & Hinglish font.",
+    badge: "49.5K searches",
+    volume: 49500,
+    gradient: "pink",
+    emoji: "✍️",
+    previewBios: [
+      "🌹 हम तो वो हैं जो कभी नहीं झुकते",
+      "💫 लफ़्ज़ कम हैं पर अंदाज़ बहुत है",
+      "🔥 नाम तो सुना ही होगा · पहचान खुद बना लेंगे",
+    ],
+    tags: [
+      "instagram bio shayari hindi",
+      "instagram bio shayari",
+      "instagram bio quotes in hindi",
+      "hindi bio for instagram",
+      "shayari for instagram bio",
+      "motivation bio for instagram in hindi",
+      "attitude shayari for instagram bio",
+      "best hindi bio for instagram",
+    ],
+  },
+  {
+    slug: "nepali-bio-for-instagram",
+    title: "Nepali Bio for Instagram",
+    shortTitle: "Nepali Bio",
+    description:
+      "250+ Nepali Instagram bios — attitude, love, sad, and stylish Nepali font bios for Nepali creators and users.",
+    badge: "40.5K searches",
+    volume: 40500,
+    gradient: "cyan",
+    emoji: "🇳🇵",
+    previewBios: [
+      "🇳🇵 नेपालको छोरो · आफ्नै धुनमा मग्न",
+      "✨ सपना ठूलो छ · बाटो आफ्नै छ",
+      "🔥 आफ्नै नियम · आफ्नै जिन्दगी",
+    ],
+    tags: [
+      "nepali bio for instagram",
+      "instagram bio nepali",
+      "nepali attitude bio for instagram",
+      "best nepali bio for instagram",
+      "nepali bio for instagram for boy",
+      "nepali bio for instagram for girl",
     ],
   },
   {
     slug: "quotes-in-hindi-for-instagram-bio",
-    title: "Quotes in Hindi for Instagram Bio",
-    shortTitle: "Hindi Quotes Bio",
+    title: "Quotes in Hindi for Bio",
+    shortTitle: "Hindi Bio Quotes",
     description:
-      "Best quotes in Hindi for Instagram bio — motivational, love, attitude, and life quotes in Hindi. Copy-paste Hindi quotes that make your bio meaningful and powerful.",
-    badge: "22K+ searches",
-    volume: 22200,
+      "300+ inspiring, meaningful, and attitude Hindi quotes perfect for Instagram bios. Life, success, love, and royal quotes in Hindi.",
+    badge: "49.5K searches",
+    volume: 49500,
     gradient: "purple",
-    emoji: "📿",
+    emoji: "📖",
     previewBios: [
-      "📿 जो मिला है उसे खो मत · जो है उसे भुला मत",
-      "🌟 मंज़िल मिलेगी · भटके हुए हैं हम · राही नहीं",
-      "🔥 ज़िन्दगी एक जंग है · लड़ना सीखो",
+      "⚡ ख्वाहिशें भले छोटी हों · इरादे बड़े हैं",
+      "👑 जो खोया उसका गम नहीं · जो पाया वो कम नहीं",
+      "🌱 खुद को इतना बदलो कि लोग देखने को तरसें",
     ],
     tags: [
       "quotes in hindi for instagram bio",
-      "instagram bio quotes in hindi",
-      "bio quotes for instagram in hindi",
       "best quotes for instagram bio in hindi",
-      "motivational quotes for instagram bio in hindi",
-      "love quotes in hindi for instagram bio",
-      "attitude quotes in hindi for instagram bio",
+      "bio quotes for instagram in hindi",
+      "hindi quotes for bio",
+      "best hindi lines for instagram bio",
+      "positive quotes for instagram bio in hindi",
+    ],
+  },
+  {
+    slug: "instagram-bio-for-girls-attitude",
+    title: "Girls Attitude Bio",
+    shortTitle: "Girls Attitude Bio",
+    description:
+      "250+ savage and sassy attitude bios for girls — queen vibes, unapologetic lines, and bold statements that command respect.",
+    badge: "27K searches",
+    volume: 27100,
+    gradient: "pink",
+    emoji: "👑",
+    previewBios: [
+      "👑 Born to be real, not to be perfect",
+      "💅 My attitude is based on how you treat me",
+      "⚡ Sweet as sugar · hard as ice · hurt me once · I'll kill you twice",
+    ],
+    tags: [
+      "instagram bio for girls attitude",
+      "bio for instagram for girls attitude",
+      "attitude bio for girls",
+      "savage bio for instagram for girl",
+      "queen bio for instagram",
+      "attitude bio for girls in english",
     ],
   },
 
-  // ── Tier 3: Under 22k ─────────────────────────────────────────────────────
+  // ── Tier 3: Under 22k ────────────────────────────────────────────────────
   {
     slug: "sad-bio-instagram-in-hindi",
-    title: "Sad Bio for Instagram in Hindi",
+    title: "Sad Bio Instagram in Hindi",
     shortTitle: "Sad Hindi Bio",
     description:
-      "Heartfelt sad bio for Instagram in Hindi — emotional shayari, broken heart lines, and painful quotes. Express your feelings in the most moving way.",
-    badge: "18K+ searches",
-    volume: 18100,
-    gradient: "purple",
-    emoji: "🥀",
+      "150+ emotional and sad Hindi bios for Instagram — heartbreak, loneliness, deep thoughts, and pain expressed in beautiful Hindi lines.",
+    badge: "74K searches",
+    volume: 74000,
+    gradient: "cyan",
+    emoji: "💔",
     previewBios: [
-      "🥀 मुस्कुराता हूँ · रोता भी हूँ · अकेले में",
-      "💔 दर्द को समझने वाले कम होते हैं · बात करने वाले बहुत",
-      "🌧️ टूटा हूँ · बिखरा नहीं · अभी बाकी है",
+      "💔 कुछ तो बात है जो हम चुप हैं",
+      "🌧️ दर्द वही जो दिल में छुपा रहे",
+      "🖤 अधूरा सा ख्वाब · अधूरी सी कहानी",
     ],
     tags: [
       "sad bio for instagram in hindi",
-      "sad instagram bio in hindi",
-      "dard bhari bio for instagram in hindi",
-      "broken heart bio in hindi for instagram",
+      "sad bio instagram in hindi",
+      "sad bio in hindi",
       "emotional bio for instagram in hindi",
+      "heart broken bio for instagram in hindi",
     ],
   },
   {
     slug: "swag-attitude-bio-for-instagram-for-girl",
-    title: "Swag Attitude Bio for Instagram for Girl",
+    title: "Swag Attitude Bio for Girl",
     shortTitle: "Swag Girl Bio",
     description:
-      "Swag attitude bio for instagram for girl — the ultimate collection of savage, fierce, and fabulous bios. Queen energy bios that announce your presence before you even enter.",
-    badge: "40K searches",
+      "150+ swag attitude bios for girls — bold, fierce, confident, and stylish lines for girls with unmatched swag and queen energy.",
+    badge: "40.5K searches",
     volume: 40500,
     gradient: "pink",
     emoji: "💋",
@@ -325,7 +324,27 @@ export const hubStats = [
 
 export const hubFaqs = [
   {
-    question: "What is the best Instagram bio for boys?",
+    question: "How do I do an Instagram bio copy and paste?",
+    answer:
+      "Simply choose any bio from our curated categories, tap the copy icon or highlight the text, and paste it directly into your Instagram profile settings under 'Edit Profile' > 'Bio'. Our entire collection is designed for instant Instagram bio copy and paste without signing up.",
+  },
+  {
+    question: "Is there a free Instagram bio generator style on BiosStyle?",
+    answer:
+      "Yes! BiosStyle functions as an instant Instagram bio generator hub where you can explore thousands of pre-formatted, stylish aesthetic bios, VIP symbols, and copypasta layouts ready to customize with your own name or details.",
+  },
+  {
+    question: "What is an Instagram copypasta?",
+    answer:
+      "An Instagram copypasta is a creative block of text, stylish unicode fonts, emoji art, or structured ASCII symbols designed to be copied and pasted repeatedly. Our collection features trending Instagram copypasta templates that format beautifully on mobile devices.",
+  },
+  {
+    question: "Can I use these lines for Instagram caption copy?",
+    answer:
+      "Yes! Many of our 1-line and 2-line bios double as impactful Instagram caption copy for selfie posts, reels, and stories. You can freely copy and pair them with your favorite aesthetic photography.",
+  },
+  {
+    question: "What is the best Instagram bio for boys with attitude?",
     answer:
       "The best Instagram bio for boys balances attitude with personality. Popular choices include VIP bios, stylish font bios, and attitude lines that show confidence. Browse our Instagram bio for boys and attitude bio for boys pages for 300+ curated options.",
   },
@@ -335,9 +354,9 @@ export const hubFaqs = [
       "A cool Instagram bio for girls should reflect your personality — whether you're going for aesthetic, attitude, cute, or classy vibes. Use emojis sparingly, keep it under 150 characters, and pick a style from our bio for girls or swag attitude bio for girls collection.",
   },
   {
-    question: "Can I copy and paste these Instagram bios?",
+    question: "Can I copy and paste these Instagram bios without logging in?",
     answer:
-      "Yes! Every bio in our collection is completely free to copy and paste. No login, no sign-up required. Just tap the copy button and paste it directly into your Instagram profile.",
+      "Yes! Every bio in our Instagram bio copy paste collection is completely free. No login, no sign-up required. Just tap the copy button and paste it directly into your Instagram profile.",
   },
   {
     question: "Are there Instagram bios available in Hindi?",
@@ -350,19 +369,9 @@ export const hubFaqs = [
       "Yes! Our Nepali bio for Instagram page has attitude, love, sad, and stylish bios written in the Nepali language — perfect for users who want to express their culture and identity on their profile.",
   },
   {
-    question: "What is a swag attitude bio for girls?",
-    answer:
-      "A swag attitude bio for girls is a fierce, confident, and bold bio that expresses queen energy. These bios are popular with girls who want their Instagram profile to make a strong first impression. Check our dedicated swag attitude bio for girls page for 100+ options.",
-  },
-  {
     question: "How do I add a stylish font to my Instagram bio?",
     answer:
       "Visit our Instagram stylish bio page to browse bios with unique fonts and symbols that render inside Instagram. Simply copy the stylish text and paste it into your Instagram profile bio field.",
-  },
-  {
-    question: "What are attitude bios for Instagram boys?",
-    answer:
-      "Attitude bios for Instagram boys are bold, savage lines that project confidence and personality. They're great for boys who want their profile to command respect. Our attitude bio for boys page has 200+ options ranging from VIP bios to king-energy lines.",
   },
 ];
 

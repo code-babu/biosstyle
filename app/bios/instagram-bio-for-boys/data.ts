@@ -100,9 +100,9 @@ export const attitudeBios: BioCategory = {
 
 export const stylishBios: BioCategory = {
   id: "stylish",
-  title: "Stylish Instagram Bio for Boys with Font",
+  title: "Instagram Bio for Boys Stylish Font",
   description:
-    "Level up your profile with a stylish Instagram bio for boys that stands out in every font and every mood.",
+    "Level up your profile with an instagram bio for boys stylish font that stands out in every font and every mood.",
   emoji: "✨",
   accent: "purple",
   bios: [
@@ -171,9 +171,9 @@ export const stylishBios: BioCategory = {
 
 export const twoLineBios: BioCategory = {
   id: "two-line",
-  title: "2 Line Bio for Instagram for Boys",
+  title: "2 Line Bio for Instagram for Boy",
   description:
-    "Short on space, big on impact. These 2 line bios for Instagram for boys pack a punch in just two lines.",
+    "Short on space, big on impact. These 2 line bio for instagram for boy options pack a powerful punch in just two lines.",
   emoji: "⚡",
   accent: "cyan",
   bios: [
@@ -622,40 +622,40 @@ export const faqItems = [
 //  SEO CONTENT BLOCKS  (for body copy — keyword density)
 // ─────────────────────────────────────────────
 export const seoIntro = {
-  heading: "Why Your Instagram Bio for Boys Matters More Than You Think",
+  heading: "Why Finding the Best Bio for Instagram for Boys Matters",
   paragraphs: [
-    "Your Instagram bio is the first thing anyone sees when they visit your profile — and for boys, it's the single line between a follow and a pass. A strong bio for Instagram for boys communicates your personality, attitude, and vibe in under 150 characters. Whether you want to look impressive, cool, or just brutally honest, the right words make all the difference.",
-    "We've curated over 300 of the best Instagram bios for boys across every style — from attitude-packed one-liners to stylish font bios, from swag-heavy quotes to simple, clean lines. Every bio here is copy-paste ready, fresh for 2025, and built to make your profile impossible to scroll past.",
+    "Your Instagram bio is the first thing anyone sees when they visit your profile — and for boys, it's the single line between a follow and a pass. A strong bio for instagram for boys communicates your personality, attitude, and vibe in under 150 characters. Whether you want to craft an impressive instagram bio for boys or use an instagram bio for boys stylish font, the right words make all the difference.",
+    "We've curated over 300 of the best bio for instagram for boys across every style — from attitude-packed one-liners to an impressive instagram bio for boys, from swag-heavy quotes to a 2 line bio for instagram for boy. Every bio here is copy-paste ready, fresh for 2026, and built to make your profile impossible to scroll past.",
   ],
 };
 
 export const seoTips = {
-  heading: "Tips to Pick the Right Bio for Your Instagram Profile",
+  heading: "Tips to Pick an Impressive Instagram Bio for Boys",
   tips: [
     {
       icon: "🎯",
       title: "Match Your Vibe",
-      body: "An impressive Instagram bio for boys works only when it feels authentic. If you're chill, pick a cool or simple bio. If you're competitive, go for motivational or attitude bios.",
+      body: "An impressive instagram bio for boys works only when it feels authentic. If you're chill, pick a cool or simple bio. If you're competitive, go for motivational or attitude bios.",
     },
     {
       icon: "✏️",
-      title: "Keep It Under 150 Characters",
-      body: "Instagram shows only 150 characters in your bio. The best bio for Instagram for boys is punchy, clear, and doesn't get cut off. Our 2 line bios are optimised for exactly this limit.",
+      title: "Try a 2 Line Bio for Instagram for Boy",
+      body: "Instagram shows only 150 characters in your bio. A 2 line bio for instagram for boy is punchy, clear, and doesn't get cut off on mobile screens.",
     },
     {
       icon: "😎",
       title: "Add 1–2 Emojis",
-      body: "Emojis act as visual anchors. A good swag bio for Instagram boy with the right emoji looks polished and stands out in search results and suggested profiles.",
+      body: "Emojis act as visual anchors. The best bio for instagram for boys uses the right emojis to look polished and stand out in search results and suggested profiles.",
     },
     {
       icon: "🔠",
-      title: "Try Stylish Fonts",
-      body: "A VIP bio for Instagram for boys using Unicode stylish fonts immediately signals that you put effort into your profile. Copy from our stylish font section and paste directly.",
+      title: "Use an Instagram Bio for Boys Stylish Font",
+      body: "An instagram bio for boys stylish font using Unicode text immediately signals that you put effort into your profile. Copy from our stylish font section and paste directly.",
     },
     {
       icon: "🔄",
-      title: "Change It Seasonally",
-      body: "The best Instagram bios for boys in 2026 are timely. Update your bio every few months to reflect where you are in life — new achievements, new goals, new attitude.",
+      title: "Keep It Fresh",
+      body: "The best bio for instagram for boys in 2026 is timely. Update your bio every few months to reflect your new achievements, goals, and attitude.",
     },
   ],
 };
@@ -663,18 +663,16 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Instagram Bio for Boys (Attitude & Swag)",
+  title: "300+ Instagram Bio for Boys – Best Stylish Font & 2 Line Bios (2026)",
   description:
-    "Find 300+ best Instagram bios for boys — attitude, stylish fonts, swag lines & motivational one-liners. Free 1-tap copy-paste for boys in 2026.",
+    "Discover 300+ best bio for instagram for boys in 2026. Explore instagram bio for boys stylish font, impressive instagram bio for boys & 2 line bio for instagram for boy.",
   keywords: [
-    "Instagram bio for boys",
-    "bio for boys Instagram",
-    "wolf bio for instagram",
-    "lone wolf bio for instagram",
-    "swag bio for boys",
-    "attitude bio for boys",
-    "stylish bio for boys",
-    "2 line bio for boys",
+    "instagram bio for boys",
+    "bio for instagram for boys",
+    "instagram bio for boys stylish font",
+    "best bio for instagram for boys",
+    "impressive instagram bio for boys",
+    "2 line bio for instagram for boy",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys",
   lastModified: "2026-05-29",
@@ -741,9 +739,9 @@ const rawCategories: ContentCategory[] = [
   },
   {
     id: "stylish",
-    title: "Stylish Instagram Bio for Boys",
+    title: "Instagram Bio for Boys Stylish Font",
     description:
-      "Stylish bios that use premium fonts, bold phrasing, and attention-grabbing Unicode characters.",
+      "Find an instagram bio for boys stylish font that uses premium fonts, bold phrasing, and attention-grabbing Unicode characters.",
     emoji: "✨",
     accent: "purple",
     items: [
@@ -775,8 +773,9 @@ const rawCategories: ContentCategory[] = [
   },
   {
     id: "two-line",
-    title: "2 Line Bio for Boys",
-    description: "Short, punchy 2-line bios designed for maximum impact in Instagram's bio limit.",
+    title: "2 Line Bio for Instagram for Boy",
+    description:
+      "Explore punchy 2 line bio for instagram for boy templates designed for maximum impact within Instagram's 150-character bio limit.",
     emoji: "⚡",
     accent: "cyan",
     items: [
@@ -988,9 +987,9 @@ const rawCategories: ContentCategory[] = [
 
 const faqs = [
   {
-    question: "How do I choose the best Instagram bio for boys?",
+    question: "How do I choose the best bio for instagram for boys?",
     answer:
-      "Pick a bio that reflects your real personality. If you want a bold profile, pick an attitude or swag bio. For a minimal look, go with a 2-line or 1-line bio. Copy directly and paste into your Instagram profile editor.",
+      "To pick the best bio for instagram for boys, match your real personality. If you want a bold profile, pick an attitude or swag bio. For a minimal look, go with an impressive instagram bio for boys or a 2 line bio for instagram for boy. Copy directly and paste into your Instagram profile editor.",
   },
   {
     question: "How do I add a bio on Instagram?",
@@ -998,19 +997,19 @@ const faqs = [
       "Tap your profile icon → Edit profile → Bio field → Paste your chosen bio → Tap Done/Save. You can also add links and action buttons in the same screen.",
   },
   {
-    question: "What are some good 2 line bios for boys on Instagram?",
+    question: "What are some good 2 line bio for instagram for boy ideas?",
     answer:
-      "2 line bios work best when the first line hits hard and the second line explains the vibe. Use contrast and end with an emoji for extra impact.",
+      "A 2 line bio for instagram for boy works best when the first line hits hard and the second line explains your mindset. Try pairing confidence with ambition for maximum impact.",
   },
   {
-    question: "Can I use stylish fonts in Instagram bio for boys?",
+    question: "Can I use an instagram bio for boys stylish font?",
     answer:
-      "Yes — Instagram supports Unicode text, so you can paste stylish font bios directly from this list for a stronger profile presence.",
+      "Yes! An instagram bio for boys stylish font uses special Unicode characters that render cleanly in the Instagram app. Simply copy any stylish font bio from our collection and paste it directly.",
   },
   {
-    question: "Are Hindi bios good for Instagram profiles?",
+    question: "What makes an impressive instagram bio for boys?",
     answer:
-      "Hindi bios can make your profile feel authentic and powerful, especially for Indian audiences. Choose a line that matches your attitude and keeps the message clear.",
+      "An impressive instagram bio for boys combines confidence, clarity, and subtle styling. Avoiding clichés and using punchy lines like 'King of my own kingdom' or 'Grind in silence' creates a memorable profile impression.",
   },
 ];
 
@@ -1021,7 +1020,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Instagram Bio",
     titleSecondary: "for Boys",
     subheading:
-      "Browse the most complete collection of Instagram bio ideas for boys — stylish, confident, swaggy, Hindi, and 2-line bios built for 2026.",
+      "Browse the most complete collection of bio for instagram for boys — including instagram bio for boys stylish font, impressive instagram bio for boys, and 2 line bio for instagram for boy options.",
     stats: [
       { value: "300+", label: "Unique Bios" },
       { value: "15+", label: "Genres" },
@@ -1032,28 +1031,28 @@ export const pageData: CollectionPageData = {
   tips: [
     {
       icon: "🎯",
-      title: "Stay authentic",
-      text: "Pick a bio that matches your energy. If you're calm, choose a simple or motivational line. If you're bold, choose attitude or swag.",
+      title: "Choose the Best Bio for Instagram for Boys",
+      text: "Pick the best bio for instagram for boys that reflects your energy. If you're calm, choose a simple line. If you're bold, choose attitude or swag.",
     },
     {
       icon: "✏️",
-      title: "Keep it short",
-      text: "Instagram bios should be quick to scan. The best bio for boys is clear, memorable, and easy to read in one glance.",
+      title: "Try a 2 Line Bio for Instagram for Boy",
+      text: "A 2 line bio for instagram for boy is easy to scan and memorable. Short bios fit cleanly on every smartphone screen.",
     },
     {
       icon: "😎",
-      title: "Use one emoji",
-      text: "A single emoji gives your bio personality without making it look messy. Choose one that supports the mood of your text.",
+      title: "Impressive Instagram Bio for Boys",
+      text: "To build an impressive instagram bio for boys, use one strong emoji that anchors your text without cluttering your profile.",
     },
     {
       icon: "🔠",
-      title: "Try stylish fonts",
-      text: "A stylish bio for boys using Unicode text stands out. Copy the exact font text from the list and paste it into your Instagram bio editor.",
+      title: "Instagram Bio for Boys Stylish Font",
+      text: "Use an instagram bio for boys stylish font from our collection to give your VIP account a unique aesthetic presence.",
     },
     {
       icon: "🔄",
       title: "Update it often",
-      text: "Switch your Instagram bio with the season or your goals. Fresh bios keep your profile feeling active and current.",
+      text: "Switch your bio for instagram for boys with your goals or seasonal milestones to keep your profile active.",
     },
   ],
   faqs,
@@ -1090,10 +1089,10 @@ export const pageData: CollectionPageData = {
     },
   ],
   seoIntro: {
-    title: "Why your Instagram bio for boys needs to be perfect",
+    title: "Why Finding the Best Bio for Instagram for Boys Matters",
     paragraphs: [
-      "Your Instagram bio for boys is the first thing people read on your profile. A sharp bio helps you look confident, unique, and worth following in seconds.",
-      "This collection includes 300+ Instagram bios for boys across every style: attitude, stylish fonts, two-line punchlines, swag bios, Hindi lines, and quiet confidence. Every bio is ready to copy and paste.",
+      "Your bio for instagram for boys is the first impression visitors receive. An impressive instagram bio for boys helps you look confident and unique.",
+      "This collection features 300+ instagram bio for boys options including instagram bio for boys stylish font, attitude lines, and 2 line bio for instagram for boy templates.",
     ],
   },
   contentType: "bio",

@@ -11,13 +11,39 @@ import {
 } from "./data";
 
 export const metadata: Metadata = {
-  title: "Instagram Bio Copy Paste – 1000+ Stylish Bios",
+  title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios, Generator & Copypasta",
   description:
-    "Instagram Bio Copy Paste collection with 1000+ stylish bios for boys, girls, attitude, Hindi, Nepali, and aesthetic profiles. Copy instantly.",
+    "Free Instagram bio copy and paste collection. Explore 1000+ stylish bios, Instagram bio generator templates, and trending Instagram copypasta for boys, girls, attitude & Hindi.",
+  keywords: [
+    "instagram bio copy and paste",
+    "instagram bio copy paste",
+    "instagram caption copy",
+    "instagram bio generator",
+    "instagram copypasta",
+    "instagram bio for girls",
+    "instagram bio for boys",
+    "attitude bio for instagram",
+    "stylish bio for instagram",
+  ],
   alternates: {
     canonical: "https://www.biosstyle.com/bios",
   },
+  openGraph: {
+    title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios, Generator & Copypasta",
+    description:
+      "Explore 1000+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
+    url: "https://www.biosstyle.com/bios",
+    type: "website",
+    siteName: "BiosStyle",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios & Copypasta",
+    description:
+      "1000+ copy-paste Instagram bios, copypasta formatting, and generator templates for boys and girls.",
+  },
 };
+
 // ── Gradient / Glow Maps ──────────────────────────────────────────────────────
 const gradientMap = {
   pink: "from-[#ff4fd8] to-[#8b5cf6]",
@@ -105,9 +131,9 @@ function BioCard({ page, priority }: { page: BioPage; priority?: boolean }) {
 
 // ── Main Page ─────────────────────────────────────────────────────────────────
 export default function BioHubPage() {
-  // Tier 1: 100k+ (girls, boys)
+  // Tier 1: 100k+ (girls, boys, stylish)
   const topPages = bioPages.filter((p) => p.volume >= 100000);
-  // Tier 2: 22k–100k (attitude boys, attitude girls, shayari, nepali, stylish, quotes hindi)
+  // Tier 2: 22k–100k (attitude boys, shayari, nepali, quotes hindi, attitude girls)
   const midPages = bioPages.filter((p) => p.volume >= 22200 && p.volume < 100000);
   // Tier 3: rest (sad hindi, swag girl)
   const restPages = bioPages.filter((p) => p.volume < 22200);
@@ -117,19 +143,52 @@ export default function BioHubPage() {
       {/* ── Structured Data ─────────────────────────────────────────────── */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(bioHubMeta.jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              bioHubMeta.jsonLd,
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  {
+                    "@type": "ListItem",
+                    position: 1,
+                    name: "Home",
+                    item: "https://www.biosstyle.com",
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 2,
+                    name: "Instagram Bios",
+                    item: "https://www.biosstyle.com/bios",
+                  },
+                ],
+              },
+              {
+                "@type": "FAQPage",
+                mainEntity: hubFaqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.question,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: f.answer,
+                  },
+                })),
+              },
+            ],
+          }),
+        }}
       />
 
       <main className="min-h-screen bg-[#0a0a0a] text-white">
-        {/* Hidden keyword for body-level SEO checks */}
-        <span className="sr-only">instagram bio copy paste</span>
-
         {/* ── HERO ──────────────────────────────────────────────────────── */}
         <header className="relative overflow-hidden pt-20 pb-16 px-4">
-          {/* Ambient blobs */}
           <div
             className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[400px] rounded-full opacity-20 blur-[100px]"
-            style={{ background: "radial-gradient(ellipse, #8b5cf6, #ff4fd8, transparent)" }}
+            style={{
+              background: "radial-gradient(ellipse, #8b5cf6, #ff4fd8, transparent)",
+            }}
             aria-hidden="true"
           />
           <div
@@ -158,11 +217,14 @@ export default function BioHubPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Find the perfect{" "}
-              <strong className="text-white/80 font-semibold">Instagram bio for girls</strong>,{" "}
-              <strong className="text-white/80 font-semibold">boys</strong>, attitude, shayari in
-              Hindi, Nepali, stylish fonts, and more. Over 1,000 bios — all free to copy and paste.
-              No login required.
+              Explore our master{" "}
+              <strong className="text-white/80 font-semibold">Instagram bio copy and paste</strong>{" "}
+              hub with over 1,000 stylish bios for girls, boys, attitude, shayari, and aesthetic
+              profiles. Use our pre-built{" "}
+              <strong className="text-white/80 font-semibold">Instagram bio generator</strong>{" "}
+              templates and viral{" "}
+              <strong className="text-white/80 font-semibold">Instagram copypasta</strong> blocks
+              for instant 1-click copying.
             </p>
 
             {/* Quick links — all 10 real categories */}
@@ -204,12 +266,11 @@ export default function BioHubPage() {
               Most Popular Instagram Bios
             </h2>
             <p className="text-sm text-white/40">
-              The highest-searched Instagram bio categories — millions of people look for these
-              every month.
+              The highest-searched Instagram bio categories — ready for instant copy and paste.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {topPages.map((page) => (
               <BioCard key={page.slug} page={page} priority />
             ))}
@@ -254,7 +315,9 @@ export default function BioHubPage() {
           <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl overflow-hidden">
             <div
               className="h-1 w-full"
-              style={{ background: "linear-gradient(90deg, #ff4fd8, #8b5cf6, #06b6d4)" }}
+              style={{
+                background: "linear-gradient(90deg, #ff4fd8, #8b5cf6, #06b6d4)",
+              }}
               aria-hidden="true"
             />
 
@@ -320,107 +383,136 @@ export default function BioHubPage() {
           </section>
         )}
 
-        {/* ── SEO CONTENT BLOCK ─────────────────────────────────────────── */}
+        {/* ── SEO EDITORIAL CONTENT BLOCK ──────────────────────────────── */}
         <section
           className="max-w-5xl mx-auto px-4 py-10"
           aria-label="About this Instagram bio collection"
         >
-          <article>
-            <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl p-6 sm:p-10 space-y-5">
-              <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
-                Why Your Instagram Bio Matters
+          <article className="space-y-6">
+            <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl p-6 sm:p-10 space-y-6">
+              <h2 className="font-display font-bold text-2xl sm:text-3xl text-white">
+                Instagram Bio Copy and Paste — The #1 Creator Bio Resource
               </h2>
 
               <p className="text-sm text-white/55 leading-relaxed">
-                Your <strong className="text-white/80">Instagram bio</strong> is prime real estate —
-                the first thing every visitor reads when they land on your profile. Whether you want
-                the best
-                <strong className="text-white/80"> Instagram bio for boys</strong> with an attitude
-                edge, or a cute and classy{" "}
-                <strong className="text-white/80">Instagram bio for girls</strong>, the right words
-                convert casual visitors into loyal followers. This page focuses on ready-to-use,
-                copy-paste bios so you can update your profile in seconds.
+                Your profile bio is the first piece of text any visitor reads. Whether you want an
+                impactful{" "}
+                <strong className="text-white/80 font-semibold">Instagram bio for boys</strong>{" "}
+                packed with confidence or an aesthetic{" "}
+                <strong className="text-white/80 font-semibold">Instagram bio for girls</strong>,
+                our free{" "}
+                <strong className="text-white font-semibold">Instagram bio copy and paste</strong>{" "}
+                hub makes upgrading your profile effortless. With over 1,000 handpicked options, you
+                can browse, copy with one tap, and refresh your profile in seconds.
               </p>
 
-              <h3 className="text-sm font-semibold text-white/80 mt-3">
-                Instagram Bio Copy Paste — Quick Tips
-              </h3>
-              <ul className="text-sm text-white/55 leading-relaxed list-inside list-disc mt-2 space-y-2">
-                <li>Keep it short: aim for 1–3 lines so it looks great on mobile.</li>
-                <li>
-                  Lead with your identity or value: who you are, what you do, or what you love.
-                </li>
-                <li>Use one emoji or a stylish symbol to add personality without clutter.</li>
-                <li>
-                  Add a call-to-action if you want clicks (e.g., linktree, shop, latest post).
-                </li>
-                <li>Copy and paste these bios directly — no login required.</li>
-              </ul>
+              <div className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 space-y-4">
+                <h3 className="font-display font-bold text-lg text-white">
+                  Using Our Free Instagram Bio Generator Templates
+                </h3>
+                <p className="text-sm text-white/55 leading-relaxed">
+                  Instead of spending hours staring at a blank screen, use our curated{" "}
+                  <strong className="text-white font-semibold">Instagram bio generator</strong>{" "}
+                  frameworks. Our layout ideas give you pre-formatted templates incorporating fancy
+                  fonts, line breaks, bio symbols, and emoji spacers. Simply treat our categories as
+                  your personal{" "}
+                  <strong className="text-white font-semibold">Instagram bio generator</strong>,
+                  choose your preferred aesthetic, and replace the sample text with your personal
+                  highlights.
+                </p>
+              </div>
 
-              <h3 className="text-sm font-semibold text-white/80 mt-4">
-                Instagram Bio Ideas & Examples
-              </h3>
-              <p className="text-sm text-white/55 leading-relaxed mt-2">
-                Try these quick ideas for inspiration — tweak them to fit your voice.
-              </p>
-              <ul className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">
-                  ✨ Creative soul • sharing photos & tiny stories
-                </li>
-                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">
-                  🔥 Attitude • I do what I want
-                </li>
-                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">
-                  🎧 Music lover • New playlists weekly
-                </li>
-                <li className="text-xs text-white/55 leading-relaxed border border-white/[0.05] rounded-lg px-3 py-2 bg-white/[0.02] font-mono">
-                  👑 Swag • swag attitude bio for girls
-                </li>
-              </ul>
+              <div className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 space-y-4">
+                <h3 className="font-display font-bold text-lg text-white">
+                  Trending Instagram Copypasta &amp; Aesthetic Text Blocks
+                </h3>
+                <p className="text-sm text-white/55 leading-relaxed">
+                  Aesthetic typography and stylized symbol borders are known across social media as
+                  viral <strong className="text-white font-semibold">Instagram copypasta</strong>.
+                  These formatted blocks of text use special unicode characters that render cleanly
+                  in the mobile Instagram app without breaking. We regularly update our{" "}
+                  <strong className="text-white font-semibold">Instagram copypasta</strong>{" "}
+                  collection so you always have access to fresh VIP borders, sparkles, Japanese
+                  kaomoji, and attitude dividers that make your profile stand out from the crowd.
+                </p>
+                <p className="text-sm text-white/55 leading-relaxed">
+                  Every <strong className="text-white font-semibold">Instagram copypasta</strong>{" "}
+                  entry on BiosStyle is tested across iPhone iOS and Android to guarantee zero
+                  formatting glitches.
+                </p>
+              </div>
 
-              <h3 className="text-sm font-semibold text-white/80 mt-4">
-                Stylish Instagram Bio For Boys — Sample Lines
-              </h3>
-              <p className="text-sm text-white/55 leading-relaxed mt-2">
-                Short, bold lines that work well for boys&apos; profiles and render nicely when
-                copy-pasted.
-              </p>
-              <ul className="mt-2 space-y-2">
-                <li className="text-xs text-white/55 leading-relaxed">
-                  • King energy • no apologies
-                </li>
-                <li className="text-xs text-white/55 leading-relaxed">
-                  • Chasing goals, not likes
-                </li>
-                <li className="text-xs text-white/55 leading-relaxed">• Born to stand out</li>
-              </ul>
+              <div className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 space-y-4">
+                <h3 className="font-display font-bold text-lg text-white">
+                  Instagram Caption Copy &amp; Bio Combinations
+                </h3>
+                <p className="text-sm text-white/55 leading-relaxed">
+                  Need a catchy one-liner for your next photo post or Reel? Many of our short
+                  attitude bios and aesthetic lines double as ready-to-use{" "}
+                  <strong className="text-white font-semibold">Instagram caption copy</strong>. You
+                  can take any punchy line from our collection and use it as instant{" "}
+                  <strong className="text-white font-semibold">Instagram caption copy</strong> for
+                  selfies, travel photos, and fitness reels.
+                </p>
+                <p className="text-sm text-white/55 leading-relaxed">
+                  Pairing your profile bio with matching{" "}
+                  <strong className="text-white font-semibold">Instagram caption copy</strong>{" "}
+                  creates a cohesive, memorable visual brand that attracts consistent engagement.
+                </p>
+              </div>
 
-              <p className="text-sm text-white/55 leading-relaxed mt-4">
-                For more curated lists and niche categories, see the links below — everything is
-                organized by style so you can find the right vibe fast. Use these{" "}
-                <strong className="text-white/80">instagram bio ideas</strong> as a starting point
-                and customize.
-              </p>
+              <div className="space-y-3">
+                <h3 className="font-display font-bold text-base text-white">
+                  Why Creators Love Our Instagram Bio Copy Paste Hub:
+                </h3>
+                <ul className="text-sm text-white/55 leading-relaxed list-inside list-disc space-y-2">
+                  <li>
+                    <strong className="text-white">1-Tap Copy:</strong> Every{" "}
+                    <strong className="text-white">Instagram bio copy paste</strong> entry is ready
+                    to copy instantly with zero sign-up or login.
+                  </li>
+                  <li>
+                    <strong className="text-white">Full Customization:</strong> Use our{" "}
+                    <strong className="text-white">Instagram bio generator</strong> styles to
+                    customize names, dates, and interests.
+                  </li>
+                  <li>
+                    <strong className="text-white">Mobile Optimized:</strong> All bios and{" "}
+                    <strong className="text-white">Instagram copypasta</strong> fit comfortably
+                    within Instagram&apos;s 150-character limit.
+                  </li>
+                  <li>
+                    <strong className="text-white">Cross-Format Versatility:</strong> Lines double
+                    as bio text or <strong className="text-white">Instagram caption copy</strong>{" "}
+                    for daily posts.
+                  </li>
+                </ul>
+              </div>
 
-              {/* Internal link block — boosts crawlability */}
-              <nav aria-label="Related bio collections" className="pt-2 flex flex-wrap gap-2">
-                {relatedLinks.map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className="text-xs px-3 py-1.5 rounded-full border border-white/[0.08] bg-white/[0.03] text-white/50 hover:text-white/80 hover:border-white/20 transition-colors"
-                  >
-                    {l.label}
-                  </Link>
-                ))}
-              </nav>
+              {/* Internal link block */}
+              <div className="pt-4 border-t border-white/[0.06]">
+                <span className="text-xs font-semibold text-white/60 block mb-3">
+                  Explore Curated Bio Sub-Categories:
+                </span>
+                <nav aria-label="Related bio collections" className="flex flex-wrap gap-2">
+                  {relatedLinks.map((l) => (
+                    <Link
+                      key={l.href}
+                      href={l.href}
+                      className="text-xs px-3 py-1.5 rounded-full border border-white/[0.08] bg-white/[0.03] text-white/50 hover:text-white/80 hover:border-white/20 transition-colors"
+                    >
+                      {l.label}
+                    </Link>
+                  ))}
+                </nav>
+              </div>
             </div>
           </article>
         </section>
 
         <div className="max-w-5xl mx-auto px-4">
           <div
-            className="h-px bg-linear-to-r from-transparent via-white/10 to-transparent"
+            className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"
             aria-hidden="true"
           />
         </div>
@@ -449,7 +541,7 @@ export default function BioHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#06b6d4] to-[#8b5cf6] mb-4`}
+                className="block h-0.75 w-full bg-gradient-to-r from-[#06b6d4] to-[#8b5cf6] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">✍️</span>
@@ -470,7 +562,7 @@ export default function BioHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4`}
+                className="block h-0.75 w-full bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">👤</span>
@@ -491,7 +583,7 @@ export default function BioHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] to-[#06b6d4] mb-4`}
+                className="block h-0.75 w-full bg-gradient-to-r from-[#ff4fd8] to-[#06b6d4] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">📸</span>
@@ -506,7 +598,7 @@ export default function BioHubPage() {
           </div>
         </section>
 
-        {/* ── FAQ ───────────────────────────────────────────────────────── */}
+        {/* ── FAQ SECTION ───────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 py-4 pb-16" aria-labelledby="faq-heading">
           <h2
             id="faq-heading"
@@ -536,31 +628,11 @@ export default function BioHubPage() {
               </details>
             ))}
           </div>
-
-          {/* FAQ JSON-LD */}
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "FAQPage",
-                mainEntity: hubFaqs.map((f) => ({
-                  "@type": "Question",
-                  name: f.question,
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: f.answer,
-                  },
-                })),
-              }),
-            }}
-          />
         </section>
 
         {/* ── FOOTER CTA ────────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 pb-20">
           <div className="relative rounded-3xl overflow-hidden border border-white/[0.07] text-center py-14 px-6">
-            {/* Gradient bg */}
             <div
               className="absolute inset-0 opacity-10"
               style={{
