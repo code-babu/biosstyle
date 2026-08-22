@@ -1,20 +1,20 @@
 // captionHubData.ts — Caption Hub Page Content & SEO Data
 
 export const captionHubMeta = {
-  title: "Instagram Captions (2026) – 1000+ Best Copy Paste",
+  title: "Instagram Caption Copy (2026) – 1000+ Best Captions & Emoji Comments",
   description:
-    "Discover 1000+ trending Instagram captions for girls and boys. Copy and paste stylish attitude, aesthetic, self love, nature, traditional, and couple captions instantly.",
+    "Discover 1000+ top Instagram caption copy templates and emoji comment Instagram combos. Copy and paste stylish attitude, aesthetic & viral captions in 1 click.",
   canonical: "https://www.biosstyle.com/captions",
-  ogTitle: "Instagram Captions (2026) – 1000+ Best Copy Paste",
+  ogTitle: "Instagram Caption Copy (2026) – 1000+ Best Captions & Emoji Comments",
   ogDescription:
-    "Trending Instagram captions — attitude, self love, aesthetic, nature, traditional & couple lines. 1-tap copy, zero login required.",
+    "1-click Instagram caption copy & trending emoji comment Instagram combinations. Attitude, aesthetic, self love, nature & viral captions.",
   ogImage: "https://www.biosstyle.com/images/caption-hub-og.jpg",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Instagram Captions – 1000+ Best Copy Paste Captions",
+    name: "Instagram Caption Copy – 1000+ Best Captions & Emoji Comments",
     description:
-      "The complete collection of trending Instagram captions — attitude, aesthetic, self love, traditional, nature, Hindi, and couples captions.",
+      "Find trending Instagram caption copy options, emoji comment Instagram sets, attitude lines, and aesthetic quotes for your posts.",
     url: "https://www.biosstyle.com/captions",
     publisher: {
       "@type": "Organization",
@@ -327,47 +327,112 @@ export const captionRelatedLinks = [
   { label: "Couple Captions", href: "/captions/instagram-captions-for-couples/" },
 ];
 
+// ─── Popular Instagram Caption Copy List ─────────────────────────────────────
+export const popularCaptionCopy = [
+  {
+    id: "cap-1",
+    category: "Attitude",
+    text: "Too glam to give a damn. 💅👑",
+    emoji: "💅",
+  },
+  {
+    id: "cap-2",
+    category: "Self Love",
+    text: "Learning to love the girl in the mirror first. 🪞💕",
+    emoji: "💖",
+  },
+  {
+    id: "cap-3",
+    category: "Short Vibe",
+    text: "Main character energy. Always. 🎬✨",
+    emoji: "✨",
+  },
+  {
+    id: "cap-4",
+    category: "Aesthetic",
+    text: "Quietly electric. Softly unstoppable. ⚡🌸",
+    emoji: "⚡",
+  },
+  {
+    id: "cap-5",
+    category: "Nature",
+    text: "Go where you feel most alive. 🌲🏔️",
+    emoji: "🌿",
+  },
+  {
+    id: "cap-6",
+    category: "Desi Swag",
+    text: "मेरी personality copy नहीं होती। 👑🔥",
+    emoji: "🔥",
+  },
+];
+
+// ─── Emoji Comment Instagram Combos ──────────────────────────────────────────
+export const emojiCommentInstagram = [
+  {
+    id: "emoji-1",
+    label: "Fire & Hype",
+    combo: "🔥🔥🔥 Sheesh!",
+    desc: "Perfect for bold selfies & workout flexes",
+  },
+  {
+    id: "emoji-2",
+    label: "Queen Energy",
+    combo: "👑✨ Queen behavior only!",
+    desc: "Ideal for glamorous & royalty outfit posts",
+  },
+  {
+    id: "emoji-3",
+    label: "Soft Aesthetic",
+    combo: "🌸🕊️🤍 Pure angel vibes",
+    desc: "Best for pastel, golden hour & soft aesthetic snaps",
+  },
+  {
+    id: "emoji-4",
+    label: "Stunning / Pretty",
+    combo: "😍😍 Gorgeous as always!!",
+    desc: "Top pick for bestie selfies & smile photos",
+  },
+  {
+    id: "emoji-5",
+    label: "Savage / Baddie",
+    combo: "⚡🖤 Unbothered & iconic",
+    desc: "Great for attitude reels & streetwear looks",
+  },
+  {
+    id: "emoji-6",
+    label: "Heart & Love",
+    combo: "💖✨ Manifesting this glow!",
+    desc: "Wholesome love for friends & creator friends",
+  },
+];
+
 // ─── FAQs ──────────────────────────────────────────────────────────────────────
 export const captionHubFaqs = [
   {
-    question: "What are the best Instagram captions for girls?",
+    question: "Where can I find instant Instagram caption copy ready to use?",
     answer:
-      "The best Instagram captions for girls match your personality and post energy — whether that's attitude, self love, aesthetic, or traditional. Short captions under 125 characters with one emoji consistently perform best. Browse our main captions for girls page for 200+ options sorted by mood.",
+      "Our Instagram caption copy collection features 1000+ trending lines across attitude, self love, aesthetic, nature, and traditional styles. Click on any line to copy it directly to your clipboard in 1 tap.",
   },
   {
-    question: "What are good attitude captions for Instagram for girls?",
+    question: "What are the best emoji comment Instagram combinations?",
     answer:
-      "Attitude captions balance confidence with personality. Lines like 'Classy with a hint of savage' or 'My attitude is the result of your actions' work across selfies and reels. Our dedicated attitude captions page has 150+ options in both English and Hindi.",
+      "Viral emoji comment Instagram sets like '🔥🔥🔥 Sheesh!', '👑✨ Queen behavior only!', and '🌸🕊️🤍 Pure angel vibes' drive massive comment visibility and creator engagement on feed posts and Reels.",
   },
   {
-    question: "What captions work best for traditional outfit photos?",
+    question: "How do I choose the best Instagram caption copy for my post?",
     answer:
-      "For saree, lehenga, or ethnic wear posts, traditional captions that celebrate culture resonate the most. Lines like 'Six yards of pure grace' or 'Ethnic at heart · modern by choice' are crowd favourites on our traditional captions for girls page.",
+      "To select the best Instagram caption copy, align the tone with your visual content. Pair selfies with short attitude punchlines, and landscape travel photos with poetic nature or aesthetic captions.",
   },
   {
-    question: "Are there self love captions for Instagram in Hindi?",
+    question: "Are these Instagram caption copy templates free to use?",
     answer:
-      "Yes — our dedicated self love captions in Hindi for Instagram page has empowering Hindi lines about self-worth, confidence, and growth. All captions are copy-paste ready with no login required.",
+      "Yes! Every Instagram caption copy and emoji comment Instagram preset on BiosStyle is 100% free with zero login or signup required.",
   },
   {
-    question: "What are the best aesthetic captions for Instagram?",
+    question: "How do emoji comment Instagram combos boost profile reach?",
     answer:
-      "Aesthetic captions are dreamy and poetic — think 'Chasing sunsets · collecting memories' or 'Rooted in peace · blooming in chaos.' Our aesthetic captions for Instagram page covers soft girl aesthetics, golden hour vibes, and minimalist styles.",
-  },
-  {
-    question: "What are good nature captions for Instagram?",
-    answer:
-      "Nature captions work best for travel, outdoor, or golden-hour posts. Short poetic lines like 'Take me where the mountains are' or 'She's made of wildflowers and ocean air' get strong engagement. Find 100+ options on our nature captions page.",
-  },
-  {
-    question: "Are there couple attitude captions for Instagram?",
-    answer:
-      "Yes! Our attitude captions for couples page is packed with power couple captions, savage duo lines, and bold romantic captions that make couple posts stand out. Great for both selfies and reels.",
-  },
-  {
-    question: "How do I use hashtags with Instagram captions?",
-    answer:
-      "Post your caption clean, then add hashtags in the first comment to keep things looking polished. Our hashtag captions for Instagram page pairs ready-to-copy captions with the right hashtags for maximum reach and discoverability.",
+      "Using eye-catching emoji comment Instagram combinations increases the likelihood of pinned comments and profile visits from other users browsing popular threads.",
   },
 ];
 

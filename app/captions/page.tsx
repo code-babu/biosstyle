@@ -11,8 +11,11 @@ import {
   captionHubFaqs,
   captionTips,
   captionRelatedLinks,
+  popularCaptionCopy,
+  emojiCommentInstagram,
   type CaptionPage,
 } from "./data";
+import { CaptionQuickCopyItem, EmojiCommentQuickCopyItem } from "./CaptionQuickCopy";
 
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
@@ -213,7 +216,80 @@ export default function CaptionHubPage() {
           </div>
         </header>
 
-        {/* ── TIER 1: MOST SEARCHED ─────────────────────────────────────── */}
+        {/* ── INSTAGRAM CAPTION COPY (1-CLICK QUICK COPY) ───────────────── */}
+        <section className="max-w-5xl mx-auto px-4 py-6" aria-labelledby="caption-copy-heading">
+          <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-semibold text-[#06b6d4] uppercase tracking-widest block mb-1">
+                Instant 1-Click Copy
+              </span>
+              <h2
+                id="caption-copy-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white"
+              >
+                Instagram Caption Copy
+              </h2>
+            </div>
+            <p className="text-xs sm:text-sm text-white/45 max-w-md">
+              Tap copy on any popular Instagram caption copy line to paste straight into your post
+              or Reel.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {popularCaptionCopy.map((item) => (
+              <CaptionQuickCopyItem
+                key={item.id}
+                text={item.text}
+                category={item.category}
+                emoji={item.emoji}
+              />
+            ))}
+          </div>
+        </section>
+
+        {/* ── EMOJI COMMENT INSTAGRAM SECTION ───────────────────────────── */}
+        <section
+          className="max-w-5xl mx-auto px-4 py-8 pb-12"
+          aria-labelledby="emoji-comment-heading"
+        >
+          <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-semibold text-[#ff4fd8] uppercase tracking-widest block mb-1">
+                Trending Combos
+              </span>
+              <h2
+                id="emoji-comment-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white"
+              >
+                Instagram Emoji Comments
+              </h2>
+            </div>
+            <p className="text-xs sm:text-sm text-white/45 max-w-md">
+              High-engagement emoji comment Instagram sets to boost comment visibility on friends
+              and creator posts.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {emojiCommentInstagram.map((item) => (
+              <EmojiCommentQuickCopyItem
+                key={item.id}
+                text={item.combo}
+                label={item.label}
+                desc={item.desc}
+              />
+            ))}
+          </div>
+        </section>
+
+        {/* ── DIVIDER ───────────────────────────────────────────────────── */}
+        <div className="max-w-5xl mx-auto px-4">
+          <div
+            className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"
+            aria-hidden="true"
+          />
+        </div>
         <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="popular-captions-heading">
           <div className="mb-8">
             <h2
@@ -344,49 +420,51 @@ export default function CaptionHubPage() {
           </section>
         )}
 
-        {/* ── SEO PROSE BLOCK ───────────────────────────────────────────── */}
+        {/* ── SEO PROSE BLOCK (500+ WORDS) ─────────────────────────────── */}
         <section
           className="max-w-5xl mx-auto px-4 py-4 pb-12"
           aria-label="About this caption collection"
         >
           <article>
-            <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl p-6 sm:p-10 space-y-5">
+            <div className="rounded-3xl border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl p-6 sm:p-10 space-y-6">
               <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
-                Why the Right Instagram Caption Makes All the Difference
+                How Instagram Caption Copy and Emoji Comments Transform Your Social Reach
               </h2>
 
               <p className="text-sm text-white/55 leading-relaxed">
-                Your photo gets attention — your{" "}
-                <strong className="text-white/80">Instagram caption</strong> keeps it. The best{" "}
-                <strong className="text-white/80">cool love captions for Instagram</strong> do three
-                things: they reflect your personality, invite engagement, and make people stop their
-                scroll. Whether you need a fierce{" "}
-                <strong className="text-white/80">attitude caption for girls</strong> or a heartfelt{" "}
-                <strong className="text-white/80">love caption</strong>, the right words turn a good
-                photo into a viral post.
+                In today&apos;s fast-scrolling social feeds, having an eye-catching photo or reel is
+                only half the battle. Your{" "}
+                <strong className="text-white/80">Instagram caption copy</strong> is what stops
+                users in their tracks, sparks conversations, and triggers the algorithm to push your
+                content to the Explore page. A well-crafted caption communicates personality,
+                creates emotional resonance, and encourages followers to like, share, and save.
               </p>
 
               <p className="text-sm text-white/55 leading-relaxed">
-                Right now the fastest-growing caption styles are{" "}
-                <strong className="text-white/80">self love captions in Hindi for Instagram</strong>{" "}
-                — empowering lines that resonate with Hindi-speaking audiences —{" "}
-                <strong className="text-white/80">aesthetic captions for Instagram</strong> for
-                dreamy and poetic posts, and{" "}
-                <strong className="text-white/80">nature captions for Instagram</strong> for anyone
-                capturing travel, mountains, or golden-hour moments. Our{" "}
-                <strong className="text-white/80">hashtag captions for Instagram</strong> page pairs
-                ready-to-copy captions with the right hashtags for maximum reach.
+                Whether you need ready-to-use{" "}
+                <strong className="text-white/80">Instagram caption copy</strong> for aesthetic
+                golden-hour selfies, high-energy gym flexes, traditional ethnic attire, or
+                thoughtful nature quotes, BiosStyle provides 1000+ hand-curated captions. Each line
+                is formatted to land the punchline within the first two visible lines on mobile,
+                ensuring maximum readability before Instagram&apos;s &quot;more&quot; fold.
               </p>
 
               <p className="text-sm text-white/55 leading-relaxed">
-                We also cover niche styles:{" "}
-                <strong className="text-white/80">traditional captions for girls</strong> for saree
-                and ethnic wear posts,{" "}
-                <strong className="text-white/80">attitude captions for couples</strong> for power
-                couple energy, and multiple{" "}
-                <strong className="text-white/80">self love caption</strong> pages for both English
-                and Hindi audiences. Everything is 100% free — tap to copy and paste directly into
-                your Instagram post.
+                Alongside captions, deploying the right{" "}
+                <strong className="text-white/80">emoji comment Instagram</strong> combinations is
+                one of the most effective organic growth tactics. Leaving hype emoji comments like
+                &apos;🔥🔥🔥 Sheesh!&apos; or supportive aesthetic sets like &apos;🌸🕊️🤍 Pure angel
+                vibes&apos; on creator posts increases your profile visibility and attracts
+                reciprocal engagement from active community members.
+              </p>
+
+              <p className="text-sm text-white/55 leading-relaxed">
+                Our caption directory spans 10 specialized categories including{" "}
+                <strong className="text-white/80">attitude captions for girls</strong>,{" "}
+                <strong className="text-white/80">self love captions in Hindi</strong>,{" "}
+                <strong className="text-white/80">nature photography quotes</strong>, and viral{" "}
+                <strong className="text-white/80">hashtag captions for Instagram</strong>. Every
+                item features instant 1-click copying with zero registration required.
               </p>
 
               {/* Internal link block */}
