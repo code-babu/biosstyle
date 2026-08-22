@@ -151,7 +151,7 @@ export const dpHubCards: DPHubCard[] = [
 export const featuredDPGallery: FeaturedDP[] = [
   {
     id: "dp-feat-1",
-    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-golden-hour-glow.webp",
+    url: "/dp/aesthetic-dp-for-instagram-golden-hour-glow.webp",
     title: "Golden Hour Glow",
     alt: "Aesthetic Instagram DP photo in golden hour sunlight",
     category: "Aesthetic",
@@ -159,7 +159,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-2",
-    url: "/instagram-dp-for-girl/instagram-dp-for-girl-golden-glow-girl-dp.webp",
+    url: "/dp/instagram-dp-for-girl-golden-glow-girl-dp.webp",
     title: "Golden Glow Girl",
     alt: "Top Instagram DP for girls with soft cinematic background",
     category: "Girls DP",
@@ -167,7 +167,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-3",
-    url: "/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp",
+    url: "/dp/couple-dp-for-instagram-sunset-love.webp",
     title: "Sunset Romance",
     alt: "Romantic couple DP for Instagram on beach at sunset",
     category: "Couple",
@@ -175,7 +175,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-4",
-    url: "/instagram-cute-dp/instagram-cute-dp-sweet-smile-aesthetic.webp",
+    url: "/dp/instagram-cute-dp-sweet-smile-aesthetic.webp",
     title: "Sweet Pastel Smile",
     alt: "Cute DP for Instagram with pastel colors and happy vibe",
     category: "Cute",
@@ -183,7 +183,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-5",
-    url: "/instagram-hijab-dp/instagram-hijab-dp-pastel-elegance.webp",
+    url: "/dp/instagram-hijab-dp-pastel-elegance.webp",
     title: "Pastel Elegance",
     alt: "Modest hijab Instagram DP photo with graceful aesthetic",
     category: "Hijab",
@@ -191,7 +191,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-6",
-    url: "/sad-dp-for-instagram/sad-dp-for-instagram-rainy-window.webp",
+    url: "/dp/sad-dp-for-instagram-rainy-window.webp",
     title: "Rainy Solitude",
     alt: "Emotional sad DP for Instagram with rainy aesthetic",
     category: "Moody",
