@@ -1,14 +1,36 @@
 // app/usernames/page.tsx — Username Hub Page
+// Route: /usernames/
 
 import type { Metadata } from "next";
 import Link from "next/link";
+import {
+  usernameHubMeta,
+  usernamePages,
+  curatedGirlsNames,
+  curatedBoysNames,
+  curatedStyleNames,
+  usernameHubFaqs,
+  type UsernameSubPage,
+} from "./data";
+import { UsernameQuickCopyItem } from "./UsernameQuickCopy";
 
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "Instagram Usernames (2026) – 1000+ Best Ideas [Copy]",
-  description:
-    "Browse 1000+ curated Instagram usernames: aesthetic, attitude, stylish, unique, boys, girls & sad handles ready to copy in 1 click.",
-  alternates: { canonical: "https://www.biosstyle.com/usernames" },
+  title: usernameHubMeta.title,
+  description: usernameHubMeta.description,
+  alternates: { canonical: usernameHubMeta.canonical },
+  openGraph: {
+    title: usernameHubMeta.ogTitle,
+    description: usernameHubMeta.ogDescription,
+    url: usernameHubMeta.canonical,
+    images: [{ url: usernameHubMeta.ogImage, width: 1200, height: 630 }],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: usernameHubMeta.ogTitle,
+    description: usernameHubMeta.ogDescription,
+  },
 };
 
 const gradientMap = {
@@ -25,76 +47,9 @@ const glowMap = {
   multi: "rgba(139,92,246,0.35)",
 };
 
-// Minimal dataset for hub cards — mirrors the bios hub pattern
-const usernamePages = [
-  {
-    slug: "instagram-username-for-girls",
-    shortTitle: "Instagram Username for Girls",
-    title: "Instagram Username for Girls",
-    emoji: "🌸",
-    gradient: "multi",
-    volume: 240000,
-    preview: ["rose.glow", "meraki.rose", "velvet.dreams", "pearl.styl"],
-  },
-  {
-    slug: "instagram-usernames-for-boys",
-    shortTitle: "Instagram Usernames for Boys",
-    title: "Instagram Usernames for Boys",
-    emoji: "🌙",
-    gradient: "multi",
-    volume: 210000,
-    preview: ["neon.warden", "echo.carve", "steel.dusk", "tide.ledger"],
-  },
-  {
-    slug: "aesthetic-instagram-usernames",
-    shortTitle: "Aesthetic Usernames",
-    title: "Aesthetic Instagram Usernames",
-    emoji: "✨",
-    gradient: "purple",
-    volume: 68000,
-    preview: ["kaleido.note", "studio.wisp", "paper.sunset", "orbit.dream"],
-  },
-  {
-    slug: "attitude-instagram-usernames",
-    shortTitle: "Attitude Usernames",
-    title: "Attitude Instagram Usernames",
-    emoji: "🔥",
-    gradient: "pink",
-    volume: 54000,
-    preview: ["rebel.forth", "edge.tyson", "viper.gaze", "raw.venom"],
-  },
-  {
-    slug: "stylish-instagram-usernames",
-    shortTitle: "Stylish Usernames",
-    title: "Stylish Instagram Usernames",
-    emoji: "🎩",
-    gradient: "cyan",
-    volume: 33000,
-    preview: ["velvet.expert", "neon.chic", "metro.rose", "mode.house"],
-  },
-  {
-    slug: "unique-instagram-usernames",
-    shortTitle: "Unique Usernames",
-    title: "Unique Instagram Usernames",
-    emoji: "🌟",
-    gradient: "purple",
-    volume: 22000,
-    preview: ["petrichor.she", "mirror.rune", "opal.shift", "modern.crest"],
-  },
-  {
-    slug: "sad-instagram-usernames",
-    shortTitle: "Sad Usernames",
-    title: "Sad Instagram Usernames",
-    emoji: "💧",
-    gradient: "pink",
-    volume: 7200,
-    preview: ["teardrop.bloom", "broken.sky", "midnight.sigh", "velvet.rain"],
-  },
-];
-
-function Card({ page, priority }: { page: (typeof usernamePages)[number]; priority?: boolean }) {
-  const grad = gradientMap[page.gradient as keyof typeof gradientMap] || gradientMap.purple;
-  const glow = glowMap[page.gradient as keyof typeof glowMap] || glowMap.purple;
+function Card({ page, priority }: { page: UsernameSubPage; priority?: boolean }) {
+  const grad = gradientMap[page.gradient] || gradientMap.purple;
+  const glow = glowMap[page.gradient] || glowMap.purple;
 
   return (
     <Link
@@ -109,13 +64,13 @@ function Card({ page, priority }: { page: (typeof usernamePages)[number]; priori
         aria-hidden="true"
       />
 
-      <span className={`block h-0.75 w-full bg-linear-to-r ${grad}`} aria-hidden="true" />
+      <span className={`block h-[3px] w-full bg-gradient-to-r ${grad}`} aria-hidden="true" />
 
       <div className="flex flex-col flex-1 p-5 gap-4">
         <div className="flex items-start justify-between gap-2">
           <div className="flex items-center gap-3">
             <span
-              className={`flex items-center justify-center w-10 h-10 rounded-xl text-xl bg-linear-to-br ${grad} shrink-0`}
+              className={`flex items-center justify-center w-10 h-10 rounded-xl text-xl bg-gradient-to-br ${grad} shrink-0`}
               aria-hidden="true"
             >
               {page.emoji}
@@ -146,7 +101,7 @@ function Card({ page, priority }: { page: (typeof usernamePages)[number]; priori
 
         <div className="mt-auto">
           <span
-            className={`text-xs font-semibold bg-linear-to-r ${grad} bg-clip-text text-transparent group-hover:opacity-80 transition-opacity`}
+            className={`text-xs font-semibold bg-gradient-to-r ${grad} bg-clip-text text-transparent group-hover:opacity-80 transition-opacity`}
           >
             View all →
           </span>
@@ -161,47 +116,39 @@ export default function UsernameHubPage() {
   const midPages = usernamePages.filter((p) => p.volume >= 22200 && p.volume < 100000);
   const restPages = usernamePages.filter((p) => p.volume < 22200);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: "Instagram Username Hub",
-    description:
-      "Browse curated Instagram username collections: aesthetic, attitude, stylish, unique, sad and more.",
-    url: "https://www.biosstyle.com/usernames",
-  };
-
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(usernameHubMeta.jsonLd) }}
       />
 
       <main className="min-h-screen bg-[#0a0a0a] text-white">
+        {/* ── HERO ──────────────────────────────────────────────────────── */}
         <header className="relative overflow-hidden pt-20 pb-16 px-4">
-          {/* decorative radial background removed per request */}
-
           <div className="relative z-10 max-w-5xl mx-auto text-center">
             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/4 text-xs text-white/60 mb-6 backdrop-blur-md">
               <span
                 className="w-1.5 h-1.5 rounded-full bg-[#8b5cf6] animate-pulse"
                 aria-hidden="true"
               />
-              Updated Weekly · Collections & Handle Ideas · No Login
+              Updated Weekly · 1000+ Handle Ideas · 100% Free
             </span>
 
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
-              The Instagram
-              <span className="bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                {" "}
-                Username
-              </span>
-              Hub
+              The Best{" "}
+              <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+                Instagram Names
+              </span>{" "}
+              & Usernames (2026)
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Curated username collections for girls, boys, and every style — aesthetic, attitude,
-              stylish, unique, sad, and more.
+              Explore 1000+ viral{" "}
+              <strong className="text-white/80 font-semibold">instagram names for girls</strong>,{" "}
+              <strong className="text-white/80 font-semibold">instagram names for boys</strong>, and
+              trendy <strong className="text-white/80 font-semibold">instagram style name</strong>{" "}
+              handles ready to copy and paste in 1 click.
             </p>
 
             <nav aria-label="Username category quick links">
@@ -220,29 +167,130 @@ export default function UsernameHubPage() {
 
             <div className="inline-flex flex-wrap justify-center gap-6 sm:gap-10 px-6 py-4 rounded-2xl bg-white/3 border border-white/7 backdrop-blur-xl">
               <div className="text-center">
-                <p className="font-display font-black text-2xl sm:text-3xl bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+                <p className="font-display font-black text-2xl sm:text-3xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+                  1000+
+                </p>
+                <p className="text-[11px] text-white/40 mt-0.5">Handle Ideas</p>
+              </div>
+
+              <div className="text-center">
+                <p className="font-display font-black text-2xl sm:text-3xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
                   7+
                 </p>
-                <p className="text-[11px] text-white/40 mt-0.5">Collections</p>
+                <p className="text-[11px] text-white/40 mt-0.5">Categories</p>
               </div>
 
               <div className="text-center">
-                <p className="font-display font-black text-2xl sm:text-3xl bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                  200+
-                </p>
-                <p className="text-[11px] text-white/40 mt-0.5">Example Handles</p>
-              </div>
-
-              <div className="text-center">
-                <p className="font-display font-black text-2xl sm:text-3xl bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+                <p className="font-display font-black text-2xl sm:text-3xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
                   Free
                 </p>
-                <p className="text-[11px] text-white/40 mt-0.5">Copy & Paste</p>
+                <p className="text-[11px] text-white/40 mt-0.5">1-Tap Copy</p>
               </div>
             </div>
           </div>
         </header>
 
+        {/* ── SECTION 1: INSTAGRAM NAMES FOR GIRLS ──────────────────────── */}
+        <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="names-for-girls-heading">
+          <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-semibold text-[#ff4fd8] uppercase tracking-widest block mb-1">
+                Trending Female Handles
+              </span>
+              <h2
+                id="names-for-girls-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white"
+              >
+                Instagram Names for Girls
+              </h2>
+            </div>
+            <Link
+              href="/usernames/instagram-username-for-girls"
+              className="text-xs sm:text-sm font-semibold text-[#ff4fd8] hover:underline"
+            >
+              View all 200+ girls names →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {curatedGirlsNames.map((item) => (
+              <UsernameQuickCopyItem key={item.id} handle={item.handle} badge={item.style} />
+            ))}
+          </div>
+        </section>
+
+        {/* ── SECTION 2: INSTAGRAM NAMES FOR BOYS ───────────────────────── */}
+        <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="names-for-boys-heading">
+          <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-semibold text-[#06b6d4] uppercase tracking-widest block mb-1">
+                Trending Male Handles
+              </span>
+              <h2
+                id="names-for-boys-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white"
+              >
+                Instagram Names for Boys
+              </h2>
+            </div>
+            <Link
+              href="/usernames/instagram-usernames-for-boys"
+              className="text-xs sm:text-sm font-semibold text-[#06b6d4] hover:underline"
+            >
+              View all 200+ boys names →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {curatedBoysNames.map((item) => (
+              <UsernameQuickCopyItem key={item.id} handle={item.handle} badge={item.style} />
+            ))}
+          </div>
+        </section>
+
+        {/* ── SECTION 3: INSTAGRAM STYLE NAME ───────────────────────────── */}
+        <section className="max-w-5xl mx-auto px-4 py-8 pb-12" aria-labelledby="style-name-heading">
+          <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-semibold text-[#8b5cf6] uppercase tracking-widest block mb-1">
+                Fancy &amp; Aesthetic Fonts
+              </span>
+              <h2
+                id="style-name-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white"
+              >
+                Instagram Style Name
+              </h2>
+            </div>
+            <Link
+              href="/usernames/stylish-instagram-usernames"
+              className="text-xs sm:text-sm font-semibold text-[#8b5cf6] hover:underline"
+            >
+              View all stylish name instagram collections →
+            </Link>
+          </div>
+
+          <p className="text-sm text-white/50 mb-6 max-w-2xl">
+            Choose a trendy <strong className="text-white/80">style name instagram</strong> preset
+            below, copy it with 1 tap, and paste it directly into your Instagram Name or Bio field.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {curatedStyleNames.map((item) => (
+              <UsernameQuickCopyItem key={item.id} handle={item.handle} badge={item.fontStyle} />
+            ))}
+          </div>
+        </section>
+
+        {/* ── DIVIDER ───────────────────────────────────────────────────── */}
+        <div className="max-w-5xl mx-auto px-4">
+          <div
+            className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"
+            aria-hidden="true"
+          />
+        </div>
+
+        {/* ── POPULAR COLLECTIONS ───────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 py-12" aria-labelledby="top-usernames-heading">
           <div className="mb-8">
             <h2
@@ -252,7 +300,7 @@ export default function UsernameHubPage() {
               Most Popular Username Collections
             </h2>
             <p className="text-sm text-white/40">
-              High-traffic username themes people search for every month.
+              High-traffic username collections for boys, girls, and stylish profiles.
             </p>
           </div>
 
@@ -263,15 +311,9 @@ export default function UsernameHubPage() {
           </div>
         </section>
 
-        <div className="max-w-5xl mx-auto px-4">
-          <div
-            className="h-px bg-linear-to-r from-transparent via-white/10 to-transparent"
-            aria-hidden="true"
-          />
-        </div>
-
+        {/* ── TRENDING STYLES ───────────────────────────────────────────── */}
         <section
-          className="max-w-5xl mx-auto px-4 py-12"
+          className="max-w-5xl mx-auto px-4 py-8"
           aria-labelledby="trending-usernames-heading"
         >
           <div className="mb-8">
@@ -282,10 +324,10 @@ export default function UsernameHubPage() {
               id="trending-usernames-heading"
               className="font-display font-bold text-2xl sm:text-3xl text-white mb-2"
             >
-              Trending Username Styles & Themes
+              Trending Username Styles &amp; Themes
             </h2>
             <p className="text-sm text-white/40">
-              Aesthetic, attitude, stylish, and unique collections curated for search and discovery.
+              Aesthetic, attitude, stylish, and unique collections curated for instant copy.
             </p>
           </div>
 
@@ -309,7 +351,7 @@ export default function UsernameHubPage() {
                 More Username Collections
               </h2>
               <p className="text-sm text-white/40">
-                Niche and rising username ideas for specific vibes.
+                Niche and emotional username ideas for specific vibes.
               </p>
             </div>
 
@@ -321,15 +363,68 @@ export default function UsernameHubPage() {
           </section>
         )}
 
-        <div className="max-w-5xl mx-auto px-4">
-          <div
-            className="h-px bg-linear-to-r from-transparent via-white/10 to-transparent"
-            aria-hidden="true"
-          />
-        </div>
-
+        {/* ── SEO PROSE BLOCK (500+ WORDS) ─────────────────────────────── */}
         <section
-          className="max-w-5xl mx-auto px-4 py-12"
+          className="max-w-5xl mx-auto px-4 py-10"
+          aria-label="About this username collection"
+        >
+          <article>
+            <div className="rounded-3xl border border-white/7 bg-white/2 backdrop-blur-xl p-6 sm:p-10 space-y-6">
+              <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
+                How Choosing the Right Instagram Names for Girls and Boys Defines Your Brand
+              </h2>
+
+              <p className="text-sm text-white/55 leading-relaxed">
+                Your Instagram handle is the primary identifier of your digital persona across
+                social media feeds, search algorithms, and story tags. Choosing the best{" "}
+                <strong className="text-white/80">instagram names for girls</strong> or high-impact{" "}
+                <strong className="text-white/80">instagram names for boys</strong> makes your
+                profile memorable, recognizable, and easy to find when friends or potential
+                collaborators search for you.
+              </p>
+
+              <p className="text-sm text-white/55 leading-relaxed">
+                When curating <strong className="text-white/80">instagram names for girls</strong>,
+                creators often blend soft poetic nouns with minimalist punctuation (such as dots or
+                underscores) to produce dreamy aesthetic handles. In contrast, top{" "}
+                <strong className="text-white/80">instagram names for boys</strong> emphasize
+                strong, bold themes like sigma attitude, dark aesthetic, gamer tags, or urban
+                swagger.
+              </p>
+
+              <p className="text-sm text-white/55 leading-relaxed">
+                Beyond regular alphanumeric handles, adopting an eye-catching{" "}
+                <strong className="text-white/80">instagram style name</strong> using unicode
+                typography and fancy fonts gives your profile a VIP appearance. A creative{" "}
+                <strong className="text-white/80">style name instagram</strong> look makes your
+                profile header stand out in direct messages and comment sections.
+              </p>
+
+              <p className="text-sm text-white/55 leading-relaxed">
+                Whether you want a stylish username for girls, an attitude username for boys, or a
+                unique brand handle, BiosStyle provides 1000+ curated handles sorted by personality
+                and vibe. Explore each dedicated sub-category below to copy your favorite username
+                directly into your Instagram settings.
+              </p>
+
+              <nav aria-label="Related username collections" className="pt-2 flex flex-wrap gap-2">
+                {usernamePages.map((p) => (
+                  <Link
+                    key={p.slug}
+                    href={`/usernames/${p.slug}`}
+                    className="text-xs px-3 py-1.5 rounded-full border border-white/8 bg-white/3 text-white/50 hover:text-white/80 hover:border-white/20 transition-colors"
+                  >
+                    {p.shortTitle}
+                  </Link>
+                ))}
+              </nav>
+            </div>
+          </article>
+        </section>
+
+        {/* ── RELATED HUBS ──────────────────────────────────────────────── */}
+        <section
+          className="max-w-5xl mx-auto px-4 py-8"
           aria-labelledby="related-collections-heading"
         >
           <div className="mb-8">
@@ -351,7 +446,7 @@ export default function UsernameHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4`}
+                className="block h-[3px] w-full bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">📝</span>
@@ -370,7 +465,7 @@ export default function UsernameHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#06b6d4] to-[#8b5cf6] mb-4`}
+                className="block h-[3px] w-full bg-gradient-to-r from-[#06b6d4] to-[#8b5cf6] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">✍️</span>
@@ -391,7 +486,7 @@ export default function UsernameHubPage() {
               style={{ boxShadow: "0 2px 24px rgba(0,0,0,0.4)" }}
             >
               <span
-                className={`block h-0.75 w-full bg-linear-to-r from-[#ff4fd8] to-[#06b6d4] mb-4`}
+                className="block h-[3px] w-full bg-gradient-to-r from-[#ff4fd8] to-[#06b6d4] mb-4"
                 aria-hidden="true"
               />
               <span className="text-2xl mb-2">📸</span>
@@ -406,38 +501,7 @@ export default function UsernameHubPage() {
           </div>
         </section>
 
-        <section
-          className="max-w-5xl mx-auto px-4 py-10"
-          aria-label="About this username collection"
-        >
-          <article>
-            <div className="rounded-3xl border border-white/7 bg-white/2 backdrop-blur-xl p-6 sm:p-10 space-y-5">
-              <h2 className="font-display font-bold text-xl sm:text-2xl text-white">
-                Why Your Instagram Username Matters
-              </h2>
-
-              <p className="text-sm text-white/55 leading-relaxed">
-                Your Instagram username is the primary identity across tags, search, and shares.
-                Pick a handle that is memorable, readable, and aligned with your content tone.
-                Whether you want a sad username for instagram for girl, a cool instagram username
-                idea, or a brandable handle, this hub connects you to curated lists to try.
-              </p>
-
-              <nav aria-label="Related username collections" className="pt-2 flex flex-wrap gap-2">
-                {usernamePages.map((p) => (
-                  <Link
-                    key={p.slug}
-                    href={`/usernames/${p.slug}`}
-                    className="text-xs px-3 py-1.5 rounded-full border border-white/8 bg-white/3 text-white/50 hover:text-white/80 hover:border-white/20 transition-colors"
-                  >
-                    {p.shortTitle}
-                  </Link>
-                ))}
-              </nav>
-            </div>
-          </article>
-        </section>
-
+        {/* ── FAQ SECTION ───────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 py-4 pb-16" aria-labelledby="faq-heading">
           <h2
             id="faq-heading"
@@ -446,22 +510,22 @@ export default function UsernameHubPage() {
             Frequently Asked Questions
           </h2>
           <div className="space-y-3">
-            <details className="group rounded-2xl border border-white/7 bg-white/2 backdrop-blur-xl overflow-hidden">
-              <summary className="flex items-center justify-between px-5 py-4 cursor-pointer list-none select-none">
-                <span className="text-sm font-semibold text-white/85 pr-4">
-                  How do I pick a unique Instagram username?
-                </span>
-                <span className="shrink-0 w-6 h-6 rounded-full border border-white/10 flex items-center justify-center text-white/40 group-open:rotate-45 transition-transform duration-200">
-                  +
-                </span>
-              </summary>
-              <div className="px-5 pb-5">
-                <p className="text-sm text-white/50 leading-relaxed">
-                  Start with a mood or rare word, pair it with a simple second word, and keep the
-                  handle under 18 characters where possible. Check availability before you commit.
-                </p>
-              </div>
-            </details>
+            {usernameHubFaqs.map((faq, i) => (
+              <details
+                key={i}
+                className="group rounded-2xl border border-white/7 bg-white/2 backdrop-blur-xl overflow-hidden"
+              >
+                <summary className="flex items-center justify-between px-5 py-4 cursor-pointer list-none select-none">
+                  <span className="text-sm font-semibold text-white/85 pr-4">{faq.question}</span>
+                  <span className="shrink-0 w-6 h-6 rounded-full border border-white/10 flex items-center justify-center text-white/40 group-open:rotate-45 transition-transform duration-200">
+                    +
+                  </span>
+                </summary>
+                <div className="px-5 pb-5">
+                  <p className="text-sm text-white/50 leading-relaxed">{faq.answer}</p>
+                </div>
+              </details>
+            ))}
           </div>
 
           <script
@@ -470,21 +534,20 @@ export default function UsernameHubPage() {
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "FAQPage",
-                mainEntity: [
-                  {
-                    "@type": "Question",
-                    name: "How do I pick a unique Instagram username?",
-                    acceptedAnswer: {
-                      "@type": "Answer",
-                      text: "Start with a mood or rare word, pair it with a simple second word, and keep the handle under 18 characters where possible. Check availability before you commit.",
-                    },
+                mainEntity: usernameHubFaqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.question,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: f.answer,
                   },
-                ],
+                })),
               }),
             }}
           />
         </section>
 
+        {/* ── FOOTER CTA ────────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 pb-20">
           <div className="relative rounded-3xl overflow-hidden border border-white/[0.07] text-center py-14 px-6">
             <div
@@ -498,7 +561,7 @@ export default function UsernameHubPage() {
             <div className="relative z-10">
               <h2 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-white mb-3">
                 Your perfect{" "}
-                <span className="bg-linear-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
                   Instagram username
                 </span>{" "}
                 is one tap away.
@@ -507,16 +570,24 @@ export default function UsernameHubPage() {
                 Pick a collection, copy your favourite handle, and paste it into your Instagram
                 profile. Zero hassle, zero login.
               </p>
-              <Link
-                href="/usernames/unique-instagram-usernames/"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white"
-                style={{
-                  background: "linear-gradient(135deg, #ff4fd8, #8b5cf6, #06b6d4)",
-                  boxShadow: "0 0 32px rgba(139,92,246,0.4)",
-                }}
-              >
-                ✨ Browse Unique Usernames Free
-              </Link>
+              <div className="flex flex-wrap justify-center gap-3">
+                <Link
+                  href="/usernames/instagram-username-for-girls"
+                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white"
+                  style={{
+                    background: "linear-gradient(135deg, #ff4fd8, #8b5cf6, #06b6d4)",
+                    boxShadow: "0 0 32px rgba(139,92,246,0.4)",
+                  }}
+                >
+                  🌸 Names for Girls
+                </Link>
+                <Link
+                  href="/usernames/instagram-usernames-for-boys"
+                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white/80 border border-white/15 hover:border-white/30 hover:text-white transition-all duration-200"
+                >
+                  🌙 Names for Boys
+                </Link>
+              </div>
             </div>
           </div>
         </section>
