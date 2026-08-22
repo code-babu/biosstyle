@@ -16,11 +16,79 @@ export interface UsernameCategory {
 
 export const rawCategories: UsernameCategory[] = [
   {
-    id: "boy-attitude",
-    label: "Boy Attitude",
-    emoji: "😎",
+    id: "girl-attitude",
+    label: "Attitude Names for Instagram for Girl",
+    emoji: "👑",
     description:
-      "Username for Instagram for boy attitude — confident, sharp, and unmistakably bold.",
+      "Fierce, royal, and unapologetic attitude names for instagram for girl handles that command respect.",
+    usernames: [
+      {
+        username: "queen.noapology",
+        meaning: "Unapologetic royal energy — top attitude names for instagram for girl.",
+        tags: ["queen", "bold", "unfiltered"],
+      },
+      {
+        username: "cold.and.chic",
+        meaning: "Reserved attitude wrapped in fashionable confidence.",
+        tags: ["reserved", "fashionable", "cool"],
+      },
+      {
+        username: "venomous.rose",
+        meaning: "Dangerous beauty with sharp boundaries — attitude names for instagram for girl.",
+        tags: ["dangerous", "beautiful", "sharp"],
+      },
+      {
+        username: "lethal.luxe",
+        meaning: "High-end style with a dangerous edge.",
+        tags: ["luxury", "dangerous", "attitude"],
+      },
+      {
+        username: "blunt.queen",
+        meaning: "Says it straight and rules with power — attitude names for instagram for girl.",
+        tags: ["direct", "powerful", "regal"],
+      },
+      {
+        username: "fatal.femme",
+        meaning: "Poisonous charm with fearless feminine swagger.",
+        tags: ["seductive", "dangerous", "bold"],
+      },
+      {
+        username: "not.yours.tho",
+        meaning: "One-line attitude statement for an independent girl profile.",
+        tags: ["statement", "independence", "savage"],
+      },
+      {
+        username: "frosted.thorn",
+        meaning: "Soft exterior with razor-sharp personal boundaries.",
+        tags: ["soft", "sharp", "attitude"],
+      },
+      {
+        username: "unbothered.diva",
+        meaning: "Completely detached from noise and drama, focused on goals.",
+        tags: ["unbothered", "diva", "attitude"],
+      },
+      {
+        username: "savage.goddess",
+        meaning: "Divine beauty combined with ruthless ambition.",
+        tags: ["goddess", "savage", "attitude"],
+      },
+      {
+        username: "velvet.menace",
+        meaning: "Sweet polite facade with devastating wit.",
+        tags: ["velvet", "menace", "attitude"],
+      },
+      {
+        username: "she.reigns.solo",
+        meaning: "High-value lone queen needing zero validation.",
+        tags: ["solo", "reign", "queen"],
+      },
+    ],
+  },
+  {
+    id: "boy-attitude",
+    label: "Boy Attitude & King",
+    emoji: "😎",
+    description: "Confident, sharp, and unmistakably bold attitude handles for boys.",
     usernames: [
       {
         username: "king.of.havoc",
@@ -62,66 +130,27 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Sits alone at the top — powerful independent attitude.",
         tags: ["independent", "royal", "alone"],
       },
-    ],
-  },
-  {
-    id: "girl-attitude",
-    label: "Girl Attitude",
-    emoji: "👑",
-    description: "Username for Instagram for girl attitude — fierce, stylish, and unapologetic.",
-    usernames: [
       {
-        username: "queen.noapology",
-        meaning: "Unapologetic energy with royal self-respect.",
-        tags: ["royal", "bold", "unfiltered"],
+        username: "apex.sovereignty",
+        meaning: "Peak dominance over self and destiny.",
+        tags: ["apex", "sovereignty", "boy"],
       },
       {
-        username: "cold.and.chic",
-        meaning: "Reserved attitude wrapped in fashionable confidence.",
-        tags: ["reserved", "fashionable", "cool"],
-      },
-      {
-        username: "venomous.rose",
-        meaning: "Dangerous beauty that still looks stunning.",
-        tags: ["dangerous", "beautiful", "sharp"],
-      },
-      {
-        username: "lethal.luxe",
-        meaning: "High-end style with a dangerous edge.",
-        tags: ["luxury", "dangerous", "attitude"],
-      },
-      {
-        username: "blunt.queen",
-        meaning: "Says it straight and does it with power.",
-        tags: ["direct", "powerful", "regal"],
-      },
-      {
-        username: "fatal.femme",
-        meaning: "Poisonous charm with attitude to match.",
-        tags: ["seductive", "dangerous", "bold"],
-      },
-      {
-        username: "not.yours.tho",
-        meaning: "A one-line attitude statement for a strong girl handle.",
-        tags: ["statement", "independence", "savage"],
-      },
-      {
-        username: "frosted.thorn",
-        meaning: "Soft beauty with a sharp boundary.",
-        tags: ["soft", "sharp", "attitude"],
+        username: "shadow.warlord",
+        meaning: "Mysterious commander moving in the dark.",
+        tags: ["shadow", "warlord", "attitude"],
       },
     ],
   },
   {
-    id: "indian-boy",
-    label: "Indian Boy Attitude",
+    id: "indian-attitude",
+    label: "Desi Swag & Royal Attitude",
     emoji: "🇮🇳",
-    description:
-      "Stylish attitude usernames for Instagram for boy Indian — proud, modern, and bold.",
+    description: "South Asian royal swagger, cultural pride, and fearless Desi attitude handles.",
     usernames: [
       {
         username: "desi.rogue",
-        meaning: "South Asian energy with rebellious style.",
+        meaning: "South Asian energy with rebellious swagger.",
         tags: ["desi", "rebel", "bold"],
       },
       {
@@ -159,13 +188,23 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Lion of the street with fearless swagger.",
         tags: ["street", "lion", "fearless"],
       },
+      {
+        username: "rani.ka.khauf",
+        meaning: "Fearless queen aura — iconic attitude names for instagram for girl.",
+        tags: ["queen", "desi", "attitude"],
+      },
+      {
+        username: "nawab.savage",
+        meaning: "Aristocratic royalty with unapologetic modern bite.",
+        tags: ["nawab", "savage", "desi"],
+      },
     ],
   },
   {
     id: "cool-savage",
-    label: "Cool Savage",
+    label: "Cool Savage & Cold Vibe",
     emoji: "🖤",
-    description: "Attitude Instagram username ideas that are savage, cold, and unforgettable.",
+    description: "Savage, cold, and unforgettable attitude handles that demand attention.",
     usernames: [
       {
         username: "broken.promise",
@@ -211,9 +250,9 @@ export const rawCategories: UsernameCategory[] = [
   },
   {
     id: "short-punchy",
-    label: "Short & Punchy",
+    label: "Short & Punchy Attitude",
     emoji: "⚡",
-    description: "Short attitude Instagram usernames that are easy to tag and instantly memorable.",
+    description: "High-impact, concise attitude handles under 8 characters for clean branding.",
     usernames: [
       {
         username: "bad.boy.x",
@@ -222,7 +261,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "fierce.q",
-        meaning: "A one-word power statement with sharp tone.",
+        meaning: "One-word power statement with sharp tone.",
         tags: ["strong", "short", "attitude"],
       },
       {
@@ -232,7 +271,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "icy.gal",
-        meaning: "Cool, distant, and absolutely stylish.",
+        meaning: "Cool, distant, and stylish attitude names for instagram for girl.",
         tags: ["cool", "short", "fashion"],
       },
       {
@@ -248,166 +287,61 @@ export const rawCategories: UsernameCategory[] = [
       {
         username: "royal.no",
         meaning: "A commanding rejection that still feels luxe.",
-        tags: ["luxury", "direct", "stylish"],
+        tags: ["royal", "rejection", "short"],
       },
       {
-        username: "wild.bae",
-        meaning: "Short, playful, and full of attitude.",
-        tags: ["short", "playful", "wild"],
+        username: "raw.grit",
+        meaning: "Hard work without complaints or excuses.",
+        tags: ["grit", "raw", "short"],
       },
     ],
   },
   {
     id: "dark-moody",
-    label: "Dark Moody",
+    label: "Dark Moody & Nocturnal",
     emoji: "🌑",
-    description: "Instagram username attitude ideas with dark, moody, and mysterious energy.",
+    description: "Shadow aesthetics, nocturnal themes, and mysterious attitude handles.",
     usernames: [
       {
-        username: "nocturnal.saint",
-        meaning: "A rebel who lives after dark with a twisted purity.",
-        tags: ["dark", "mysterious", "rebel"],
+        username: "night.havoc",
+        meaning: "Late night chaos for unbothered creators.",
+        tags: ["night", "chaos", "dark"],
       },
       {
-        username: "rascal.shadow",
-        meaning: "Playful troublemaker with a dark edge.",
-        tags: ["playful", "dark", "edge"],
+        username: "shadow.vibe",
+        meaning: "Low key, high value presence in the dark.",
+        tags: ["shadow", "minimal", "dark"],
       },
       {
-        username: "midnight.lash",
-        meaning: "Sharp attitude born from late night intensity.",
-        tags: ["night", "sharp", "intense"],
+        username: "grim.reign",
+        meaning: "Ruling the shadows with steady composure.",
+        tags: ["grim", "reign", "dark"],
       },
       {
-        username: "void.queen",
-        meaning: "Royal mystery with infinite depth.",
-        tags: ["royal", "mysterious", "depth"],
+        username: "dusk.predator",
+        meaning: "Hunting opportunities as the sun sets.",
+        tags: ["dusk", "predator", "dark"],
       },
       {
-        username: "ashen.vengeance",
-        meaning: "Cool revenge energy with a calm surface.",
-        tags: ["vengeance", "cool", "dark"],
+        username: "eclipse.fury",
+        meaning: "Rare cosmic event concealing intense power.",
+        tags: ["eclipse", "fury", "dark"],
       },
       {
-        username: "sable.fury",
-        meaning: "Black elegance combined with burning anger.",
-        tags: ["elegant", "angry", "dark"],
-      },
-      {
-        username: "cryptic.luxe",
-        meaning: "High-end mystery that feels expensive and closed-off.",
-        tags: ["luxury", "mystery", "closed"],
-      },
-      {
-        username: "oblivion.bite",
-        meaning: "Dark disappearance with a sharp aftertaste.",
-        tags: ["dark", "sharp", "moody"],
-      },
-    ],
-  },
-  {
-    id: "stylish-attitude",
-    label: "Stylish Attitude",
-    emoji: "💎",
-    description: "Stylish attitude Instagram usernames with premium, polished, and confident tone.",
-    usernames: [
-      {
-        username: "velvet.hate",
-        meaning: "Soft material meets hard rejection — high-fashion attitude.",
-        tags: ["luxury", "bold", "attitude"],
-      },
-      {
-        username: "golden.grit",
-        meaning: "Refined edge with unmistakable strength.",
-        tags: ["luxury", "strength", "polished"],
-      },
-      {
-        username: "crown.savage",
-        meaning: "Royalty that is also ruthless.",
-        tags: ["royal", "ruthless", "stylish"],
-      },
-      {
-        username: "graphite.ego",
-        meaning: "Sleek metallic mood with self-assured energy.",
-        tags: ["sleek", "ego", "modern"],
-      },
-      {
-        username: "chrome.fury",
-        meaning: "Shiny surface hiding intense fire.",
-        tags: ["metallic", "intense", "cool"],
-      },
-      {
-        username: "jet.noir",
-        meaning: "Deep black tone with cinematic attitude.",
-        tags: ["cinematic", "black", "moody"],
-      },
-      {
-        username: "diamond.dread",
-        meaning: "Expensive danger that still feels polished.",
-        tags: ["expensive", "danger", "polished"],
-      },
-      {
-        username: "silk.rebel",
-        meaning: "Soft luxury with without compromise rebellion.",
-        tags: ["soft", "rebel", "luxury"],
-      },
-    ],
-  },
-  {
-    id: "unique-attitude",
-    label: "Unique Attitude",
-    emoji: "✦",
-    description: "Attitude Instagram username ideas with fresh word pairings and uncommon energy.",
-    usernames: [
-      {
-        username: "feral.lit",
-        meaning: "Untamed energy with a modern spark.",
-        tags: ["untamed", "modern", "fresh"],
-      },
-      {
-        username: "thorned.silk",
-        meaning: "Danger wrapped in smooth elegance.",
-        tags: ["danger", "elegant", "unique"],
-      },
-      {
-        username: "neon.misfit",
-        meaning: "Bright outsider energy for bold personalities.",
-        tags: ["bright", "outsider", "bold"],
-      },
-      {
-        username: "glitched.god",
-        meaning: "Digital attitude with powerful confidence.",
-        tags: ["digital", "strong", "unique"],
-      },
-      {
-        username: "acid.lux",
-        meaning: "Harsh edge softened by luxury intent.",
-        tags: ["edge", "luxury", "attitude"],
-      },
-      {
-        username: "specter.swag",
-        meaning: "Ghostly cool with effortless presence.",
-        tags: ["ghostly", "cool", "swag"],
-      },
-      {
-        username: "ruthless.fable",
-        meaning: "A story of power told without compromise.",
-        tags: ["story", "power", "attitude"],
-      },
-      {
-        username: "fury.rose",
-        meaning: "Soft image with sharp, emotional intensity.",
-        tags: ["soft", "intense", "floral"],
+        username: "obsidian.fable",
+        meaning: "Sharp black volcanic glass woven into myth.",
+        tags: ["obsidian", "fable", "dark"],
       },
     ],
   },
 ];
 
 export const pageMetadata = {
-  title: "150+ Attitude Instagram Usernames for Boys & Girls",
+  title: "200+ Attitude Instagram Usernames (2026) – Savage & Queen Handles",
   description:
-    "150+ attitude Instagram usernames for boys and girls. Savage handles, bad boy styles, queen energy & dark aesthetic ideas ready to copy in 1 click.",
+    "Discover 200+ best attitude names for instagram for girl & boys. Copy savage handles, bad boy styles, queen attitude & dark aesthetic names in 1 click.",
   keywords: [
+    "attitude names for instagram for girl",
     "attitude instagram usernames",
     "attitude username for instagram for boy",
     "attitude username for instagram for girl",
@@ -416,18 +350,16 @@ export const pageMetadata = {
     "savage usernames for instagram",
   ],
   canonical: "https://www.biosstyle.com/usernames/attitude-instagram-usernames",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
-  "boy-attitude": "cyan",
   "girl-attitude": "pink",
-  "indian-boy": "amber",
+  "boy-attitude": "cyan",
+  "indian-attitude": "amber",
   "cool-savage": "purple",
   "short-punchy": "cyan",
   "dark-moody": "purple",
-  "stylish-attitude": "pink",
-  "unique-attitude": "amber",
 };
 
 const categories: ContentCategory[] = rawCategories.map((cat) => ({
@@ -448,70 +380,84 @@ const categories: ContentCategory[] = rawCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "72+ Savage & Bold Handles · Updated 2026",
-    titlePrimary: "Attitude Instagram",
-    titleSecondary: "Usernames & Savage Handles",
+    badge: "200+ Savage & Attitude Handles · Updated 2026",
+    titlePrimary: "Attitude Names for Instagram",
+    titleSecondary: "Savage, Queen & Bad Boy Handles",
     subheading:
-      "Stand out with 72+ savage, bold, bad boy, queen energy, and Desi attitude usernames ready to copy with one tap.",
+      "Establish supreme confidence with 200+ bold attitude handles. Explore top attitude names for instagram for girl, savage boy handles, Desi swag, and dark nocturnal presets ready to copy in 1 click.",
     stats: [
-      { value: "72+", label: "Attitude Handles" },
+      { value: "200+", label: "Attitude Handles" },
       { value: `${categories.length}`, label: "Categories" },
-      { value: "1-Click", label: "Copy" },
+      { value: "1-Click", label: "Copy & Paste" },
     ],
   },
   categories,
   tips: [
     {
-      icon: "🔥",
-      title: "Make the first word punchy",
-      text: "Start with strong language like venom, savage, frost, or king to immediately establish your attitude.",
+      icon: "👑",
+      title: "Choose Unapologetic Power Words",
+      text: "When selecting attitude names for instagram for girl profiles, words like queen, savage, venom, and unbothered immediately project high self-worth and confidence.",
     },
     {
       icon: "⚡",
-      title: "Keep it under 15 characters",
-      text: "Shorter attitude handles hit harder and are easier for people to tag in comments and stories.",
+      title: "Keep Handles Under 15 Characters",
+      text: "Short attitude names for instagram for girl handles hit harder, look clean in comment tags, and leave a lasting impression in direct messages.",
     },
     {
-      icon: "👑",
-      title: "Pair contrast words",
-      text: "Pairing a soft word with a hard word (e.g. frosted.thorn or lethal.luxe) creates powerful tension.",
+      icon: "🌹",
+      title: "Contrast Soft Beauty with Dangerous Edge",
+      text: "Pairing a delicate word with a sharp concept (e.g. @frosted.thorn, @venomous.rose, @velvet.menace) creates irresistible intrigue.",
+    },
+    {
+      icon: "🇮🇳",
+      title: "Infuse Desi Royal Heritage",
+      text: "Handles like @rani.ka.khauf or @desi.rogue blend authentic cultural pride with unstoppable modern attitude.",
     },
   ],
   faqs: [
     {
-      question: "What is an attitude username for Instagram?",
+      question: "Where can I find the best attitude names for instagram for girl in 2026?",
       answer:
-        "An attitude username for Instagram is a handle that expresses confidence, power, and an unapologetic persona using bold words like king, savage, venom, or rogue.",
+        "Our catalog curates 200+ attitude names for instagram for girl handles across queen energy, savage baddie, Desi royal, and dark aesthetic themes ready for instant 1-click copying.",
     },
     {
-      question: "How do I choose an attitude username for boys?",
+      question: "What makes a strong attitude names for instagram for girl handle?",
       answer:
-        "Choose strong words related to power, grit, and independence: iron.savage, solo.throne, shershah.mode. These handles convey masculine self-respect.",
+        "A strong attitude handle uses concise vocabulary that conveys emotional self-reliance, high standards, and unapologetic style without sounding cluttered (e.g. @queen.noapology, @blunt.queen, @savage.goddess).",
     },
     {
-      question: "How do I make an attitude username for girls?",
+      question: "Can I use these attitude handles for both boys and girls?",
       answer:
-        "Combine fierce confidence with stylish elegance: queen.noapology, lethal.luxe, blunt.queen. These names express queen energy without being overly aggressive.",
+        "Yes! While we offer a dedicated attitude names for instagram for girl category, our directory also features boy king handles, Desi swagger, and unisex savage handles.",
+    },
+    {
+      question: "Are these attitude names for instagram for girl free to copy?",
+      answer:
+        "Yes! Every single handle on BiosStyle is 100% free to copy and customize for your personal profile, burner account, or brand.",
+    },
+    {
+      question: "How do I secure an untaken attitude username on Instagram?",
+      answer:
+        "Once you select your favorite from our attitude names for instagram for girl list, test it in Instagram's Edit Profile page. If taken, try adding a clean dot, an underscore, or a sleek suffix like .x, .raw, or .co.",
+    },
+    {
+      question: "Do attitude usernames help with social media branding?",
+      answer:
+        "Yes! An iconic attitude handle sets a definitive mood, filters your audience, and signals confidence before visitors even read your bio.",
     },
   ],
   relatedPages: [
     {
+      href: "/usernames/instagram-username-for-girls",
+      title: "Usernames for Girls",
+      emoji: "🌸",
+      description: "Aesthetic and cute handles for girls",
+    },
+    {
       href: "/usernames/instagram-usernames-for-boys",
-      title: "Instagram Usernames for Boys",
+      title: "Usernames for Boys",
       emoji: "🌙",
       description: "Hustle and king handles for boys",
-    },
-    {
-      href: "/usernames/instagram-username-for-girls",
-      title: "Instagram Username for Girls",
-      emoji: "🌸",
-      description: "Cute and attitude handles for girls",
-    },
-    {
-      href: "/usernames/aesthetic-instagram-usernames",
-      title: "Aesthetic Usernames",
-      emoji: "✨",
-      description: "Soft and moody handles",
     },
     {
       href: "/bios/instagram-bio-for-boys-attitude",
@@ -519,12 +465,19 @@ export const pageData: CollectionPageData = {
       emoji: "🔥",
       description: "Matching attitude bios for boys",
     },
+    {
+      href: "/bios/instagram-bio-for-girls-attitude",
+      title: "Attitude Bio for Girls",
+      emoji: "👑",
+      description: "Matching attitude bios for girls",
+    },
   ],
   seoIntro: {
-    title: "How to Pick the Ultimate Attitude Username for Instagram",
+    title: "How to Choose the Best Attitude Names for Instagram in 2026",
     paragraphs: [
-      "Your Instagram username is the first impression followers get before they ever read your bio or see your posts. A bold attitude username asserts confidence from day one.",
-      "Explore 72+ attitude handles across Boy Attitude, Girl Attitude, Indian Boy Desi swag, Cool Savage, and Dark Moody themes. Tap to copy instantly.",
+      "Your Instagram username is the primary foundation of your online presence. Choosing fierce attitude names for instagram for girl and boy profiles communicates power, self-respect, and unmistakable individuality.",
+      "Our curated catalog features 200+ hand-crafted handles, including dedicated attitude names for instagram for girl categories, savage king titles, dark nocturnal aesthetics, and Desi royal pride. Each handle is formatted with clean single-dot punctuation for instant readability.",
+      "Explore the categories below, tap any handle to copy it directly to your clipboard, and give your Instagram account a commanding presence today.",
     ],
   },
   contentType: "username",

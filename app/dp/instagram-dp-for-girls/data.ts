@@ -3,95 +3,128 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Instagram DP for Girls – 100+ Cute & Aesthetic [HD]",
+    title: "150+ Girls DP for Instagram (2026) – Cute, Hidden Face & Aesthetic HD Photos",
     description:
-      "Download 100+ best Instagram DP for girls in HD. Cute girl DP, hidden face aesthetic, simple profile pictures & golden glow portraits.",
+      "Download 150+ best girls DP for Instagram in full HD. Cute girl profile pictures, hidden face aesthetics, golden glow portraits & stylish girls dp for instagram.",
     keywords: [
-      "instagram dp for girls",
       "girls dp for instagram",
+      "instagram dp for girls",
       "best dp for instagram for girls",
       "girl dp for instagram",
       "instagram dp for girls hidden face",
       "cute girl pic for dp instagram",
-      "trending instagram dp for girls",
+      "trending girls dp for instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
   },
   hero: {
-    badge: "100+ HD Girls Avatars · Updated 2026",
-    titlePrimary: "Instagram DP for Girls",
-    titleSecondary: "(Cute & Aesthetic Avatars)",
+    badge: "150+ HD Girls Avatars · Updated 2026",
+    titlePrimary: "Girls DP for Instagram",
+    titleSecondary: "(Cute, Hidden Face & Aesthetic)",
     subheading:
-      "Find the best profile pictures for girls — cute, hidden face, aesthetic, golden glow, and stylish portraits. Free HD download without watermarks.",
+      "Find the most stylish and popular girls dp for instagram. Download 150+ cute girl avatars, hidden face aesthetics, golden hour portraits, and stylish profile pictures in full 1080p HD.",
     stats: [
-      { value: "100+", label: "Girls DPs" },
-      { value: "HD", label: "Resolution" },
+      { value: "150+", label: "Girls DPs" },
+      { value: "1080p", label: "Ultra Crisp HD" },
       { value: "100%", label: "Free Download" },
       { value: "0", label: "Watermarks" },
     ],
   },
   categories: [
     { id: "all", label: "All Girls DPs", count: INSTA_DP_FOR_GIRLS.length },
-    { id: "golden", label: "Golden Hour & Sunset" },
-    { id: "bloom", label: "Floral & Garden" },
-    { id: "minimal", label: "Minimal & Chic" },
-    { id: "glam", label: "Glam & Attitude" },
+    { id: "golden", label: "Golden Hour & Sunset Glow" },
+    { id: "hidden", label: "Hidden Face & Mystery" },
+    { id: "bloom", label: "Floral Bloom & Garden" },
+    { id: "minimal", label: "Minimal & Chic Aesthetic" },
+    { id: "glam", label: "Pink Glam & Baddie Attitude" },
   ],
   images: INSTA_DP_FOR_GIRLS.map((item, index) => ({
     id: `girl-dp-${index + 1}`,
     url: item.url,
     label: item.label,
-    alt: `Instagram DP for Girls — ${item.label} HD profile picture`,
-    keyword: item.keyword,
+    alt: `${item.label} — trending girls DP for Instagram HD profile picture`,
+    keyword: item.keyword || "Girls DP for Instagram HD profile picture",
     category: [
       item.label.toLowerCase().includes("golden") || item.label.toLowerCase().includes("sunset")
         ? "golden"
         : "",
-      item.label.toLowerCase().includes("bloom") || item.label.toLowerCase().includes("flower")
+      item.label.toLowerCase().includes("silhouette") ||
+      item.label.toLowerCase().includes("minimal") ||
+      item.label.toLowerCase().includes("shadow")
+        ? "hidden"
+        : "",
+      item.label.toLowerCase().includes("bloom") ||
+      item.label.toLowerCase().includes("flower") ||
+      item.label.toLowerCase().includes("lavender")
         ? "bloom"
         : "",
-      item.label.toLowerCase().includes("minimal") || item.label.toLowerCase().includes("chic")
+      item.label.toLowerCase().includes("minimal") ||
+      item.label.toLowerCase().includes("chic") ||
+      item.label.toLowerCase().includes("muse")
         ? "minimal"
         : "",
-      item.label.toLowerCase().includes("glam") || item.label.toLowerCase().includes("pink")
+      item.label.toLowerCase().includes("glam") ||
+      item.label.toLowerCase().includes("pink") ||
+      item.label.toLowerCase().includes("queen") ||
+      item.label.toLowerCase().includes("street")
         ? "glam"
         : "",
     ].filter(Boolean),
     isNew: index < 4,
-    isTrending: index === 0 || index === 2,
+    isTrending: index === 0 || index === 2 || index === 4,
   })),
   tips: [
     {
       icon: "👑",
-      title: "Hidden Face Allure",
-      text: "Hidden face and silhouette photos create an aesthetic mystery while protecting personal privacy on public profiles.",
+      title: "Why Hidden Face DPs Create Instant Mystery",
+      text: "Choosing a hidden face girls dp for instagram conveys artistic intrigue and feminine elegance while keeping your personal identity private on public feeds.",
     },
     {
       icon: "🌸",
-      title: "Floral & Soft Tones",
-      text: "Soft pinks, cherry blossoms, and natural botanicals complement aesthetic and lifestyle feeds.",
+      title: "Harmonize Floral Tones with Your Feed",
+      text: "Soft cherry blossoms, lavender fields, and pastel roses create an effortlessly dreamy girls dp for instagram that aligns with lifestyle and fashion aesthetics.",
+    },
+    {
+      icon: "✨",
+      title: "Golden Hour Glow for Radiance",
+      text: "Warm backlight during golden hour makes every girls dp for instagram pop in small circular story rings and comment feeds without harsh artificial filters.",
     },
     {
       icon: "📱",
-      title: "Preview with Avatar Simulator",
-      text: "Click any image on BiosStyle to simulate how it crops inside the Instagram circular profile frame.",
+      title: "Preview with Avatar Mockup Simulator",
+      text: "Always test how your chosen girls dp for instagram crops into a circle using our live simulator before uploading to your Instagram settings.",
     },
   ],
   faqs: [
     {
-      question: "What is the best DP for Instagram for girls?",
+      question: "Where can I download the best girls DP for Instagram in 2026?",
       answer:
-        "Trending DPs for girls in 2026 include golden-hour silhouettes, hidden-face aesthetic portraits, minimal soft-focus shots, and pastel floral backgrounds.",
+        "You can download 150+ best girls dp for instagram directly from BiosStyle in high-definition (1080p WebP format) across aesthetic, cute, hidden face, and golden glow themes.",
     },
     {
-      question: "Are hidden face DPs popular for girls on Instagram?",
+      question: "What are the most popular styles of girls DP for Instagram?",
       answer:
-        "Yes! Hidden face DPs add aesthetic charm, mystery, and elegance while ensuring privacy.",
+        "Trending styles of girls dp for instagram include golden hour sunlight portraits, aesthetic hidden face silhouettes, pastel floral garden shots, and high-fashion urban baddie aesthetics.",
     },
     {
-      question: "Can I use these girl DPs for WhatsApp too?",
+      question: "Are hidden face girls DP for Instagram good for privacy?",
       answer:
-        "Yes, all images in our gallery are square-cropped and high-resolution, making them ideal for both Instagram and WhatsApp.",
+        "Yes! A hidden face girls dp for instagram gives your account a stylish, moody persona while completely protecting your personal facial privacy from public scraping and unwanted DMs.",
+    },
+    {
+      question: "Can I use these girls DPs on WhatsApp, TikTok, and Discord?",
+      answer:
+        "Yes! Every girls dp for instagram on our site is formatted in high-resolution 1:1 square ratio, making it perfectly compatible with WhatsApp, TikTok, Discord, and Telegram avatars.",
+    },
+    {
+      question: "How do I update my profile picture to a new girls DP for Instagram?",
+      answer:
+        "Download your favorite girls dp for instagram, open Instagram, go to 'Edit Profile', tap 'Change profile photo', and center the image inside the circular crop preview.",
+    },
+    {
+      question: "What is the difference between this page and the Best DP for Girls collection?",
+      answer:
+        "Our main girls dp for instagram page features the complete versatile catalog, while our dedicated 'Best DP for Instagram for Girls' subpage highlights curated top-ranked editorial portraits.",
     },
   ],
   relatedPages: [
@@ -99,7 +132,7 @@ export const pageData: DPGalleryPageData = {
       href: "/dp/best-dp-for-instagram-for-girls",
       title: "Best DP for Girls",
       emoji: "🌟",
-      description: "Top curated girl avatars",
+      description: "Curated top-ranked girls avatars",
     },
     {
       href: "/dp/aesthetic-dp-for-instagram",
@@ -108,10 +141,16 @@ export const pageData: DPGalleryPageData = {
       description: "Pastel & minimal profile pictures",
     },
     {
+      href: "/dp/instagram-cute-dp",
+      title: "Cute Instagram DP",
+      emoji: "🧸",
+      description: "Bubbly & sweet cute avatars",
+    },
+    {
       href: "/bios/instagram-bio-for-girls",
       title: "Instagram Bio for Girls",
       emoji: "🌸",
-      description: "Matching bios for girls",
+      description: "Matching bio quotes for girls",
     },
     {
       href: "/usernames/instagram-username-for-girls",
@@ -121,10 +160,11 @@ export const pageData: DPGalleryPageData = {
     },
   ],
   seoIntro: {
-    title: "The Ultimate Collection of Instagram DPs for Girls",
+    title: "How to Choose the Best Girls DP for Instagram in 2026",
     paragraphs: [
-      "Whether you're looking for an aesthetic portrait, a hidden face silhouette, or a sweet floral avatar, our Instagram DP collection gives you high-definition, royalty-free options.",
-      "Explore 100+ Instagram DPs for girls across Golden Glow, Bloom Beauty, Urban Trendsetter, and Minimal Chic themes. Tap any image to test in our live Instagram Profile Simulator.",
+      "Your Instagram profile picture is the core visual identifier of your digital brand. Finding the perfect girls dp for instagram sets the exact aesthetic vibe for your profile before anyone scrolls your posts or views your reels.",
+      "Our curated collection features 150+ hand-selected girls dp for instagram ideas spanning golden hour glow, hidden face mystery, blooming florals, luxury chic, and playful pastel smiles. Each photo is cropped and enhanced for ultra-crisp display in circular mobile story rings.",
+      "Explore our categories below, test your favorites in our interactive profile mockup simulator, and download your preferred girls dp for instagram in full 1080p HD for free.",
     ],
   },
   accentColor: "pink",
