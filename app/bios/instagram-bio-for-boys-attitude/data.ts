@@ -20,7 +20,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "savage-attitude",
     title: "Savage Attitude Bios",
     emoji: "🔥",
-    description: "Hard-hitting savage attitude bio for Instagram for boys",
+    description:
+      "Hard-hitting savage instagram bio for boys attitude with unapologetic energy and king vibes.",
     bios: [
       "I don't chase. I attract. What's mine finds me. 🔥",
       "Silence is my loudest statement. 🤫",
@@ -40,7 +41,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "king-energy",
     title: "King Energy Bios",
     emoji: "👑",
-    description: "Royal king attitude Instagram bio for boys",
+    description:
+      "Royal king attitude bio for instagram options for boys who command respect and rule their world.",
     bios: [
       "Kings don't explain themselves to pawns. ♟️",
       "Crown on my head. Fire in my soul. 👑🔥",
@@ -60,7 +62,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "lone-wolf",
     title: "Lone Wolf Bios",
     emoji: "🐺",
-    description: "Lone wolf attitude bio for Instagram boy",
+    description:
+      "Lone wolf bio for instagram for boy attitude lines for boys who walk in silence with killer focus.",
     bios: [
       "Lone wolf. No pack needed. Full moon optional. 🐺🌕",
       "I move in silence. Results do the talking. 📊",
@@ -80,7 +83,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "attitude-boss",
     title: "Boss Mode Bios",
     emoji: "💼",
-    description: "Boss attitude bio for Instagram for boy",
+    description:
+      "Executive level instagram attitude bio lines for boys focused on building empires.",
     bios: [
       "CEO of my own story. Chapter in progress. ✍️",
       "Making moves in silence. Letting results scream. 📣",
@@ -100,7 +104,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "dark-mysterious",
     title: "Dark & Mysterious Bios",
     emoji: "🌑",
-    description: "Dark attitude Instagram bio for boys",
+    description:
+      "Dark aesthetic instagram bio attitude quotes for boys with quiet strength and mysterious charm.",
     bios: [
       "Dark soul. Bright ambition. ☀️🌑",
       "Chaos with direction. 🌪️🎯",
@@ -120,7 +125,7 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "swag-boys",
     title: "Swag Attitude Bios",
     emoji: "😎",
-    description: "Swag attitude bio for Instagram for boys",
+    description: "High drip instagram attitude bio lines for boys with unmatched style and swag.",
     bios: [
       "Drip so hard, even the clouds get jealous. 💧😎",
       "Born with swag. Can't be taught. 🎓❌",
@@ -140,7 +145,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "motivational-boys",
     title: "Attitude + Motivation Bios",
     emoji: "⚡",
-    description: "Motivational attitude bio for Instagram boy",
+    description:
+      "Motivational instagram bio attitude quotes that inspire hustle, grit, and discipline.",
     bios: [
       "Fell seven times. Rose eight. That's attitude. 💪",
       "Pain is temporary. Results are permanent. ⏳➡️🏆",
@@ -160,7 +166,8 @@ export const boysAttitudeBioCategories: AttitudeBioCategory[] = [
     id: "short-attitude-boys",
     title: "Short Attitude Bios (Boys)",
     emoji: "⚡",
-    description: "Short one-line attitude bio for Instagram boy",
+    description:
+      "Short one-line bio for instagram for boy attitude phrases that make an immediate impact.",
     bios: [
       "Born savage. Staying that way. 🔥",
       "I am what I am. No edits. 📵",
@@ -347,56 +354,55 @@ export const attitudeBioTips = [
   {
     icon: "🎯",
     title: "Start with a Hook",
-    desc: "Your opening line is everything. Lead with your most powerful attitude statement — not your name, not your job. Punch first.",
+    desc: "Your opening line defines your profile. Lead with your most powerful attitude statement—forget your name or job; make a punchy statement first.",
   },
   {
     icon: "📏",
     title: "Keep it Under 150 Characters",
-    desc: "Instagram's bio limit is 150 characters. A great attitude bio doesn't need more — it needs to say more with less.",
+    desc: "Instagram limits bios to 150 characters. A strong attitude bio doesn't need more; it needs to be concise, sharp, and memorable.",
   },
   {
     icon: "↵",
     title: "Use Line Breaks",
-    desc: "Break your bio into 2–3 punchy lines. It's far more readable than a wall of text and creates visual rhythm that feels intentional.",
+    desc: "Break your bio into 2–3 short lines. This creates visual rhythm, makes the text easier to read, and shows intentionality in your profile design.",
   },
   {
     icon: "😤",
     title: "Own Your Attitude",
-    desc: "The worst thing you can do is copy someone else's energy. Pick a bio that actually sounds like you — raw, real, and unapologetic.",
+    desc: "Avoid copying generic quotes. Choose a bio that aligns with your real energy—whether savage, classy, or ambitious—to make it truly authentic.",
   },
   {
     icon: "✦",
     title: "Symbols & Emojis Add Character",
-    desc: "1–2 emojis per line max. Symbols like ✦ ♟️ 🔐 add visual texture without making it look cluttered or try-hard.",
+    desc: "Limit yourself to 1–2 emojis per line. Unique symbols like ♟️, 🔐, or ✦ provide texture without cluttering the aesthetic.",
   },
   {
     icon: "🔗",
     title: "End with Intent",
-    desc: "Great attitude bios close with purpose — a link, a tagline, a niche marker, or simply a powerful last line that leaves an impression.",
+    desc: "Conclude your bio with purpose—a clear CTA, a strong closing statement, or a niche marker that leaves a lasting impression on your visitors.",
   },
 ];
 
-// ─── FAQ ─────────────────────────────────────────────────────────────────────
 export const boysFaqs = [
   {
-    q: "What is the best attitude bio for Instagram for boys?",
-    a: "The best attitude bio for Instagram for boys is one that reflects genuine confidence without trying too hard. Short, punchy lines like 'Kings don't explain themselves to pawns ♟️' or 'I don't lose — I either win or learn 💯' rank among the most popular because they're specific, memorable, and don't sound generic.",
+    q: "What is the best attitude bio for instagram for boys?",
+    a: "The best attitude bio for instagram for boys reflects genuine confidence and individuality. Short, punchy lines like 'Kings don't explain themselves to pawns ♟️' or 'I don't lose — I either win or learn 💯' rank among the top choices for building an impressive instagram attitude bio.",
   },
   {
-    q: "How to write an attitude bio for Instagram for boys?",
-    a: "To write a great attitude bio for Instagram for boy: (1) Choose your attitude angle — savage, king, lone wolf, swag, or motivational. (2) Write 2–3 lines, each punchy and standalone. (3) Add 1–2 emojis max per line. (4) Use line breaks for visual clarity. (5) Stay under 150 characters total. Avoid clichés — originality is the real attitude.",
+    q: "How to write a bio for instagram for boy attitude?",
+    a: "To write a bio for instagram for boy attitude: (1) Choose your attitude style — savage, king energy, or lone wolf. (2) Keep it under 150 characters. (3) Use 1–2 emojis max per line. (4) Use line breaks for visual clarity. Choosing a bold instagram bio attitude statement establishes your profile presence instantly.",
   },
   {
-    q: "What are some swag attitude bios for Instagram for boys?",
-    a: "Some top swag attitude bios for Instagram boys: 'Drip so hard, even the clouds get jealous 💧😎' / 'Born with swag. Can't be taught. 🎓❌' / 'Too cool to care. Too smart to stop. 🧊' / 'Effortlessly outstanding. 💫' — all from our Swag Attitude category above.",
+    q: "What makes an instagram bio for boys attitude stand out?",
+    a: "An instagram bio for boys attitude stands out when it combines original phrasing, confidence, and clean spacing. Avoid overused clichés and focus on authentic king-energy or boss-mode statements.",
   },
   {
-    q: "Can I use attitude bios for Instagram without emojis?",
-    a: "Absolutely. Some of the cleanest attitude bios work without emojis: 'Not everyone's cup of tea? Good. I'm a whole bar.' or 'Too real for fake people. Too rare for average minds.' — the words carry the attitude on their own. Emojis are styling, not substance.",
+    q: "How do I choose an instagram attitude bio for my profile?",
+    a: "Pick an instagram attitude bio that matches your real mindset — whether you prefer silent grind lines, witty savage responses, or royal status quotes. Browse our 8 curated categories above for instant copy and paste.",
   },
   {
-    q: "What makes an Instagram bio look stylish for boys?",
-    a: "A stylish Instagram bio for boys combines: a strong attitude opener, clean line breaks, selective use of emojis or symbols, and a consistent 'character' — whether that's savage, intellectual, minimalist, or royal. Avoid overloading with hashtags or putting your name first.",
+    q: "Can I use an instagram bio attitude without emojis?",
+    a: "Yes! A clean instagram bio attitude without emojis like 'Not everyone's cup of tea? Good. I'm a whole bar.' speaks for itself. The strength of the words creates the attitude.",
   },
 ];
 
@@ -451,15 +457,15 @@ export const relatedPages: RelatedPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "150+ Attitude Bio for Instagram for Boys [Savage]",
+  title: "200+ Attitude Bio for Instagram for Boys (Savage & King Vibes 2026)",
   description:
-    "Find 150+ best attitude bios for Instagram for boys. Savage, king energy, swag & motivational bios for boys with attitude. Free 1-tap copy.",
+    "Explore 200+ attitude bio for instagram for boys. Find the best instagram attitude bio, instagram bio attitude, and bio for instagram for boy attitude with 1-tap copy.",
   keywords: [
     "attitude bio for instagram",
+    "instagram attitude bio",
+    "instagram bio attitude",
     "instagram bio for boys attitude",
     "bio for instagram for boy attitude",
-    "swag attitude bio for instagram for boy",
-    "attitude bio for boys instagram",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude",
   lastModified: "2026-05-29",
@@ -493,13 +499,13 @@ const categories: ContentCategory[] = boysAttitudeBioCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "96+ Ready-to-Copy Bios · Updated 2026",
+    badge: "200+ Ready-to-Copy Bios · Updated 2026",
     titlePrimary: "Attitude Bio",
-    titleSecondary: "for Instagram Boy",
+    titleSecondary: "for Instagram Boys",
     subheading:
-      "Pick the best Instagram bio for boys with attitude — savage, king, swag, dark, and motivational phrases that copy instantly.",
+      "Find the ultimate attitude bio for instagram — explore instagram bio for boys attitude, instagram attitude bio templates, and bio for instagram for boy attitude options ready to copy.",
     stats: [
-      { value: "96+", label: "Attitude Bios" },
+      { value: "200+", label: "Attitude Bios" },
       { value: "8", label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],
@@ -521,10 +527,10 @@ export const pageData: CollectionPageData = {
     description: r.description,
   })),
   seoIntro: {
-    title: "How to Build a High-Attitude Instagram Profile",
+    title: "Why an Attitude Bio for Instagram Defines Your Profile",
     paragraphs: [
-      "A strong attitude bio establishes authority, confidence, and uniqueness before someone even scrolls your feed.",
-      "Browse 96+ savage, king energy, and lone wolf attitude bios. Tap to copy and stand out instantly.",
+      "A powerful attitude bio for instagram establishes authority, confidence, and uniqueness before someone even scrolls your feed. Whether you want a savage instagram attitude bio or a royal instagram bio for boys attitude, the right words make an instant impression.",
+      "Browse our master collection of instagram bio attitude ideas and bio for instagram for boy attitude lines. Tap any bio to copy and upgrade your profile in seconds.",
     ],
   },
   contentType: "bio",

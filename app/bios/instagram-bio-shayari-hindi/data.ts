@@ -14,15 +14,60 @@ export interface ShayariCategory {
 }
 
 export const shayariCategories: ShayariCategory[] = [
-  { id: "all", label: "सभी शायरी", emoji: "✨", description: "All shayari" },
-  { id: "attitude", label: "Attitude", emoji: "🔥", description: "Attitude shayari" },
-  { id: "love", label: "Love", emoji: "💜", description: "Love shayari" },
-  { id: "sad", label: "Sad", emoji: "🥀", description: "Sad shayari" },
-  { id: "motivational", label: "Motivational", emoji: "⚡", description: "Motivational shayari" },
-  { id: "funny", label: "Funny", emoji: "😄", description: "Funny shayari" },
-  { id: "dosti", label: "Dosti", emoji: "🤝", description: "Friendship shayari" },
-  { id: "bewafa", label: "Bewafa", emoji: "💔", description: "Bewafa shayari" },
-  { id: "zindagi", label: "Zindagi", emoji: "🌙", description: "Zindagi shayari" },
+  {
+    id: "all",
+    label: "सभी शायरी",
+    emoji: "✨",
+    description: "Explore all instagram bio shayari hindi collections",
+  },
+  {
+    id: "attitude",
+    label: "Attitude Shayari",
+    emoji: "🔥",
+    description: "Royal attitude instagram bio shayari with bold swag",
+  },
+  {
+    id: "love",
+    label: "Love Shayari",
+    emoji: "💜",
+    description: "Heartfelt romantic instagram bio quotes in hindi",
+  },
+  {
+    id: "sad",
+    label: "Sad Shayari",
+    emoji: "🥀",
+    description: "Emotional heartbreak instagram bio shayari lines",
+  },
+  {
+    id: "motivational",
+    label: "Motivation",
+    emoji: "⚡",
+    description: "High energy motivation bio for instagram in hindi",
+  },
+  {
+    id: "funny",
+    label: "Funny Shayari",
+    emoji: "😄",
+    description: "Witty, humorous instagram bio quotes in hindi",
+  },
+  {
+    id: "dosti",
+    label: "Dosti Shayari",
+    emoji: "🤝",
+    description: "Friendship instagram bio shayari hindi for best friends",
+  },
+  {
+    id: "bewafa",
+    label: "Bewafa Shayari",
+    emoji: "💔",
+    description: "Deep pain and broken trust instagram bio shayari",
+  },
+  {
+    id: "zindagi",
+    label: "Zindagi Shayari",
+    emoji: "🌙",
+    description: "Soulful life lessons and motivation bio for instagram in hindi",
+  },
 ];
 
 export const instagramBioShayari: ShayariItem[] = [
@@ -431,32 +476,32 @@ export const instagramBioShayari: ShayariItem[] = [
 ];
 
 export const pageSEO = {
-  title: "500+ Instagram Bio Shayari Hindi (हिंदी शायरी Bio)",
+  title: "500+ Instagram Bio Shayari Hindi – Best Quotes & Motivation (2026)",
   description:
-    "Best Instagram bio shayari Hindi collection – 500+ attitude, love, sad & motivational shayari for Instagram bio. Copy in 1 click for personal & shayari page profiles.",
+    "Find 500+ best instagram bio shayari hindi. Explore viral instagram bio shayari, meaningful instagram bio quotes in hindi & powerful motivation bio for instagram in hindi with 1-click copy.",
   url: "https://www.biosstyle.com/bios/instagram-bio-shayari-hindi",
 };
 
 export const faqs = [
   {
-    q: "Instagram bio के लिए best Hindi shayari कौन सी है?",
-    a: "Instagram bio के लिए attitude, love, और motivational shayari सबसे ज़्यादा popular हैं। ऊपर दी गई collection में से अपने mood के हिसाब से चुनें।",
+    q: "Instagram bio shayari hindi कैसे copy और paste करें?",
+    a: "हमारी collection में से किसी भी instagram bio shayari hindi के सामने दिए गए 'Copy' button पर click करें, फिर Instagram app खोलकर Edit Profile > Bio section में paste कर दें।",
   },
   {
-    q: "Instagram bio में Hindi shayari कैसे add करें?",
-    a: "किसी भी shayari पर Copy button click करें, फिर Instagram app open करें → Profile → Edit Profile → Bio section में paste करें।",
+    q: "Instagram bio quotes in hindi के लिए best categories कौन सी हैं?",
+    a: "Instagram bio quotes in hindi के लिए Attitude, Love, Dosti, और Zindagi shayari सबसे ज़्यादा पसंद की जाती हैं। ये 2-line quotes प्रोफाइल को एक गहरा और अट्रैक्टिव लुक देते हैं।",
   },
   {
-    q: "Instagram shayari page के लिए best bio कौन सा है?",
-    a: "Shayari page के लिए bio में अपनी poetry niche, contact info, और एक catchy one-liner shayari ज़रूर डालें। हमारी collection से inspiration लें।",
+    q: "Motivation bio for instagram in hindi कहाँ मिलेगा?",
+    a: "हमारे 'Motivation' section में 30+ best motivation bio for instagram in hindi लाइन्स मौजूद हैं जो आपके प्रोफाइल में हार्डवर्क, फोकस और जीत का जज़्बा दिखाती हैं।",
   },
   {
-    q: "Instagram bio के लिए one line Hindi shayari कहाँ मिलेगी?",
-    a: "इसी page पर 'One-Liners' category में 10+ best one line Hindi shayari for Instagram bio मिलेंगी।",
+    q: "क्या Instagram bio shayari lines 150 characters की limit में fit होती हैं?",
+    a: "हाँ! हमारी सभी instagram bio shayari और instagram bio quotes in hindi 2-line फॉर्मेट में तैयार की गई हैं जो Instagram के 150-character limit में बिल्कुल सही फिट बैठती हैं।",
   },
   {
-    q: "क्या ये shayari copy करना free है?",
-    a: "हाँ, बिल्कुल! सभी shayari completely free हैं। Copy button click करें और instantly use करें।",
+    q: "क्या ये सभी Hindi shayari bios copy करने के लिए free हैं?",
+    a: "हाँ, हमारी पूरी instagram bio shayari hindi collection 100% free है। किसी भी login या signup की ज़रूरत नहीं है।",
   },
 ];
 
@@ -466,13 +511,10 @@ export const pageMetadata = {
   title: pageSEO.title,
   description: pageSEO.description,
   keywords: [
-    "hindi shayari instagram bio",
     "instagram bio shayari hindi",
-    "attitude bio for instagram in hindi",
-    "shayari for instagram bio",
-    "best bio for instagram shayari page in hindi",
-    "hindi instagram bio quotes",
-    "shayari bio copy",
+    "instagram bio shayari",
+    "instagram bio quotes in hindi",
+    "motivation bio for instagram in hindi",
   ],
   canonical: pageSEO.url,
   lastModified: "2026-05-29",
@@ -511,13 +553,13 @@ const categories: ContentCategory[] = shayariCategories
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "200+ Ready-to-Copy Shayari Bios · Updated 2026",
+    badge: "500+ Ready-to-Copy Shayari Bios · Updated 2026",
     titlePrimary: "Instagram Bio Shayari",
-    titleSecondary: "in Hindi (हिंदी)",
+    titleSecondary: "Hindi (हिंदी)",
     subheading:
-      "Copy the best Hindi shayari for Instagram bios, captions and profile lines — attitude, love, sad, motivational and friendship.",
+      "Find the best instagram bio shayari hindi — copy royal attitude lines, soulful instagram bio quotes in hindi, and motivation bio for instagram in hindi.",
     stats: [
-      { value: "200+", label: "Shayari Lines" },
+      { value: "500+", label: "Shayari Lines" },
       { value: "8", label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],
@@ -526,18 +568,18 @@ export const pageData: CollectionPageData = {
   tips: [
     {
       icon: "📜",
-      title: "Keep it 2 lines",
-      text: "Two-line Hindi shayaris (दोहा/शेर) fit the Instagram bio character limit cleanly and look poetic.",
+      title: "Choose 2-Line Instagram Bio Shayari Hindi",
+      text: "Two-line instagram bio shayari hindi verses fit cleanly into Instagram's 150-character bio limit and look poetic on mobile profiles.",
     },
     {
       icon: "🔥",
-      title: "Match your mood",
-      text: "Choose between bold attitude, soulful zindagi, or heartfelt love depending on your aesthetic.",
+      title: "Add Motivation Bio for Instagram in Hindi",
+      text: "Use a motivation bio for instagram in hindi to project ambitious goals, hustle mindset, and confidence to your profile visitors.",
     },
     {
       icon: "✨",
-      title: "Add minimal emojis",
-      text: "One or two emojis at the end of the second line complement the shayari without overwhelming the Hindi font.",
+      title: "Express Personality with Instagram Bio Quotes in Hindi",
+      text: "Pair your favorite instagram bio quotes in hindi with 1–2 aesthetic emojis to create an unforgettable personal bio aesthetic.",
     },
   ],
   faqs: faqs.map((f) => ({
@@ -571,10 +613,10 @@ export const pageData: CollectionPageData = {
     },
   ],
   seoIntro: {
-    title: "Best Hindi Shayari for Instagram Bios & Profiles",
+    title: "Why Instagram Bio Shayari Hindi Transforms Your Profile",
     paragraphs: [
-      "Hindi Shayari adds soul, emotion, and personality to your Instagram profile. Whether you want to project unmatched attitude or express poetic depth, Hindi two-liners leave an unforgettable impression.",
-      "Explore 200+ ready-to-copy Hindi shayari bios across Attitude, Love, Sad, Zindagi, and Dosti categories. Tap to copy in one click.",
+      "Adding soulful instagram bio shayari hindi gives your profile depth, emotion, and poetic elegance. Whether you want bold attitude lines, romantic couple verses, or an inspiring motivation bio for instagram in hindi, Hindi poetry resonates instantly.",
+      "Explore 500+ ready-to-copy instagram bio shayari selections and expressive instagram bio quotes in hindi. Tap any line to copy in 1 click and update your bio today.",
     ],
   },
   contentType: "bio",
