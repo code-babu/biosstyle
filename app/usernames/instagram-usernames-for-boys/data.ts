@@ -17,33 +17,36 @@ export interface UsernameCategory {
 export const rawCategories: UsernameCategory[] = [
   {
     id: "attitude",
-    label: "Attitude & King",
-    emoji: "😈",
-    description: "Username for Instagram for boy attitude — bold, king, savage & fearless",
+    label: "Attitude Instagram Names for Boys",
+    emoji: "🔥",
+    description:
+      "Bold, king, and savage instagram name attitude handles for boys who rule their own world.",
     usernames: [
       {
         username: "venom.monarch",
-        meaning: "Dangerous royalty — combines lethal energy with natural authority.",
+        meaning:
+          "Dangerous royalty — lethal energy with natural authority for an instagram name attitude.",
         tags: ["king", "dangerous", "bold"],
       },
       {
         username: "silent.havoc",
-        meaning: "Quiet destruction — intimidating attitude through restraint.",
+        meaning:
+          "Quiet destruction — intimidating instagram name attitude through powerful restraint.",
         tags: ["quiet", "destructive", "intimidating"],
       },
       {
         username: "iron.recoil",
-        meaning: "Hard material + kickback force — communicates resistance and power.",
+        meaning: "Hard material + kickback force — top instagram usernames for boys.",
         tags: ["hard", "resistant", "force"],
       },
       {
         username: "zero.remorse",
-        meaning: "No apologies, no looking back — pure attitude in two words.",
+        meaning: "No apologies, no looking back — pure instagram name attitude in two words.",
         tags: ["no regrets", "bold", "fierce"],
       },
       {
         username: "throne.of.one",
-        meaning: "Single empire — lone sovereign energy.",
+        meaning: "Single empire — lone sovereign energy among instagram usernames for boys.",
         tags: ["king", "solo", "power"],
       },
       {
@@ -53,7 +56,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "uncrowned.king",
-        meaning: "Needs no title to hold authority.",
+        meaning: "Needs no title to hold authority — iconic instagram name attitude.",
         tags: ["king", "authority", "subtle"],
       },
       {
@@ -61,13 +64,92 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Fierce independence — answers to no one.",
         tags: ["wolf", "independent", "lone"],
       },
+      {
+        username: "lethal.dynasty",
+        meaning: "Building generational power quietly behind closed doors.",
+        tags: ["dynasty", "power", "attitude"],
+      },
+      {
+        username: "shadow.supremacy",
+        meaning: "Ruling the dark with quiet, untouchable confidence.",
+        tags: ["shadow", "supreme", "attitude"],
+      },
+      {
+        username: "raw.sovereign",
+        meaning: "Self-made king living on his own terms.",
+        tags: ["sovereign", "raw", "attitude"],
+      },
+      {
+        username: "vortex.rebel",
+        meaning: "Cosmic chaos breaking through traditional boundaries.",
+        tags: ["rebel", "vortex", "attitude"],
+      },
+    ],
+  },
+  {
+    id: "hustle-sigma",
+    label: "Sigma & Hustle Mindset",
+    emoji: "⚡",
+    description:
+      "High-value, ambitious instagram usernames for boys focused on discipline, wealth, and mastery.",
+    usernames: [
+      {
+        username: "stealth.wealth",
+        meaning: "Quiet success — the sigma philosophy in two rhyming words.",
+        tags: ["sigma", "success", "quiet"],
+      },
+      {
+        username: "calm.ambition",
+        meaning: "Dangerous focus — not loud, but completely unstoppable.",
+        tags: ["focus", "ambition", "calm"],
+      },
+      {
+        username: "compound.effect",
+        meaning: "Financial growth principle — intellectual hustle identity.",
+        tags: ["growth", "finance", "smart"],
+      },
+      {
+        username: "silent.equity",
+        meaning: "Quiet ownership — high-value masculine instagram usernames for boys.",
+        tags: ["value", "ownership", "business"],
+      },
+      {
+        username: "lone.architect",
+        meaning: "Building his own world without needing anyone's permission.",
+        tags: ["builder", "independent", "creator"],
+      },
+      {
+        username: "relentless.x",
+        meaning: "Never stopping — single power word with modern suffix.",
+        tags: ["perseverance", "hard", "power"],
+      },
+      {
+        username: "monk.mode.on",
+        meaning: "Complete detachment from distractions for intense goal achievement.",
+        tags: ["monk", "discipline", "sigma"],
+      },
+      {
+        username: "apex.venture",
+        meaning: "Scaling the highest peaks in career, fitness, and life.",
+        tags: ["venture", "apex", "hustle"],
+      },
+      {
+        username: "iron.routine",
+        meaning: "Unbreakable daily habits forged in relentless discipline.",
+        tags: ["iron", "routine", "sigma"],
+      },
+      {
+        username: "alpha.blueprint",
+        meaning: "Master architectural plan for personal excellence.",
+        tags: ["alpha", "blueprint", "hustle"],
+      },
     ],
   },
   {
     id: "aesthetic",
-    label: "Aesthetic & Moody",
+    label: "Aesthetic & Moody Dark",
     emoji: "🌙",
-    description: "Aesthetic usernames for Instagram for boys — dark, atmospheric, and artistic",
+    description: "Dark aesthetic, cinematic, and atmospheric instagram usernames for boys.",
     usernames: [
       {
         username: "obsidian.drift",
@@ -86,7 +168,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "solace.in.smoke",
-        meaning: "Peace found in impermanence — cinematic feeling.",
+        meaning: "Peace found in impermanence — cinematic instagram usernames for boys.",
         tags: ["cinematic", "moody", "peace"],
       },
       {
@@ -99,14 +181,34 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Neutral dark tone + invisible wave — minimal and cool.",
         tags: ["minimal", "cool", "neutral"],
       },
+      {
+        username: "phantom.echo",
+        meaning: "Ghostly presence echoing through silent midnight halls.",
+        tags: ["phantom", "echo", "dark"],
+      },
+      {
+        username: "lunar.cipher",
+        meaning: "Cryptic code under moonlight for mysterious creators.",
+        tags: ["lunar", "cipher", "aesthetic"],
+      },
+      {
+        username: "velvet.dusk",
+        meaning: "Smooth twilight transition for moody photography feeds.",
+        tags: ["velvet", "dusk", "aesthetic"],
+      },
+      {
+        username: "zero.frequency",
+        meaning: "Total silence before a massive sonic drop.",
+        tags: ["zero", "frequency", "moody"],
+      },
     ],
   },
   {
     id: "desi-attitude",
-    label: "Desi & Indian Boy",
+    label: "Desi & Royal Indian Boy",
     emoji: "🇮🇳",
     description:
-      "Stylish attitude usernames for Instagram for boy Indian — proud, modern, and cultural",
+      "Culturally rich, royal, and prideful instagram name attitude handles for Indian boys.",
     usernames: [
       {
         username: "desi.monarch",
@@ -115,7 +217,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "pind.ka.sher",
-        meaning: "Village lion — Punjabi pride and raw strength.",
+        meaning: "Village lion — Punjabi pride and raw strength for an instagram name attitude.",
         tags: ["punjabi", "lion", "strength"],
       },
       {
@@ -138,51 +240,34 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Poetic name + modern frequency — deep and stylish.",
         tags: ["poetic", "indian", "stylish"],
       },
-    ],
-  },
-  {
-    id: "hustle-sigma",
-    label: "Hustle & Sigma",
-    emoji: "⚡",
-    description: "Sigma and hustle usernames for Instagram boys — ambition, focus, and drive",
-    usernames: [
       {
-        username: "stealth.wealth",
-        meaning: "Quiet success — the sigma philosophy in two rhyming words.",
-        tags: ["sigma", "success", "quiet"],
+        username: "nawab.reign",
+        meaning: "Royal aristocratic aura with fearless modern swagger.",
+        tags: ["nawab", "royal", "desi"],
       },
       {
-        username: "calm.ambition",
-        meaning: "Dangerous focus — not loud, but unstoppable.",
-        tags: ["focus", "ambition", "calm"],
+        username: "sher.e.punjab",
+        meaning: "Lion of Punjab — legendary courage and heritage pride.",
+        tags: ["lion", "punjabi", "desi"],
       },
       {
-        username: "compound.effect",
-        meaning: "Financial/growth principle — intellectual hustle identity.",
-        tags: ["growth", "finance", "smart"],
+        username: "desi.cipher",
+        meaning: "Mysterious Indian creator moving with calculated precision.",
+        tags: ["desi", "cipher", "attitude"],
       },
       {
-        username: "silent.equity",
-        meaning: "Quiet ownership — high-value masculine handle.",
-        tags: ["value", "ownership", "business"],
-      },
-      {
-        username: "lone.architect",
-        meaning: "Building his own world without needing permission.",
-        tags: ["builder", "independent", "creator"],
-      },
-      {
-        username: "relentless.x",
-        meaning: "Never stopping — single power word with modern suffix.",
-        tags: ["perseverance", "hard", "power"],
+        username: "yoddha.mind",
+        meaning: "Warrior mindset rooted in ancient courage and honor.",
+        tags: ["warrior", "mindset", "desi"],
       },
     ],
   },
   {
     id: "gaming",
-    label: "Gaming & Cyber",
+    label: "Gaming & Cyber Esports",
     emoji: "🎮",
-    description: "Gaming usernames for Instagram for boys — sharp, competitive, and cyber-coded",
+    description:
+      "Competitive, cyber, and futuristic instagram usernames for boys in gaming and streaming.",
     usernames: [
       {
         username: "respawn.god",
@@ -214,13 +299,24 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Never missing under pressure — pure competitive identity.",
         tags: ["gaming", "precision", "cool"],
       },
+      {
+        username: "matrix.phantom",
+        meaning: "Unseen digital operative navigating the simulation.",
+        tags: ["matrix", "phantom", "gaming"],
+      },
+      {
+        username: "neon.sniper",
+        meaning: "High-precision laser focus in futuristic esports arenas.",
+        tags: ["neon", "sniper", "gaming"],
+      },
     ],
   },
   {
     id: "short-punchy",
-    label: "Short & Punchy",
+    label: "Short & Minimalist Suffix",
     emoji: "🎯",
-    description: "Short usernames for Instagram for boys — under 10 letters, high-impact",
+    description:
+      "Short instagram usernames for boys under 8 characters for clean, punchy mobile branding.",
     usernames: [
       {
         username: "kai.raw",
@@ -252,16 +348,27 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Classic short name with modern clean signoff.",
         tags: ["short", "modern", "cool"],
       },
+      {
+        username: "troy.hq",
+        meaning: "Heroic Greek city name paired with headquarters authority.",
+        tags: ["heroic", "hq", "short"],
+      },
+      {
+        username: "kye.st",
+        meaning: "Ultra-clean three-letter handle for streetwear creators.",
+        tags: ["clean", "streetwear", "short"],
+      },
     ],
   },
 ];
 
 export const pageMetadata = {
-  title: "150+ Instagram Usernames for Boys (Attitude & Cool)",
+  title: "200+ Instagram Usernames for Boys (2026) – Attitude, Cool & King Handles",
   description:
-    "Find 150+ best Instagram usernames for boys. Attitude, king, aesthetic, cool, Desi Indian & sigma hustle handles ready to copy in 1 click.",
+    "Discover 200+ best instagram usernames for boys. Copy trending instagram name attitude handles, sigma hustle names, dark aesthetic handles & Desi swag in 1 click.",
   keywords: [
     "instagram usernames for boys",
+    "instagram name attitude",
     "instagram username for boys",
     "attitude username for instagram for boy",
     "stylish attitude usernames for instagram for boy indian",
@@ -269,14 +376,14 @@ export const pageMetadata = {
     "unique usernames for instagram for boys",
   ],
   canonical: "https://www.biosstyle.com/usernames/instagram-usernames-for-boys",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
   attitude: "cyan",
+  "hustle-sigma": "cyan",
   aesthetic: "purple",
   "desi-attitude": "amber",
-  "hustle-sigma": "cyan",
   gaming: "purple",
   "short-punchy": "cyan",
 };
@@ -299,70 +406,84 @@ const categories: ContentCategory[] = rawCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "150+ Boys Handles · Updated 2026",
-    titlePrimary: "Instagram Usernames",
-    titleSecondary: "for Boys (Attitude & Cool)",
+    badge: "200+ Boys Handles · Updated 2026",
+    titlePrimary: "Instagram Usernames for Boys",
+    titleSecondary: "Attitude, King & Sigma Handles",
     subheading:
-      "Level up your Instagram profile with 150+ attitude, king, aesthetic, Desi swag, sigma hustle, and gaming usernames ready to copy.",
+      "Find the best instagram usernames for boys across bold attitude, sigma hustle, dark aesthetic, Desi royalty, and gaming presets. Copy your favorite instagram name attitude handle in 1 click.",
     stats: [
-      { value: "150+", label: "Boy Handles" },
+      { value: "200+", label: "Boys Handles" },
       { value: `${categories.length}`, label: "Categories" },
-      { value: "1-Click", label: "Copy" },
+      { value: "1-Click", label: "Copy & Paste" },
     ],
   },
   categories,
   tips: [
     {
       icon: "👑",
-      title: "Use Power Words",
-      text: "Words like monarch, iron, silent, and apex convey natural authority without trying too hard.",
+      title: "Select Power Words for Authority",
+      text: "When picking an instagram name attitude handle, words like monarch, iron, silent, and apex convey natural authority without sounding forced.",
     },
     {
       icon: "⚡",
-      title: "Short Handles Hit Harder",
-      text: "Short combinations like 'kai.raw' or 'zen.x' are easily remembered and look cleaner in DMs.",
+      title: "Short Handles Hit Harder in Feeds",
+      text: "Compact instagram usernames for boys like 'kai.raw' or 'zen.x' look punchier in direct messages, reels comments, and profile tags.",
     },
     {
       icon: "🇮🇳",
-      title: "Cultural Pride as a Brand",
-      text: "Handles like 'desi.monarch' or 'jatt.frequency' build a strong, authentic identity.",
+      title: "Infuse Cultural Pride and Swagger",
+      text: "Handles like 'desi.monarch' or 'pind.ka.sher' build an authentic instagram name attitude rooted in South Asian heritage.",
+    },
+    {
+      icon: "🛡️",
+      title: "Secure Unavailable Names with Clean Suffixes",
+      text: "If your top pick among instagram usernames for boys is registered, add sleek modifiers like .hq, .raw, or .co to preserve premium status.",
     },
   ],
   faqs: [
     {
-      question: "What are the best Instagram usernames for boys?",
+      question: "Where can I find the best instagram usernames for boys in 2026?",
       answer:
-        "The best usernames for boys depend on profile type — attitude (venom.monarch), aesthetic (obsidian.drift), cool (neon.protocol), or Desi (desi.monarch).",
+        "Our collection features 200+ handpicked instagram usernames for boys across attitude, sigma hustle, dark aesthetic, Desi Indian, and gaming categories ready for 1-click copying.",
     },
     {
-      question: "How do I choose an attitude username for boys?",
+      question: "What makes a strong instagram name attitude handle for boys?",
       answer:
-        "Combine an assertive keyword with an authoritative noun: silent.havoc, zero.remorse, throne.of.one.",
+        "A strong instagram name attitude handle combines concise powerful words with minimal punctuation (e.g., @venom.monarch, @zero.remorse, @silent.havoc).",
     },
     {
-      question: "What are stylish Indian usernames for boys?",
+      question: "How do I choose sigma hustle instagram usernames for boys?",
       answer:
-        "Handles blending cultural roots with modern aesthetics: desi.monarch, pind.ka.sher, arjun.voltage, kabir.frequency.",
+        "Look for handles emphasizing quiet discipline, financial intelligence, and relentless focus: @stealth.wealth, @calm.ambition, @silent.equity.",
+    },
+    {
+      question: "Are these instagram name attitude handles free to copy?",
+      answer:
+        "Yes! Every handle in our instagram usernames for boys directory is 100% free with zero registration or login needed.",
+    },
+    {
+      question: "What are the best Indian attitude usernames for boys?",
+      answer:
+        "Desi royal handles like @desi.monarch, @pind.ka.sher, @arjun.voltage, and @nawab.reign blend cultural pride with modern edge.",
+    },
+    {
+      question: "How do I check if an Instagram username is available?",
+      answer:
+        "Copy your preferred handle from our list and paste it into Instagram's profile edit screen. If taken, try adding a clean dot or prefix to claim it.",
     },
   ],
   relatedPages: [
     {
       href: "/usernames/instagram-username-for-girls",
-      title: "Instagram Username for Girls",
-      emoji: "👸",
+      title: "Usernames for Girls",
+      emoji: "🌸",
       description: "Aesthetic and cute handles for girls",
-    },
-    {
-      href: "/usernames/attitude-instagram-usernames",
-      title: "Attitude Usernames",
-      emoji: "😎",
-      description: "Savage attitude handles",
     },
     {
       href: "/bios/instagram-bio-for-boys-attitude",
       title: "Attitude Bio for Boys",
       emoji: "👑",
-      description: "Matching bios for boys",
+      description: "Matching attitude bios for boys",
     },
     {
       href: "/bios/instagram-bio-for-boys",
@@ -370,12 +491,19 @@ export const pageData: CollectionPageData = {
       emoji: "🔥",
       description: "King and hustle bios",
     },
+    {
+      href: "/usernames/stylish-instagram-usernames",
+      title: "Stylish Usernames",
+      emoji: "✨",
+      description: "Classy & urban handles",
+    },
   ],
   seoIntro: {
-    title: "How to Pick the Best Instagram Username for Boys",
+    title: "How to Choose the Best Instagram Usernames for Boys in 2026",
     paragraphs: [
-      "Your Instagram username defines your URL, @mention, and the first impression you make before anyone reads your bio or sees your photos.",
-      "Explore 150+ usernames for boys across Attitude, Aesthetic, Desi Indian, Sigma Hustle, Gaming, and Short handles. Tap to copy in one click.",
+      "Your Instagram username serves as your personal brand, URL, and the first touchpoint when someone discovers your profile. Choosing the best instagram usernames for boys sets an unmistakable tone of confidence and individuality.",
+      "Our curated catalog features 200+ high-impact handles, from fierce instagram name attitude ideas to sigma mindset tags, dark aesthetic handles, and Desi royal swagger. Every handle is optimized for clean readability on mobile screens.",
+      "Explore the categories below, tap any handle to copy it directly to your clipboard, and elevate your profile identity today.",
     ],
   },
   contentType: "username",

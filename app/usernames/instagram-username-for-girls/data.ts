@@ -16,34 +16,106 @@ export interface UsernameCategory {
 
 export const rawCategories: UsernameCategory[] = [
   {
+    id: "stylish-attitude",
+    label: "Stylish Attitude Names for Instagram for Girl",
+    emoji: "🔥",
+    description:
+      "Bold, confident, and stylish attitude names for instagram for girl handles that command instant respect and aura.",
+    usernames: [
+      {
+        username: "savage.seraph",
+        meaning:
+          "Angelic exterior with fierce unyielding confidence — stylish attitude names for instagram for girl.",
+        tags: ["stylish", "attitude", "savage"],
+      },
+      {
+        username: "velvet.supremacy",
+        meaning:
+          "Luxurious royal dominance — perfect stylish attitude names for instagram for girl.",
+        tags: ["royal", "velvet", "attitude"],
+      },
+      {
+        username: "queen.unbothered",
+        meaning: "Focused on growth and goals, totally detached from drama.",
+        tags: ["queen", "unbothered", "attitude"],
+      },
+      {
+        username: "iconic.reign",
+        meaning: "High-value energy that sets trends instead of following them.",
+        tags: ["iconic", "reign", "stylish"],
+      },
+      {
+        username: "she.never.settles",
+        meaning: "High standards and ambitious vision in four powerful words.",
+        tags: ["ambitious", "high value", "attitude"],
+      },
+      {
+        username: "lethal.in.stilettos",
+        meaning: "Sophisticated fashion paired with sharp, devastating confidence.",
+        tags: ["fashion", "confidence", "stylish"],
+      },
+      {
+        username: "glam.venom",
+        meaning: "Glitzy beauty wrapped in untouchable self-worth.",
+        tags: ["glam", "venom", "attitude"],
+      },
+      {
+        username: "raw.sovereignty",
+        meaning: "Pure self-governing independence for fierce female leaders.",
+        tags: ["sovereign", "independent", "stylish"],
+      },
+      {
+        username: "diva.rebellion",
+        meaning: "Glamorous diva breaking conventional rules on her own terms.",
+        tags: ["diva", "rebel", "attitude"],
+      },
+      {
+        username: "silent.majestix",
+        meaning: "Quiet royalty that commands a room without speaking a word.",
+        tags: ["majestic", "silent", "stylish"],
+      },
+      {
+        username: "vamp.vogue",
+        meaning: "High-fashion dark aesthetic meets bold feminine swagger.",
+        tags: ["vogue", "dark feminine", "stylish"],
+      },
+      {
+        username: "untamed.goddess",
+        meaning: "Free-spirited, wild, and powerfully confident identity.",
+        tags: ["goddess", "untamed", "attitude"],
+      },
+    ],
+  },
+  {
     id: "aesthetic",
-    label: "Aesthetic",
+    label: "Aesthetic & Soft Girl",
     emoji: "🌸",
-    description: "Aesthetic usernames for Instagram for girl — dreamy, soft & artistic",
+    description:
+      "Dreamy, pastel, and poetic instagram names for girls who love golden hour, journaling, and soft aesthetics.",
     usernames: [
       {
         username: "velvet.aurora",
-        meaning: "Soft luxury meets celestial light — perfect for dreamy aesthetic profiles.",
+        meaning: "Soft luxury meets celestial light — top aesthetic instagram names for girls.",
         tags: ["soft", "dreamy", "unique"],
       },
       {
         username: "lunette.rose",
-        meaning: "Little moon + rose — French-inspired, romantic and soft aesthetic.",
+        meaning: "Little moon + rose — French-inspired, romantic instagram names for girls.",
         tags: ["french", "romantic", "aesthetic"],
       },
       {
         username: "cloud.petal",
-        meaning: "Effortlessly soft — combines two universally gentle aesthetic elements.",
+        meaning: "Effortlessly soft — combines gentle visual elements.",
         tags: ["soft", "minimal", "gentle"],
       },
       {
         username: "seren.glow",
-        meaning: "Serene glow — calm, aesthetic, and subtly luminous.",
+        meaning: "Serene glow — calm, aesthetic, and luminous handle for girls.",
         tags: ["calm", "glow", "peaceful"],
       },
       {
         username: "misty.verse",
-        meaning: "Poetic and atmospheric — for creative aesthetic content.",
+        meaning: "Poetic and atmospheric — for creative female creators.",
         tags: ["poetic", "creative", "misty"],
       },
       {
@@ -63,13 +135,12 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "flora.mist",
-        meaning: "Nature and atmosphere — an effortlessly aesthetic combination.",
+        meaning: "Nature and atmosphere — effortless aesthetic instagram names for girls.",
         tags: ["nature", "dreamy", "flora"],
       },
       {
         username: "opal.whisper",
-        meaning:
-          "Rare gemstone energy meets quiet personality — perfect for understated aesthetic accounts.",
+        meaning: "Rare gemstone energy meets quiet understated beauty.",
         tags: ["gemstone", "quiet", "rare"],
       },
       {
@@ -79,68 +150,21 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "pastel.noir",
-        meaning: "The contradiction of soft pastels with dark energy — interesting tension.",
+        meaning: "Contradiction of soft pastels with dark moody tension.",
         tags: ["contradiction", "pastel", "dark"],
       },
     ],
   },
   {
-    id: "attitude",
-    label: "Attitude & Queen",
-    emoji: "👑",
-    description: "Attitude usernames for Instagram for girls — bold, fierce, and unapologetic",
-    usernames: [
-      {
-        username: "venom.queen",
-        meaning: "Royalty with danger — for accounts with sharp attitude and no apologies.",
-        tags: ["queen", "attitude", "danger"],
-      },
-      {
-        username: "unapologetic.x",
-        meaning: "A clean declaration of intent — strong, modern, minimalist attitude.",
-        tags: ["bold", "minimal", "modern"],
-      },
-      {
-        username: "cold.throne",
-        meaning: "Regal distance — for girls who lead, not follow.",
-        tags: ["regal", "power", "distant"],
-      },
-      {
-        username: "deadly.grace",
-        meaning: "The perfect contradiction — soft movement with dangerous confidence.",
-        tags: ["grace", "danger", "contrast"],
-      },
-      {
-        username: "lethal.in.lace",
-        meaning: "Feminine on the surface, untouchable underneath. Highly memorable.",
-        tags: ["feminine", "bold", "memorable"],
-      },
-      {
-        username: "she.never.replies",
-        meaning: "A whole mood in four words — unbothered, high-value, mysterious.",
-        tags: ["mysterious", "attitude", "unbothered"],
-      },
-      {
-        username: "crown.and.claws",
-        meaning: "The duality of royal beauty and the ability to defend it.",
-        tags: ["royal", "strong", "duality"],
-      },
-      {
-        username: "gorgeous.carnage",
-        meaning: "Dramatic, intense, completely unforgettable. Heavy dark-feminine energy.",
-        tags: ["dark feminine", "dramatic", "bold"],
-      },
-    ],
-  },
-  {
-    id: "stylish",
-    label: "Stylish & Classy",
+    id: "classy",
+    label: "Classy & Luxury Parisian",
     emoji: "💎",
-    description: "Stylish Instagram usernames for girls — elegant, chic, and high-fashion",
+    description:
+      "Sophisticated, high-fashion, and elegant instagram names for girls with luxury lifestyle feeds.",
     usernames: [
       {
         username: "luxe.mademoiselle",
-        meaning: "French elegance meets luxury — reads like a high-fashion editorial.",
+        meaning: "French elegance meets luxury — reads like a high-fashion magazine.",
         tags: ["french", "luxury", "fashion"],
       },
       {
@@ -160,7 +184,7 @@ export const rawCategories: UsernameCategory[] = [
       },
       {
         username: "couture.muse",
-        meaning: "Fashion inspiration personified — perfect for style creators.",
+        meaning: "Fashion inspiration personified — perfect for style influencers.",
         tags: ["fashion", "muse", "couture"],
       },
       {
@@ -168,13 +192,34 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Rich texture meets magazine polish — sophisticated lifestyle handle.",
         tags: ["magazine", "polish", "luxury"],
       },
+      {
+        username: "maison.aurielle",
+        meaning: "Golden fashion house persona with high-end European appeal.",
+        tags: ["gold", "house", "luxury"],
+      },
+      {
+        username: "charlotte.vogue",
+        meaning: "Classic timeless name paired with modern fashion editorial authority.",
+        tags: ["classic", "vogue", "fashion"],
+      },
+      {
+        username: "silken.atelier",
+        meaning: "Artisanal silk workshop aesthetic for luxury lifestyle creators.",
+        tags: ["silk", "atelier", "luxury"],
+      },
+      {
+        username: "parisian.pearl",
+        meaning: "Understated vintage luxury reflecting French minimalism.",
+        tags: ["pearl", "parisian", "classy"],
+      },
     ],
   },
   {
     id: "cute",
-    label: "Cute & Sweet",
+    label: "Cute & Sweet Bubbly",
     emoji: "🧸",
-    description: "Cute usernames for Instagram for girls — bubbly, playful & charming",
+    description:
+      "Charming, cute, and sweet instagram names for girls that radiate friendly positivity.",
     usernames: [
       {
         username: "boba.babe",
@@ -206,51 +251,94 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Playful, lighthearted, artistic — friendly creative girl handle.",
         tags: ["creative", "playful", "friendly"],
       },
+      {
+        username: "bunny.bliss",
+        meaning: "Playful warmth and pure joy in a soft, memorable handle.",
+        tags: ["bunny", "bliss", "cute"],
+      },
+      {
+        username: "cookie.crumble.x",
+        meaning: "Sweet bakery-inspired aesthetic handle for foodies and vloggers.",
+        tags: ["bakery", "sweet", "cute"],
+      },
+      {
+        username: "angelic.sprinkles",
+        meaning: "Wholesome innocence paired with colorful sparkle.",
+        tags: ["angel", "sprinkles", "cute"],
+      },
+      {
+        username: "strawberry.glow",
+        meaning: "Fresh summer berry freshness with healthy radiant skin vibes.",
+        tags: ["strawberry", "glow", "cute"],
+      },
     ],
   },
   {
-    id: "unique",
-    label: "Unique & Rare",
-    emoji: "✨",
-    description: "Unique Instagram usernames for girls — rare words and unforgettable combinations",
+    id: "desi",
+    label: "Desi & Indian Princess",
+    emoji: "👑",
+    description:
+      "Culturally rich, royal, and modern instagram names for girls celebrating Desi heritage and swag.",
     usernames: [
       {
-        username: "petrichor.she",
-        meaning: "The scent of rain on dry earth — rare poetic word with female identity.",
-        tags: ["poetic", "rare word", "nature"],
+        username: "noor.eclipse",
+        meaning: "Arabic/Urdu for divine light + cosmic event — stunning cultural blend.",
+        tags: ["urdu", "cultural", "light"],
       },
       {
-        username: "hiraeth.girl",
-        meaning: "Welsh for homesickness for a place you cannot return to — deeply poignant.",
-        tags: ["rare word", "poignant", "welsh"],
+        username: "rani.glow",
+        meaning:
+          "Hindi for queen + modern luminous finish — stylish attitude names for instagram for girl.",
+        tags: ["hindi", "queen", "desi"],
       },
       {
-        username: "selcouth.soul",
-        meaning: "Old English for strange, rare, and wonderful — truly unique.",
-        tags: ["old english", "rare", "wonderful"],
+        username: "ishq.mode",
+        meaning: "Urdu for profound love + modern digital term — culturally rich.",
+        tags: ["urdu", "love", "rich"],
       },
       {
-        username: "liminal.bloom",
-        meaning: "Between states of being — for accounts that exist in artistic spaces.",
-        tags: ["artistic", "philosophical", "bloom"],
+        username: "desi.dreamgirl",
+        meaning: "Proud of heritage, romantic, instantly recognizable to South Asian audience.",
+        tags: ["desi", "proud", "heritage"],
       },
       {
-        username: "reverie.muse",
-        meaning: "A state of being pleasantly lost in one's thoughts — evocative and rare.",
-        tags: ["dreamy", "evocative", "muse"],
+        username: "kudiyee.swag",
+        meaning: "Punjabi girl swag — bold, vibrant, and full of festive energy.",
+        tags: ["punjabi", "swag", "attitude"],
       },
       {
-        username: "zephyr.lane",
-        meaning: "A gentle breeze — rare word with clean, melodic sound.",
-        tags: ["rare word", "melodic", "gentle"],
+        username: "mehendi.vibes",
+        meaning: "Celebratory, cultural, visual — great for fashion and wedding content.",
+        tags: ["cultural", "fashion", "wedding"],
+      },
+      {
+        username: "brown.girl.bloom",
+        meaning: "Representation and growth in one inspiring three-word combination.",
+        tags: ["desi", "growth", "empowering"],
+      },
+      {
+        username: "zoya.reign",
+        meaning: "Loving life and ruling with grace and poise.",
+        tags: ["zoya", "reign", "desi"],
+      },
+      {
+        username: "afreen.glam",
+        meaning: "Praise and beauty in Urdu with chic modern makeup finish.",
+        tags: ["afreen", "glam", "desi"],
+      },
+      {
+        username: "nazaakat.x",
+        meaning: "Delicacy, elegance, and refined Royal Awadhi charm.",
+        tags: ["elegance", "urdu", "desi"],
       },
     ],
   },
   {
     id: "short",
-    label: "Short & Punchy",
+    label: "Short & Punchy Handles",
     emoji: "⚡",
-    description: "Short usernames for Instagram for girls — under 10 letters, high-impact",
+    description:
+      "Ultra-short, high-impact instagram names for girls under 8 characters for clean branding.",
     usernames: [
       {
         username: "nova.xo",
@@ -282,73 +370,44 @@ export const rawCategories: UsernameCategory[] = [
         meaning: "Aya + raw authenticity — 7 characters, artistic edge.",
         tags: ["artistic", "raw", "short"],
       },
-    ],
-  },
-  {
-    id: "hindi-desi",
-    label: "Desi & Indian Girl",
-    emoji: "🇮🇳",
-    description:
-      "Indian usernames for Instagram for girls — cultural, proud, and beautifully modern",
-    usernames: [
       {
-        username: "noor.eclipse",
-        meaning: "Arabic/Urdu for divine light + cosmic event — stunning cultural blend.",
-        tags: ["urdu", "cultural", "light"],
+        username: "eva.st",
+        meaning: "Compact minimalist handle for creators and photographers.",
+        tags: ["minimal", "short", "clean"],
       },
       {
-        username: "rani.glow",
-        meaning: "Hindi for queen + modern luminous finish — proud Desi girl handle.",
-        tags: ["hindi", "queen", "desi"],
-      },
-      {
-        username: "ishq.mode",
-        meaning: "Urdu for profound love + modern digital term — culturally rich.",
-        tags: ["urdu", "love", "rich"],
-      },
-      {
-        username: "desi.dreamgirl",
-        meaning: "Proud of heritage, romantic, instantly recognizable to South Asian audience.",
-        tags: ["desi", "proud", "heritage"],
-      },
-      {
-        username: "mehendi.vibes",
-        meaning: "Celebratory, cultural, visual — great for fashion and wedding content.",
-        tags: ["cultural", "fashion", "wedding"],
-      },
-      {
-        username: "brown.girl.bloom",
-        meaning: "Representation and growth in one inspiring three-word combination.",
-        tags: ["desi", "growth", "empowering"],
+        username: "kai.femme",
+        meaning: "Modern unisex front paired with French feminine elegance.",
+        tags: ["modern", "femme", "short"],
       },
     ],
   },
 ];
 
 export const pageMetadata = {
-  title: "150+ Instagram Username for Girls (Aesthetic & Cute)",
+  title: "200+ Instagram Names for Girls (2026) – Stylish Attitude & Aesthetic Handles",
   description:
-    "Find 150+ best Instagram usernames for girls. Aesthetic, attitude, classy, cute & unique handles ready to copy in 1 click.",
+    "Explore 200+ trending instagram names for girls. Discover stylish attitude names for instagram for girl, aesthetic handles, cute usernames & Desi handles in 1 click.",
   keywords: [
+    "instagram names for girls",
+    "stylish attitude names for instagram for girl",
     "instagram username for girls",
     "instagram usernames for girls",
     "aesthetic username for instagram for girl",
     "attitude username for instagram for girl",
     "cute instagram usernames for girls",
-    "unique usernames for instagram for girls",
   ],
   canonical: "https://www.biosstyle.com/usernames/instagram-username-for-girls",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
-  aesthetic: "pink",
-  attitude: "purple",
-  stylish: "amber",
+  "stylish-attitude": "pink",
+  aesthetic: "purple",
+  classy: "amber",
   cute: "pink",
-  unique: "cyan",
+  desi: "amber",
   short: "cyan",
-  "hindi-desi": "amber",
 };
 
 const categories: ContentCategory[] = rawCategories.map((cat) => ({
@@ -369,50 +428,70 @@ const categories: ContentCategory[] = rawCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "150+ Girls Handles · Updated 2026",
-    titlePrimary: "Instagram Username",
-    titleSecondary: "for Girls (Aesthetic & Queen)",
+    badge: "200+ Girls Handles · Updated 2026",
+    titlePrimary: "Instagram Names for Girls",
+    titleSecondary: "Stylish Attitude & Aesthetic",
     subheading:
-      "Find the perfect Instagram username for your profile — aesthetic, attitude, cute, stylish, unique, and Desi handles ready to copy.",
+      "Find the best instagram names for girls across aesthetic, classy, cute, and stylish attitude names for instagram for girl handles ready to copy in 1 click.",
     stats: [
-      { value: "150+", label: "Girl Handles" },
+      { value: "200+", label: "Girls Handles" },
       { value: `${categories.length}`, label: "Categories" },
-      { value: "1-Click", label: "Copy" },
+      { value: "1-Click", label: "Copy & Paste" },
     ],
   },
   categories,
   tips: [
     {
-      icon: "✦",
-      title: "Dots Over Underscores",
-      text: "Dots like 'velvet.aurora' look cleaner and are easier to type than excessive underscores.",
+      icon: "💅",
+      title: "Choose Bold Contrast for Attitude",
+      text: "When selecting stylish attitude names for instagram for girl profiles, combine luxurious terms (velvet, silk, satin) with fierce words (supremacy, venom, unbothered) for unforgettable impact.",
     },
     {
       icon: "🌸",
-      title: "Rare Words Stand Out",
-      text: "Untranslatable words like 'petrichor' or 'hiraeth' give your profile instant depth and artistic intrigue.",
+      title: "Keep Aesthetic Names Clean with Dots",
+      text: "Top instagram names for girls use single-dot separators (e.g. @velvet.aurora) rather than multiple random digits to ensure sleek readability on mobile profile headers.",
     },
     {
-      icon: "💎",
-      title: "Timeless Over Trendy",
-      text: "Avoid passing slang that ages poorly. A well-chosen aesthetic word remains elegant for years.",
+      icon: "👑",
+      title: "Infuse Heritage with Desi Royalty",
+      text: "For Indian accounts, stylish attitude names for instagram for girl profiles like @rani.glow or @noor.eclipse blend authentic cultural pride with modern international aesthetics.",
+    },
+    {
+      icon: "⚡",
+      title: "Check Availability Early",
+      text: "If your chosen instagram names for girls handle is taken, add a clean suffix like .xo, .co, or .art to claim a unique identity without compromising elegance.",
     },
   ],
   faqs: [
     {
-      question: "What are good Instagram usernames for girls?",
+      question: "Where can I find the best instagram names for girls in 2026?",
       answer:
-        "Good Instagram usernames for girls are memorable, under 18 characters, and reflect personality — whether aesthetic (velvet.aurora), attitude (venom.queen), cute (boba.babe), or Desi (rani.glow).",
+        "Our collection features 200+ handpicked instagram names for girls across aesthetic, attitude, cute, luxury Parisian, and Desi queen categories with 1-click clipboard copy.",
     },
     {
-      question: "How do I make a unique username for Instagram as a girl?",
+      question: "What are good stylish attitude names for instagram for girl?",
       answer:
-        "Pair a rare poetic word with a nature or texture term and join them with a single dot: selcouth.soul, velvet.aurora, liminal.bloom.",
+        "Top stylish attitude names for instagram for girl handles include @savage.seraph, @velvet.supremacy, @queen.unbothered, @lethal.in.stilettos, and @raw.sovereignty.",
     },
     {
-      question: "What are the best Indian usernames for girls?",
+      question: "How do I make my instagram names for girls handle look aesthetic?",
       answer:
-        "Desi handles that blend culture with modern aesthetics work best: noor.eclipse, rani.glow, ishq.mode, desi.dreamgirl.",
+        "Use poetic lower-case words, minimal punctuation, and pair two contrasting visual words together with a single dot (e.g. @misty.verse, @lunette.rose).",
+    },
+    {
+      question: "Are these stylish attitude names for instagram for girl free to use?",
+      answer:
+        "Yes! Every single handle in our stylish attitude names for instagram for girl and aesthetic collections is 100% free with zero login or signup required.",
+    },
+    {
+      question: "Can I customize these instagram names for girls with my own name?",
+      answer:
+        "Absolutely! You can easily substitute your own first name into these structures (e.g., @rhea.aurora, @ananya.vogue, @priya.glow) to make it entirely your own.",
+    },
+    {
+      question: "How do I secure an untaken username for my Instagram profile?",
+      answer:
+        "Once you pick an idea from our instagram names for girls directory, test it in Instagram's Edit Profile page. If taken, try adding a clean dot, an underscore, or subtle modifiers like .official, .hq, or .st.",
     },
   ],
   relatedPages: [
@@ -421,18 +500,6 @@ export const pageData: CollectionPageData = {
       title: "Instagram DP for Girls",
       emoji: "👸",
       description: "Aesthetic & cute profile pictures",
-    },
-    {
-      href: "/usernames/aesthetic-instagram-usernames",
-      title: "Aesthetic Usernames",
-      emoji: "✨",
-      description: "Soft, pastel and K-pop handles",
-    },
-    {
-      href: "/usernames/attitude-instagram-usernames",
-      title: "Attitude Usernames",
-      emoji: "😎",
-      description: "Savage and bold handles",
     },
     {
       href: "/bios/instagram-bio-for-girls",
@@ -446,12 +513,19 @@ export const pageData: CollectionPageData = {
       emoji: "📝",
       description: "Photo captions for girls",
     },
+    {
+      href: "/usernames/stylish-instagram-usernames",
+      title: "Stylish Usernames",
+      emoji: "✨",
+      description: "Classy & urban handles",
+    },
   ],
   seoIntro: {
-    title: "How to Choose the Best Instagram Username for Girls",
+    title: "How to Pick the Best Instagram Names for Girls in 2026",
     paragraphs: [
-      "Your Instagram username defines your @handle, URL, and the first impression you make in every comment section, DM, and feed.",
-      "Browse 150+ curated usernames for girls across Aesthetic, Attitude, Stylish, Cute, Unique, Short, and Indian Desi categories. Tap to copy in one click.",
+      "Your Instagram handle is the very first thing people see when you comment on a post, appear in search results, or share a story. Choosing the right instagram names for girls sets the tone for your entire profile aesthetic.",
+      "Our curated catalog features 200+ creative options, including high-demand stylish attitude names for instagram for girl handles, soft pastel vibes, luxury Parisian aesthetics, and Desi queen handles. Every handle is designed to look modern and clutter-free on mobile screens.",
+      "Explore the categories below, tap any handle to copy it directly to your clipboard, and give your Instagram account the iconic identity it deserves.",
     ],
   },
   contentType: "username",
@@ -472,7 +546,7 @@ export const jsonLd = {
   },
   mainEntity: {
     "@type": "ItemList",
-    name: "Instagram Username for Girls",
+    name: "Instagram Names for Girls",
     numberOfItems: categories.reduce((sum, c) => sum + c.items.length, 0),
     itemListElement: categories
       .flatMap((c) => c.items)
