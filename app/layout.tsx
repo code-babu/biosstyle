@@ -111,6 +111,14 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
+
+        {/* Monetag Ads */}
+        <Script
+          src="https://quge5.com/88/tag.min.js"
+          data-zone="272214"
+          data-cfasync="false"
+          strategy="afterInteractive"
+        />
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
