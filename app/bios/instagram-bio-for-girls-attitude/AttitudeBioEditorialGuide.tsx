@@ -23,14 +23,15 @@ export const AttitudeBioEditorialGuide: React.FC = () => {
           <span>The Definitive Bio 2026 Masterclass</span>
         </div>
         <h2 className="font-display text-2xl sm:text-4xl font-bold tracking-tight text-white mb-4">
-          The Complete Masterclass: Crafting a High-Impact Swag Attitude Bio for Instagram for Girl
+          The Complete Masterclass: Crafting a High-Impact Instagram Bio for Girls Attitude
         </h2>
         <p className="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-4xl">
           Your <strong className="text-white">Instagram profile</strong> is your single most
           valuable digital real estate. It acts as your 24/7 personal billboard, digital handshake,
           and aesthetic thesis. When visitors land on your page, they take fewer than 3 seconds to
           decide whether to hit &quot;Follow&quot; or tap away. Finding the perfect{" "}
-          <strong className="text-fuchsia-300">swag attitude bio for instagram for girl</strong> is
+          <strong className="text-fuchsia-300">instagram bio for girls attitude</strong> or a
+          sovereign <strong className="text-pink-300">girl attitude bio for instagram</strong> is
           not just about showing defiance — it is about commanding respect, broadcasting authentic
           self-worth, and cultivating an irresistible aura that turns casual profile visitors into
           lifelong followers.
@@ -96,7 +97,7 @@ export const AttitudeBioEditorialGuide: React.FC = () => {
         </div>
       </section>
 
-      {/* Module 2: Finding the Perfect Swag Attitude Bio: Step-by-Step Blueprint */}
+      {/* Module 2: Finding the Perfect Attitude Bio */}
       <section className="space-y-6">
         <div className="flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 font-bold">
@@ -104,10 +105,11 @@ export const AttitudeBioEditorialGuide: React.FC = () => {
           </div>
           <div>
             <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
-              Finding the Perfect Swag Attitude Bio for Instagram for Girl: Step-by-Step Blueprint
+              Finding the Perfect Instagram Bio for Girls Attitude: Step-by-Step Blueprint
             </h3>
             <p className="text-xs sm:text-sm text-zinc-400">
-              A structured framework to engineer your custom high-converting bio
+              A structured framework to engineer your custom high-converting girl attitude bio for
+              instagram
             </p>
           </div>
         </div>
