@@ -409,35 +409,34 @@ export const SAD_BIO_FAQ = [
 export const SAD_BIO_TIPS = [
   {
     icon: "💔",
-    title: "Mood से Match करें",
-    text: "Bio वो लिखें जो आपकी current feelings को सही तरह represent करे। Breakup हुआ है तो Bewafa section, अकेले feel कर रहे हैं तो Akela section से चुनें।",
+    title: "Choose the Right Sad Bio for Instagram in Hindi",
+    text: "Select a sad bio for instagram in hindi that authentically reflects your current emotion — whether experiencing heartbreak, silence, or deep personal solitude.",
   },
   {
     icon: "✂️",
-    title: "Short & Impactful",
-    text: "एक छोटी, punchy sad bio long paragraph से ज़्यादा impact करती है। Instagram bio 150 characters तक होती है — हमारे सभी quotes इसी में fit हैं।",
+    title: "Keep it Under 150 Characters",
+    text: "A short, impactful sad bio for instagram in hindi delivers strong emotional depth without getting cut off on mobile devices.",
   },
   {
     icon: "🖤",
-    title: "Emoji से Feel दें",
-    text: "💔 🥀 🌧️ 🖤 जैसे emojis sad bio के साथ add करने पर bio की emotional depth और बढ़ जाती है और visually भी attractive लगती है।",
+    title: "Add Minimal Aesthetic Emojis",
+    text: "Emojis like 💔, 🥀, 🌧️, and 🖤 complement your sad bio for instagram in hindi, giving visual balance and emotional weight to the Hindi script.",
   },
   {
     icon: "🔄",
-    title: "Bio Update करते रहें",
-    text: "जैसे-जैसे आपका mood बदले, bio भी update करें। हमारी different categories में से हर बार कुछ नया और सटीक चुन सकते हैं।",
+    title: "Update with Your Evolving Mood",
+    text: "As your life journey shifts, switch your sad bio for instagram in hindi across our 8 curated emotional categories.",
   },
 ];
 
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "180+ Sad Bio for Instagram in Hindi (Emotional & दर्द)",
+  title: "180+ Sad Bio for Instagram in Hindi – Emotional, Dard & Broken Heart (2026)",
   description:
-    "Sad bio for Instagram in Hindi — 180+ emotional, broken heart, alone & dard lines with English meaning. Copy-paste ready for 2026.",
+    "Discover 180+ best sad bio for instagram in hindi. Copy deep emotional, broken heart, alone & dard quotes with English meaning for your profile.",
   keywords: [
     "sad bio for instagram in hindi",
-    "sad bio instagram in hindi",
     "sad bio in hindi for instagram",
     "broken heart bio in hindi",
     "alone bio for instagram in hindi",
@@ -481,7 +480,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Sad Bio for Instagram",
     titleSecondary: "in Hindi (दर्द भरी बायो)",
     subheading:
-      "Express deep emotions, heartbreak, loneliness, and life lessons with 180+ soulful Hindi sad bios and English meanings.",
+      "Find the most touching sad bio for instagram in hindi — express heartbreak, loneliness, silence, and life lessons with 180+ soulful Hindi sad bios.",
     stats: [
       { value: "180+", label: "Sad Hindi Bios" },
       { value: "8", label: "Categories" },
@@ -504,10 +503,10 @@ export const pageData: CollectionPageData = {
     emoji: r.emoji,
   })),
   seoIntro: {
-    title: "Express Your Real Feelings with Hindi Sad Bios",
+    title: "Why Choosing a Sad Bio for Instagram in Hindi Resonates",
     paragraphs: [
-      "Sometimes silence isn't enough, and only the right words can capture the depth of pain, heartbreak, or solitude.",
-      "Browse our extensive collection of 180+ sad bios for Instagram in Hindi covering Dard, Akela, Toota Dil, Bewafa, and Khamoshi. Every line is copy-paste ready.",
+      "Sometimes words in your native language express pain, solitude, and heartbreak far better than anything else. A sad bio for instagram in hindi communicates real emotional depth and vulnerability to profile visitors.",
+      "Explore 180+ copy-paste ready sad bio for instagram in hindi quotes across Dard, Akela, Toota Dil, Bewafa, and Khamoshi categories. Tap any line to copy in 1 click.",
     ],
   },
   contentType: "bio",
