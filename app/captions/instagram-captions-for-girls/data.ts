@@ -704,17 +704,21 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Instagram Captions for Girls – Best Attitude, Cute & Aesthetic (2026)",
+  title:
+    "300+ Instagram Captions for Girls – Best Attitude, Cute & Instagram Quotes for Girls (2026)",
   description:
-    "Discover 300+ best instagram captions for girls. Explore fierce instagram captions for girls attitude, captions for instagram for girls & aesthetic lines with 1-click copy.",
+    "Discover 300+ best instagram captions for girls. Explore caption for instagram for girls, caption for instagram girls, instagram quotes for girls & fierce attitude lines with 1-click copy.",
   keywords: [
     "instagram captions for girls",
     "instagram captions for girls attitude",
+    "caption for instagram for girls",
+    "caption for instagram girls",
+    "instagram quotes for girls",
     "best instagram captions for girls",
     "captions for instagram for girls",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -748,7 +752,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Instagram Captions",
     titleSecondary: "for Girls",
     subheading:
-      "Find the best instagram captions for girls — explore bold instagram captions for girls attitude, aesthetic self-love quotes, and captions for instagram for girls ready to copy.",
+      "Find the best instagram captions for girls — explore caption for instagram for girls, caption for instagram girls, instagram quotes for girls, and bold instagram captions for girls attitude lines ready to copy.",
     stats: [
       { value: "300+", label: "Girl Captions" },
       { value: `${categories.length}`, label: "Categories" },
@@ -772,10 +776,10 @@ export const pageData: CollectionPageData = {
     description: s.description,
   })),
   seoIntro: {
-    title: "How to Choose the Best Instagram Captions for Girls",
+    title: "How to Choose the Best Caption for Instagram for Girls & Instagram Quotes for Girls",
     paragraphs: [
-      "A great caption transforms an ordinary photo into a high-engagement post. Finding the best instagram captions for girls and bold instagram captions for girls attitude ensures your posts resonate with followers and stop the scroll.",
-      "Explore 300+ captions for instagram for girls across Attitude, Self Love, Classy, Aesthetic, Sassy, and Nature vibes. Copy any line with 1 click.",
+      "A great caption transforms an ordinary photo into a high-engagement post. Finding the best caption for instagram for girls, caption for instagram girls, and instagram quotes for girls ensures your posts resonate with followers and stop the scroll.",
+      "Explore 300+ instagram captions for girls across Attitude, Self Love, Classy, Aesthetic, Sassy, and Nature vibes. Copy any caption for instagram for girls or instagram quotes for girls with 1 click.",
     ],
   },
   contentType: "caption",

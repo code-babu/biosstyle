@@ -820,12 +820,14 @@ export const relatedPages: RelatedPage[] = [
 ];
 
 export const pageMetadata = {
-  title: "500+ Instagram Bio for Girls Attitude – Queen, Savage & VIP Bios (2026)",
+  title: "500+ Instagram Bio for Girls Attitude – Queen, Savage & 2 Line Bios (2026)",
   description:
-    "Discover 500+ best instagram bio for girls attitude ideas. Copy queen energy, savage attitude bio for instagram for girl & girl attitude bio for instagram lines.",
+    "Discover 500+ best instagram bio for girls attitude ideas. Copy bio for instagram for girls attitude, 2 line bio for instagram for girl & savage attitude bio for instagram for girl lines.",
   keywords: [
     "instagram bio for girls attitude",
     "attitude bio for instagram for girl",
+    "bio for instagram for girls attitude",
+    "2 line bio for instagram for girl",
     "girl attitude bio for instagram",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude",
@@ -871,7 +873,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Instagram Bio for Girls",
     titleSecondary: "Attitude & Queen Vibes",
     subheading:
-      "Upgrade your profile with 550+ curated instagram bio for girls attitude templates — explore queen energy, savage attitude bio for instagram for girl quotes, and girl attitude bio for instagram lines ready to copy.",
+      "Upgrade your profile with 550+ curated instagram bio for girls attitude templates — explore bio for instagram for girls attitude ideas, 2 line bio for instagram for girl quotes, and savage attitude bio for instagram for girl lines ready to copy.",
     stats: [
       { value: "550+", label: "Attitude Bios" },
       { value: "12", label: "Curated Styles" },
@@ -896,10 +898,10 @@ export const pageData: CollectionPageData = {
     description: r.description,
   })),
   seoIntro: {
-    title: "Mastering the Ultimate Instagram Bio for Girls Attitude",
+    title: "Mastering the Ultimate Bio for Instagram for Girls Attitude & 2 Line Bios",
     paragraphs: [
-      "Your Instagram profile is the digital front door to your personal brand. In 2026, crafting the perfect instagram bio for girls attitude is about declaring sovereign confidence, commanding respect, and captivating every profile visitor.",
-      "Whether you are looking for an attitude bio for instagram for girl with queen energy or a fierce girl attitude bio for instagram with savage one-liners, this master collection offers over 550+ copy-paste ready bios crafted to elevate your profile presence.",
+      "Your Instagram profile is the digital front door to your personal brand. In 2026, crafting the perfect instagram bio for girls attitude — or a sharp 2 line bio for instagram for girl — is about declaring sovereign confidence, commanding respect, and captivating every profile visitor.",
+      "Whether you are looking for a bold bio for instagram for girls attitude with queen energy, a punchy 2 line bio for instagram for girl with savage one-liners, or a fierce girl attitude bio for instagram, this master collection offers over 550+ copy-paste ready bios crafted to elevate your profile presence.",
     ],
   },
   contentType: "bio",

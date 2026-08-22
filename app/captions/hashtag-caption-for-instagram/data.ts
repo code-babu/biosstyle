@@ -1397,18 +1397,19 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "120+ Hashtag Captions for Instagram – Best Viral Tags & Captions (2026)",
+  title: "120+ Hashtag Captions for Instagram – Instagram Captions Hashtags & Viral Tags (2026)",
   description:
-    "Discover 120+ best hashtag caption for instagram ideas. Copy trending caption with hashtag for instagram sets for travel, weddings, gym, friends & couples.",
+    "Discover 120+ best hashtag caption for instagram ideas. Copy trending instagram captions hashtags and caption with hashtag for instagram sets for travel, weddings, gym, friends & couples.",
   keywords: [
     "hashtag caption for instagram",
+    "instagram captions hashtags",
     "caption with hashtag for instagram",
     "travel captions for instagram with hashtags",
     "wedding captions for instagram with hashtags",
     "gym captions for instagram with hashtags",
   ],
   canonical: "https://www.biosstyle.com/captions/hashtag-caption-for-instagram",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -1449,7 +1450,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Hashtag Captions",
     titleSecondary: "for Instagram (Viral Tags)",
     subheading:
-      "Boost your reach with 120+ trending hashtag caption for instagram ideas — copy ready-to-use caption with hashtag for instagram sets for travel, gym, weddings, and reels.",
+      "Boost your reach with 120+ trending hashtag caption for instagram and instagram captions hashtags — copy ready-to-use caption with hashtag for instagram sets for travel, gym, weddings, and reels.",
     stats: [
       { value: `${INSTAGRAM_CAPTIONS.length}+`, label: "Captions" },
       { value: `${categories.length}`, label: "Categories" },
@@ -1472,10 +1473,10 @@ export const pageData: CollectionPageData = {
     emoji: r.emoji,
   })),
   seoIntro: {
-    title: "How to Use a Caption with Hashtag for Instagram Growth",
+    title: "How to Use Instagram Captions Hashtags for Maximum Growth",
     paragraphs: [
-      "Pairing a compelling hashtag caption for instagram with high-relevance hashtags gives the algorithm clear discovery signals to recommend your post to targeted viewers.",
-      "Browse 120+ caption with hashtag for instagram pairings across Travel, Weddings, Gym workouts, Friends, and Royal Enfield posts. Tap to copy in 1 click.",
+      "Pairing a compelling hashtag caption for instagram with high-relevance instagram captions hashtags gives the algorithm clear discovery signals to recommend your post to targeted viewers.",
+      "Browse 120+ instagram captions hashtags and caption with hashtag for instagram pairings across Travel, Weddings, Gym workouts, Friends, and Royal Enfield posts. Tap to copy in 1 click.",
     ],
   },
   contentType: "caption",

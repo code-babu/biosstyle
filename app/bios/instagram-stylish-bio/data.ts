@@ -493,17 +493,20 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "500+ Instagram Stylish Bio – Best VIP Fonts & Symbols (2026)",
+  title: "500+ Instagram Stylish Bio – Cool Bio for Instagram & VIP Fonts (2026)",
   description:
-    "Explore 500+ best instagram stylish bio ideas. Find the ultimate stylish bio for instagram, instagram bio stylish font & instagram vip bio stylish font with 1-click copy.",
+    "Explore 500+ best instagram stylish bio ideas. Find the ultimate instagram style bio, instagram bio style templates, cool bio for instagram & instagram vip bio stylish font with 1-click copy.",
   keywords: [
     "instagram stylish bio",
     "stylish bio for instagram",
+    "instagram style bio",
+    "instagram bio style",
+    "cool bio for instagram",
     "instagram bio stylish font",
     "instagram vip bio stylish font",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-stylish-bio",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -536,9 +539,9 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "500+ Stylish Bios · Updated 2026",
     titlePrimary: "Instagram Stylish Bio",
-    titleSecondary: "with VIP Fonts",
+    titleSecondary: "& Cool Bio for Instagram",
     subheading:
-      "Explore the ultimate instagram stylish bio collection — discover stylish bio for instagram templates, instagram bio stylish font converters, and instagram vip bio stylish font styles.",
+      "Explore the ultimate instagram stylish bio collection — discover instagram style bio templates, instagram bio style converters, cool bio for instagram ideas, and instagram vip bio stylish font styles.",
     stats: [
       { value: "500+", label: "Bio Ideas" },
       { value: "9", label: "Categories" },
@@ -549,18 +552,23 @@ export const pageData: CollectionPageData = {
   tips: [
     {
       icon: "✨",
-      title: "Use an Instagram Bio Stylish Font",
-      text: "An instagram bio stylish font gives your profile an exclusive aesthetic presence that standard plain text cannot match.",
+      title: "Use an Instagram Style Bio That Matches Your Brand",
+      text: "An instagram style bio with matching bio stylish font gives your profile an exclusive aesthetic presence that standard plain text cannot match.",
     },
     {
       icon: "💎",
-      title: "Add an Instagram VIP Bio Stylish Font",
-      text: "Our instagram vip bio stylish font templates include VIP crowns, borders, and bold unicode characters ready for instant copy.",
+      title: "Create a Cool Bio for Instagram with VIP Fonts",
+      text: "Our cool bio for instagram templates combined with instagram vip bio stylish font include VIP crowns, borders, and bold unicode characters ready for instant copy.",
     },
     {
       icon: "🎯",
-      title: "Craft a Clean Stylish Bio for Instagram",
-      text: "When creating a stylish bio for instagram, choose 1 to 2 focal lines with strategic symbol spacing to prevent visual clutter.",
+      title: "Craft a Clean Instagram Bio Style",
+      text: "When designing your instagram bio style, choose 1 to 2 focal lines with strategic symbol spacing. A well-crafted instagram style bio prevents visual clutter.",
+    },
+    {
+      icon: "🔥",
+      title: "Mix Cool Bio for Instagram with Attitude",
+      text: "Combine a cool bio for instagram with trending attitude phrases and emojis. An engaging instagram bio style blends personality with aesthetic typography.",
     },
   ],
   faqs: faqs.map((f) => ({
@@ -594,10 +602,10 @@ export const pageData: CollectionPageData = {
     },
   ],
   seoIntro: {
-    title: "How to Build a Memorable Instagram Stylish Bio",
+    title: "How to Build a Memorable Instagram Stylish Bio & Cool Bio for Instagram",
     paragraphs: [
-      "An instagram stylish bio instantly sets your profile apart. Whether you are searching for a creative stylish bio for instagram or want to apply an instagram bio stylish font, typography shapes how followers perceive your personal brand.",
-      "Browse our master collection of 500+ bio templates and instagram vip bio stylish font styles. Simply tap to copy and paste directly into your Instagram profile.",
+      "An instagram stylish bio instantly sets your profile apart. Whether you are searching for a creative instagram style bio, a cool bio for instagram, or want to apply an instagram bio style with VIP fonts, typography shapes how followers perceive your personal brand.",
+      "Browse our master collection of 500+ bio templates featuring instagram bio style ideas, instagram style bio fonts, and cool bio for instagram templates. Simply tap to copy and paste directly into your Instagram profile.",
     ],
   },
   contentType: "bio",

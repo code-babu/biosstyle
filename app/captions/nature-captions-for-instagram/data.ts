@@ -588,16 +588,18 @@ export const RELATED_BIOS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Nature Captions for Instagram – Short Nature Quotes & Captions (2026)",
+  title: "300+ Nature Captions for Instagram – Flowers Caption for Instagram & Short Quotes (2026)",
   description:
-    "Discover 300+ best nature captions for instagram. Copy short nature captions for instagram, poetic nature quotes for instagram & aesthetic travel lines in 1 click.",
+    "Discover 300+ best nature captions for instagram. Copy caption for instagram nature, flowers caption for instagram, short nature captions for instagram & poetic nature quotes in 1 click.",
   keywords: [
     "nature captions for instagram",
+    "caption for instagram nature",
+    "flowers caption for instagram",
     "nature quotes for instagram",
     "short nature captions for instagram",
   ],
   canonical: "https://www.biosstyle.com/captions/nature-captions-for-instagram",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-22",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -634,7 +636,7 @@ export const pageData: CollectionPageData = {
     titlePrimary: "Nature Captions",
     titleSecondary: "for Instagram (Green & Wild)",
     subheading:
-      "Find the best nature captions for instagram — explore short nature captions for instagram and soulful nature quotes for instagram for mountains, sunsets, and wild trails.",
+      "Find the best nature captions for instagram — explore caption for instagram nature, flowers caption for instagram, short nature captions for instagram, and soulful nature quotes for mountains, sunsets, and wild trails.",
     stats: [
       { value: "300+", label: "Nature Lines" },
       { value: `${categories.length}`, label: "Categories" },
@@ -645,13 +647,18 @@ export const pageData: CollectionPageData = {
   tips: [
     {
       icon: "🌿",
-      title: "Choose Meaningful Nature Quotes for Instagram",
-      text: "Select nature quotes for instagram that reflect the serene quietude of forests or the breathtaking majesty of mountain peaks.",
+      title: "Choose a Meaningful Caption for Instagram Nature Posts",
+      text: "Select a caption for instagram nature that reflects the serene quietude of forests or the breathtaking majesty of mountain peaks and flower fields.",
+    },
+    {
+      icon: "🌺",
+      title: "Use a Flowers Caption for Instagram to Celebrate Blooms",
+      text: "A beautiful flowers caption for instagram pairs perfectly with rose gardens, wildflower meadows, cherry blossoms, and botanical close-ups that capture natural beauty.",
     },
     {
       icon: "📸",
       title: "Use Short Nature Captions for Instagram",
-      text: "Short nature captions for instagram like 'Go where it's green' let your landscape photography take center stage without clutter.",
+      text: "Short nature captions for instagram like 'Go where it's green' let your landscape photography take center stage without visual clutter.",
     },
     {
       icon: "🌍",
@@ -669,10 +676,10 @@ export const pageData: CollectionPageData = {
     emoji: r.emoji,
   })),
   seoIntro: {
-    title: "How to Caption Your Nature Photos with Poetic Quotes",
+    title: "How to Caption Your Nature Photos with Flowers Caption for Instagram & Poetic Quotes",
     paragraphs: [
-      "Whether it's a serene mountain vista, a rushing waterfall, or a quiet forest trail, outdoor photography deserves evocative words. Discover the best nature captions for instagram and poetic nature quotes for instagram to capture the spirit of the wilderness.",
-      "Explore 300+ short nature captions for instagram across Landscape, Photography, Waterfalls, Trekking, and Aesthetic Green vibes. Copy any line with 1 click.",
+      "Whether it's a serene mountain vista, a rushing waterfall, or a quiet forest trail, outdoor photography deserves evocative words. Discover the best caption for instagram nature, flowers caption for instagram, and poetic nature quotes to capture the spirit of the wilderness.",
+      "Explore 300+ short nature captions for instagram across Landscape, Photography, Waterfalls, Trekking, Flowers, and Aesthetic Green vibes. Copy any caption for instagram nature or flowers caption for instagram with 1 click.",
     ],
   },
   contentType: "caption",
