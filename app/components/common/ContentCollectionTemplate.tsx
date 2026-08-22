@@ -17,11 +17,13 @@ import { cn } from "@/lib/utils";
 interface ContentCollectionTemplateProps {
   data: CollectionPageData;
   className?: string;
+  children?: React.ReactNode;
 }
 
 export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps> = ({
   data,
   className,
+  children,
 }) => {
   const {
     hero,
@@ -258,6 +260,9 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
             </div>
           </section>
         )}
+
+        {/* In-Content Custom Children / Deep Editorial Guides */}
+        {children}
 
         {/* 6. FAQ Section */}
         <FaqSection

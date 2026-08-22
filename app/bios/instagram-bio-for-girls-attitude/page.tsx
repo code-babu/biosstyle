@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ContentCollectionTemplate } from "@/components/common/ContentCollectionTemplate";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 import { pageData, jsonLd, faqJsonLd } from "./data";
+import { AttitudeBioEditorialGuide } from "./AttitudeBioEditorialGuide";
 
 export const metadata: Metadata = {
   title: pageData.meta.title,
@@ -33,7 +34,9 @@ export default function InstagramBioForGirlsAttitudePage() {
     <>
       <JsonLdScript data={jsonLd} id="webpage-jsonld" />
       <JsonLdScript data={faqJsonLd} id="faq-jsonld" />
-      <ContentCollectionTemplate data={pageData} />
+      <ContentCollectionTemplate data={pageData}>
+        <AttitudeBioEditorialGuide />
+      </ContentCollectionTemplate>
     </>
   );
 }
