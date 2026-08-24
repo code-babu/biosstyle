@@ -507,6 +507,24 @@ const INSTA_HIJAB_DP = [
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
   {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-gen-z-camera-girl.webp",
+    label: "Gen-Z Camera Girl DP",
+    keyword: "gen z aesthetic dp for instagram with vintage camera and casual style",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-vintage-denim-gen-z.webp",
+    label: "Vintage Denim Gen-Z DP",
+    keyword: "gen z aesthetic dp for instagram with vintage denim street style",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-daisy-girl.webp",
+    label: "Daisy Girl DP",
+    keyword: "gen z aesthetic dp for instagram with pastel outfit and daisy flowers",
+    h: "h-94",
+  },
+  {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-minimalist-beige-1.webp",
     label: "Minimalist Beige DP",
     keyword: "aesthetic dp for instagram with minimalist beige portrait",
