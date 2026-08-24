@@ -52,7 +52,7 @@ export const dpHubMeta = {
   ogTitle: "Instagram DP – 1000+ Best HD Profile Pictures & DPs (2026)",
   ogDescription:
     "Find the perfect Instagram DP photo for your profile. Browse aesthetic, cute, couple, sad, and stylish DPs with 1-click free HD downloads.",
-  ogImage: "https://www.biosstyle.com/og-image/dp.png",
+  ogImage: "https://www.biosstyle.com/og-image/biosstyle-og-image.webp",
 };
 
 export const dpHubCards: DPHubCard[] = [
@@ -65,7 +65,7 @@ export const dpHubCards: DPHubCard[] = [
     emoji: "🎨",
     badge: "🔥 Trending",
     gradient: "pink",
-    sampleImage: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-golden-hour-glow.webp",
+    sampleImage: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-luxury-gold-glow.webp",
     sampleAlt: "Aesthetic Instagram DP photo with warm golden hour portrait lighting",
   },
   {
@@ -110,7 +110,7 @@ export const dpHubCards: DPHubCard[] = [
       "Charming, bubbly, and sweet instagram dp photo ideas with playful poses, soft pastels, and delightful smiles.",
     emoji: "🥰",
     gradient: "purple",
-    sampleImage: "/instagram-cute-dp/instagram-cute-dp-sweet-smile-aesthetic.webp",
+    sampleImage: "/instagram-cute-dp/pastel-sweet-dp.webp",
     sampleAlt: "Cute Instagram DP photo with sweet smiling portrait",
   },
   {
@@ -121,7 +121,7 @@ export const dpHubCards: DPHubCard[] = [
       "Elegant, modest, and modern hijab instagram dp options featuring soft natural lighting and graceful composition.",
     emoji: "🧕",
     gradient: "cyan",
-    sampleImage: "/instagram-hijab-dp/instagram-hijab-dp-pastel-elegance.webp",
+    sampleImage: "/instagram-hijab-dp/instagram-hijab-dp-minimal-beige-aesthetic.webp",
     sampleAlt: "Elegant modest hijab Instagram DP photo with pastel tones",
   },
   {
@@ -132,7 +132,7 @@ export const dpHubCards: DPHubCard[] = [
       "Heartwarming, aesthetic love and romantic dp for instagram to express affection and intimate connection.",
     emoji: "💕",
     gradient: "pink",
-    sampleImage: "/love-dp-for-instagram/love-dp-for-instagram-heart-glow.webp",
+    sampleImage: "/love-dp-for-instagram/rose-romance-dp.webp",
     sampleAlt: "Romantic love DP for Instagram profile with glowing aesthetic",
   },
   {
@@ -143,7 +143,7 @@ export const dpHubCards: DPHubCard[] = [
       "Emotional, moody, and deep sad instagram dp photo selections capturing sorrow, loneliness, and thoughtful solitude.",
     emoji: "🌧️",
     gradient: "cyan",
-    sampleImage: "/sad-dp-for-instagram/sad-dp-for-instagram-rainy-window.webp",
+    sampleImage: "/sad-dp-for-instagram/window-reflections-sad-dp.webp",
     sampleAlt: "Moody sad Instagram DP photo with rainy window reflection",
   },
 ];
@@ -151,7 +151,7 @@ export const dpHubCards: DPHubCard[] = [
 export const featuredDPGallery: FeaturedDP[] = [
   {
     id: "dp-feat-1",
-    url: "/dp/aesthetic-dp-for-instagram-golden-hour-glow.webp",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-luxury-gold-glow.webp",
     title: "Golden Hour Glow",
     alt: "Aesthetic Instagram DP photo in golden hour sunlight",
     category: "Aesthetic",
@@ -159,7 +159,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-2",
-    url: "/dp/instagram-dp-for-girl-golden-glow-girl-dp.webp",
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-golden-glow-girl-dp.webp",
     title: "Golden Glow Girl",
     alt: "Top Instagram DP for girls with soft cinematic background",
     category: "Girls DP",
@@ -167,7 +167,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-3",
-    url: "/dp/couple-dp-for-instagram-sunset-love.webp",
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp",
     title: "Sunset Romance",
     alt: "Romantic couple DP for Instagram on beach at sunset",
     category: "Couple",
@@ -175,7 +175,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-4",
-    url: "/dp/instagram-cute-dp-sweet-smile-aesthetic.webp",
+    url: "/instagram-cute-dp/pastel-sweet-dp.webp",
     title: "Sweet Pastel Smile",
     alt: "Cute DP for Instagram with pastel colors and happy vibe",
     category: "Cute",
@@ -183,7 +183,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-5",
-    url: "/dp/instagram-hijab-dp-pastel-elegance.webp",
+    url: "/instagram-hijab-dp/instagram-hijab-dp-minimal-beige-aesthetic.webp",
     title: "Pastel Elegance",
     alt: "Modest hijab Instagram DP photo with graceful aesthetic",
     category: "Hijab",
@@ -191,7 +191,7 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-6",
-    url: "/dp/sad-dp-for-instagram-rainy-window.webp",
+    url: "/sad-dp-for-instagram/window-reflections-sad-dp.webp",
     title: "Rainy Solitude",
     alt: "Emotional sad DP for Instagram with rainy aesthetic",
     category: "Moody",

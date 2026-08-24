@@ -8,7 +8,7 @@ export const usernameHubMeta = {
   ogTitle: "Instagram Names & Usernames (2026) – 1000+ Best Names for Girls & Boys",
   ogDescription:
     "Browse 1000+ curated instagram names for girls, boys & stylish name instagram handles. 100% free 1-click copy.",
-  ogImage: "https://www.biosstyle.com/images/username-hub-og.jpg",
+  ogImage: "https://www.biosstyle.com/og-image/biosstyle-og-image.webp",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
