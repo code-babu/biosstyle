@@ -507,6 +507,78 @@ const INSTA_HIJAB_DP = [
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
   {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-casual-street.webp",
+    label: "Casual Street DP",
+    keyword: "gen z aesthetic dp for instagram with casual black hoodie streetwear",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-vintage-car-girl.webp",
+    label: "Vintage Car Girl DP",
+    keyword: "gen z aesthetic dp for instagram with dreamy vintage car portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-bookish.webp",
+    label: "Cozy Bookish DP",
+    keyword: "gen z aesthetic dp for instagram with cozy sweater and bookshelf",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cool-girl-leather.webp",
+    label: "Cool Girl Leather DP",
+    keyword: "gen z aesthetic dp for instagram with black leather jacket portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-y2k-cafe.webp",
+    label: "Y2K Café DP",
+    keyword: "gen z aesthetic dp for instagram with colorful retro cafe style",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-olive-street.webp",
+    label: "Olive Street DP",
+    keyword: "gen z aesthetic dp for instagram with olive streetwear and nature",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-soft-girl-ribbon.webp",
+    label: "Soft Girl Ribbon DP",
+    keyword: "gen z aesthetic dp for instagram with soft girl outfit and red ribbon",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-varsity-vintage.webp",
+    label: "Varsity Vintage DP",
+    keyword: "gen z aesthetic dp for instagram with vintage varsity jacket style",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-sage-girl.webp",
+    label: "Sage Girl DP",
+    keyword: "gen z aesthetic dp for instagram with sage green hoodie and nature",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-road-trip-guy.webp",
+    label: "Road Trip Guy DP",
+    keyword: "gen z aesthetic dp for instagram with stylish motorcycle sunset portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-rainy-day-girl.webp",
+    label: "Rainy Day Girl DP",
+    keyword: "gen z aesthetic dp for instagram with cozy rainy window portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-terracotta-fashion.webp",
+    label: "Terracotta Fashion DP",
+    keyword: "gen z aesthetic dp for instagram with modern terracotta fashion portrait",
+    h: "h-94",
+  },
+  {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-gen-z-camera-girl.webp",
     label: "Gen-Z Camera Girl DP",
     keyword: "gen z aesthetic dp for instagram with vintage camera and casual style",
