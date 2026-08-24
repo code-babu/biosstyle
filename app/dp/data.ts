@@ -507,6 +507,96 @@ const INSTA_HIJAB_DP = [
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
   {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-minimalist-beige-1.webp",
+    label: "Minimalist Beige DP",
+    keyword: "aesthetic dp for instagram with minimalist beige portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-neon-street.webp",
+    label: "Neon Street DP",
+    keyword: "aesthetic dp for instagram with stylish neon street portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-lavender-dream.webp",
+    label: "Lavender Dream DP",
+    keyword: "aesthetic dp for instagram with dreamy lavender flower portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-luxury-noir.webp",
+    label: "Luxury Noir DP",
+    keyword: "aesthetic dp for instagram with luxury black suit portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-forest-serenity.webp",
+    label: "Forest Serenity DP",
+    keyword: "aesthetic dp for instagram with peaceful forest nature portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-retro-denim.webp",
+    label: "Retro Denim DP",
+    keyword: "aesthetic dp for instagram with vintage denim portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-crimson-cinema.webp",
+    label: "Crimson Cinema DP",
+    keyword: "aesthetic dp for instagram with cinematic red dress portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-color-splash.webp",
+    label: "Color Splash DP",
+    keyword: "aesthetic dp for instagram with colorful artistic portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-morning.webp",
+    label: "Cozy Morning DP",
+    keyword: "aesthetic dp for instagram with cozy morning window portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-blue-minimal.webp",
+    label: "Blue Minimal DP",
+    keyword: "aesthetic dp for instagram with modern blue minimalist portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-sunset-silhouette.webp",
+    label: "Sunset Silhouette DP",
+    keyword: "aesthetic dp for instagram with sunset silhouette portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-future-glow.webp",
+    label: "Future Glow DP",
+    keyword: "aesthetic dp for instagram with futuristic neon portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-emerald-elegance.webp",
+    label: "Emerald Elegance DP",
+    keyword: "aesthetic dp for instagram with elegant emerald portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-pastel-y2k.webp",
+    label: "Pastel Y2K DP",
+    keyword: "aesthetic dp for instagram with colorful pastel Y2K portrait",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-dark-academia.webp",
+    label: "Dark Academia DP",
+    keyword: "aesthetic dp for instagram with dark academia portrait",
+    h: "h-94",
+  },
+  {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-minimalist-beige.webp",
     label: "Minimalist Beige DP",
     keyword: "aesthetic dp for instagram with minimalist beige portrait",
