@@ -786,6 +786,90 @@ const INSTAGRAM_CUTE_DP = [
 
 const LOVE_DP_FOR_INSTAGRAM = [
   {
+    url: "/love-dp-for-instagram/blush-heart-love-dp.webp",
+    label: "Blush Heart Love DP",
+    keyword: "Romantic love DP for Instagram with a couple creating a heart shape",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/cherry-blossom-love-dp.webp",
+    label: "Cherry Blossom Love DP",
+    keyword: "Dreamy aesthetic love DP for Instagram with couple under cherry blossoms",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/luxury-rose-love-dp.webp",
+    label: "Luxury Rose Love DP",
+    keyword: "Luxury love DP for Instagram with elegant portrait and red rose",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/golden-lake-love-dp.webp",
+    label: "Golden Lake Love DP",
+    keyword: "Nature-inspired love DP for Instagram with couple beside a mountain lake",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/vintage-love-story-dp.webp",
+    label: "Vintage Love Story DP",
+    keyword: "Vintage love DP for Instagram with romantic couple in retro film style",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/double-exposure-love-dp.webp",
+    label: "Double Exposure Love DP",
+    keyword: "Artistic love DP for Instagram with romantic double exposure couple portrait",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/soft-minimal-love-dp.webp",
+    label: "Soft Minimal Love DP",
+    keyword: "Minimalist love DP for Instagram with soft portrait and pink flowers",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/sunset-silhouette-love-dp.webp",
+    label: "Sunset Silhouette Love DP",
+    keyword: "Cinematic love DP for Instagram with romantic couple sunset silhouette",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/modern-couple-love-dp.webp",
+    label: "Modern Couple Love DP",
+    keyword: "Elegant modern love DP for Instagram with stylish couple portrait",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/starlit-love-dp.webp",
+    label: "Starlit Love DP",
+    keyword: "Dreamy love DP for Instagram with couple under stars and fairy lights",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/crimson-love-art-dp.webp",
+    label: "Crimson Love Art DP",
+    keyword: "Artistic love DP for Instagram with dramatic red couple portrait",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/rainy-cafe-love-dp.webp",
+    label: "Rainy Café Love DP",
+    keyword: "Cozy love DP for Instagram with couple enjoying coffee on a rainy evening",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/golden-night-love-dp.webp",
+    label: "Golden Night Love DP",
+    keyword: "Glamorous love DP for Instagram with elegant couple at rooftop dinner",
+    h: "h-72",
+  },
+  {
+    url: "/love-dp-for-instagram/colorful-love-ride-dp.webp",
+    label: "Colorful Love Ride DP",
+    keyword: "Colorful aesthetic love DP for Instagram with happy couple riding bicycles",
+    h: "h-72",
+  },
+  {
     url: "/love-dp-for-instagram/rose-romance-dp.webp",
     label: "Rose Romance DP",
     keyword: "Romantic love DP for Instagram with rose and sunset glow",
