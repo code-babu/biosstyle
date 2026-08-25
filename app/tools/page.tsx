@@ -92,7 +92,7 @@ export default function ToolsIndexPage() {
   return (
     <>
       <JsonLdScript data={toolsJsonLd} id="tools-hub-jsonld" />
-      <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-12 pb-24 px-4 sm:px-6 lg:px-8">
+      <main className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground pt-12 pb-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto text-center mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-4 py-1.5 backdrop-blur-md mb-6">
             <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />

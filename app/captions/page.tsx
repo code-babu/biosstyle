@@ -144,7 +144,7 @@ export default function CaptionHubPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(captionHubMeta.jsonLd) }}
       />
 
-      <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <main className="min-h-screen bg-background text-foreground">
         {/* ── HERO ──────────────────────────────────────────────────────── */}
         <header className="relative overflow-hidden pt-20 pb-16 px-4">
           {/* Ambient blobs */}

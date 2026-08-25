@@ -299,8 +299,8 @@ const DPGallery: React.FC = () => {
                 onClick={() => setActiveTab(tab.id)}
                 className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 whitespace-nowrap cursor-pointer ${
                   isActive
-                    ? "bg-gradient-to-r from-pink-500 to-fuchsia-600 text-white shadow-lg shadow-pink-500/25 border-transparent"
-                    : "bg-white/[0.04] border border-white/[0.08] text-zinc-400 hover:text-white hover:bg-white/[0.08]"
+                    ? "bg-primary text-primary-foreground shadow-md shadow-primary/20 border-transparent font-semibold"
+                    : "bg-card/60 border border-border text-muted-foreground hover:text-foreground hover:bg-card"
                 }`}
               >
                 <span>{tab.emoji}</span>
@@ -329,7 +329,7 @@ const DPGallery: React.FC = () => {
                   <Link
                     href={g.hubHref}
                     title={`View ${g.label} & full ${g.categoryName} collection`}
-                    className="relative flex flex-col rounded-2xl overflow-hidden border border-white/[0.08] bg-zinc-950 transition-all duration-300 hover:border-pink-500/40 hover:shadow-xl hover:shadow-pink-500/10 hover:-translate-y-1 block cursor-pointer"
+                    className="relative flex flex-col rounded-2xl overflow-hidden border border-border bg-card transition-all duration-300 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-1 block cursor-pointer"
                   >
                     {/* Portrait Image Container with fixed 3:4 Aspect Ratio */}
                     <div className="relative aspect-[3/4] w-full overflow-hidden bg-zinc-900">

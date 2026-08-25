@@ -53,13 +53,13 @@ const StylishUsernames: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3">Unique IDs</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-primary mb-3">Unique IDs</p>
 
-            <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
+            <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-foreground">
               Stylish <span className="text-gradient-neon">Instagram Usernames</span>
             </h2>
 
-            <p className="mt-3 text-sm text-zinc-400 max-w-xl">
+            <p className="mt-3 text-sm text-muted-foreground max-w-xl">
               Aesthetic Instagram usernames, anime IDs, attitude tags and stylish Instagram names —
               grab one before it&apos;s taken.
             </p>
@@ -82,10 +82,10 @@ const StylishUsernames: React.FC = () => {
               key={k}
               data-testid={`username-cat-${k}`}
               onClick={() => setCat(k)}
-              className={`px-4 py-1.5 rounded-full text-xs font-medium border transition-all ${
+              className={`px-4 py-1.5 rounded-full text-xs font-semibold border transition-all ${
                 cat === k
-                  ? "bg-white text-black border-white"
-                  : "glass text-zinc-300 hover:border-fuchsia-500/30"
+                  ? "bg-primary text-primary-foreground border-primary shadow-sm"
+                  : "glass text-foreground/80 hover:border-primary/40"
               }`}
             >
               {k}
@@ -106,26 +106,26 @@ const StylishUsernames: React.FC = () => {
               }}
               data-testid={`username-card-${i}`}
               onClick={() => copy(u.name)}
-              className="group text-left rounded-xl glass p-4 hover:border-fuchsia-500/30 transition-all"
+              className="group text-left rounded-xl glass p-4 hover:border-primary/40 transition-all"
             >
               <div className="flex items-center justify-between">
-                <span className="font-mono text-sm text-zinc-100 truncate">@{u.name}</span>
+                <span className="font-mono text-sm text-foreground truncate">@{u.name}</span>
 
                 {copied === u.name ? (
-                  <Check className="w-4 h-4 text-emerald-400" />
+                  <Check className="w-4 h-4 text-emerald-500" />
                 ) : (
-                  <Copy className="w-4 h-4 text-zinc-500 group-hover:text-fuchsia-400 transition-colors" />
+                  <Copy className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" />
                 )}
               </div>
 
-              <div className="mt-2 text-[10px] uppercase tracking-wider text-zinc-500">
+              <div className="mt-2 text-[10px] uppercase tracking-wider text-muted-foreground">
                 {u.category}
               </div>
             </motion.button>
           ))}
         </div>
 
-        <div className="mt-6 flex items-center gap-2 text-xs text-zinc-500">
+        <div className="mt-6 flex items-center gap-2 text-xs text-muted-foreground">
           <RefreshCw className="w-3 h-3" />
           <span>
             Tap any username to copy. Refresh for a fresh batch of unique Instagram usernames.

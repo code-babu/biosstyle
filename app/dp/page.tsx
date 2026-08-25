@@ -164,7 +164,7 @@ export default function DPHubPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <main className="min-h-screen bg-background text-foreground">
         {/* ── HERO SECTION ──────────────────────────────────────────────── */}
         <header className="relative overflow-hidden pt-20 pb-16 px-4">
           <div

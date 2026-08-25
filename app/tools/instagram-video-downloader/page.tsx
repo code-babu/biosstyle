@@ -220,7 +220,7 @@ export default function InstagramVideoDownloaderPage() {
     <>
       <JsonLdScript data={jsonLdData} id="video-downloader-jsonld" />
 
-      <main className="min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white pt-10 pb-20 px-4 sm:px-6 lg:px-8">
+      <main className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground pt-10 pb-20 px-4 sm:px-6 lg:px-8">
         {/* Hero Section */}
         <header className="max-w-4xl mx-auto text-center pt-8 pb-10">
           {/* Badge */}

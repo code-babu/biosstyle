@@ -123,7 +123,7 @@ export default function UsernameHubPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(usernameHubMeta.jsonLd) }}
       />
 
-      <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <main className="min-h-screen bg-background text-foreground">
         {/* ── HERO ──────────────────────────────────────────────────────── */}
         <header className="relative overflow-hidden pt-20 pb-16 px-4">
           <div className="relative z-10 max-w-5xl mx-auto text-center">

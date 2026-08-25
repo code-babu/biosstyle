@@ -92,7 +92,7 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
   return (
     <div
       className={cn(
-        "min-h-screen bg-[#0a0a0a] text-white selection:bg-fuchsia-500 selection:text-white",
+        "min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground",
         className
       )}
     >

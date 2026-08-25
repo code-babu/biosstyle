@@ -7,10 +7,7 @@ import {
   Zap,
   CheckCircle2,
   AlertTriangle,
-  Lightbulb,
   Compass,
-  Copy,
-  ArrowRight,
 } from "lucide-react";
 
 export const AttitudeBioEditorialGuide: React.FC = () => {

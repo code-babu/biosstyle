@@ -31,17 +31,17 @@ const PopularCaptions: React.FC = () => {
   return (
     <section
       data-testid="popular-captions"
-      className="relative py-16 sm:py-20 lg:py-28 bg-[#0c0c0c]"
+      className="relative py-16 sm:py-20 lg:py-28 bg-card/30 border-y border-border/50"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
-          <p className="text-xs font-semibold tracking-wide text-pink-400 mb-3">Swipe & Copy</p>
+          <p className="text-xs font-semibold tracking-wide text-primary mb-3">Swipe & Copy</p>
 
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-foreground">
             Popular <span className="text-gradient-neon">Instagram Captions</span>
           </h2>
 
-          <p className="mt-3 text-sm text-zinc-400 max-w-xl">
+          <p className="mt-3 text-sm text-muted-foreground max-w-xl">
             Aesthetic captions for Instagram, self love captions, saree captions, nature & best
             friend lines.
           </p>
@@ -52,10 +52,10 @@ const PopularCaptions: React.FC = () => {
           <button
             data-testid="captions-prev"
             onClick={() => scrollBy(-1)}
-            className="hidden sm:flex absolute -left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full glass bg-black/75 backdrop-blur-md items-center justify-center hover:border-fuchsia-500/50 hover:scale-105 transition-all shadow-xl cursor-pointer"
+            className="hidden sm:flex absolute -left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full glass bg-card/85 text-foreground backdrop-blur-md items-center justify-center hover:border-primary/50 hover:scale-105 transition-all shadow-xl cursor-pointer"
             aria-label="Previous captions"
           >
-            <ChevronLeft className="w-5 h-5 text-white" />
+            <ChevronLeft className="w-5 h-5" />
           </button>
 
           {/* Carousel Track */}

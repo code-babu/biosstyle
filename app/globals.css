@@ -1,27 +1,98 @@
 @import "tailwindcss";
 
 @layer base {
-  :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 100%;
-    --card: 0 0% 7%;
+  /* Default Theme: Midnight Ocean (Deep Indigo & Cyber Cyan) */
+  :root,
+  [data-theme="ocean"] {
+    --background: 226 60% 7%;
+    --foreground: 210 40% 98%;
+    --card: 224 45% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 224 45% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 192 95% 50%;
+    --primary-foreground: 226 60% 7%;
+    --secondary: 224 35% 16%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 224 35% 16%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 224 35% 20%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 224 35% 20%;
+    --input: 224 35% 20%;
+    --ring: 192 95% 50%;
+    --radius: 1rem;
+
+    --theme-accent-1: #06b6d4;
+    --theme-accent-2: #3b82f6;
+    --theme-accent-3: #6366f1;
+    --glass-bg: rgba(14, 25, 55, 0.55);
+    --glass-strong-bg: rgba(10, 17, 40, 0.85);
+    --glass-border: rgba(6, 182, 212, 0.18);
+  }
+
+  /* Dark Theme: Cyber Noir (OLED Dark & Neon Glow) */
+  [data-theme="dark"] {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 6.5%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 7%;
+    --popover: 240 10% 6.5%;
     --popover-foreground: 0 0% 98%;
     --primary: 286 85% 65%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 12%;
+    --secondary: 240 6% 12%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 12%;
+    --muted: 240 6% 12%;
     --muted-foreground: 240 5% 65%;
-    --accent: 0 0% 14%;
+    --accent: 240 6% 15%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 70% 55%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14%;
-    --input: 0 0% 14%;
+    --border: 240 6% 15%;
+    --input: 240 6% 15%;
     --ring: 286 85% 65%;
     --radius: 1rem;
+
+    --theme-accent-1: #ff4fd8;
+    --theme-accent-2: #8b5cf6;
+    --theme-accent-3: #06b6d4;
+    --glass-bg: rgba(255, 255, 255, 0.04);
+    --glass-strong-bg: rgba(15, 15, 15, 0.75);
+    --glass-border: rgba(255, 255, 255, 0.08);
+  }
+
+  /* Emerald Theme: Aurora Sage (Luxury Forest & Mint) */
+  [data-theme="emerald"] {
+    --background: 165 65% 5%;
+    --foreground: 150 25% 97%;
+    --card: 165 45% 8.5%;
+    --card-foreground: 150 25% 97%;
+    --popover: 165 45% 8.5%;
+    --popover-foreground: 150 25% 97%;
+    --primary: 158 75% 50%;
+    --primary-foreground: 165 65% 5%;
+    --secondary: 165 30% 14%;
+    --secondary-foreground: 150 25% 97%;
+    --muted: 165 30% 14%;
+    --muted-foreground: 155 15% 65%;
+    --accent: 165 30% 18%;
+    --accent-foreground: 150 25% 97%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 165 30% 17%;
+    --input: 165 30% 17%;
+    --ring: 158 75% 50%;
+    --radius: 1rem;
+
+    --theme-accent-1: #10b981;
+    --theme-accent-2: #14b8a6;
+    --theme-accent-3: #06b6d4;
+    --glass-bg: rgba(6, 28, 22, 0.55);
+    --glass-strong-bg: rgba(4, 20, 16, 0.85);
+    --glass-border: rgba(16, 185, 129, 0.18);
   }
 }
 
@@ -30,19 +101,23 @@
     border-color: hsl(var(--border));
   }
   html {
-    background: #0a0a0a;
-    color-scheme: dark;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
   }
   body {
     margin: 0;
     font-family: "Manrope", system-ui, sans-serif;
-    background: #0a0a0a;
-    color: #ffffff;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease;
   }
   ::selection {
-    background: #ff4fd8;
+    background: var(--theme-accent-1, #ff4fd8);
     color: #0a0a0a;
   }
 }
@@ -52,23 +127,28 @@
     font-family: "Outfit", system-ui, sans-serif;
   }
   .text-gradient-neon {
-    background: linear-gradient(135deg, #ff4fd8 0%, #8b5cf6 50%, #06b6d4 100%);
+    background: linear-gradient(
+      135deg,
+      var(--theme-accent-1, #ff4fd8) 0%,
+      var(--theme-accent-2, #8b5cf6) 50%,
+      var(--theme-accent-3, #06b6d4) 100%
+    );
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
   }
   .glass {
-    background: rgba(255, 255, 255, 0.04);
+    background: var(--glass-bg, rgba(255, 255, 255, 0.04));
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.08));
   }
   .glass-strong {
-    background: rgba(15, 15, 15, 0.65);
+    background: var(--glass-strong-bg, rgba(15, 15, 15, 0.65));
     backdrop-filter: blur(22px);
     -webkit-backdrop-filter: blur(22px);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.06));
   }
   .neon-border {
     position: relative;
@@ -79,7 +159,12 @@
     inset: 0;
     padding: 1px;
     border-radius: inherit;
-    background: linear-gradient(135deg, #ff4fd8, #8b5cf6, #06b6d4);
+    background: linear-gradient(
+      135deg,
+      var(--theme-accent-1, #ff4fd8),
+      var(--theme-accent-2, #8b5cf6),
+      var(--theme-accent-3, #06b6d4)
+    );
     -webkit-mask:
       linear-gradient(#fff 0 0) content-box,
       linear-gradient(#fff 0 0);
@@ -126,14 +211,14 @@
 /* ════════════════════════════════════════════════════════════ */
 
 .dp-page {
-  --dp-pink: #ff4fd8;
-  --dp-purple: #8b5cf6;
-  --dp-cyan: #06b6d4;
-  --dp-bg: #0a0a0a;
-  --dp-surface: #111111;
-  --dp-border: rgba(255, 255, 255, 0.07);
-  --dp-text: #ffffff;
-  --dp-muted: rgba(255, 255, 255, 0.5);
+  --dp-pink: var(--theme-accent-1, #ff4fd8);
+  --dp-purple: var(--theme-accent-2, #8b5cf6);
+  --dp-cyan: var(--theme-accent-3, #06b6d4);
+  --dp-bg: hsl(var(--background));
+  --dp-surface: hsl(var(--card));
+  --dp-border: hsl(var(--border));
+  --dp-text: hsl(var(--foreground));
+  --dp-muted: hsl(var(--muted-foreground));
   --dp-radius: 1rem;
   --dp-grad: linear-gradient(135deg, var(--dp-pink) 0%, var(--dp-purple) 50%, var(--dp-cyan) 100%);
   width: 100%;

@@ -72,7 +72,7 @@ const Footer: React.FC = () => {
   return (
     <footer
       data-testid="site-footer"
-      className="relative pt-16 pb-10 border-t border-white/5 bg-[#070707]"
+      className="relative pt-16 pb-10 border-t border-border bg-card/50 text-foreground"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-12">
@@ -91,12 +91,12 @@ const Footer: React.FC = () => {
                   </div>
                 </div>
               </div>
-              <span className="font-display font-extrabold text-xl">
+              <span className="font-display font-extrabold text-xl text-foreground">
                 Bios<span className="text-gradient-neon">Style</span>
               </span>
             </Link>
 
-            <p className="mt-4 text-sm text-zinc-400 max-w-xs">
+            <p className="mt-4 text-sm text-muted-foreground max-w-xs">
               Trending Instagram bios, captions, usernames, fonts & DP — built for fast-scrolling
               Gen-Z creators.
             </p>
@@ -104,14 +104,16 @@ const Footer: React.FC = () => {
 
           {/* Trending Bios */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">Trending Bios</h4>
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">
+              Trending Bios
+            </h4>
             <ul className="space-y-2">
               {TRENDING_BIOS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}
-                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                    className="text-xs text-muted-foreground hover:text-primary transition-colors"
                   >
                     {label}
                   </Link>
@@ -122,14 +124,16 @@ const Footer: React.FC = () => {
 
           {/* Popular Captions */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">Popular Captions</h4>
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">
+              Popular Captions
+            </h4>
             <ul className="space-y-2">
               {POPULAR_CAPTIONS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}
-                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                    className="text-xs text-muted-foreground hover:text-primary transition-colors"
                   >
                     {label}
                   </Link>
@@ -140,7 +144,7 @@ const Footer: React.FC = () => {
 
           {/* Stylish Usernames */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">
               Stylish Usernames
             </h4>
             <ul className="space-y-2">
@@ -149,7 +153,7 @@ const Footer: React.FC = () => {
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}
-                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                    className="text-xs text-muted-foreground hover:text-primary transition-colors"
                   >
                     {label}
                   </Link>
@@ -160,14 +164,16 @@ const Footer: React.FC = () => {
 
           {/* DP */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">DP Collection</h4>
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">
+              DP Collection
+            </h4>
             <ul className="space-y-2">
               {DP_LINKS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}
-                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                    className="text-xs text-muted-foreground hover:text-primary transition-colors"
                   >
                     {label}
                   </Link>
@@ -178,14 +184,14 @@ const Footer: React.FC = () => {
 
           {/* Free Tools */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-white mb-3">Free Tools</h4>
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">Free Tools</h4>
             <ul className="space-y-2">
               {TOOLS_LINKS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}
-                    className="text-xs text-zinc-400 hover:text-fuchsia-300 transition-colors"
+                    className="text-xs text-muted-foreground hover:text-primary transition-colors"
                   >
                     {label}
                   </Link>
@@ -195,23 +201,23 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-zinc-500">
+        <div className="pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} biosstyle. All trademarks belong to their respective
             owners. Not affiliated with Instagram.
           </p>
 
-          <div className="flex items-center gap-4 text-xs text-zinc-500">
-            <Link href="/about" className="hover:text-white transition-colors">
+          <div className="flex items-center gap-4 text-xs text-muted-foreground">
+            <Link href="/about" className="hover:text-foreground transition-colors">
               About
             </Link>
-            <Link href="/contact" className="hover:text-white transition-colors">
+            <Link href="/contact" className="hover:text-foreground transition-colors">
               Contact
             </Link>
-            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+            <Link href="/privacy-policy" className="hover:text-foreground transition-colors">
               Privacy
             </Link>
-            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
+            <Link href="/terms-and-conditions" className="hover:text-foreground transition-colors">
               Terms
             </Link>
           </div>
