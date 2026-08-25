@@ -46,7 +46,7 @@ const TrendingBios: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3">Hot right now</p>
+            <p className="text-xs font-semibold tracking-wide text-cyan-400 mb-3">Hot Right Now</p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
               Trending <span className="text-gradient-neon">Instagram Bios</span>
@@ -73,14 +73,14 @@ const TrendingBios: React.FC = () => {
               className="group relative rounded-2xl glass p-5 hover:border-fuchsia-500/30 hover:shadow-[0_0_30px_rgba(139,92,246,0.18)] transition-all duration-300"
             >
               <div className="flex items-center justify-between mb-4">
-                <span className="text-[10px] uppercase tracking-wider px-2 py-1 rounded-full bg-white/5 text-zinc-300">
+                <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-white/5 text-zinc-300">
                   {b.category}
                 </span>
 
                 <button
                   data-testid={`bio-save-${i}`}
                   onClick={() => toggleSave(i)}
-                  aria-label="Save bio"
+                  aria-label={saved.has(i) ? "Remove bio from favorites" : "Save bio to favorites"}
                   className="w-8 h-8 rounded-full hover:bg-white/10 flex items-center justify-center transition-colors"
                 >
                   <Heart
@@ -96,12 +96,12 @@ const TrendingBios: React.FC = () => {
               </p>
 
               <div className="mt-5 flex items-center justify-between">
-                <span className="text-[10px] text-zinc-500">{b.keyword}</span>
+                <span className="text-xs text-zinc-400">{b.keyword}</span>
 
                 <button
                   data-testid={`bio-copy-${i}`}
                   onClick={() => copy(b.text, i)}
-                  className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full bg-white/5 hover:bg-neon-gradient hover:text-white border border-white/10 transition-all"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-white/5 hover:bg-neon-gradient hover:text-white border border-white/10 transition-all min-h-[36px]"
                 >
                   {copiedIdx === i ? (
                     <Check className="w-3.5 h-3.5" />

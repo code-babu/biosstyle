@@ -86,10 +86,10 @@ export const HomeDownloaderHighlight: React.FC = () => {
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content (7 Cols) */}
-            <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-3.5 py-1.5 text-xs font-bold text-fuchsia-300 shadow-sm">
+            <div className="lg:col-span-7 space-y-6 text-left">
+              <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-3.5 py-1.5 text-xs font-semibold text-fuchsia-300 shadow-sm">
                 <Sparkles className="w-3.5 h-3.5 text-fuchsia-400 animate-pulse" />
-                <span>NEW CREATOR UTILITY</span>
+                <span>New Creator Utility</span>
               </div>
 
               <div className="space-y-3">
@@ -97,14 +97,14 @@ export const HomeDownloaderHighlight: React.FC = () => {
                   Download Any <span className="text-gradient-neon">Instagram Reel & Video</span> in
                   1080p Full HD
                 </h2>
-                <p className="text-sm sm:text-base text-zinc-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                <p className="text-sm sm:text-base text-zinc-300 max-w-xl leading-relaxed">
                   Fast, watermark-free downloads for Instagram Reels, Videos, Photos, Stories, and
                   Audio tracks. 100% free with unlimited saves directly to your device.
                 </p>
               </div>
 
               {/* Quick Feature Badges */}
-              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-xs text-zinc-300">
+              <div className="flex flex-wrap items-center justify-start gap-4 pt-1 text-xs text-zinc-300">
                 <span className="flex items-center gap-1.5 font-medium">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
                   No Watermark

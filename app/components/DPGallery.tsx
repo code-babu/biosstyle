@@ -349,20 +349,21 @@ const DPGallery: React.FC = () => {
                         aria-hidden="true"
                       />
 
-                      {/* Top Floating Badges */}
+                      {/* Top Floating Badges & Favorite Action */}
                       <div className="absolute top-2.5 inset-x-2.5 flex items-center justify-between z-10">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10 px-2 py-0.5 text-[10px] font-medium text-white group-hover:bg-pink-500/80 group-hover:border-pink-400 transition-colors shadow-sm">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10 px-2.5 py-0.5 text-xs font-medium text-white group-hover:bg-pink-500/80 group-hover:border-pink-400 transition-colors shadow-sm">
                           <span>{g.badge || g.categoryName}</span>
                         </span>
 
                         <button
                           type="button"
                           onClick={(e) => toggleLike(g.id, e)}
-                          title="Like this DP"
-                          className="w-6 h-6 rounded-full bg-black/60 backdrop-blur-md flex items-center justify-center text-white/80 hover:text-pink-400 transition-colors cursor-pointer"
+                          aria-label={isLiked ? "Remove DP from favorites" : "Save DP to favorites"}
+                          title={isLiked ? "Remove from favorites" : "Save to favorites"}
+                          className="w-8 h-8 rounded-full bg-black/60 backdrop-blur-md flex items-center justify-center text-white/80 hover:text-pink-400 transition-all cursor-pointer opacity-90 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100"
                         >
                           <Heart
-                            className={`w-3.5 h-3.5 ${isLiked ? "fill-pink-500 text-pink-500" : ""}`}
+                            className={`w-4 h-4 ${isLiked ? "fill-pink-500 text-pink-500" : ""}`}
                           />
                         </button>
                       </div>
@@ -373,8 +374,8 @@ const DPGallery: React.FC = () => {
                           {g.label}
                         </span>
 
-                        {/* Action Buttons Row */}
-                        <div className="flex items-center justify-between gap-1.5 pt-1.5 border-t border-white/[0.1]">
+                        {/* Action Buttons Row with Hover Reveal & Standardized Labels */}
+                        <div className="flex items-center justify-between gap-2 pt-1.5 border-t border-white/[0.1] opacity-100 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100 transition-opacity duration-200">
                           {/* Pin Button */}
                           <button
                             type="button"
@@ -397,15 +398,20 @@ const DPGallery: React.FC = () => {
                               );
                             }}
                             title="Pin to Pinterest"
-                            className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-[#E60023] hover:bg-[#c9001f] text-white text-[10px] font-semibold transition-transform hover:scale-105 shadow-sm cursor-pointer"
+                            aria-label={`Pin ${g.label} to Pinterest`}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#E60023] hover:bg-[#c9001f] text-white text-xs font-semibold transition-transform hover:scale-105 shadow-sm cursor-pointer min-h-[32px]"
                           >
-                            <svg className="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24">
+                            <svg
+                              className="w-3 h-3 fill-current"
+                              viewBox="0 0 24 24"
+                              aria-hidden="true"
+                            >
                               <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.053.225-.177.271-.407.165-1.52-.709-2.469-2.933-2.469-4.721 0-3.847 2.795-7.382 8.06-7.382 4.282 0 7.61 3.052 7.61 7.13 0 4.255-2.683 7.679-6.408 7.679-1.251 0-2.428-.65-2.83-1.417l-.77 2.937c-.279 1.074-1.032 2.42-1.537 3.242C10.28 23.844 11.127 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
                             </svg>
                             <span>Pin</span>
                           </button>
 
-                          {/* Save HD Download Button */}
+                          {/* Download HD Button (Standardized from 'Save' to 'Download') */}
                           <button
                             type="button"
                             onClick={(e) => {
@@ -420,10 +426,11 @@ const DPGallery: React.FC = () => {
                             }}
                             data-testid={`dp-save-${i}`}
                             title="Download Free HD Profile Picture"
-                            className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-white text-black hover:bg-zinc-200 text-[10px] font-semibold transition-transform hover:scale-105 shadow-sm cursor-pointer"
+                            aria-label={`Download ${g.label} HD Profile Picture`}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-black hover:bg-zinc-200 text-xs font-semibold transition-transform hover:scale-105 shadow-sm cursor-pointer min-h-[32px]"
                           >
-                            <Download className="w-2.5 h-2.5" />
-                            <span>Save</span>
+                            <Download className="w-3 h-3" aria-hidden="true" />
+                            <span>Download</span>
                           </button>
                         </div>
                       </div>
@@ -471,7 +478,7 @@ const DPGallery: React.FC = () => {
 
                   <div className="relative flex items-start justify-between mb-4">
                     <span className="text-2xl">{hub.emoji}</span>
-                    <span className="rounded-full bg-white/[0.06] border border-white/[0.08] px-2.5 py-0.5 text-[10px] font-semibold text-pink-300">
+                    <span className="rounded-full bg-white/[0.06] border border-white/[0.08] px-2.5 py-0.5 text-xs font-semibold text-pink-300">
                       {hub.badge}
                     </span>
                   </div>
@@ -485,7 +492,7 @@ const DPGallery: React.FC = () => {
                     {hub.desc}
                   </p>
 
-                  <div className="relative text-[11px] font-semibold text-zinc-500 group-hover:text-zinc-300 transition-colors">
+                  <div className="relative text-xs font-semibold text-zinc-400 group-hover:text-zinc-300 transition-colors">
                     {hub.count}
                   </div>
                 </Link>

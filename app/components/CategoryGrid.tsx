@@ -12,8 +12,8 @@ const CategoryGrid: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs uppercase tracking-[0.2em] text-fuchsia-400 mb-3">
-              Quick categories
+            <p className="text-xs font-semibold tracking-wide text-fuchsia-400 mb-3">
+              Quick Categories
             </p>
 
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight">
