@@ -234,6 +234,90 @@ export const dpHubFaqs = [
 
 const COUPLE_DP = [
   {
+    url: "/couple-dp-for-instagram/minimalist-couple-dp-for-instagram.webp",
+    label: "Minimalist Couple",
+    keyword: "minimalist couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/luxury-couple-dp-for-instagram.webp",
+    label: "Luxury Couple",
+    keyword: "luxury couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/nature-couple-dp-for-instagram.webp",
+    label: "Nature Love",
+    keyword: "nature couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/dreamy-couple-dp-for-instagram.webp",
+    label: "Dreamy Couple",
+    keyword: "dreamy couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/urban-couple-dp-for-instagram.webp",
+    label: "Urban Love",
+    keyword: "urban couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/vintage-couple-dp-for-instagram.webp",
+    label: "Vintage Couple",
+    keyword: "vintage couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/silhouette-couple-dp-for-instagram-sunset.webp",
+    label: "Sunset Silhouette",
+    keyword: "silhouette couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/black-white-couple-dp-for-instagram.webp",
+    label: "Classic Couple",
+    keyword: "black and white couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/artistic-couple-dp-for-instagram.webp",
+    label: "Artistic Couple",
+    keyword: "artistic couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/winter-couple-dp-for-instagram.webp",
+    label: "Winter Couple",
+    keyword: "winter couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/tropical-couple-dp-for-instagram.webp",
+    label: "Tropical Love",
+    keyword: "tropical couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/aesthetic-couple-dp-for-instagram.webp",
+    label: "Aesthetic Couple",
+    keyword: "aesthetic couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/rainy-couple-dp-for-instagram.webp",
+    label: "Rainy Romance",
+    keyword: "rainy romantic couple dp for instagram",
+    h: "h-72",
+  },
+  {
+    url: "/couple-dp-for-instagram/sunflower-couple-dp-for-instagram.webp",
+    label: "Golden Couple",
+    keyword: "sunflower couple dp for instagram",
+    h: "h-72",
+  },
+  {
     url: "/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp",
     label: "Sunset Love ",
     keyword: "romantic couple dp for instagram",
