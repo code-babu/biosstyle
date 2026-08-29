@@ -704,8 +704,7 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title:
-    "300+ Instagram Captions for Girls – Best Attitude, Cute & Instagram Quotes for Girls (2026)",
+  title: "300+ Instagram Captions for Girls – Attitude & Cute (2026)",
   description:
     "Discover 300+ best instagram captions for girls. Explore caption for instagram for girls, caption for instagram girls, instagram quotes for girls & fierce attitude lines with 1-click copy.",
   keywords: [

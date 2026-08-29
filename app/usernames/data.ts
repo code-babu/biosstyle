@@ -1,11 +1,11 @@
 // app/usernames/data.ts — Usernames Hub SEO & Content Data
 
 export const usernameHubMeta = {
-  title: "Instagram Names & Usernames (2026) – 1000+ Best Names for Girls, Boys & Stylish Handles",
+  title: "1000+ Instagram Names & Usernames for Girls & Boys (2026)",
   description:
     "Discover 1000+ trending instagram names for girls, instagram names for boys, and instagram style name ideas. Copy aesthetic, stylish & cool usernames instantly in 1 click.",
   canonical: "https://www.biosstyle.com/usernames",
-  ogTitle: "Instagram Names & Usernames (2026) – 1000+ Best Names for Girls & Boys",
+  ogTitle: "1000+ Instagram Names & Usernames for Girls & Boys (2026)",
   ogDescription:
     "Browse 1000+ curated instagram names for girls, boys & stylish name instagram handles. 100% free 1-click copy.",
   ogImage: "https://www.biosstyle.com/og-image/biosstyle-og-image.webp",

@@ -385,7 +385,7 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "200+ Instagram Names for Girls (2026) – Stylish Attitude & Aesthetic Handles",
+  title: "200+ Instagram Names for Girls – Stylish & Aesthetic (2026)",
   description:
     "Explore 200+ trending instagram names for girls. Discover stylish attitude names for instagram for girl, aesthetic handles, cute usernames & Desi handles in 1 click.",
   keywords: [

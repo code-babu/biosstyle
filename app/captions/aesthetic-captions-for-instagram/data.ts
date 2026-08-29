@@ -1128,7 +1128,7 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Aesthetic Captions for Instagram – Short Quotes & One-Word Vibes (2026)",
+  title: "300+ Aesthetic Captions for Instagram (2026) ✓ Copy",
   description:
     "Discover 300+ best aesthetic captions for instagram. Copy short aesthetic captions for instagram, poetic aesthetic quotes for instagram & one-word vibes in 1 click.",
   keywords: [

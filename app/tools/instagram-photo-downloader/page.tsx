@@ -10,7 +10,7 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Photo Downloader – Download Instagram Post & Photos HD Free (2026)",
+  title: "Instagram Photo Downloader – Download Posts HD Free (2026)",
   description:
     "Free Instagram photo downloader online. Download Instagram post photos, carousels & images in original Full HD 1080p JPG. Fast, unlimited, no watermark on iPhone, Android & PC.",
   keywords: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-photo-downloader",
   },
   openGraph: {
-    title: "Instagram Photo Downloader – Download Instagram Post & Photos HD Free (2026)",
+    title: "Instagram Photo Downloader – Download Posts HD Free (2026)",
     description:
       "Download full-resolution Instagram post photos, multi-image carousels, and gallery slides in crisp 1080p JPG.",
     url: "https://www.biosstyle.com/tools/instagram-photo-downloader",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Instagram Photo Downloader – Download Instagram Post & Photos HD (2026)",
+    title: "Instagram Photo Downloader – Download Posts HD Free (2026)",
     description:
       "Save Instagram photos and carousel slides in original studio HD resolution. 100% free with no watermark.",
   },

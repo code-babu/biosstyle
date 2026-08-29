@@ -3,7 +3,7 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "150+ Girls DP for Instagram (2026) – Cute, Hidden Face & Aesthetic HD Photos",
+    title: "150+ Girls DP for Instagram (2026) – Cute & Aesthetic HD",
     description:
       "Download 150+ best girls DP for Instagram in full HD. Cute girl profile pictures, hidden face aesthetics, golden glow portraits & stylish girls dp for instagram.",
     keywords: [

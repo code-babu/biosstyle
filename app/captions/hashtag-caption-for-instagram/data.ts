@@ -1397,7 +1397,7 @@ export const RELATED_PAGES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "120+ Hashtag Captions for Instagram – Instagram Captions Hashtags & Viral Tags (2026)",
+  title: "120+ Hashtag Captions for Instagram – Viral Tags (2026)",
   description:
     "Discover 120+ best hashtag caption for instagram ideas. Copy trending instagram captions hashtags and caption with hashtag for instagram sets for travel, weddings, gym, friends & couples.",
   keywords: [

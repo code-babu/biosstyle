@@ -2,7 +2,7 @@
 // Instagram Bio For Girls — Page Content & SEO Data
 
 export const PAGE_META = {
-  title: "450+ Instagram Bio for Girls – Best Attitude, Aesthetic & Simple Bios (2026)",
+  title: "450+ Instagram Bio for Girls – Attitude & Aesthetic (2026)",
   description:
     "Discover 450+ best bio for instagram for girls. Explore cool instagram bio for girls, instagram bio for girls attitude, instagram bio for girls simple & aesthetic bio for instagram for girl with 1-tap copy.",
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
