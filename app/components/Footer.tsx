@@ -208,6 +208,12 @@ const Footer: React.FC = () => {
           </p>
 
           <div className="flex items-center gap-4 text-xs text-muted-foreground">
+            <Link href="/" className="hover:text-foreground transition-colors">
+              Home
+            </Link>
+            <Link href="/search" className="hover:text-foreground transition-colors">
+              Search
+            </Link>
             <Link href="/about" className="hover:text-foreground transition-colors">
               About
             </Link>
