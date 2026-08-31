@@ -42,7 +42,6 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/bios/nepali-bio-for-instagram", changefreq: "weekly", priority: 0.8 },
   { path: "/bios/quotes-in-hindi-for-instagram-bio", changefreq: "weekly", priority: 0.8 },
   { path: "/bios/sad-bio-instagram-in-hindi", changefreq: "weekly", priority: 0.8 },
-  { path: "/bios/swag-attitude-bio-for-instagram-for-girl", changefreq: "weekly", priority: 0.8 },
 
   // ── Captions Sub-Pages (10 routes) ──
   { path: "/captions/aesthetic-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
@@ -68,12 +67,13 @@ const ALL_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
 
-  // ── Usernames Sub-Pages (7 routes) ──
+  // ── Usernames Sub-Pages (8 routes) ──
   { path: "/usernames/aesthetic-instagram-usernames", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/attitude-instagram-usernames", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/instagram-username-for-girls", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/instagram-usernames-for-boys", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/sad-instagram-usernames", changefreq: "weekly", priority: 0.8 },
+  { path: "/usernames/self-love-instagram-usernames", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/stylish-instagram-usernames", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/unique-instagram-usernames", changefreq: "weekly", priority: 0.85 },
 

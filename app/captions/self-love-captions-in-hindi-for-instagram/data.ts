@@ -364,6 +364,18 @@ export const internalLinks = [
     desc: "Savage attitude bios",
   },
   {
+    href: "/captions/self-love-captions-for-instagram",
+    label: "Self-Love Captions (English)",
+    emoji: "✨",
+    desc: "Universal self-love and growth captions",
+  },
+  {
+    href: "/captions/self-love-captions-for-instagram-for-girl",
+    label: "Self-Love Captions for Girls",
+    emoji: "👸",
+    desc: "Empowering queen & glow-up captions",
+  },
+  {
     href: "/bios/instagram-bio-for-girls-attitude",
     label: "Attitude Bio for Girls",
     emoji: "👑",

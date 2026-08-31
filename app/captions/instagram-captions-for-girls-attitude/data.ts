@@ -209,10 +209,11 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "150+ Attitude Captions for Instagram for Girls [Queen]",
+  title: "Attitude Captions for Instagram – Girls Edition",
   description:
-    "Find 150+ best attitude captions for Instagram for girls. Savage, queen energy, boss girl & unbothered lines ready to copy in 1 click.",
+    "Savage, bold & sassy attitude captions for girls on Instagram. Copy queen energy one-liners in 1 click.",
   keywords: [
+    "attitude captions for instagram girls edition",
     "attitude captions for instagram for girl",
     "attitude captions for girls",
     "savage captions for girls",
@@ -221,7 +222,7 @@ export const pageMetadata = {
     "unbothered captions for girls",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls-attitude",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-31",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -250,13 +251,13 @@ const categories: ContentCategory[] = attitudeCaptionCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "96+ Savage & Queen Captions · Updated 2026",
+    badge: "150+ Savage & Queen Captions · Updated 2026",
     titlePrimary: "Attitude Captions",
-    titleSecondary: "for Instagram Girls",
+    titleSecondary: "for Instagram (Girls Edition)",
     subheading:
-      "Showcase your queen energy with 96+ savage, boss girl, unbothered, and bold captions that demand attention.",
+      "Showcase your queen energy with 150+ savage, boss girl, unbothered, and bold attitude captions that demand attention.",
     stats: [
-      { value: "96+", label: "Attitude Lines" },
+      { value: "150+", label: "Attitude Lines" },
       { value: `${categories.length}`, label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],

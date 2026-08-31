@@ -94,6 +94,16 @@ export const usernamePages: UsernameSubPage[] = [
     preview: ["petrichor.she", "mirror.rune", "opal.shift", "modern.crest"],
   },
   {
+    slug: "self-love-instagram-usernames",
+    shortTitle: "Self-Love Usernames",
+    title: "Self-Love Instagram Usernames",
+    emoji: "💖",
+    gradient: "pink",
+    volume: 18500,
+    fastWin: true,
+    preview: ["glow.within", "her.own.muse", "selflove.aura", "radiant.mindset"],
+  },
+  {
     slug: "sad-instagram-usernames",
     shortTitle: "Sad Usernames",
     title: "Sad Instagram Usernames",

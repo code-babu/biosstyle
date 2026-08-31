@@ -101,7 +101,7 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     text: "🔥 Attitude is my signature · classy yet savage · don't copy my vibe 💅",
     category: "Swag Girls Bio",
     tags: ["swag", "girl", "attitude", "savage"],
-    href: "/bios/swag-attitude-bio-for-instagram-for-girl",
+    href: "/bios/instagram-bio-for-girls-attitude",
   },
 
   // ── CAPTION SAMPLES ──
