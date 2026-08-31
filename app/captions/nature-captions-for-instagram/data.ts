@@ -579,8 +579,8 @@ export const RELATED_BIOS = [
   { href: "/bios/quotes-in-hindi-for-instagram-bio", label: "Hindi Quotes Bio", emoji: "📖" },
   { href: "/bios/sad-bio-instagram-in-hindi", label: "Sad Bio Hindi", emoji: "💔" },
   {
-    href: "/bios/swag-attitude-bio-for-instagram-for-girl",
-    label: "Swag Attitude Bio Girl",
+    href: "/bios/instagram-bio-for-girls-attitude",
+    label: "Attitude & Swag Bio Girl",
     emoji: "👑",
   },
 ];

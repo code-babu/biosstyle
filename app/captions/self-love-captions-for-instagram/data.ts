@@ -694,6 +694,18 @@ export const internalLinks = [
     desc: "Savage attitude bios",
   },
   {
+    href: "/captions/self-love-captions-for-instagram-for-girl",
+    label: "Self-Love Captions for Girls",
+    emoji: "👸",
+    desc: "Empowering queen & glow-up captions",
+  },
+  {
+    href: "/captions/self-love-captions-in-hindi-for-instagram",
+    label: "Self-Love Captions in Hindi",
+    emoji: "💖",
+    desc: "Hindi self-love and self-care lines",
+  },
+  {
     href: "/bios/instagram-bio-for-girls-attitude",
     label: "Attitude Bio for Girls",
     emoji: "👑",
@@ -705,36 +717,24 @@ export const internalLinks = [
     emoji: "✍️",
     desc: "Beautiful Hindi shayari for bio",
   },
-  {
-    href: "/bios/nepali-bio-for-instagram",
-    label: "Nepali Bio for Instagram",
-    emoji: "🏔️",
-    desc: "Best Nepali Instagram bios",
-  },
-  {
-    href: "/bios/instagram-stylish-bio",
-    label: "Instagram Stylish Bio",
-    emoji: "💎",
-    desc: "Stylish & aesthetic bios",
-  },
 ];
 
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "500+ Self Love Captions for Instagram (Short & Savage)",
+  title: "Self-Love Captions for Instagram (For Everyone) – Mindset & Healing",
   description:
-    "Best self love captions for Instagram — 500+ short, savage, aesthetic, funny & motivational captions. Copy in 1 click for instant post engagement.",
+    "200+ uplifting self-love and self-care captions for Instagram for everyone — inspiring reminders, inner peace, and growth quotes.",
   keywords: [
     "self love captions for instagram",
     "short self love captions for instagram",
-    "savage self love captions for instagram",
+    "self love quotes for instagram",
     "instagram captions for self love",
-    "caption for self love on instagram",
-    "self love caption for instagram for girl",
+    "self care captions for instagram",
+    "healing captions for instagram",
   ],
   canonical: "https://www.biosstyle.com/captions/self-love-captions-for-instagram",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-31",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -770,11 +770,11 @@ const categories: ContentCategory[] = captionCategories
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "500+ Self Love Captions · Updated 2026",
-    titlePrimary: "Self Love Captions",
-    titleSecondary: "for Instagram",
+    badge: "500+ Self-Love Captions · Updated 2026",
+    titlePrimary: "Self-Love Captions",
+    titleSecondary: "for Instagram (For Everyone)",
     subheading:
-      "Celebrate your journey, confidence, and inner glow with 500+ short, savage, aesthetic, and healing self love captions.",
+      "Celebrate your personal growth, peace, and inner glow with universal self-love captions. Looking for girls queen vibes or Hindi lines? Browse our specialized editions.",
     stats: [
       { value: "500+", label: "Captions" },
       { value: `${categories.length}`, label: "Categories" },

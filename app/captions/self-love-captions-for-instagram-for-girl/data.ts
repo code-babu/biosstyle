@@ -449,22 +449,22 @@ export const girlsFAQs = [
 
 export const internalLinks = [
   {
-    href: "/bios/instagram-bio-for-girls",
-    label: "Instagram Bio for Girls",
+    href: "/usernames/self-love-instagram-usernames",
+    label: "Self-Love Usernames",
+    emoji: "💖",
+    desc: "Aesthetic & queen self-love handles",
+  },
+  {
+    href: "/captions/self-love-captions-for-instagram",
+    label: "Self-Love Captions (All)",
+    emoji: "✨",
+    desc: "Universal mindset & growth captions",
+  },
+  {
+    href: "/captions/self-love-captions-in-hindi-for-instagram",
+    label: "Self-Love in Hindi",
     emoji: "🌸",
-    desc: "Cute, bold & stylish bios for girls",
-  },
-  {
-    href: "/bios/instagram-bio-for-boys",
-    label: "Instagram Bio for Boys",
-    emoji: "💪",
-    desc: "King & hustle bios for boys",
-  },
-  {
-    href: "/bios/instagram-bio-for-boys-attitude",
-    label: "Attitude Bio for Boys",
-    emoji: "🔥",
-    desc: "Savage attitude bios",
+    desc: "Soulful Hindi & Punjabi captions",
   },
   {
     href: "/bios/instagram-bio-for-girls-attitude",

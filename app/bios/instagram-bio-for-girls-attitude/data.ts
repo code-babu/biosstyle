@@ -180,6 +180,256 @@ export const girlsAttitudeBioCategories: AttitudeBioCategory[] = [
         vibe: "Calm Swag",
         tags: ["calm", "swag", "power"],
       },
+      {
+        text: "Not your queen? Then bow down anyway. 👑",
+        vibe: "Bold",
+        tags: ["queen", "attitude", "crown"],
+      },
+      {
+        text: "Crown doesn't slip. Neither does my attitude. 💅",
+        vibe: "Fierce",
+        tags: ["crown", "queen", "attitude"],
+      },
+      {
+        text: "रानी हूँ — किसी की permission नहीं चाहिए।",
+        vibe: "Bold",
+        tags: ["queen", "hindi", "attitude"],
+      },
+      {
+        text: "Queens don't compete. We reign. 👑✨",
+        vibe: "Classy",
+        tags: ["queen", "reign", "compete"],
+      },
+      {
+        text: "Main apni favourite hoon. 💕 Queen energy only.",
+        vibe: "Fierce",
+        tags: ["queen", "hinglish", "favourite"],
+      },
+      {
+        text: "Built like a queen. Sharp like a sword. 🗡️",
+        vibe: "Bold",
+        tags: ["queen", "sharp", "built"],
+      },
+      {
+        text: "Self-love isn't selfish. It's survival. 💗",
+        vibe: "Motivational",
+        tags: ["self-love", "survival", "love"],
+      },
+      {
+        text: "खुद से प्यार करो — दुनिया की परवाह छोड़ो।",
+        vibe: "Bold",
+        tags: ["self-love", "hindi", "dunya"],
+      },
+      {
+        text: "I am my own muse, my own magic. ✨",
+        vibe: "Classy",
+        tags: ["self-love", "muse", "magic"],
+      },
+      {
+        text: "Healing, glowing, growing. 🌸",
+        vibe: "Motivational",
+        tags: ["self-love", "healing", "glow"],
+      },
+      {
+        text: "Jo hoon woh kaafi hoon. Aur thoda aur hoti jaa rahi hoon. 💕",
+        vibe: "Motivational",
+        tags: ["self-love", "hinglish", "enough"],
+      },
+      {
+        text: "Unapologetically, irrevocably, magnificently me. 🌟",
+        vibe: "Fierce",
+        tags: ["self-love", "unapologetic", "me"],
+      },
+      {
+        text: "I fell in love with taking care of myself. 💆‍♀️✨",
+        vibe: "Classy",
+        tags: ["self-love", "care", "fell"],
+      },
+      {
+        text: "CEO of my own life. No co-founders needed. 💼",
+        vibe: "Bold",
+        tags: ["boss", "ceo", "independent"],
+      },
+      {
+        text: "Apna khud ka boss hoon. Orders nahi leti. ⚡",
+        vibe: "Fierce",
+        tags: ["boss", "hinglish", "orders"],
+      },
+      {
+        text: "She built her empire in heels and silence. 👠",
+        vibe: "Classy",
+        tags: ["boss", "empire", "heels"],
+      },
+      {
+        text: "Making moves, breaking rules, taking names. 💼🔥",
+        vibe: "Bold",
+        tags: ["boss", "moves", "rules"],
+      },
+      {
+        text: "महिला हूँ पर कमज़ोर नहीं — मेरी मेहनत मेरी पहचान है।",
+        vibe: "Motivational",
+        tags: ["boss", "hindi", "mehnat"],
+      },
+      {
+        text: "Hustle, heels & a whole lot of attitude. 💅",
+        vibe: "Fierce",
+        tags: ["boss", "hustle", "heels"],
+      },
+      {
+        text: "Behind every successful girl is herself. 💪✨",
+        vibe: "Motivational",
+        tags: ["boss", "success", "herself"],
+      },
+      {
+        text: "Too glam to give a damn. 💁‍♀️🔥",
+        vibe: "Savage",
+        tags: ["savage", "glam", "attitude"],
+      },
+      {
+        text: "Jalne waale jala karo — hum toh roz naya shine karte hain. 😎",
+        vibe: "Savage",
+        tags: ["savage", "hinglish", "shine"],
+      },
+      {
+        text: "My vibe is too expensive for your drama. 💸",
+        vibe: "Savage",
+        tags: ["savage", "vibe", "drama"],
+      },
+      {
+        text: "Sweet as sugar, cold as ice. Hurt me once? Think twice. 🧊🔥",
+        vibe: "Savage",
+        tags: ["savage", "cold", "hurt"],
+      },
+      {
+        text: "मुझे ignore करने की कोशिश मत करना — मैं याद रहती हूँ। 😏",
+        vibe: "Savage",
+        tags: ["savage", "hindi", "ignore"],
+      },
+      {
+        text: "I don't chase. I attract. What's mine will find me. ✨",
+        vibe: "Fierce",
+        tags: ["savage", "attract", "chase"],
+      },
+      {
+        text: "Catch flights, not feelings. 🛫💅",
+        vibe: "Savage",
+        tags: ["savage", "flights", "feelings"],
+      },
+      {
+        text: "Elegance is the only beauty that never fades. 🥂",
+        vibe: "Classy",
+        tags: ["classy", "elegance", "beauty"],
+      },
+      {
+        text: "Sophisticated mind. Rebellious spirit. Dangerous combination. 💋",
+        vibe: "Classy",
+        tags: ["classy", "sophisticated", "rebel"],
+      },
+      {
+        text: "Classy is the new sexy. And I wear it well. 👄✨",
+        vibe: "Classy",
+        tags: ["classy", "sexy", "style"],
+      },
+      {
+        text: "शरीफ़ दिखती हूँ — पर खामोशी में भी attitude है। 🌹",
+        vibe: "Classy",
+        tags: ["classy", "hindi", "khamoshi"],
+      },
+      {
+        text: "Less drama. More luxury. 🥂💎",
+        vibe: "Classy",
+        tags: ["classy", "luxury", "drama"],
+      },
+      {
+        text: "Pearls, poise, and a pinch of chaos. 💎",
+        vibe: "Classy",
+        tags: ["classy", "pearls", "chaos"],
+      },
+      {
+        text: "Baddie by nature. Soft by choice. 😈💗",
+        vibe: "Fierce",
+        tags: ["baddie", "soft", "nature"],
+      },
+      {
+        text: "Main baddie nahi — main original hoon. 💅🔥",
+        vibe: "Savage",
+        tags: ["baddie", "hinglish", "original"],
+      },
+      {
+        text: "Villain era loading... ✨😈",
+        vibe: "Bold",
+        tags: ["baddie", "villain", "era"],
+      },
+      {
+        text: "She's not mean — she just has standards. 🖤",
+        vibe: "Savage",
+        tags: ["baddie", "standards", "mean"],
+      },
+      {
+        text: "Pretty face. Wild soul. Don't test either. 💋🔥",
+        vibe: "Fierce",
+        tags: ["baddie", "wild", "pretty"],
+      },
+      {
+        text: "आँखें तेज़, नज़रें तेज़, attitude उससे भी तेज़। 😏",
+        vibe: "Bold",
+        tags: ["baddie", "hindi", "sharp"],
+      },
+      {
+        text: "Independent woman. Unpredictable wildflower. ⚡🌸",
+        vibe: "Motivational",
+        tags: ["independent", "wildflower", "woman"],
+      },
+      {
+        text: "Apne paon par khadi hoon — kisi ke kandhe ki zaroorat nahi. ⚡",
+        vibe: "Bold",
+        tags: ["independent", "hinglish", "khud"],
+      },
+      {
+        text: "She needed a hero, so she became one. ⚡",
+        vibe: "Motivational",
+        tags: ["independent", "hero", "became"],
+      },
+      {
+        text: "Akeli hoon, tanha nahi. Fark samajh lo. 🌙",
+        vibe: "Bold",
+        tags: ["independent", "hinglish", "alone"],
+      },
+      {
+        text: "My independence is not a phase — it's my personality. 💪",
+        vibe: "Fierce",
+        tags: ["independent", "phase", "personality"],
+      },
+      {
+        text: "Slaying since birth. Glow-up never stops. 💅✨",
+        vibe: "Fierce",
+        tags: ["slay", "glow-up", "birth"],
+      },
+      {
+        text: "Roz slay karti hoon. Days off nahi hote. 💅🔥",
+        vibe: "Savage",
+        tags: ["slay", "hinglish", "roz"],
+      },
+      {
+        text: "I don't wake up flawless — I wake up and MAKE it flawless. ✨",
+        vibe: "Bold",
+        tags: ["slay", "flawless", "wake-up"],
+      },
+      {
+        text: "Slay mode: ON. Chill mode: also ON. Because balance. 💅😎",
+        vibe: "Funny",
+        tags: ["slay", "balance", "chill"],
+      },
+      {
+        text: "खुद को इतना निखारो कि आईना भी शर्मा जाए। ✨",
+        vibe: "Fierce",
+        tags: ["slay", "hindi", "nikharo"],
+      },
+      {
+        text: "She slays in silence. The loudest ones are never the strongest. 💎",
+        vibe: "Classy",
+        tags: ["slay", "silence", "strong"],
+      },
     ],
   },
   {
@@ -820,18 +1070,20 @@ export const relatedPages: RelatedPage[] = [
 ];
 
 export const pageMetadata = {
-  title: "500+ Instagram Bio for Girls Attitude – Queen, Savage & 2 Line Bios (2026)",
+  title: "Attitude & Swag Instagram Bio for Girls (2026)",
   description:
-    "Discover 500+ best instagram bio for girls attitude ideas. Copy bio for instagram for girls attitude, 2 line bio for instagram for girl & savage attitude bio for instagram for girl lines.",
+    "200+ attitude and swag Instagram bio ideas for girls — bold, savage, confident lines to copy-paste.",
   keywords: [
+    "attitude and swag instagram bio for girls",
+    "swag attitude bio for instagram for girl",
     "instagram bio for girls attitude",
     "attitude bio for instagram for girl",
-    "bio for instagram for girls attitude",
+    "queen attitude bio for instagram",
+    "savage attitude bio for girls",
     "2 line bio for instagram for girl",
-    "girl attitude bio for instagram",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude",
-  lastModified: "2026-08-22",
+  lastModified: "2026-08-31",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -869,9 +1121,9 @@ const categories: ContentCategory[] = girlsAttitudeBioCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "550+ Ready-to-Copy Bios · Updated for 2026",
-    titlePrimary: "Instagram Bio for Girls",
-    titleSecondary: "Attitude & Queen Vibes",
+    badge: "600+ Attitude & Swag Bios · Updated for 2026",
+    titlePrimary: "Attitude & Swag",
+    titleSecondary: "Instagram Bio for Girls (2026)",
     subheading:
       "Upgrade your profile with 550+ curated instagram bio for girls attitude templates — explore bio for instagram for girls attitude ideas, 2 line bio for instagram for girl quotes, and savage attitude bio for instagram for girl lines ready to copy.",
     stats: [

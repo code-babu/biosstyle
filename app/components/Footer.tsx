@@ -14,7 +14,7 @@ const TRENDING_BIOS: [string, string][] = [
   ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys"],
   ["Attitude Bio for Boys", "/bios/instagram-bio-for-boys-attitude"],
   ["Attitude Bio for Girls", "/bios/instagram-bio-for-girls-attitude"],
-  ["Swag Attitude Bio for Girls", "/bios/swag-attitude-bio-for-instagram-for-girl"],
+  ["Attitude & Swag Bio for Girlss", "/bios/instagram-bio-for-girls-attitude"],
   ["Instagram Bio Shayari Hindi", "/bios/instagram-bio-shayari-hindi"],
   ["Quotes in Hindi for Instagram Bio", "/bios/quotes-in-hindi-for-instagram-bio"],
   ["Sad Bio in Hindi", "/bios/sad-bio-instagram-in-hindi"],

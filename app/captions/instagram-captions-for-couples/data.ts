@@ -536,8 +536,8 @@ export const RELATED_BIOS = [
     emoji: "💔",
   },
   {
-    href: "/bios/swag-attitude-bio-for-instagram-for-girl",
-    label: "Swag Attitude Bio Girl",
+    href: "/bios/instagram-bio-for-girls-attitude",
+    label: "Attitude & Swag Bio Girl",
     emoji: "👑",
   },
 ];

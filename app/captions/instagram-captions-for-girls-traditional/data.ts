@@ -272,20 +272,20 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "150+ Traditional Look Captions for Instagram (Girls)",
+  title: "Traditional Look Captions for Instagram – Girls",
   description:
-    "150+ best traditional look captions for Instagram for girls. Saree, kurti, lehenga, Diwali, Navratri & ethnic outfit captions ready to copy in 1 click.",
+    "150+ traditional look captions for Instagram for girls — saree, lehenga, kurti & ethnic outfit captions with 1-click copy.",
   keywords: [
+    "traditional look captions for instagram for girl",
     "traditional captions for instagram for girl",
     "captions for traditional look for girl",
-    "traditional look captions for instagram for girl",
+    "traditional outfit captions for instagram",
     "saree captions for instagram",
-    "caption for traditional look for girl",
     "kurti captions for instagram for girl",
     "lehenga captions for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls-traditional",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-31",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -317,13 +317,13 @@ const categories: ContentCategory[] = traditionalCaptionCategories.map((cat) => 
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "100+ Traditional & Ethnic Captions · Updated 2026",
-    titlePrimary: "Traditional Captions",
-    titleSecondary: "for Instagram Girls",
+    badge: "150+ Traditional & Ethnic Captions · Updated 2026",
+    titlePrimary: "Traditional Outfit Captions",
+    titleSecondary: "for Instagram (Girls)",
     subheading:
-      "Find the perfect traditional look caption for your saree, kurti, lehenga, Diwali, and festive photos — copy in one click.",
+      "Find the perfect traditional look caption for your saree, kurti, lehenga, ethnic wear, Diwali, and festive photos — copy in one click.",
     stats: [
-      { value: "100+", label: "Traditional Lines" },
+      { value: "150+", label: "Traditional Lines" },
       { value: `${categories.length}`, label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],

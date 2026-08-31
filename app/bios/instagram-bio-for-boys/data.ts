@@ -663,29 +663,29 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Instagram Bio for Boys – Best Stylish Font & 2 Line Bios (2026)",
+  title: "Funny & Cool Instagram Bio for Boys (2026)",
   description:
-    "Discover 300+ best bio for instagram for boys in 2026. Explore instagram bio for boys stylish font, impressive instagram bio for boys & 2 line bio for instagram for boy.",
+    "Discover 300+ funny, cool, and aesthetic Instagram bios for boys. Clean, simple, and relatable bio ideas to copy-paste.",
   keywords: [
+    "funny instagram bio for boys",
+    "cool instagram bio for boys",
+    "simple instagram bio for boys",
+    "aesthetic bio for boys",
     "instagram bio for boys",
-    "bio for instagram for boys",
-    "instagram bio for boys stylish font",
-    "best bio for instagram for boys",
-    "impressive instagram bio for boys",
     "2 line bio for instagram for boy",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys",
-  lastModified: "2026-05-29",
+  lastModified: "2026-08-31",
 };
 
 const rawCategories: ContentCategory[] = [
   {
-    id: "attitude",
-    title: "Attitude Bio for Boys",
+    id: "cool-vibes",
+    title: "Cool & Aesthetic Bios for Boys",
     description:
-      "Attitude Instagram bios for boys that sound bold, confident, and impossible to ignore.",
-    emoji: "🔥",
-    accent: "pink",
+      "Chill, confident, and aesthetic Instagram bios for boys that sound effortless and relatable.",
+    emoji: "😎",
+    accent: "cyan",
     items: [
       {
         id: "att-01",
@@ -1017,10 +1017,10 @@ export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
     badge: "300+ Ready-to-Copy Bios · Updated 2026",
-    titlePrimary: "Instagram Bio",
-    titleSecondary: "for Boys",
+    titlePrimary: "Funny & Cool",
+    titleSecondary: "Instagram Bio for Boys (2026)",
     subheading:
-      "Browse the most complete collection of bio for instagram for boys — including instagram bio for boys stylish font, impressive instagram bio for boys, and 2 line bio for instagram for boy options.",
+      "Browse 300+ funny, cool, aesthetic, and motivational Instagram bios for boys. Easy 1-click copy for clean and impressive profile bios. Looking for savage king energy? Check our Boys Attitude Bio edition.",
     stats: [
       { value: "300+", label: "Unique Bios" },
       { value: "15+", label: "Genres" },

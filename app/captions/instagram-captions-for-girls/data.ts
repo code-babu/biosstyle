@@ -704,20 +704,20 @@ export const subPages: SubPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Instagram Captions for Girls – Attitude & Cute (2026)",
+  title: "Instagram Captions for Girls – All Styles & Everyday Vibes (2026)",
   description:
-    "Discover 300+ best instagram captions for girls. Explore caption for instagram for girls, caption for instagram girls, instagram quotes for girls & fierce attitude lines with 1-click copy.",
+    "Explore 500+ best Instagram captions for girls — aesthetic, cute, classy, and everyday vibes. Complete with links to traditional & attitude editions.",
   keywords: [
     "instagram captions for girls",
-    "instagram captions for girls attitude",
+    "captions for instagram for girls",
     "caption for instagram for girls",
     "caption for instagram girls",
     "instagram quotes for girls",
-    "best instagram captions for girls",
-    "captions for instagram for girls",
+    "aesthetic captions for girls",
+    "cute captions for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/captions/instagram-captions-for-girls",
-  lastModified: "2026-08-22",
+  lastModified: "2026-08-31",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -747,13 +747,13 @@ const categories: ContentCategory[] = generalCaptionCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "300+ Ready-to-Copy Captions · Updated 2026",
+    badge: "500+ Ready-to-Copy Captions · Updated 2026",
     titlePrimary: "Instagram Captions",
-    titleSecondary: "for Girls",
+    titleSecondary: "for Girls (All Styles)",
     subheading:
-      "Find the best instagram captions for girls — explore caption for instagram for girls, caption for instagram girls, instagram quotes for girls, and bold instagram captions for girls attitude lines ready to copy.",
+      "Find the best everyday, aesthetic, cute, and classy Instagram captions for girls. For specialized editions, browse our dedicated Traditional Look Captions and Girls Attitude Captions.",
     stats: [
-      { value: "300+", label: "Girl Captions" },
+      { value: "500+", label: "Girl Captions" },
       { value: `${categories.length}`, label: "Categories" },
       { value: "1-Click", label: "Copy" },
     ],

@@ -435,8 +435,8 @@ export const RELATED_CATEGORIES = [
   { label: "Boys Attitude Bio", href: "/bios/instagram-bio-for-boys-attitude", emoji: "⚡" },
   { label: "Girls Attitude Bio", href: "/bios/instagram-bio-for-girls-attitude", emoji: "👸" },
   {
-    label: "Swag Attitude Bio for Girls",
-    href: "/bios/swag-attitude-bio-for-instagram-for-girl",
+    label: "Attitude & Swag Bio for Girlss",
+    href: "/bios/instagram-bio-for-girls-attitude",
     emoji: "👑",
   },
   { label: "Instagram Stylish Bio", href: "/bios/instagram-stylish-bio", emoji: "💫" },
