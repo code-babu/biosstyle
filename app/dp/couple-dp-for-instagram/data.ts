@@ -53,10 +53,21 @@ export const pageData: DPGalleryPageData = {
   images: ALL_COUPLE_ITEMS.map((item, index) => {
     const lbl = item.label.toLowerCase();
     const categories = [
-      lbl.includes("sunset") || lbl.includes("silhouette") || lbl.includes("sunrise")
+      lbl.includes("sunset") ||
+      lbl.includes("silhouette") ||
+      lbl.includes("sunrise") ||
+      lbl.includes("golden") ||
+      lbl.includes("beach")
         ? "sunset"
         : "",
-      lbl.includes("neon") || lbl.includes("rooftop") || lbl.includes("city") ? "neon" : "",
+      lbl.includes("neon") ||
+      lbl.includes("rooftop") ||
+      lbl.includes("city") ||
+      lbl.includes("cafe") ||
+      lbl.includes("cozy") ||
+      lbl.includes("urban")
+        ? "neon"
+        : "",
       lbl.includes("bloom") ||
       lbl.includes("flower") ||
       lbl.includes("floral") ||
@@ -64,11 +75,19 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("lavender")
         ? "floral"
         : "",
-      lbl.includes("moon") || lbl.includes("night") || lbl.includes("rainy") ? "moonlit" : "",
+      lbl.includes("moon") ||
+      lbl.includes("night") ||
+      lbl.includes("rainy") ||
+      lbl.includes("stargazing") ||
+      lbl.includes("starry")
+        ? "moonlit"
+        : "",
       lbl.includes("classic") ||
       lbl.includes("love") ||
       lbl.includes("heart") ||
-      lbl.includes("sunset")
+      lbl.includes("sunset") ||
+      lbl.includes("romance") ||
+      lbl.includes("date")
         ? "matching"
         : "",
     ].filter(Boolean);

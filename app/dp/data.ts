@@ -234,6 +234,24 @@ export const dpHubFaqs = [
 
 const COUPLE_DP = [
   {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-beach.webp",
+    label: "Golden Hour Beach Romance",
+    keyword: "golden hour couple dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-cozy-autumn-date.webp",
+    label: "Cozy Autumn Cafe Date",
+    keyword: "cozy cafe couple dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-stargazing-night.webp",
+    label: "Stargazing Night Romance",
+    keyword: "night sky couple dp for instagram",
+    h: "h-80",
+  },
+  {
     url: "/couple-dp-for-instagram/minimalist-couple-dp-for-instagram.webp",
     label: "Minimalist Couple",
     keyword: "minimalist couple dp for instagram",
