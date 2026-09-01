@@ -35,8 +35,13 @@ export const ContentCard: React.FC<ContentCardProps> = ({
     <article
       onClick={onCopy}
       className={cn(
-        "group relative flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-white/[0.03] p-5 backdrop-blur-md transition-all duration-300 cursor-pointer",
-        cardAccentBorders[accent],
+        "group relative flex flex-col justify-between rounded-2xl border p-5 backdrop-blur-md transition-all duration-300 cursor-pointer select-none",
+        isCopied
+          ? "border-emerald-400/80 bg-emerald-500/[0.08] shadow-[0_0_35px_rgba(52,211,153,0.3)] ring-1 ring-emerald-400/60 scale-[0.99]"
+          : cn(
+              "border-white/[0.08] bg-white/[0.03] active:scale-[0.99]",
+              cardAccentBorders[accent]
+            ),
         item.isOneWord ? "text-center items-center py-7" : "",
         className
       )}

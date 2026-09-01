@@ -10,7 +10,7 @@ import { JsonLdScript } from "./JsonLdScript";
 import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
 import { ToolPromoBanner } from "@/components/tools/ToolPromoBanner";
-import { Search, Sparkles, Lightbulb } from "lucide-react";
+import { Search, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
 import { cn } from "@/lib/utils";
 
@@ -177,20 +177,39 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
             ))}
           </section>
         ) : (
-          <div className="text-center py-16 rounded-3xl border border-white/[0.08] bg-white/[0.02] my-8">
-            <Sparkles className="w-10 h-10 text-zinc-600 mx-auto mb-3" />
-            <h3 className="font-display text-lg font-bold text-zinc-300 mb-1">No matches found</h3>
-            <p className="text-sm text-zinc-500 max-w-sm mx-auto mb-4">
-              We couldn&apos;t find any {contentType} matching &quot;{searchQuery}&quot;. Try a
-              different keyword.
+          <div className="text-center py-16 px-6 rounded-3xl border border-white/[0.08] bg-white/[0.02] my-8 backdrop-blur-md">
+            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-white/[0.04] border border-white/[0.08] mb-4 text-fuchsia-400 shadow-[0_0_25px_rgba(255,79,216,0.15)]">
+              <Search className="w-6 h-6" />
+            </div>
+            <h3 className="font-display text-xl font-bold text-zinc-200 mb-2">
+              No matching {contentType}s found
+            </h3>
+            <p className="text-sm text-zinc-400 max-w-md mx-auto mb-6 leading-relaxed">
+              We couldn&apos;t find any results matching &quot;
+              <span className="text-white font-medium">{searchQuery}</span>&quot;. Try searching
+              with a different term or browse across all categories.
             </p>
-            <button
-              type="button"
-              onClick={() => setSearchQuery("")}
-              className="rounded-full bg-white/[0.08] px-4 py-1.5 text-xs font-semibold text-white hover:bg-white/[0.15] transition-colors"
-            >
-              Reset Search
-            </button>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => setSearchQuery("")}
+                className="rounded-full bg-gradient-to-r from-[#ff4fd8] to-[#8b5cf6] px-5 py-2 text-xs sm:text-sm font-semibold text-white hover:opacity-95 shadow-[0_0_20px_rgba(255,79,216,0.3)] transition-all cursor-pointer"
+              >
+                Clear Search
+              </button>
+              {activeTab !== "all" && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchQuery("");
+                    setActiveTab("all");
+                  }}
+                  className="rounded-full bg-white/[0.06] border border-white/[0.1] px-5 py-2 text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white hover:bg-white/[0.1] transition-all cursor-pointer"
+                >
+                  View All Categories
+                </button>
+              )}
+            </div>
           </div>
         )}
 

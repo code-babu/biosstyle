@@ -245,33 +245,38 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
           </div>
 
           {/* Category Tabs */}
-          <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-2 scrollbar-none">
-            {categories.map((cat) => (
-              <button
-                key={cat.id}
-                onClick={() => setSelectedCategory(cat.id)}
-                className={cn(
-                  "px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all whitespace-nowrap flex items-center gap-1.5",
-                  selectedCategory === cat.id
-                    ? "bg-primary text-primary-foreground shadow-md shadow-primary/25 border-transparent"
-                    : "bg-card/60 text-muted-foreground border border-border hover:bg-card hover:text-foreground"
-                )}
-              >
-                <span>{cat.label}</span>
-                {cat.count !== undefined && (
-                  <span
-                    className={cn(
-                      "text-[10px] px-1.5 py-0.2 rounded-full",
-                      selectedCategory === cat.id
-                        ? "bg-black/20 text-primary-foreground font-bold"
-                        : "bg-muted text-muted-foreground"
-                    )}
-                  >
-                    {cat.count}
-                  </span>
-                )}
-              </button>
-            ))}
+          <div className="relative w-full">
+            <div className="pointer-events-none absolute left-0 top-0 bottom-2 w-6 bg-gradient-to-r from-background via-background/60 to-transparent z-10 sm:hidden" />
+            <div className="pointer-events-none absolute right-0 top-0 bottom-2 w-6 bg-gradient-to-l from-background via-background/60 to-transparent z-10 sm:hidden" />
+
+            <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-2 scrollbar-none scroll-smooth px-4 sm:px-0">
+              {categories.map((cat) => (
+                <button
+                  key={cat.id}
+                  onClick={() => setSelectedCategory(cat.id)}
+                  className={cn(
+                    "px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all whitespace-nowrap flex items-center gap-1.5 cursor-pointer active:scale-95",
+                    selectedCategory === cat.id
+                      ? "bg-primary text-primary-foreground shadow-md shadow-primary/25 border-transparent"
+                      : "bg-card/60 text-muted-foreground border border-border hover:bg-card hover:text-foreground"
+                  )}
+                >
+                  <span>{cat.label}</span>
+                  {cat.count !== undefined && (
+                    <span
+                      className={cn(
+                        "text-[10px] px-1.5 py-0.2 rounded-full",
+                        selectedCategory === cat.id
+                          ? "bg-black/20 text-primary-foreground font-bold"
+                          : "bg-muted text-muted-foreground"
+                      )}
+                    >
+                      {cat.count}
+                    </span>
+                  )}
+                </button>
+              ))}
+            </div>
           </div>
 
           {/* Results Count & Active Info */}
@@ -289,22 +294,25 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
         {/* ── RESPONSIVE IMAGE GRID (HIGH CTR MASONRY) ── */}
         <section className="mb-20">
           {filteredImages.length === 0 ? (
-            <div className="text-center py-16 px-4 rounded-3xl bg-white/[0.02] border border-white/[0.06]">
-              <Search className="w-10 h-10 text-zinc-500 mx-auto mb-3" />
-              <h3 className="text-lg font-bold text-white mb-1">
+            <div className="text-center py-16 px-6 rounded-3xl bg-card/40 border border-border backdrop-blur-md max-w-lg mx-auto">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-muted border border-border mb-4 text-primary">
+                <Search className="w-5 h-5" />
+              </div>
+              <h3 className="text-lg font-bold text-foreground mb-1.5">
                 No DP found matching your search
               </h3>
-              <p className="text-sm text-zinc-400 mb-4">
-                Try searching for other keywords or reset your filters
+              <p className="text-xs sm:text-sm text-muted-foreground mb-5 leading-relaxed">
+                We couldn&apos;t find any photos matching &quot;{searchQuery}&quot;. Try another
+                term or reset your filters to see all photos.
               </p>
               <button
                 onClick={() => {
                   setSearchQuery("");
                   setSelectedCategory("all");
                 }}
-                className="px-4 py-2 rounded-xl bg-card border border-border text-foreground text-xs font-semibold hover:bg-accent transition-all"
+                className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold shadow-md shadow-primary/20 hover:opacity-90 transition-all cursor-pointer"
               >
-                Reset Filters
+                Reset Filters & View All
               </button>
             </div>
           ) : (
