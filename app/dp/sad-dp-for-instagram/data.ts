@@ -44,21 +44,26 @@ export const pageData: DPGalleryPageData = {
     alt: `Sad DP for Instagram — ${item.label} moody profile picture`,
     keyword: item.keyword,
     category: [
-      item.label.toLowerCase().includes("rain") || item.label.toLowerCase().includes("night")
+      item.label.toLowerCase().includes("rain") ||
+      item.label.toLowerCase().includes("night") ||
+      item.label.toLowerCase().includes("twilight")
         ? "rainy"
         : "",
       item.label.toLowerCase().includes("neon") || item.label.toLowerCase().includes("heartbreak")
         ? "neon"
         : "",
-      item.label.toLowerCase().includes("shadow") || item.label.toLowerCase().includes("rose")
+      item.label.toLowerCase().includes("shadow") ||
+      item.label.toLowerCase().includes("rose") ||
+      item.label.toLowerCase().includes("chiaroscuro") ||
+      item.label.toLowerCase().includes("solitude")
         ? "shadow"
         : "",
       item.label.toLowerCase().includes("winter") || item.label.toLowerCase().includes("silence")
         ? "winter"
         : "",
     ].filter(Boolean),
-    isNew: index < 3,
-    isTrending: index === 0 || index === 1,
+    isNew: index < 3 || index >= SAD_DP_FOR_INSTAGRAM.length - 3,
+    isTrending: index === 0 || index === 1 || index === SAD_DP_FOR_INSTAGRAM.length - 1,
   })),
   tips: [
     {

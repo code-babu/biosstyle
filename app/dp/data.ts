@@ -971,6 +971,24 @@ const SAD_DP_FOR_INSTAGRAM = [
     keyword: "minimalist sad dp for instagram profile picture",
     h: "h-80",
   },
+  {
+    url: "/sad-dp-for-instagram/rain-window-contemplation-sad-dp.webp",
+    label: "Rain Window Contemplation DP",
+    keyword: "aesthetic sad dp for instagram girl by rainy window with dusk city lights",
+    h: "h-96",
+  },
+  {
+    url: "/sad-dp-for-instagram/twilight-city-solitude-sad-dp.webp",
+    label: "Twilight City Solitude DP",
+    keyword: "moody sad dp for instagram boy sitting alone on rooftop ledge at twilight",
+    h: "h-80",
+  },
+  {
+    url: "/sad-dp-for-instagram/chiaroscuro-shadow-sad-dp.webp",
+    label: "Chiaroscuro Shadow DP",
+    keyword: "cinematic dark sad dp for instagram with geometric window blind shadows",
+    h: "h-72",
+  },
 ];
 
 const INSTAGRAM_CUTE_DP = [

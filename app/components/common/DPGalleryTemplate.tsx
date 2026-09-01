@@ -13,6 +13,9 @@ import {
   X,
   Share2,
   Heart,
+  Shuffle,
+  RotateCcw,
+  Star,
 } from "lucide-react";
 import type { DPGalleryPageData, DPImageItem } from "@/types/dp";
 import type { AccentColor } from "@/types/content";
@@ -53,6 +56,18 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
   const [previewImage, setPreviewImage] = useState<DPImageItem | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [likedIds, setLikedIds] = useState<Record<string, boolean>>({});
+  const [shuffleSeed, setShuffleSeed] = useState<number>(0);
+
+  // ── SOLUTION 1: DAILY FEATURED SPOTLIGHT (100% SEO & Google Safe Seeded Rotation) ──
+  const dailyFeaturedImage = useMemo(() => {
+    if (!data.images || data.images.length === 0) return null;
+    const now = new Date();
+    const start = new Date(now.getFullYear(), 0, 0);
+    const diff = now.getTime() - start.getTime();
+    const dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const index = dayOfYear % data.images.length;
+    return data.images[index] || data.images[0];
+  }, [data.images]);
 
   // Filter images based on category & search
   const filteredImages = useMemo(() => {
@@ -73,6 +88,39 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
       return matchesCategory && matchesSearch;
     });
   }, [data.images, selectedCategory, searchQuery]);
+
+  // ── SOLUTION 2: CLIENT-SIDE INTERACTIVE SHUFFLE (100% Hydration & SEO Safe) ──
+  const displayedImages = useMemo(() => {
+    if (shuffleSeed === 0) {
+      return filteredImages;
+    }
+    const arr = [...filteredImages];
+    let m = arr.length,
+      t: DPImageItem,
+      i: number;
+    let s = shuffleSeed;
+    const random = () => {
+      s = (s * 9301 + 49297) % 233280;
+      return s / 233280;
+    };
+    while (m) {
+      i = Math.floor(random() * m--);
+      t = arr[m];
+      arr[m] = arr[i];
+      arr[i] = t;
+    }
+    return arr;
+  }, [filteredImages, shuffleSeed]);
+
+  const handleShuffle = () => {
+    setShuffleSeed(Date.now());
+    toast.success("Shuffled gallery! 🎲 Showing new random picks", { id: "shuffle-toast" });
+  };
+
+  const handleResetOrder = () => {
+    setShuffleSeed(0);
+    toast.info("Reset to default order", { id: "shuffle-toast" });
+  };
 
   // Extract category chips dynamically if not provided
   const categories = useMemo(() => {
@@ -219,6 +267,58 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
               <span>DP Tips & Size Guide</span>
             </a>
           </div>
+
+          {/* ── SOLUTION 1: DAILY FEATURED SPOTLIGHT CARD (Seeded Daily Rotation) ── */}
+          {dailyFeaturedImage && (
+            <div className="mt-8 max-w-xl mx-auto p-4 sm:p-5 rounded-3xl bg-card/80 border border-primary/30 backdrop-blur-xl shadow-xl flex flex-col sm:flex-row items-center gap-4 text-left transition-all hover:border-primary/50">
+              <div
+                className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shrink-0 border border-border shadow-md cursor-pointer group"
+                onClick={() => setPreviewImage(dailyFeaturedImage)}
+              >
+                <Image
+                  src={dailyFeaturedImage.url}
+                  alt={dailyFeaturedImage.alt}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  sizes="96px"
+                />
+                <div className="absolute top-1 left-1 px-1.5 py-0.5 rounded-md bg-black/70 text-[9px] font-bold text-amber-300 backdrop-blur-xs flex items-center gap-1">
+                  <Star className="w-2.5 h-2.5 fill-amber-300 text-amber-300" />
+                  <span>Daily Pick</span>
+                </div>
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary/15 border border-primary/25 text-[10px] font-bold text-primary uppercase tracking-wider">
+                    <Sparkles className="w-3 h-3" />
+                    Today&apos;s Featured Spotlight
+                  </span>
+                </div>
+                <h3 className="font-bold text-sm sm:text-base text-foreground truncate">
+                  {dailyFeaturedImage.label}
+                </h3>
+                <p className="text-xs text-muted-foreground line-clamp-1 mt-0.5">
+                  {dailyFeaturedImage.keyword}
+                </p>
+                <div className="flex items-center gap-2 mt-2.5">
+                  <button
+                    onClick={() => handleDownload(dailyFeaturedImage)}
+                    className="px-3.5 py-1.5 rounded-lg bg-primary text-primary-foreground text-xs font-bold flex items-center gap-1.5 hover:opacity-90 transition-all cursor-pointer shadow-xs active:scale-95"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>Download HD</span>
+                  </button>
+                  <button
+                    onClick={() => setPreviewImage(dailyFeaturedImage)}
+                    className="px-3 py-1.5 rounded-lg border border-border bg-card hover:bg-muted text-foreground text-xs font-medium flex items-center gap-1 transition-all cursor-pointer"
+                  >
+                    <Eye className="w-3.5 h-3.5 text-primary" />
+                    <span>Avatar Preview</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
         </section>
 
         {/* ── CONTROLS: SEARCH & CATEGORY FILTER TABS ── */}
@@ -279,21 +379,53 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
             </div>
           </div>
 
-          {/* Results Count & Active Info */}
-          <div className="flex items-center justify-between text-xs text-muted-foreground px-2">
-            <p>
-              Showing <strong className="text-foreground">{filteredImages.length}</strong> HD photos
-              {searchQuery && ` matching "${searchQuery}"`}
-            </p>
-            <span className="hidden sm:inline text-muted-foreground">
-              💡 Tip: Click on any image to simulate live Instagram profile preview
-            </span>
+          {/* ── SOLUTION 2: TOOLBAR WITH RESULTS & INTERACTIVE SHUFFLE CONTROLS ── */}
+          <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground px-2 pt-1">
+            <div className="flex items-center gap-2">
+              <p>
+                Showing <strong className="text-foreground">{displayedImages.length}</strong> HD
+                photos
+                {searchQuery && ` matching "${searchQuery}"`}
+              </p>
+              {shuffleSeed > 0 && (
+                <span className="px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-semibold text-[10px]">
+                  🎲 Random Shuffle
+                </span>
+              )}
+            </div>
+
+            <div className="flex items-center gap-2 ml-auto">
+              <button
+                onClick={handleShuffle}
+                className={cn(
+                  "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border text-xs font-semibold transition-all cursor-pointer active:scale-95",
+                  shuffleSeed > 0
+                    ? "bg-primary/15 border-primary/30 text-primary shadow-xs"
+                    : "bg-card/70 border-border text-foreground hover:bg-card hover:border-border/80"
+                )}
+                title="Shuffle and explore random photos"
+              >
+                <Shuffle className="w-3.5 h-3.5" />
+                <span>{shuffleSeed > 0 ? "Re-Shuffle 🎲" : "Shuffle Feed 🎲"}</span>
+              </button>
+
+              {shuffleSeed > 0 && (
+                <button
+                  onClick={handleResetOrder}
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-card/50 border border-border text-muted-foreground hover:text-foreground text-xs font-medium transition-all cursor-pointer"
+                  title="Reset to default order"
+                >
+                  <RotateCcw className="w-3 h-3" />
+                  <span>Reset</span>
+                </button>
+              )}
+            </div>
           </div>
         </section>
 
         {/* ── RESPONSIVE IMAGE GRID (HIGH CTR MASONRY) ── */}
         <section className="mb-20">
-          {filteredImages.length === 0 ? (
+          {displayedImages.length === 0 ? (
             <div className="text-center py-16 px-6 rounded-3xl bg-card/40 border border-border backdrop-blur-md max-w-lg mx-auto">
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-muted border border-border mb-4 text-primary">
                 <Search className="w-5 h-5" />
@@ -309,6 +441,7 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                 onClick={() => {
                   setSearchQuery("");
                   setSelectedCategory("all");
+                  setShuffleSeed(0);
                 }}
                 className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold shadow-md shadow-primary/20 hover:opacity-90 transition-all cursor-pointer"
               >
@@ -317,7 +450,7 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 sm:gap-6">
-              {filteredImages.map((img, index) => {
+              {displayedImages.map((img, index) => {
                 const isLiked = likedIds[img.id];
                 return (
                   <figure
