@@ -10,9 +10,9 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Video Downloader – Download Video Instagram HD MP4 Free (2026)",
+  title: "Instagram Video Downloader – Download Video HD MP4 Free",
   description:
-    "Free Instagram video downloader online. Download video from Instagram in HD, 4K, MP4 with no watermark. Save Instagram reels, stories & videos to gallery on iPhone, Android & PC — fast, unlimited.",
+    "Free Instagram video downloader online. Download Instagram videos in HD & 4K MP4 with no watermark. Save reels, stories & videos to gallery fast and free.",
   keywords: [
     "download video instagram",
     "instagram video download",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-video-downloader",
   },
   openGraph: {
-    title: "Instagram Video Downloader – Download Video Instagram HD MP4 Free (2026)",
+    title: "Instagram Video Downloader – Download Video HD MP4 Free",
     description:
       "Download Instagram videos, reels, and stories in 1080p Full HD & 4K MP4. 100% free, fast, no watermark — works on iPhone, Android, and PC.",
     url: "https://www.biosstyle.com/tools/instagram-video-downloader",

@@ -588,7 +588,7 @@ export const RELATED_BIOS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Nature Captions for Instagram – Short & Aesthetic (2026)",
+  title: "300+ Nature Captions for Instagram – Short & Aesthetic",
   description:
     "Discover 300+ best nature captions for instagram. Copy caption for instagram nature, flowers caption for instagram, short nature captions for instagram & poetic nature quotes in 1 click.",
   keywords: [

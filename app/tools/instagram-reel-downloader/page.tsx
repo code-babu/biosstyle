@@ -10,9 +10,9 @@ import { RelatedToolsGrid } from "@/components/tools/RelatedToolsGrid";
 import { JsonLdScript } from "@/components/common/JsonLdScript";
 
 export const metadata: Metadata = {
-  title: "Instagram Reel Downloader – Download Reels HD 1080p & 4K MP4 Free (2026)",
+  title: "Instagram Reel Downloader – Download Reels HD MP4 Free",
   description:
-    "Best Instagram reel downloader online. Download Instagram reels in full HD 1080p & 4K MP4 with audio. Save reels to gallery free, no watermark on iPhone, Android & PC — fast, unlimited.",
+    "Best Instagram reel downloader online. Download Instagram reels in full HD 1080p & 4K MP4 with audio. Save reels free with no watermark on iPhone, Android & PC.",
   keywords: [
     "instagram reel downloader",
     "instagram reels video download",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/tools/instagram-reel-downloader",
   },
   openGraph: {
-    title: "Instagram Reel Downloader – Download Reels HD 1080p & 4K MP4 Free (2026)",
+    title: "Instagram Reel Downloader – Download Reels HD MP4 Free",
     description:
       "Save Instagram Reels in full HD 1080p & 4K with audio directly to your camera roll or PC. 100% free, no watermark.",
     url: "https://www.biosstyle.com/tools/instagram-reel-downloader",

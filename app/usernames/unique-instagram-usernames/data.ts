@@ -531,7 +531,7 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "150+ Unique Instagram Usernames (2026) – Rare & Untaken Handle Ideas",
+  title: "150+ Unique Instagram Usernames (2026) – Rare Handle Ideas",
   description:
     "Discover 150+ best unique instagram username ideas for girls and boys. Copy rare, aesthetic, short & creative unique username for instagram handles in 1 click.",
   keywords: [

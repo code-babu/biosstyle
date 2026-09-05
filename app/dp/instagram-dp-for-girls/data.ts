@@ -3,7 +3,7 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Cute & Simple Girls DP for Instagram (2026) – HD Profile Pics",
+    title: "Girls DP for Instagram (2026) – Cute HD Profile Pics",
     description:
       "Download 150+ cute and simple girls DP for Instagram in full HD. Hidden face aesthetics, golden glow portraits, sweet avatars & minimal profile pictures.",
     keywords: [

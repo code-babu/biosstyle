@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "100+ Aesthetic DP for Instagram [HD & Free 2026]",
+    title: "100+ Aesthetic DP for Instagram (2026) – 1-Click HD Download",
     description:
-      "Download 100+ aesthetic DP for Instagram in 1080p HD. Minimalist beige, golden hour & moody avatars with 1-click download.",
+      "Download 100+ aesthetic DP for Instagram in 1080p HD. Minimalist beige, golden hour & dark mood profile pictures. 1-click free download, no watermark.",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",

@@ -1,11 +1,11 @@
 // captionHubData.ts — Caption Hub Page Content & SEO Data
 
 export const captionHubMeta = {
-  title: "Instagram Caption Copy (2026) – 1000+ Best Captions & Emoji Comments",
+  title: "Instagram Captions Copy (2026) – 1000+ Best Captions",
   description:
     "Discover 1000+ top Instagram caption copy templates and emoji comment Instagram combos. Copy and paste stylish attitude, aesthetic & viral captions in 1 click.",
   canonical: "https://www.biosstyle.com/captions",
-  ogTitle: "Instagram Caption Copy (2026) – 1000+ Best Captions & Emoji Comments",
+  ogTitle: "Instagram Captions Copy (2026) – 1000+ Best Captions",
   ogDescription:
     "1-click Instagram caption copy & trending emoji comment Instagram combinations. Attitude, aesthetic, self love, nature & viral captions.",
   ogImage: "https://www.biosstyle.com/images/caption-hub-og.jpg",

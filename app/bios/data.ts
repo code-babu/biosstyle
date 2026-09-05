@@ -1,7 +1,7 @@
 // bioHubData.ts — Bio Hub Page Content & SEO Data
 
 export const bioHubMeta = {
-  title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios & Copypasta",
+  title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
   description:
     "Free Instagram bio copy and paste hub with 1000+ stylish bios for boys, girls, attitude, Hindi & aesthetic profiles. Use our Instagram bio generator & copypasta templates.",
   canonical: "https://www.biosstyle.com/bios",

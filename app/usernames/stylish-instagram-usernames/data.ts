@@ -343,7 +343,7 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "200+ Stylish Instagram Usernames (2026) – Classy & VIP Font Ideas",
+  title: "200+ Stylish Instagram Usernames (2026) – VIP Handles",
   description:
     "Discover 200+ stylish instagram usernames for girls and boys. Copy luxury classy handles, VIP fancy font styles & urban streetwear stylish username for instagram ideas in 1 click.",
   keywords: [

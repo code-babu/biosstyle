@@ -722,7 +722,7 @@ export const internalLinks = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Self-Love Captions for Instagram (For Everyone) – Mindset & Healing",
+  title: "Self-Love Captions for Instagram (2026) – Mindset & Glow",
   description:
     "200+ uplifting self-love and self-care captions for Instagram for everyone — inspiring reminders, inner peace, and growth quotes.",
   keywords: [

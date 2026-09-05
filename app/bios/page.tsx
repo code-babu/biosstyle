@@ -11,9 +11,9 @@ import {
 } from "./data";
 
 export const metadata: Metadata = {
-  title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios, Generator & Copypasta",
+  title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
   description:
-    "Free Instagram bio copy and paste collection. Explore 1000+ stylish bios, Instagram bio generator templates, and trending Instagram copypasta for boys, girls, attitude & Hindi.",
+    "Free Instagram bio copy and paste collection. Explore 1000+ stylish bios, aesthetic bio templates, and trending copypasta for boys, girls & attitude.",
   keywords: [
     "instagram bio copy and paste",
     "instagram bio copy paste",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/bios",
   },
   openGraph: {
-    title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios, Generator & Copypasta",
+    title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
     description:
       "Explore 1000+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
     url: "https://www.biosstyle.com/bios",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios & Copypasta",
+    title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
     description:
       "1000+ copy-paste Instagram bios, copypasta formatting, and generator templates for boys and girls.",
   },

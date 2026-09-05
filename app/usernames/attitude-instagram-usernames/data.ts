@@ -337,7 +337,7 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "200+ Attitude Instagram Usernames (2026) – Savage & Queen Handles",
+  title: "200+ Attitude Instagram Usernames (2026) – Savage Handles",
   description:
     "Discover 200+ best attitude names for instagram for girl & boys. Copy savage handles, bad boy styles, queen attitude & dark aesthetic names in 1 click.",
   keywords: [
