@@ -1072,7 +1072,7 @@ export const relatedPages: RelatedPage[] = [
 export const pageMetadata = {
   title: "Attitude & Swag Instagram Bio for Girls (2026)",
   description:
-    "200+ attitude and swag Instagram bio ideas for girls — bold, savage, confident lines to copy-paste.",
+    "Copy 200+ attitude and swag Instagram bio ideas for girls. Discover bold queen energy, savage one-liners, VIP aesthetics, and confident quotes ready in 1-tap.",
   keywords: [
     "attitude and swag instagram bio for girls",
     "swag attitude bio for instagram for girl",

@@ -147,7 +147,20 @@ export default function BioHubPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@graph": [
-              bioHubMeta.jsonLd,
+              {
+                ...bioHubMeta.jsonLd,
+                mainEntity: {
+                  "@type": "ItemList",
+                  name: "Instagram Bio Collections",
+                  numberOfItems: bioPages.length,
+                  itemListElement: bioPages.map((page, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: page.title,
+                    url: `https://www.biosstyle.com/bios/${page.slug}`,
+                  })),
+                },
+              },
               {
                 "@type": "BreadcrumbList",
                 itemListElement: [

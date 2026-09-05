@@ -138,10 +138,58 @@ export default function CaptionHubPage() {
 
   return (
     <>
-      {/* CollectionPage JSON-LD */}
+      {/* Structured Data: CollectionPage, ItemList, Breadcrumbs & FAQ */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(captionHubMeta.jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                ...captionHubMeta.jsonLd,
+                mainEntity: {
+                  "@type": "ItemList",
+                  name: "Instagram Caption Collections",
+                  numberOfItems: captionPages.length,
+                  itemListElement: captionPages.map((page, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: page.title,
+                    url: `https://www.biosstyle.com/captions/${page.slug}`,
+                  })),
+                },
+              },
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  {
+                    "@type": "ListItem",
+                    position: 1,
+                    name: "Home",
+                    item: "https://www.biosstyle.com",
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 2,
+                    name: "Instagram Captions",
+                    item: "https://www.biosstyle.com/captions",
+                  },
+                ],
+              },
+              {
+                "@type": "FAQPage",
+                mainEntity: captionHubFaqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.question,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: f.answer,
+                  },
+                })),
+              },
+            ],
+          }),
+        }}
       />
 
       <main className="min-h-screen bg-background text-foreground">

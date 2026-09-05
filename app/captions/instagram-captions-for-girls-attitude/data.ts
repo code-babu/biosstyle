@@ -211,7 +211,7 @@ import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/c
 export const pageMetadata = {
   title: "Attitude Captions for Instagram – Girls Edition",
   description:
-    "Savage, bold & sassy attitude captions for girls on Instagram. Copy queen energy one-liners in 1 click.",
+    "Copy 250+ savage, bold & sassy attitude captions for girls on Instagram. Discover queen energy one-liners, unbothered quotes, and boss mode lines in 1 click.",
   keywords: [
     "attitude captions for instagram girls edition",
     "attitude captions for instagram for girl",

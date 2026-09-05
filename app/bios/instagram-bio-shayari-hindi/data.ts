@@ -512,15 +512,16 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: pageSEO.title,
-  description: pageSEO.description,
+  title: "Instagram Bio Shayari in Hindi [500+ 2-Line 2026]",
+  description:
+    "Copy 500+ best Instagram bio shayari in Hindi. 2-line attitude, love, sad & motivational Hindi shayari ready to copy in 1 click.",
   keywords: [
     "instagram bio shayari in hindi",
     "instagram bio shayari hindi",
     "hindi shayari for instagram bio",
     "2 line shayari for instagram bio",
   ],
-  canonical: pageSEO.url,
+  canonical: "https://www.biosstyle.com/bios/instagram-bio-shayari-hindi",
   lastModified: "2026-09-05",
 };
 

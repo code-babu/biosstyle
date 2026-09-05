@@ -13,7 +13,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Free Instagram Tools – Downloaders & Bio Generators",
-    description: "All-in-one suite of free Instagram creator tools.",
+    description:
+      "All-in-one suite of free Instagram creator tools. Download 1080p reels, convert videos to MP3, and save photos with zero watermark.",
     url: "https://www.biosstyle.com/tools",
     type: "website",
     siteName: "BiosStyle",
@@ -48,6 +49,43 @@ const toolsJsonLd = {
       url: "https://www.biosstyle.com/tools",
       description:
         "All-in-one suite of free Instagram creator tools including video downloaders, reel savers, photo downloaders, and audio extractors.",
+      mainEntity: {
+        "@type": "ItemList",
+        name: "Free Instagram Downloader Tools",
+        numberOfItems: 5,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Instagram Video Downloader",
+            url: "https://www.biosstyle.com/tools/instagram-video-downloader",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Instagram Reel Downloader",
+            url: "https://www.biosstyle.com/tools/instagram-reel-downloader",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Instagram Photo Downloader",
+            url: "https://www.biosstyle.com/tools/instagram-photo-downloader",
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            name: "Instagram Story Saver",
+            url: "https://www.biosstyle.com/tools/instagram-story-saver",
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            name: "Instagram Audio Downloader",
+            url: "https://www.biosstyle.com/tools/instagram-audio-downloader",
+          },
+        ],
+      },
     },
   ],
 };

@@ -120,7 +120,55 @@ export default function UsernameHubPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(usernameHubMeta.jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                ...usernameHubMeta.jsonLd,
+                mainEntity: {
+                  "@type": "ItemList",
+                  name: "Instagram Username Collections",
+                  numberOfItems: usernamePages.length,
+                  itemListElement: usernamePages.map((page, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: page.title,
+                    url: `https://www.biosstyle.com/usernames/${page.slug}`,
+                  })),
+                },
+              },
+              {
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  {
+                    "@type": "ListItem",
+                    position: 1,
+                    name: "Home",
+                    item: "https://www.biosstyle.com",
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 2,
+                    name: "Instagram Usernames",
+                    item: "https://www.biosstyle.com/usernames",
+                  },
+                ],
+              },
+              {
+                "@type": "FAQPage",
+                mainEntity: usernameHubFaqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.question,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: f.answer,
+                  },
+                })),
+              },
+            ],
+          }),
+        }}
       />
 
       <main className="min-h-screen bg-background text-foreground">

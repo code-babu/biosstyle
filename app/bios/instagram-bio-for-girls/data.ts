@@ -4,7 +4,7 @@
 export const PAGE_META = {
   title: "450+ Instagram Bio for Girls – Attitude & Aesthetic (2026)",
   description:
-    "Discover 450+ best bio for instagram for girls. Explore cool instagram bio for girls, instagram bio for girls attitude, instagram bio for girls simple & aesthetic bio for instagram for girl with 1-tap copy.",
+    "Copy 450+ best Instagram bios for girls. Explore attitude, cute aesthetic, simple, and stylish bio ideas with emojis and fonts for 1-click copy paste.",
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
   keywords:
     "instagram bio for girls, bio for instagram for girls, cool instagram bio for girls, instagram bio for girls attitude, instagram bio for girls simple, best bio for instagram for girls, aesthetic bio for instagram for girl",
@@ -401,6 +401,11 @@ export const BIO_TIPS = [
     title: "Create a Cool Instagram Bio for Girls",
     desc: "A cool instagram bio for girls pairs witty humor or subtle attitude with 1–2 aesthetic symbols like ✦ or 🦋 at line breaks.",
   },
+  {
+    emoji: "📸",
+    title: "Pair Your Bio with a Matching HD DP",
+    desc: "A great bio shines brighter with a curated profile photo. Pair your attitude or aesthetic bio with our free 1080p HD profile pictures from the Girls DP Gallery.",
+  },
 ];
 
 // ─── FAQ Data ─────────────────────────────────────────────────────────────────
@@ -431,22 +436,24 @@ export const BIO_GIRLS_FAQS = [
 // ─── Related Categories ───────────────────────────────────────────────────────
 
 export const RELATED_CATEGORIES = [
-  { label: "Bio for Boys", href: "/bios/instagram-bio-for-boys", emoji: "👑" },
-  { label: "Boys Attitude Bio", href: "/bios/instagram-bio-for-boys-attitude", emoji: "⚡" },
+  { label: "Best Girls DP Gallery", href: "/dp/best-dp-for-instagram-for-girls", emoji: "📸" },
+  { label: "Cute Girls Profile Pics", href: "/dp/instagram-dp-for-girls", emoji: "🌸" },
   { label: "Girls Attitude Bio", href: "/bios/instagram-bio-for-girls-attitude", emoji: "👸" },
   {
-    label: "Attitude & Swag Bio for Girlss",
-    href: "/bios/instagram-bio-for-girls-attitude",
-    emoji: "👑",
+    label: "Instagram Captions for Girls",
+    href: "/captions/instagram-captions-for-girls",
+    emoji: "💅",
   },
   { label: "Instagram Stylish Bio", href: "/bios/instagram-stylish-bio", emoji: "💫" },
+  { label: "Bio for Boys", href: "/bios/instagram-bio-for-boys", emoji: "👑" },
 ];
 
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: PAGE_META.title,
-  description: PAGE_META.description,
+  title: "450+ Instagram Bio for Girls – Attitude & Aesthetic (2026)",
+  description:
+    "Copy 450+ best Instagram bios for girls. Explore attitude, cute aesthetic, simple, and stylish bio ideas with emojis and fonts for 1-click copy paste.",
   keywords: [
     "instagram bio for girls",
     "bio for instagram for girls",
@@ -456,7 +463,7 @@ export const pageMetadata = {
     "best bio for instagram for girls",
     "aesthetic bio for instagram for girl",
   ],
-  canonical: PAGE_META.canonical,
+  canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
   lastModified: "2026-05-29",
 };
 
