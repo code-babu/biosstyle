@@ -276,19 +276,20 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "100+ Sad Instagram Usernames for Girls & Boys",
+  title: "100+ Sad Instagram Usernames for Girls & Boys [2026]",
   description:
-    "100+ sad Instagram usernames for girls and boys. Poetic handles, grunge aesthetics & melancholy vibes ready to copy in 1 click.",
+    "Copy 100+ sad Instagram usernames for girls & boys. Poetic handles, grunge aesthetic & melancholy names ready to copy in 1 click.",
   keywords: [
     "sad instagram usernames",
     "sad username for instagram",
     "sad username for instagram for girl",
+    "sad names for instagram for girl",
     "sad usernames for instagram for boys",
     "poetic sad usernames",
     "grunge sad usernames instagram",
   ],
   canonical: "https://www.biosstyle.com/usernames/sad-instagram-usernames",
-  lastModified: "2026-05-29",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

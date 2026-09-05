@@ -53,6 +53,20 @@ export type SeoIntroSection = {
   paragraphs: string[];
 };
 
+export type ComparisonTableData = {
+  badge?: string;
+  title: string;
+  subtitle?: string;
+  columns: { key: string; label: string; align?: "left" | "center" | "right" }[];
+  rows: Record<string, string>[];
+};
+
+export type FeaturedSnippetItem = {
+  question: string;
+  directAnswer: string;
+  keyPoints?: string[];
+};
+
 export type CollectionPageData = {
   meta: {
     title: string;
@@ -73,6 +87,8 @@ export type CollectionPageData = {
   faqs: FaqItem[];
   relatedPages: RelatedPage[];
   seoIntro?: SeoIntroSection;
+  comparisonTable?: ComparisonTableData;
+  featuredSnippets?: FeaturedSnippetItem[];
   contentType?: "bio" | "caption" | "username";
   accentColor?: AccentColor;
 };

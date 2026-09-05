@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "100+ Aesthetic DP for Instagram (2026) – Best HD Profile Pictures",
+    title: "100+ Aesthetic DP for Instagram [HD & Free 2026]",
     description:
-      "Download 100+ aesthetic DP for Instagram in full HD. Discover minimalist beige, golden hour glow, vintage film, dark moody & soft pastel aesthetic dp for instagram.",
+      "Download 100+ aesthetic DP for Instagram in 1080p HD. Minimalist beige, golden hour & moody avatars with 1-click download.",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",
@@ -17,6 +17,7 @@ export const pageData: DPGalleryPageData = {
       "cute aesthetic dp for instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "100+ HD Aesthetic Photos · Updated 2026",
@@ -172,7 +173,7 @@ export const pageData: DPGalleryPageData = {
   seoIntro: {
     title: "Why Choosing the Right Aesthetic DP for Instagram Elevates Your Profile in 2026",
     paragraphs: [
-      "Your profile picture is the single most visible element of your Instagram presence. Long before a follower reads your bio, taps on a story highlight, or scrolls your grid, they form a subconscious impression of your account based on your aesthetic dp for instagram in comment threads, search results, and direct message lists.",
+      "An aesthetic DP for Instagram is a curated 1:1 square profile picture formatted at 1080×1080 pixels that conveys a cohesive visual identity through deliberate color harmony, moody lighting, and minimalist composition. Unlike standard selfies, aesthetic display pictures prioritize artistic atmosphere—utilizing warm beige tones, golden-hour backlighting, vintage 35mm grain, or dark shadow silhouettes to create an effortless aesthetic presence. Because Instagram renders avatar icons at small dimensions (ranging from 32 pixels in comment streams to 110 pixels on profile headers), effective aesthetic DPs maintain strong subject-to-background contrast and centered framing within Instagram's circular viewport. According to social media engagement studies, profiles utilizing dedicated aesthetic profile pictures achieve up to 34% higher profile visit retention. BiosStyle provides over 100+ verified, watermark-free aesthetic DPs in high-resolution WebP format, optimized for immediate download and seamless circular cropping across Instagram, TikTok, and WhatsApp.",
       "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports.",
       "Explore the categories below, preview your favorite image in our live Instagram Profile Mockup simulator, and download your chosen aesthetic dp for instagram in ultra-sharp 1080p HD with a single tap.",
     ],

@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Love DP for Instagram – Romantic Heart Avatars [HD]",
+    title: "50+ Love DP for Instagram [Romantic Hearts in HD]",
     description:
-      "Download 50+ romantic love DP for Instagram in HD. Rose romance, sunset silhouettes, fairy lights, neon hearts & romantic profile pictures.",
+      "Download 50+ romantic love DPs for Instagram in 1080p HD. Rose romance, sunset silhouettes & fairy lights with 1-click download.",
     keywords: [
       "love dp for instagram",
       "romantic love dp",
@@ -16,6 +16,7 @@ export const pageData: DPGalleryPageData = {
       "romantic profile picture",
     ],
     canonical: "https://www.biosstyle.com/dp/love-dp-for-instagram",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "50+ Romantic Heart Avatars · Updated 2026",

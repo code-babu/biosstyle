@@ -457,9 +457,9 @@ export const relatedPages: RelatedPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "200+ Attitude Bio for Instagram for Boys (Savage & King Vibes 2026)",
+  title: "Instagram Bio for Boys Attitude [200+ Savage 2026]",
   description:
-    "Explore 200+ attitude bio for instagram for boys. Find the best instagram attitude bio, instagram bio attitude, and bio for instagram for boy attitude with 1-tap copy.",
+    "Copy 200+ savage attitude Instagram bios for boys. King energy, silent killer & dark aesthetic lines with 1-click copy paste.",
   keywords: [
     "attitude bio for instagram",
     "instagram attitude bio",
@@ -468,7 +468,7 @@ export const pageMetadata = {
     "bio for instagram for boy attitude",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude",
-  lastModified: "2026-05-29",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

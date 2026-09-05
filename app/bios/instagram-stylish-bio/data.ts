@@ -493,9 +493,9 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "500+ Instagram Stylish Bio – Cool Bio for Instagram & VIP Fonts (2026)",
+  title: "500+ Instagram Stylish Bio [VIP Fonts & Cool 2026]",
   description:
-    "Explore 500+ best instagram stylish bio ideas. Find the ultimate instagram style bio, instagram bio style templates, cool bio for instagram & instagram vip bio stylish font with 1-click copy.",
+    "Discover 500+ stylish bios for Instagram. Copy cool VIP fonts, aesthetic symbols & stylish bio ideas with 1-click instant copy.",
   keywords: [
     "instagram stylish bio",
     "stylish bio for instagram",
@@ -506,7 +506,7 @@ export const pageMetadata = {
     "instagram vip bio stylish font",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-stylish-bio",
-  lastModified: "2026-08-22",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

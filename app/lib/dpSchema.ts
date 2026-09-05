@@ -17,6 +17,16 @@ export function generateDPGalleryJsonLd(data: DPGalleryPageData) {
         name: pageTitle,
         description: data.meta.description,
         inLanguage: "en-US",
+        datePublished: "2026-01-15T08:00:00+00:00",
+        dateModified: data.meta.lastModified
+          ? `${data.meta.lastModified}T00:00:00+00:00`
+          : "2026-09-05T00:00:00+00:00",
+        author: {
+          "@type": "Person",
+          name: "BiosStyle Editorial Team",
+          url: "https://www.biosstyle.com/about",
+          jobTitle: "Visual Curator",
+        },
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.biosstyle.com/#website",
@@ -82,6 +92,17 @@ export function generateDPGalleryJsonLd(data: DPGalleryPageData) {
             item: canonicalUrl,
           },
         ],
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.biosstyle.com/#organization",
+        name: "BiosStyle",
+        url: "https://www.biosstyle.com",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.biosstyle.com/logo/logo.png",
+        },
+        sameAs: ["https://www.pinterest.com/biosstyle"],
       },
     ],
   };

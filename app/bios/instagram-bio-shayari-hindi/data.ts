@@ -476,9 +476,9 @@ export const instagramBioShayari: ShayariItem[] = [
 ];
 
 export const pageSEO = {
-  title: "Instagram Bio Shayari in Hindi – Attitude & Love Shayari",
+  title: "Instagram Bio Shayari in Hindi [500+ 2-Line 2026]",
   description:
-    "Hindi shayari for your Instagram bio — short, poetic 2-line shayari on attitude, love, and life. Copy ready for 2026.",
+    "Copy 500+ best Instagram bio shayari in Hindi. 2-line attitude, love, sad & motivational Hindi shayari ready to copy in 1 click.",
   url: "https://www.biosstyle.com/bios/instagram-bio-shayari-hindi",
 };
 
@@ -521,7 +521,7 @@ export const pageMetadata = {
     "2 line shayari for instagram bio",
   ],
   canonical: pageSEO.url,
-  lastModified: "2026-08-31",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

@@ -472,9 +472,9 @@ export const nepaliBios: NepaliBioItem[] = [
 ];
 
 export const pageSEO = {
-  title: "500+ Nepali Bio for Instagram – Best Attitude, Love & Pride Bios (2026)",
+  title: "500+ Nepali Bio for Instagram (नेपाली) [2026 Copy]",
   description:
-    "Discover 500+ best nepali bio for instagram. Copy authentic attitude, love, sad, funny & Nepali pride bios with 1-click for your Instagram profile.",
+    "Copy 500+ best Nepali bios for Instagram in Devanagari & English. Bold attitude, love, sad & pride bios with 1-click instant copy.",
   keywords:
     "nepali bio for instagram, best nepali bio for instagram, nepali attitude bio, nepali bio for instagram for boy, nepali bio for instagram for girl",
   canonical: "https://www.biosstyle.com/bios/nepali-bio-for-instagram",
@@ -553,7 +553,7 @@ export const pageMetadata = {
     "nepali shayari for instagram",
   ],
   canonical: pageSEO.canonical,
-  lastModified: "2026-05-29",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -652,7 +652,7 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Why Finding the Best Nepali Bio for Instagram Matters",
     paragraphs: [
-      "Your Instagram profile deserves an authentic voice. A nepali bio for instagram adds cultural pride, heartfelt emotion, and distinctive charm that resonates deeply with Nepali audiences worldwide.",
+      "A Nepali bio for Instagram is a personalized profile introduction written in Devanagari script or Romanized Nepali (Nepglish) designed to reflect cultural heritage, attitude, romance, or personal identity within Instagram's 150-character limit. An authentic Nepali Instagram bio combines punchy two-line poetic verses (शायरी) or attitude quotes with relevant Unicode emojis like 🏔️ (representing the Himalayas), 👑 (leadership), or 🔥 (bold confidence) to maximize visual appeal on mobile devices. Creating an impactful Nepali profile requires balancing character count, clear line breaks, and cultural resonance so that visitors immediately grasp the creator's roots and mindset. Whether expressing patriotic pride (नेपाली गर्व), deep emotional feelings, or humorous everyday perspectives, our curated collection features over 500+ ready-to-copy Nepali bios categorized across attitude, love, sadness, and motivation. Each bio is verified for font rendering across iOS and Android, allowing users to copy and personalize their Instagram profile with a single tap.",
       "Browse our master collection of 500+ nepali bio for instagram ideas across Attitude, Love, Sad, Funny, Motivational, Boys, and Girls categories. Tap to copy in 1 click.",
     ],
   },

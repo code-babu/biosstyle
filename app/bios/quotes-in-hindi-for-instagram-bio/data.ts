@@ -1303,9 +1303,9 @@ export const RELATED_PAGES: RelatedCategoryLink[] = [
 // ─── Page Metadata ──────────────────────────────────────────────────────────
 
 export const pageMetadata = {
-  title: "Hindi Quotes for Instagram Bio – 200+ Ideas (2026)",
+  title: "Quotes in Hindi for Instagram Bio [300+ Copy 2026]",
   description:
-    "Best Hindi quotes for your Instagram bio — attitude, love, and motivational lines. Copy-paste ready, updated for 2026.",
+    "Discover 300+ quotes in Hindi for Instagram bio. Attitude, motivational & royal Hindi lines with 1-click copy paste for profile.",
   keywords: [
     "hindi quotes for instagram bio",
     "quotes in hindi for instagram bio",
@@ -1313,7 +1313,7 @@ export const pageMetadata = {
     "best hindi lines for instagram bio",
   ],
   canonical: "https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio",
-  lastModified: "2026-08-31",
+  lastModified: "2026-09-05",
 };
 
 // ─── Page Data Object ───────────────────────────────────────────────────────

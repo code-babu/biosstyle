@@ -1,4 +1,11 @@
-import type { AccentColor, FaqItem, RelatedPage, StatItem } from "./content";
+import type {
+  AccentColor,
+  FaqItem,
+  RelatedPage,
+  StatItem,
+  ComparisonTableData,
+  FeaturedSnippetItem,
+} from "./content";
 
 export interface DPImageItem {
   id: string;
@@ -26,6 +33,7 @@ export interface DPGalleryPageData {
     description: string;
     keywords?: string[];
     canonical: string;
+    lastModified?: string;
   };
   hero: {
     badge: string;

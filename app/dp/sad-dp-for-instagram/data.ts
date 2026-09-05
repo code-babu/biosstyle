@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Sad DP for Instagram – Moody & Broken Heart [HD]",
+    title: "50+ Sad DP for Instagram [Moody & Broken Heart HD]",
     description:
-      "Download 50+ sad DP for Instagram in HD. Rainy night portraits, heartbreak moods, lonely shadows, dark aesthetic & quiet reflection profile pictures.",
+      "Download 50+ sad DP for Instagram in 1080p HD. Rainy night portraits, lonely shadows & dark aesthetic avatars with 1-click save.",
     keywords: [
       "sad dp for instagram",
       "sad dp",
@@ -16,6 +16,7 @@ export const pageData: DPGalleryPageData = {
       "heartbreak dp instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/sad-dp-for-instagram",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "50+ Moody & Rainy Avatars · Updated 2026",

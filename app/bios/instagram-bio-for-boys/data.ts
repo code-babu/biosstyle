@@ -663,19 +663,19 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Funny & Cool Instagram Bio for Boys (2026)",
+  title: "300+ Instagram Bio for Boys [Cool & Attitude 2026]",
   description:
-    "Discover 300+ funny, cool, and aesthetic Instagram bios for boys. Clean, simple, and relatable bio ideas to copy-paste.",
+    "Discover 300+ cool, attitude, wolf & stylish Instagram bios for boys. Simple, savage & 2-line bio ideas with 1-click copy paste.",
   keywords: [
-    "funny instagram bio for boys",
+    "instagram bio for boys",
     "cool instagram bio for boys",
+    "wolf instagram bio for boy",
     "simple instagram bio for boys",
     "aesthetic bio for boys",
-    "instagram bio for boys",
     "2 line bio for instagram for boy",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys",
-  lastModified: "2026-08-31",
+  lastModified: "2026-09-05",
 };
 
 const rawCategories: ContentCategory[] = [

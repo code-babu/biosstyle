@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Best DP for Instagram for Girls (2026) – Top 100+ HD Girls DP for Instagram",
+    title: "Best DP for Instagram for Girls [100+ HD Avatars]",
     description:
-      "Download 100+ best girls DP for Instagram in full HD. Top-ranked cute girl profile pictures, hidden face aesthetics, golden glow portraits & stylish fashion avatars.",
+      "Download 100+ best girls DPs for Instagram in HD. Cute hidden face, stylish fashion & glow avatars with 1-click download.",
     keywords: [
       "girls dp for instagram",
       "best dp for instagram for girls",
@@ -17,6 +17,7 @@ export const pageData: DPGalleryPageData = {
       "girls profile picture best",
     ],
     canonical: "https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "100+ Best Girls Avatars · Updated 2026",

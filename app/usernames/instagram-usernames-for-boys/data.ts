@@ -363,9 +363,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "200+ Instagram Usernames for Boys (2026) – Attitude, Cool & King Handles",
+  title: "200+ Instagram Usernames for Boys [Attitude & 2026]",
   description:
-    "Discover 200+ best instagram usernames for boys. Copy trending instagram name attitude handles, sigma hustle names, dark aesthetic handles & Desi swag in 1 click.",
+    "Discover 200+ attitude Instagram usernames for boys. Cool handles, sigma hustle names & stylish ideas ready to copy in 1 click.",
   keywords: [
     "instagram usernames for boys",
     "instagram name attitude",
@@ -376,7 +376,7 @@ export const pageMetadata = {
     "unique usernames for instagram for boys",
   ],
   canonical: "https://www.biosstyle.com/usernames/instagram-usernames-for-boys",
-  lastModified: "2026-08-22",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

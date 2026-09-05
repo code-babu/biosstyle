@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "65+ Instagram Hijab DP – Aesthetic & Modest [HD]",
+    title: "65+ Instagram Hijab DP [Aesthetic & Modest in HD]",
     description:
-      "Download 65+ beautiful Instagram hijab DP in HD for free. Aesthetic shadow portraits, Islamic heritage, coffee vibes, street style & modest profile pictures.",
+      "Download 65+ Instagram hijab DPs in 1080p HD. Aesthetic shadow portraits & modest Muslimah avatars with 1-click download.",
     keywords: [
       "instagram hijab dp",
       "hijab dp for instagram",
@@ -16,6 +16,7 @@ export const pageData: DPGalleryPageData = {
       "beautiful hijab dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-hijab-dp",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "65+ Beautiful Hijabi Avatars · Updated 2026",

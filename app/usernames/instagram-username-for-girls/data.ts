@@ -385,9 +385,9 @@ export const rawCategories: UsernameCategory[] = [
 ];
 
 export const pageMetadata = {
-  title: "200+ Instagram Names for Girls – Stylish & Aesthetic (2026)",
+  title: "200+ Instagram Names for Girls [Aesthetic & Cute 2026]",
   description:
-    "Explore 200+ trending instagram names for girls. Discover stylish attitude names for instagram for girl, aesthetic handles, cute usernames & Desi handles in 1 click.",
+    "Discover 200+ stylish Instagram names for girls. Attitude handles, aesthetic usernames & cute Desi ideas ready to copy in 1 click.",
   keywords: [
     "instagram names for girls",
     "stylish attitude names for instagram for girl",
@@ -398,7 +398,7 @@ export const pageMetadata = {
     "cute instagram usernames for girls",
   ],
   canonical: "https://www.biosstyle.com/usernames/instagram-username-for-girls",
-  lastModified: "2026-08-22",
+  lastModified: "2026-09-05",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {

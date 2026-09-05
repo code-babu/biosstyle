@@ -14,9 +14,9 @@ const ALL_COUPLE_ITEMS = [
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "100+ Matching Couple DP for Instagram (2026) – HD Romantic Profile Pictures",
+    title: "100+ Matching Couple DP for Instagram [HD 2026]",
     description:
-      "Download 100+ matching couple DP for Instagram in full HD. Explore sunset romance silhouettes, matching split DPs, cute partner avatars & aesthetic couple dp for instagram.",
+      "Download 100+ matching couple DPs for Instagram in full HD. Cute romantic silhouettes & split avatars with 1-click free download.",
     keywords: [
       "couple dp for instagram",
       "couple same dp for instagram",
@@ -24,10 +24,11 @@ export const pageData: DPGalleryPageData = {
       "romantic couple matching dp",
       "cute couple dp for instagram",
       "aesthetic couple dp for instagram",
-      "couple insta dp",
-      "love dp for instagram",
+      "matching profile pictures instagram",
+      "couple avatar hd instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "100+ HD Romantic Couple Avatars · Updated 2026",

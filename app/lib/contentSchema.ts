@@ -29,6 +29,10 @@ export function generateCollectionJsonLd(data: CollectionPageData) {
 
   const allItems = (data.categories || []).flatMap((cat) => cat.items || []);
 
+  const modifiedDate = data.meta.lastModified
+    ? `${data.meta.lastModified}T00:00:00+00:00`
+    : "2026-09-05T00:00:00+00:00";
+
   const graph: Record<string, unknown>[] = [
     {
       "@type": "CollectionPage",
@@ -37,6 +41,14 @@ export function generateCollectionJsonLd(data: CollectionPageData) {
       name: data.meta.title,
       description: data.meta.description,
       inLanguage: "en",
+      datePublished: "2026-01-15T08:00:00+00:00",
+      dateModified: modifiedDate,
+      author: {
+        "@type": "Person",
+        name: "BiosStyle Editorial Team",
+        url: "https://www.biosstyle.com/about",
+        jobTitle: "Social Media Strategist",
+      },
       isPartOf: {
         "@type": "WebSite",
         "@id": "https://www.biosstyle.com/#website",
@@ -49,6 +61,17 @@ export function generateCollectionJsonLd(data: CollectionPageData) {
       mainEntity: {
         "@id": `${canonical}#itemlist`,
       },
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.biosstyle.com/#organization",
+      name: "BiosStyle",
+      url: "https://www.biosstyle.com",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://www.biosstyle.com/logo/logo.png",
+      },
+      sameAs: ["https://www.pinterest.com/biosstyle"],
     },
     {
       "@type": "BreadcrumbList",

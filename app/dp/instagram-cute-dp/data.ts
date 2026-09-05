@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Cute DP for Instagram – Sweet & Aesthetic [HD]",
+    title: "50+ Cute DP for Instagram [Sweet Aesthetic in HD]",
     description:
-      "Download 50+ cute DP for Instagram in HD. Pastel pink, cherry blossom portraits, retro charm, sunflower smiles & sweet aesthetic avatars.",
+      "Download 50+ cute DP for Instagram in 1080p HD. Pastel pink, sweet cartoon & aesthetic girl avatars with 1-click save.",
     keywords: [
       "instagram cute dp",
       "cute dp for instagram",
@@ -16,6 +16,7 @@ export const pageData: DPGalleryPageData = {
       "pastel cute dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
+    lastModified: "2026-09-05",
   },
   hero: {
     badge: "50+ Cute Sweet Avatars · Updated 2026",
