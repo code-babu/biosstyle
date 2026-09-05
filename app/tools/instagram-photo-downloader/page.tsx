@@ -105,6 +105,30 @@ const jsonLdData = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.biosstyle.com/tools/instagram-photo-downloader#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.biosstyle.com",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Instagram Tools",
+          item: "https://www.biosstyle.com/tools",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Instagram Photo Downloader",
+          item: "https://www.biosstyle.com/tools/instagram-photo-downloader",
+        },
+      ],
+    },
+    {
       "@type": "WebApplication",
       "@id": "https://www.biosstyle.com/tools/instagram-photo-downloader#app",
       name: "Instagram Photo Downloader",

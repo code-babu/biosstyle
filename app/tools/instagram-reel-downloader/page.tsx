@@ -113,6 +113,30 @@ const jsonLdData = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.biosstyle.com/tools/instagram-reel-downloader#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.biosstyle.com",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Instagram Tools",
+          item: "https://www.biosstyle.com/tools",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Instagram Reel Downloader",
+          item: "https://www.biosstyle.com/tools/instagram-reel-downloader",
+        },
+      ],
+    },
+    {
       "@type": "WebApplication",
       "@id": "https://www.biosstyle.com/tools/instagram-reel-downloader#app",
       name: "Instagram Reel Downloader",

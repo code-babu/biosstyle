@@ -47,7 +47,13 @@ const Header: React.FC = () => {
         {/* Logo */}
         <Link href="/" data-testid="logo-link" className="flex items-center gap-2 shrink-0 group">
           <div className="relative w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center shadow-[0_0_20px_rgba(255,79,216,0.4)] group-hover:scale-110 transition-transform">
-            <Image src="/logo/transparent-logo.png" alt="BiosStyle Logo" width={32} height={32} />
+            <Image
+              src="/logo/logo-header.png"
+              alt="BiosStyle Logo"
+              width={32}
+              height={32}
+              priority
+            />
           </div>
 
           <span className="font-display font-extrabold text-xl tracking-tight text-foreground">

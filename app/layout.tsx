@@ -117,12 +117,12 @@ export default function RootLayout({
           gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
 
-        {/* Monetag Ads */}
+        {/* Monetag Ads (Loaded lazily to protect Core Web Vitals LCP/INP; verify dashboard settings to ensure Back-Button Hijacking spam policy compliance) */}
         <Script
           src="https://quge5.com/88/tag.min.js"
           data-zone="272214"
           data-cfasync="false"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">

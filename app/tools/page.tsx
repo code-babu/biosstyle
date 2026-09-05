@@ -22,11 +22,34 @@ export const metadata: Metadata = {
 
 const toolsJsonLd = {
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  name: "Free Instagram Tools Hub",
-  url: "https://www.biosstyle.com/tools",
-  description:
-    "All-in-one suite of free Instagram creator tools including video downloaders, reel savers, photo downloaders, and audio extractors.",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.biosstyle.com/tools#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.biosstyle.com",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Instagram Tools",
+          item: "https://www.biosstyle.com/tools",
+        },
+      ],
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.biosstyle.com/tools#webpage",
+      name: "Free Instagram Tools Hub",
+      url: "https://www.biosstyle.com/tools",
+      description:
+        "All-in-one suite of free Instagram creator tools including video downloaders, reel savers, photo downloaders, and audio extractors.",
+    },
+  ],
 };
 
 export default function ToolsIndexPage() {

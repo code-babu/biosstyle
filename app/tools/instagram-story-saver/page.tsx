@@ -89,6 +89,30 @@ const jsonLdData = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.biosstyle.com/tools/instagram-story-saver#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://www.biosstyle.com",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Instagram Tools",
+          item: "https://www.biosstyle.com/tools",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Instagram Story Saver",
+          item: "https://www.biosstyle.com/tools/instagram-story-saver",
+        },
+      ],
+    },
+    {
       "@type": "WebApplication",
       "@id": "https://www.biosstyle.com/tools/instagram-story-saver#app",
       name: "Instagram Story Saver",

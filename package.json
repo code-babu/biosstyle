@@ -9,6 +9,7 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "indexnow": "node scripts/submit-indexnow.mjs",
     "prepare": "husky"
   },
   "lint-staged": {
