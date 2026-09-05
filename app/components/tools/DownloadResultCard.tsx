@@ -198,6 +198,9 @@ export const DownloadResultCard: React.FC<DownloadResultCardProps> = ({ data, on
                       <img
                         src={item.posterUrl || item.url}
                         alt={`Slide ${index + 1}`}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
                         className="w-full h-full object-cover"
                       />
                     ) : (
@@ -268,6 +271,9 @@ export const DownloadResultCard: React.FC<DownloadResultCardProps> = ({ data, on
               <img
                 src={data.posterUrl || data.items?.[0]?.url}
                 alt="Instagram Photo Preview"
+                loading="lazy"
+                decoding="async"
+                referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
             ) : (

@@ -95,6 +95,28 @@ const ALL_ROUTES: SitemapRoute[] = [
 ];
 
 const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {
+  "/dp": [
+    ...AESTHETIC_DP_FOR_INSTAGRAM.slice(0, 3).map((img) => ({
+      url: img.url,
+      caption: `${img.label} - Instagram DP hub aesthetic photo`,
+      title: `${img.label} - BiosStyle Instagram DP`,
+    })),
+    ...INSTA_DP_FOR_GIRLS.slice(0, 3).map((img) => ({
+      url: img.url,
+      caption: `${img.label} - Best Instagram DP for Girls`,
+      title: `${img.label} - Girls Instagram DP`,
+    })),
+    ...COUPLE_DP.slice(0, 2).map((img) => ({
+      url: img.url,
+      caption: `${img.label} - Couple DP for Instagram matching avatar`,
+      title: `${img.label} - Couple DP`,
+    })),
+    ...INSTA_HIJAB_DP.slice(0, 2).map((img) => ({
+      url: img.url,
+      caption: `${img.label} - Instagram Hijab DP aesthetic style`,
+      title: `${img.label} - Hijab DP`,
+    })),
+  ],
   "/dp/aesthetic-dp-for-instagram": AESTHETIC_DP_FOR_INSTAGRAM.map((img) => ({
     url: img.url,
     caption: `${img.label} - Aesthetic DP for Instagram free HD download`,

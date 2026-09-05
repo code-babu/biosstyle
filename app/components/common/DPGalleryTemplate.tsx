@@ -281,6 +281,7 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                   src={dailyFeaturedImage.url}
                   alt={dailyFeaturedImage.alt}
                   fill
+                  priority
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
                   sizes="96px"
                 />
@@ -461,6 +462,14 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                     itemType="https://schema.org/ImageObject"
                     className="group relative flex flex-col rounded-2xl overflow-hidden border border-border bg-card/60 backdrop-blur-md transition-all duration-300 hover:border-primary/50 hover:shadow-[0_0_35px_rgba(6,182,212,0.15)] hover:-translate-y-1"
                   >
+                    <meta
+                      itemProp="license"
+                      content="https://www.biosstyle.com/terms-and-conditions"
+                    />
+                    <meta
+                      itemProp="acquireLicensePage"
+                      content={`https://www.biosstyle.com${img.url}`}
+                    />
                     {/* Top Aspect Ratio Image Container */}
                     <div
                       className="relative aspect-square sm:aspect-[4/5] w-full overflow-hidden bg-muted cursor-pointer"

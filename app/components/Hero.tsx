@@ -27,7 +27,13 @@ const Hero: React.FC = () => {
             ease: "easeInOut",
           }}
         >
-          <Image src="/logo/bs-logo.png" alt="BiosStyle Logo" width={200} height={200} priority />
+          <Image
+            src="/logo/bs-logo.png"
+            alt="BiosStyle - Instagram Bios, Captions, Usernames & HD DP Hub Logo"
+            width={200}
+            height={200}
+            priority
+          />
         </motion.div>
       </div>
 

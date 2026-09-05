@@ -49,7 +49,7 @@ const Header: React.FC = () => {
           <div className="relative w-8 h-8 rounded-xl bg-neon-gradient flex items-center justify-center shadow-[0_0_20px_rgba(255,79,216,0.4)] group-hover:scale-110 transition-transform">
             <Image
               src="/logo/logo-header.png"
-              alt="BiosStyle Logo"
+              alt="BiosStyle — Instagram Bios, Captions & DP Logo"
               width={32}
               height={32}
               priority

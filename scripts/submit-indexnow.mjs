@@ -4,10 +4,7 @@
 const INDEXNOW_KEY = "db5be2f16196415aaa5816b651a82866";
 const HOST = "www.biosstyle.com";
 const KEY_LOCATION = `https://${HOST}/${INDEXNOW_KEY}.txt`;
-const ENDPOINTS = [
-  "https://api.indexnow.org/IndexNow",
-  "https://www.bing.com/indexnow",
-];
+const ENDPOINTS = ["https://api.indexnow.org/IndexNow", "https://www.bing.com/indexnow"];
 
 const priorityUrls = [
   "https://www.biosstyle.com",
@@ -29,7 +26,9 @@ const priorityUrls = [
 ];
 
 async function submit() {
-  console.log(`[IndexNow] Submitting ${priorityUrls.length} priority URLs to IndexNow endpoints...`);
+  console.log(
+    `[IndexNow] Submitting ${priorityUrls.length} priority URLs to IndexNow endpoints...`
+  );
   const payload = {
     host: HOST,
     key: INDEXNOW_KEY,

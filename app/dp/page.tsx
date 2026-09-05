@@ -34,7 +34,7 @@ const gradientMap = {
   multi: "from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4]",
 };
 
-function DPCard({ card }: { card: DPHubCard }) {
+function DPCard({ card, priority = false }: { card: DPHubCard; priority?: boolean }) {
   const grad = gradientMap[card.gradient] || gradientMap.purple;
 
   return (
@@ -52,6 +52,7 @@ function DPCard({ card }: { card: DPHubCard }) {
           src={card.sampleImage}
           alt={card.sampleAlt}
           fill
+          priority={priority}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
           className="object-cover group-hover:scale-105 transition-transform duration-500"
         />
@@ -259,8 +260,8 @@ export default function DPHubPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {dpHubCards.map((card) => (
-              <DPCard key={card.href} card={card} />
+            {dpHubCards.map((card, idx) => (
+              <DPCard key={card.href} card={card} priority={idx < 4} />
             ))}
           </div>
         </section>
