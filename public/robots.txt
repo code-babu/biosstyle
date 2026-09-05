@@ -17,6 +17,10 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# LLM Knowledge & Grounding Endpoints
+# https://www.biosstyle.com/llms.txt
+# https://www.biosstyle.com/llms-full.txt
+
 Sitemap: https://www.biosstyle.com/sitemap.xml
 Host: www.biosstyle.com
 

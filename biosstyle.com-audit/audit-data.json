@@ -1,0 +1,242 @@
+{
+  "summary": {
+    "domain": "biosstyle.com",
+    "site_url": "https://www.biosstyle.com",
+    "audit_date": "2026-09-05",
+    "health_score": 91,
+    "grade": "A",
+    "business_type": "Content Publisher & Social Media Asset Hub (Instagram bios, viral captions, aesthetic usernames, HD DP gallery, and social utility tools)",
+    "total_pages_crawled": 52,
+    "total_images_analyzed": 229,
+    "top_findings": [
+      {
+        "category": "On-Page SEO",
+        "severity": "High",
+        "issue": "10 pages have title tags exceeding 60 characters, causing truncation in Google mobile SERP snippets",
+        "impact": "Low CTR on high-impression hub pages like /bios and /captions"
+      },
+      {
+        "category": "GSC Performance",
+        "severity": "High",
+        "issue": "Aesthetic DP (/dp/aesthetic-dp-for-instagram) generates 5,187 impressions at pos 8.22 but only 0.27% CTR (14 clicks)",
+        "impact": "Missed traffic opportunity of 200-400+ clicks/month due to Google Images Carousel dominance and SERP snippet mismatch"
+      },
+      {
+        "category": "On-Page SEO",
+        "severity": "Medium",
+        "issue": "10 meta descriptions exceed 160 characters while 21 pages have short descriptions (<110 chars)",
+        "impact": "Sub-optimal snippet presentation on mobile devices where 90.9% of user traffic originates"
+      },
+      {
+        "category": "Structured Data",
+        "severity": "Medium",
+        "issue": "Main hub pages (/bios, /captions, /usernames) lack dedicated ItemList/CollectionPage JSON-LD compared to spokes",
+        "impact": "Missing rich search snippet enhancements on top-level pillar categories"
+      },
+      {
+        "category": "Technical SEO",
+        "severity": "Low",
+        "issue": "External monetization script (quge5.com) loaded with lazyOnload",
+        "impact": "Need regular verification of ad formats to avoid Google Search Console deceptive ads / back-button hijacking penalties"
+      }
+    ],
+    "quick_wins": [
+      "Shorten top titles (/bios, /captions, /tools/instagram-audio-downloader) to < 56 characters with high-CTR action verbs",
+      "Inject '1-Click HD Download' and '2026 Trending' into /dp/aesthetic-dp-for-instagram title and meta snippet to double CTR",
+      "Add CollectionPage & ItemList JSON-LD schema to /bios, /captions, /usernames, and /tools hubs",
+      "Capitalize on high-performing queries ('nepali bio for instagram', 'wolf bio for instagram for boy') with dedicated sub-headers",
+      "Submit updated sitemap.xml with newly enriched Google Image sitemap to Google Search Console via IndexNow ping"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "weight": "22%",
+      "score": 94,
+      "what_works": [
+        "Robots.txt is clean, points to XML sitemap, and explicitly permits major AI crawlers (GPTBot, ClaudeBot, PerplexityBot)",
+        "Next.js App Router static site generation (SSG) with 57 static routes pre-rendered with zero runtime overhead",
+        "Complete enterprise security headers configured in next.config.ts (HSTS, CSP-friendly, X-Frame-Options, Nosniff, Referrer-Policy)",
+        "Clean canonical tags present across all pages pointing to https://www.biosstyle.com canonical URLs",
+        "Active 301 redirect implemented for cannibalized /bios/swag-attitude-bio-for-instagram-for-girl",
+        "IndexNow script and verification key in place for real-time index submission to Bing/Yandex"
+      ],
+      "findings": [
+        {
+          "title": "Edge runtime on sitemap route prevents SSG caching",
+          "severity": "Low",
+          "description": "sitemap.xml uses export const runtime = 'edge' which runs on demand rather than static export, though edge response time is fast (<40ms).",
+          "recommendation": "Maintain Cache-Control header public, s-maxage=3600 to ensure CDN caching."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality & E-E-A-T",
+      "weight": "23%",
+      "score": 92,
+      "what_works": [
+        "Strong Hub-and-Spoke pillar architecture linking pillar pages to specific niche intent spokes",
+        "Rich editorial guides on spokes with 800+ words of contextual copy, styling formulas, and character-count tips",
+        "Authentic multilingual coverage (English, Hindi, Nepali, Hinglish) capturing localized search volume across India and Nepal",
+        "Zero thin-content pages; each collection features 100 to 500+ curated, usable assets with 1-click copy functionality",
+        "Interactive tools (character counter, search filter, shuffle feed, profile simulator) that dramatically elevate dwell time"
+      ],
+      "findings": [
+        {
+          "title": "Top query 'wolf instagram bio for boy' has high impressions but no dedicated spoke",
+          "severity": "Medium",
+          "description": "GSC data shows 105+ impressions for 'wolf instagram bio for boy' ranking on page 1 (pos 7.95) under general boys bio.",
+          "recommendation": "Add a dedicated 'Lone Wolf & Sigma Bio' category tab or anchor section in /bios/instagram-bio-for-boys-attitude."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "weight": "20%",
+      "score": 86,
+      "what_works": [
+        "100% of pages have meta titles and descriptions defined",
+        "Strict H1 hierarchy across all pages with zero duplicate H1 tags",
+        "Rich breadcrumbs and contextual internal linking connecting related bio and caption categories",
+        "Keyword placement in URLs is clean, hyphenated, lowercase, and free of parameters"
+      ],
+      "findings": [
+        {
+          "title": "Title tag truncation on 10 core pages",
+          "severity": "High",
+          "description": "Titles on /bios (75 chars) and /captions (68 chars) exceed the 60-character / 580px mobile display limit.",
+          "recommendation": "Truncate and focus titles: 'Instagram Bios Copy Paste (2026) – 1000+ Best Bios' (< 54 chars)."
+        },
+        {
+          "title": "Meta description length variance (10 too long, 21 too short)",
+          "severity": "Medium",
+          "description": "Descriptions on spoke pages range from 65 to 206 characters.",
+          "recommendation": "Standardize all meta descriptions to 135-155 characters with a compelling CTA verb."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "weight": "10%",
+      "score": 90,
+      "what_works": [
+        "Sitewide WebSite schema with Sitelinks SearchAction integrated into app/layout.tsx",
+        "Organization schema with official logo and social sameAs links",
+        "Comprehensive CollectionPage, BreadcrumbList, ItemList, and FAQPage JSON-LD on all spoke collection pages",
+        "ImageObject schema with Licensable license & acquireLicensePage properties on DP gallery images"
+      ],
+      "findings": [
+        {
+          "title": "Missing JSON-LD on pillar hub pages (/bios, /captions, /usernames, /tools)",
+          "severity": "Medium",
+          "description": "The top-level hub landing pages rely on layout WebSite schema without explicit CollectionPage/ItemList graphs.",
+          "recommendation": "Inject generateCollectionJsonLd or bespoke hub schema on /bios, /captions, /usernames, and /tools."
+        }
+      ]
+    },
+    {
+      "name": "Performance (Core Web Vitals)",
+      "weight": "10%",
+      "score": 95,
+      "what_works": [
+        "Next.js Turbopack SSG prerendering guarantees near-instant Time to First Byte (TTFB < 50ms on edge)",
+        "Zero render-blocking web fonts (uses next/font/google with Geist & Geist Mono loaded as CSS variables)",
+        "Next.js Image component with AVIF/WebP auto-negotiation and responsive srcset sizes",
+        "1-year immutable caching headers configured for static assets",
+        "Tailwind CSS v4 with tiny CSS footprint and minimal main-thread blocking"
+      ],
+      "findings": [
+        {
+          "title": "Third-party ad script execution (quge5.com)",
+          "severity": "Low",
+          "description": "Monetag ad script loaded via lazyOnload. While delayed, third-party network requests can introduce slight INP overhead.",
+          "recommendation": "Monitor Real User Monitoring (RUM) metrics in GA4/CrUX to ensure INP stays under 200ms."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness (GEO)",
+      "weight": "10%",
+      "score": 92,
+      "what_works": [
+        "Fully populated, structured public/llms.txt with explicit AI citation guidelines and categorized URLs",
+        "Open robots.txt policy for GPTBot, ClaudeBot, OAI-SearchBot, and PerplexityBot",
+        "Direct answer ComparisonTable components and FAQ sections matching Google Position 0 and AI Overview synthesis patterns",
+        "Atomic 1-click copy cards that LLM retrieval models can easily extract and quote"
+      ],
+      "findings": [
+        {
+          "title": "llms-full.txt opportunity",
+          "severity": "Low",
+          "description": "llms.txt is concise (9.5KB); providing an expanded llms-full.txt with 5-10 copy-ready examples per category further maximizes citation frequency.",
+          "recommendation": "Create a linked public/llms-full.txt with top bios and captions for direct grounding."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "weight": "5%",
+      "score": 94,
+      "what_works": [
+        "229 image assets compressed, saving 2.68 MB (14.9% repository-wide reduction)",
+        "Top oversized assets (>200KB) reduced by 76.9%",
+        "100% of images have descriptive, keyword-rich alt text and file names",
+        "Priority loading applied to LCP hero spotlight and category previews",
+        "Google Image Sitemap active with custom image:loc, image:caption, and image:title tags"
+      ],
+      "findings": [
+        {
+          "title": "3 remaining images slightly over 200KB",
+          "severity": "Low",
+          "description": "watercolor-artistic.webp (264KB), stargazing-night.webp (216KB), and cosmic-emotions.webp (208KB) are complex textures.",
+          "recommendation": "Acceptable for visual fidelity, but can be scaled to quality 75 if absolute sub-200KB threshold is required."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: High-Impact CTR & Title Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Shorten /bios title from 75 to 52 characters: 'Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios'",
+          "Shorten /captions title from 68 to 50 characters: 'Instagram Captions Copy (2026) – 1000+ Best Captions'",
+          "Optimize /dp/aesthetic-dp-for-instagram title to boost 0.27% CTR: '100+ Aesthetic DP for Instagram (2026) – 1-Click HD Download'",
+          "Inject dedicated Wolf Bio category tab into /bios/instagram-bio-for-boys-attitude to capture 105+ GSC monthly impressions"
+        ]
+      },
+      {
+        "name": "Phase 2: Structured Data Expansion",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Add ItemList & CollectionPage JSON-LD schema to /bios, /captions, /usernames, and /tools hubs",
+          "Add SoftwareApplication schema to /tools/* downloader utilities",
+          "Standardize meta descriptions across 21 short pages to 140-155 characters"
+        ]
+      },
+      {
+        "name": "Phase 3: Image SEO & Rich Results Expansion",
+        "timeframe": "Month 2",
+        "items": [
+          "Ping Google Search Console & Bing Webmaster Tools with updated image sitemap",
+          "Expand Pinterest social syndicate boards to drive external backlink referral traffic",
+          "Add public/llms-full.txt to capture deep AI citations in ChatGPT and Perplexity"
+        ]
+      },
+      {
+        "name": "Phase 4: Search Console Monitoring & Drift Tracking",
+        "timeframe": "Ongoing",
+        "items": [
+          "Monitor weekly CTR progression on /dp/aesthetic-dp-for-instagram (target: > 1.5%)",
+          "Track Nepali Bio (/bios/nepali-bio-for-instagram) rank progression from pos 7.38 towards top 3",
+          "Run quarterly image and CWV audits to prevent performance drift"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/"
+  }
+}
