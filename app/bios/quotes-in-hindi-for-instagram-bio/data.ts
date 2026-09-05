@@ -1392,7 +1392,7 @@ export const pageData: CollectionPageData = {
     title: "Why Quotes in Hindi for Instagram Bio Define Your Profile Brand",
     paragraphs: [
       "आपकी Instagram Profile का बायो आपके व्यक्तित्व का आईना होता है। जब कोई विजिटर आपकी प्रोफाइल पर आता है, तो 'quotes in hindi for instagram bio' और 'best quotes for instagram bio in hindi' आपकी प्रोफाइल को एक प्रभावशाली और रॉयल लुक देती हैं।",
-      "चाहे वह ऐटिट्यूड हो या सफलता का जज्बा, 'bio quotes for instagram in hindi' और 'best hindi lines for instagram bio' सीधे दिल पर असर करती हैं। ऊपर दिए गए 350+ बेस्ट कोट्स में से अपनी पसंदीदा लाइन 1-क्लिक में कॉपी करें।",
+      "चाहे वह ऐटिट्यूड हो या सफलता का जज्बा, 'bio quotes for instagram in hindi' और 'best hindi lines for instagram bio' सीधे दिल पर असर करती हैं। इसके साथ ही आप हमारे [Instagram Bio Shayari in Hindi](/bios/instagram-bio-shayari-hindi), [Nepali Bio for Instagram](/bios/nepali-bio-for-instagram) या प्रोफाइल को आकर्षक बनाने के लिए [Aesthetic DP for Instagram](/dp/aesthetic-dp-for-instagram) भी देख सकते हैं। ऊपर दिए गए 350+ बेस्ट कोट्स में से अपनी पसंदीदा लाइन 1-क्लिक में कॉपी करें।",
     ],
   },
   contentType: "bio",

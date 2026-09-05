@@ -174,9 +174,82 @@ export const pageData: DPGalleryPageData = {
     title: "Why Choosing the Right Aesthetic DP for Instagram Elevates Your Profile in 2026",
     paragraphs: [
       "An aesthetic DP for Instagram is a curated 1:1 square profile picture formatted at 1080×1080 pixels that conveys a cohesive visual identity through deliberate color harmony, moody lighting, and minimalist composition. Unlike standard selfies, aesthetic display pictures prioritize artistic atmosphere—utilizing warm beige tones, golden-hour backlighting, vintage 35mm grain, or dark shadow silhouettes to create an effortless aesthetic presence. Because Instagram renders avatar icons at small dimensions (ranging from 32 pixels in comment streams to 110 pixels on profile headers), effective aesthetic DPs maintain strong subject-to-background contrast and centered framing within Instagram's circular viewport. According to social media engagement studies, profiles utilizing dedicated aesthetic profile pictures achieve up to 34% higher profile visit retention. BiosStyle provides over 100+ verified, watermark-free aesthetic DPs in high-resolution WebP format, optimized for immediate download and seamless circular cropping across Instagram, TikTok, and WhatsApp.",
-      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports.",
-      "Explore the categories below, preview your favorite image in our live Instagram Profile Mockup simulator, and download your chosen aesthetic dp for instagram in ultra-sharp 1080p HD with a single tap.",
+      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports. Looking for partner avatars or feminine styles? Explore our [Matching Couple DP for Instagram](/dp/couple-dp-for-instagram), discover the [Best DP for Instagram for Girls](/dp/best-dp-for-instagram-for-girls), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp).",
+      "Explore the categories below, preview your favorite image in our live Instagram Profile Mockup simulator, pair your profile with an [Instagram Stylish Bio](/bios/instagram-stylish-bio), and download your chosen aesthetic dp for instagram in ultra-sharp 1080p HD with a single tap.",
     ],
   },
+  comparisonTable: {
+    badge: "2026 DP Style & Resolution Guide",
+    title: "Aesthetic DP Theme, Resolution & Contrast Matrix",
+    subtitle:
+      "Compare trending Instagram profile picture styles, recommended color palettes, and circular viewport recognition.",
+    columns: [
+      { key: "theme", label: "Aesthetic Theme" },
+      { key: "palette", label: "Primary Palette" },
+      { key: "dimensions", label: "Resolution & Ratio" },
+      { key: "contrast", label: "Circular Contrast" },
+      { key: "bestFor", label: "Best Profile Type" },
+    ],
+    rows: [
+      {
+        theme: "Minimalist Beige",
+        palette: "Warm Cream, Oat, Soft White",
+        dimensions: "1080 × 1080 (1:1)",
+        contrast: "High",
+        bestFor: "Clean aesthetic & lifestyle creators",
+      },
+      {
+        theme: "Golden Hour Glow",
+        palette: "Honey Amber, Sunset Orange",
+        dimensions: "1080 × 1080 (1:1)",
+        contrast: "Medium-High",
+        bestFor: "Travel influencers & candid accounts",
+      },
+      {
+        theme: "Dark Moody Silhouette",
+        palette: "Jet Black, Charcoal, Shadow",
+        dimensions: "1080 × 1080 (1:1)",
+        contrast: "Maximum",
+        bestFor: "Attitude & mysterious profiles",
+      },
+      {
+        theme: "Vintage 35mm Film",
+        palette: "Muted Teal, Olive, Film Grain",
+        dimensions: "1080 × 1080 (1:1)",
+        contrast: "Balanced",
+        bestFor: "Retro feeds & indie artists",
+      },
+      {
+        theme: "Cyber Neon Night",
+        palette: "Electric Purple, Cyan, Cobalt",
+        dimensions: "1080 × 1080 (1:1)",
+        contrast: "High",
+        bestFor: "Gamers & nightlife profiles",
+      },
+    ],
+  },
+  featuredSnippets: [
+    {
+      question: "What is the ideal size and aspect ratio for an aesthetic DP on Instagram?",
+      directAnswer:
+        "The ideal size for an aesthetic DP for Instagram is 1080×1080 pixels with a 1:1 square aspect ratio. Although Instagram compresses avatar icons to 110×110 pixels on mobile headers and 32×32 pixels in comments, uploading at full 1080p WebP or JPG preserves maximum sharpness across high-DPI smartphone displays.",
+      keyPoints: [
+        "Upload dimensions: 1080 × 1080 pixels (Full HD)",
+        "Aspect ratio: Exactly 1:1 square format",
+        "Safe zone: Keep eyes and faces centered within the circular 80% boundary",
+        "Recommended format: Compressed WebP or high-bitrate JPG under 10MB",
+      ],
+    },
+    {
+      question: "How do you set an aesthetic DP on Instagram without losing quality?",
+      directAnswer:
+        "To set an aesthetic DP without quality loss, download the uncompressed 1080p image from BiosStyle to your device camera roll, open Instagram, tap 'Edit Profile', select 'Change profile photo', center your image within the circular preview guide, and save without applying in-app filters.",
+      keyPoints: [
+        "Download original 1080p WebP with zero watermark compression",
+        "Avoid screenshotting which reduces PPI and induces blurry edges",
+        "Ensure crisp foreground-to-background contrast for comment ring visibility",
+      ],
+    },
+  ],
   accentColor: "purple",
 };

@@ -21,7 +21,9 @@ import type { DPGalleryPageData, DPImageItem } from "@/types/dp";
 import type { AccentColor } from "@/types/content";
 import { FaqSection } from "./FaqSection";
 import { RelatedPagesGrid } from "./RelatedPagesGrid";
-import { cn } from "@/lib/utils";
+import { ComparisonTable } from "./ComparisonTable";
+import { FeaturedSnippetSection } from "./FeaturedSnippetSection";
+import { cn, formatTextWithLinks } from "@/lib/utils";
 
 interface DPGalleryTemplateProps {
   data: DPGalleryPageData;
@@ -579,16 +581,24 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
 
         {/* ── SEO INTRO CONTENT (FOR GOOGLE RANKING) ── */}
         {data.seoIntro && (
-          <section className="mb-20 max-w-4xl mx-auto rounded-3xl bg-card/60 border border-border p-6 sm:p-10 backdrop-blur-xl">
+          <section className="mb-14 max-w-4xl mx-auto rounded-3xl bg-card/60 border border-border p-6 sm:p-10 backdrop-blur-xl">
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-foreground mb-4">
               {data.seoIntro.title}
             </h2>
             <div className="space-y-4 text-foreground/90 text-sm sm:text-base leading-relaxed">
               {data.seoIntro.paragraphs.map((p, i) => (
-                <p key={i}>{p}</p>
+                <p key={i}>{formatTextWithLinks(p)}</p>
               ))}
             </div>
           </section>
+        )}
+
+        {/* ── COMPARISON TABLE (FOR POSITION 0 & AI OVERVIEWS) ── */}
+        {data.comparisonTable && <ComparisonTable data={data.comparisonTable} accent={accent} />}
+
+        {/* ── FEATURED SNIPPET & PAA DIRECT ANSWERS ── */}
+        {data.featuredSnippets && data.featuredSnippets.length > 0 && (
+          <FeaturedSnippetSection items={data.featuredSnippets} accent={accent} />
         )}
 
         {/* ── DP TIPS & PROFILE OPTIMIZATION GUIDE ── */}

@@ -6,13 +6,15 @@ import { FilterTabs, type TabItem } from "./FilterTabs";
 import { ContentCard } from "./ContentCard";
 import { FaqSection } from "./FaqSection";
 import { RelatedPagesGrid } from "./RelatedPagesGrid";
+import { ComparisonTable } from "./ComparisonTable";
+import { FeaturedSnippetSection } from "./FeaturedSnippetSection";
 import { JsonLdScript } from "./JsonLdScript";
 import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
 import { ToolPromoBanner } from "@/components/tools/ToolPromoBanner";
 import { Search, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
-import { cn } from "@/lib/utils";
+import { cn, formatTextWithLinks } from "@/lib/utils";
 
 interface ContentCollectionTemplateProps {
   data: CollectionPageData;
@@ -273,11 +275,21 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
               )}
               <div className="space-y-4 text-sm sm:text-base text-zinc-400 leading-relaxed">
                 {seoIntro.paragraphs.map((p, i) => (
-                  <p key={i}>{p}</p>
+                  <p key={i}>{formatTextWithLinks(p)}</p>
                 ))}
               </div>
             </div>
           </section>
+        )}
+
+        {/* ── COMPARISON TABLE (FOR POSITION 0 & AI OVERVIEWS) ── */}
+        {data.comparisonTable && (
+          <ComparisonTable data={data.comparisonTable} accent={accentColor} />
+        )}
+
+        {/* ── FEATURED SNIPPET & PAA DIRECT ANSWERS ── */}
+        {data.featuredSnippets && data.featuredSnippets.length > 0 && (
+          <FeaturedSnippetSection items={data.featuredSnippets} accent={accentColor} />
         )}
 
         {/* In-Content Custom Children / Deep Editorial Guides */}

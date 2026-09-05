@@ -653,9 +653,82 @@ export const pageData: CollectionPageData = {
     title: "Why Finding the Best Nepali Bio for Instagram Matters",
     paragraphs: [
       "A Nepali bio for Instagram is a personalized profile introduction written in Devanagari script or Romanized Nepali (Nepglish) designed to reflect cultural heritage, attitude, romance, or personal identity within Instagram's 150-character limit. An authentic Nepali Instagram bio combines punchy two-line poetic verses (शायरी) or attitude quotes with relevant Unicode emojis like 🏔️ (representing the Himalayas), 👑 (leadership), or 🔥 (bold confidence) to maximize visual appeal on mobile devices. Creating an impactful Nepali profile requires balancing character count, clear line breaks, and cultural resonance so that visitors immediately grasp the creator's roots and mindset. Whether expressing patriotic pride (नेपाली गर्व), deep emotional feelings, or humorous everyday perspectives, our curated collection features over 500+ ready-to-copy Nepali bios categorized across attitude, love, sadness, and motivation. Each bio is verified for font rendering across iOS and Android, allowing users to copy and personalize their Instagram profile with a single tap.",
-      "Browse our master collection of 500+ nepali bio for instagram ideas across Attitude, Love, Sad, Funny, Motivational, Boys, and Girls categories. Tap to copy in 1 click.",
+      "Browse our master collection of 500+ nepali bio for instagram ideas across Attitude, Love, Sad, Funny, Motivational, Boys, and Girls categories. Looking for related styles? Check our [Quotes in Hindi for Instagram Bio](/bios/quotes-in-hindi-for-instagram-bio), explore soulful [Instagram Bio Shayari in Hindi](/bios/instagram-bio-shayari-hindi), or complete your profile with an [Aesthetic DP for Instagram](/dp/aesthetic-dp-for-instagram). Tap to copy in 1 click.",
     ],
   },
+  comparisonTable: {
+    badge: "Nepali Bio Formatting Guide",
+    title: "Nepali Instagram Bio Category & Style Breakdown",
+    subtitle:
+      "Compare popular Nepali bio styles, recommended character lengths, script types, and matching emojis.",
+    columns: [
+      { key: "category", label: "Bio Category" },
+      { key: "script", label: "Preferred Script" },
+      { key: "length", label: "Recommended Length" },
+      { key: "emojis", label: "Signature Emojis" },
+      { key: "vibe", label: "Profile Vibe" },
+    ],
+    rows: [
+      {
+        category: "Nepali Attitude",
+        script: "Pure Devanagari",
+        length: "80 – 120 chars",
+        emojis: "🔥, 👑, 🦁",
+        vibe: "Bold & Fearless",
+      },
+      {
+        category: "Love & Romance",
+        script: "Devanagari + Romanized",
+        length: "60 – 110 chars",
+        emojis: "💜, 🥀, 🌙",
+        vibe: "Heartfelt & Emotional",
+      },
+      {
+        category: "Nepali Pride (देश गर्व)",
+        script: "Pure Devanagari",
+        length: "90 – 130 chars",
+        emojis: "🏔️, 🇳🇵, ⚡",
+        vibe: "Patriotic & Cultural",
+      },
+      {
+        category: "Motivational Hustle",
+        script: "Devanagari",
+        length: "70 – 120 chars",
+        emojis: "🚀, 🏆, 💎",
+        vibe: "Hustle & Mindset",
+      },
+      {
+        category: "Aesthetic & Minimal",
+        script: "Romanized (Nepglish)",
+        length: "40 – 70 chars",
+        emojis: "✨, 🕊️, ☕",
+        vibe: "Clean & Aesthetic",
+      },
+    ],
+  },
+  featuredSnippets: [
+    {
+      question: "How do I copy and paste a Nepali bio on Instagram?",
+      directAnswer:
+        "To copy and paste a Nepali bio on Instagram, find your favorite quote on BiosStyle, tap the 'Copy' button to save it to your clipboard, open the Instagram app, navigate to 'Edit Profile', paste the text directly into the 'Bio' field, and tap 'Done' to save.",
+      keyPoints: [
+        "Tap 1-Click Copy on BiosStyle to save directly to your clipboard",
+        "Open Instagram app → Profile → Edit Profile → Bio field",
+        "Native Devanagari renders cleanly without any extra keyboard app",
+        "Keep total line count to 2–3 lines to fit mobile screens without truncation",
+      ],
+    },
+    {
+      question: "Does Instagram support Devanagari script for Nepali bios?",
+      directAnswer:
+        "Yes, Instagram fully supports native Devanagari script for Nepali bios across all iOS, Android, and web platforms. You do not need any external font generator; standard Unicode Devanagari characters render sharply in profile headers without glitching or converting into question marks.",
+      keyPoints: [
+        "100% native Unicode support on iOS and Android",
+        "Zero external font generators needed",
+        "Combines naturally with emojis like 🏔️ (Himalayas) and 👑 (Royal Pride)",
+      ],
+    },
+  ],
   contentType: "bio",
   accentColor: "pink",
 };

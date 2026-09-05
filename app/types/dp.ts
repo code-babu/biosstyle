@@ -49,6 +49,8 @@ export interface DPGalleryPageData {
     title: string;
     text: string;
   }[];
+  comparisonTable?: ComparisonTableData;
+  featuredSnippets?: FeaturedSnippetItem[];
   faqs: FaqItem[];
   relatedPages: RelatedPage[];
   seoIntro: {

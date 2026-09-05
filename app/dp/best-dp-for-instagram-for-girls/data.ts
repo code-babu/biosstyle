@@ -159,8 +159,8 @@ export const pageData: DPGalleryPageData = {
     title: "How to Pick the Best Girls DP for Instagram in 2026",
     paragraphs: [
       "Your Instagram profile picture represents your digital identity across comments, reels, direct messages, and explore feeds. Choosing an exceptional girls dp for instagram boosts your profile visits, followers, and engagement.",
-      "Our curated collection highlights 100+ hand-picked best girls dp for instagram options across Golden Glow, Bloom Beauty, Sunset Queen, and Minimal Chic aesthetics. Each avatar is formatted for maximum clarity in circular mobile frames.",
-      "Explore the gallery below, test your favorites in our live Instagram Profile Simulator, and download your chosen girls dp for instagram in full HD with a single tap.",
+      "Our curated collection highlights 100+ hand-picked best girls dp for instagram options across Golden Glow, Bloom Beauty, Sunset Queen, and Minimal Chic aesthetics. Looking for broader aesthetics or modest styles? Explore our [Aesthetic DP for Instagram](/dp/aesthetic-dp-for-instagram), discover [Cute DP for Instagram](/dp/instagram-cute-dp), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp). Each avatar is formatted for maximum clarity in circular mobile frames.",
+      "Explore the gallery below, pair your profile with an [Instagram Bio for Girls](/bios/instagram-bio-for-girls), and download your chosen girls dp for instagram in full HD with a single tap.",
     ],
   },
   accentColor: "pink",
