@@ -38,6 +38,16 @@ export function generateDPGalleryJsonLd(data: DPGalleryPageData) {
           "@id": `${firstImageUrl}#primaryimage`,
           url: firstImageUrl,
           contentUrl: firstImageUrl,
+          caption: `${data.hero.titlePrimary} - Instagram DP Preview`,
+          creator: {
+            "@type": "Organization",
+            name: "BiosStyle",
+            url: "https://www.biosstyle.com",
+          },
+          license: "https://www.biosstyle.com/terms-and-conditions",
+          acquireLicensePage: canonicalUrl,
+          creditText: "BiosStyle DP Gallery",
+          copyrightNotice: "BiosStyle",
         },
         about: {
           "@type": "Thing",
