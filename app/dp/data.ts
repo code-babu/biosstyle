@@ -99,8 +99,8 @@ export const dpHubCards: DPHubCard[] = [
       "Romantic matching couple dp for instagram, sunset silhouettes, and cute partner profile pictures ready to save.",
     emoji: "💑",
     gradient: "pink",
-    sampleImage: "/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp",
-    sampleAlt: "Romantic couple DP for Instagram sunset silhouette",
+    sampleImage: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-cafe-romance.webp",
+    sampleAlt: "Romantic couple DP for Instagram golden hour cafe romance profile picture",
   },
   {
     href: "/dp/instagram-cute-dp",
@@ -167,9 +167,9 @@ export const featuredDPGallery: FeaturedDP[] = [
   },
   {
     id: "dp-feat-3",
-    url: "/couple-dp-for-instagram/couple-dp-for-instagram-sunset-love.webp",
-    title: "Sunset Romance",
-    alt: "Romantic couple DP for Instagram on beach at sunset",
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-cafe-romance.webp",
+    title: "Golden Hour Romance",
+    alt: "Romantic couple DP for Instagram cafe date during golden hour",
     category: "Couple",
     tag: "Matching",
   },
@@ -233,6 +233,24 @@ export const dpHubFaqs = [
 ];
 
 const COUPLE_DP = [
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-cafe-romance.webp",
+    label: "Golden Hour Cafe Romance",
+    keyword: "golden hour cafe couple dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-rainy-neon-city-umbrella.webp",
+    label: "Rainy Neon City Romance",
+    keyword: "rainy neon city couple dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-fairy-lights-cozy-romance.webp",
+    label: "Cozy Fairy Lights Night Romance",
+    keyword: "fairy lights night couple dp for instagram",
+    h: "h-80",
+  },
   {
     url: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-beach.webp",
     label: "Golden Hour Beach Romance",

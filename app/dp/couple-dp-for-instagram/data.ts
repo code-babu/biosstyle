@@ -28,7 +28,7 @@ export const pageData: DPGalleryPageData = {
       "couple avatar hd instagram",
     ],
     canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
-    lastModified: "2026-09-05",
+    lastModified: "2026-09-07",
   },
   hero: {
     badge: "100+ HD Romantic Couple Avatars · Updated 2026",
