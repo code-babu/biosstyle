@@ -16,7 +16,7 @@ export const pageData: DPGalleryPageData = {
       "pastel cute dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
-    lastModified: "2026-09-05",
+    lastModified: "2026-09-07",
   },
   hero: {
     badge: "50+ Cute Sweet Avatars · Updated 2026",
@@ -38,29 +38,42 @@ export const pageData: DPGalleryPageData = {
     { id: "sunflower", label: "Sunflower & Sunshine" },
     { id: "retro", label: "Retro & Vintage" },
   ],
-  images: INSTAGRAM_CUTE_DP.map((item, index) => ({
-    id: `cute-dp-${index + 1}`,
-    url: item.url,
-    label: item.label,
-    alt: `Instagram Cute DP — ${item.label} sweet profile picture`,
-    keyword: item.keyword,
-    category: [
-      item.label.toLowerCase().includes("pastel") || item.label.toLowerCase().includes("pink")
+  images: INSTAGRAM_CUTE_DP.map((item, index) => {
+    const lbl = item.label.toLowerCase();
+    const matchedCategories = [
+      lbl.includes("pastel") ||
+      lbl.includes("pink") ||
+      lbl.includes("boba") ||
+      lbl.includes("sweet")
         ? "pastel"
         : "",
-      item.label.toLowerCase().includes("blossom") || item.label.toLowerCase().includes("garden")
+      lbl.includes("blossom") ||
+      lbl.includes("garden") ||
+      lbl.includes("lavender") ||
+      lbl.includes("butterfly") ||
+      lbl.includes("cloud")
         ? "blossom"
         : "",
-      item.label.toLowerCase().includes("sunflower") || item.label.toLowerCase().includes("smile")
+      lbl.includes("sunflower") ||
+      lbl.includes("smile") ||
+      lbl.includes("sunshine") ||
+      lbl.includes("puppy")
         ? "sunflower"
         : "",
-      item.label.toLowerCase().includes("retro") || item.label.toLowerCase().includes("charm")
-        ? "retro"
-        : "",
-    ].filter(Boolean),
-    isNew: index < 3,
-    isTrending: index === 0 || index === 1,
-  })),
+      lbl.includes("retro") || lbl.includes("charm") || lbl.includes("vintage") ? "retro" : "",
+    ].filter(Boolean);
+
+    return {
+      id: `cute-dp-${index + 1}`,
+      url: item.url,
+      label: item.label,
+      alt: `Instagram Cute DP — ${item.label} sweet profile picture`,
+      keyword: item.keyword,
+      category: matchedCategories.length > 0 ? matchedCategories : ["pastel"],
+      isNew: index < 4,
+      isTrending: index === 0 || index === 1 || index === 2,
+    };
+  }),
   tips: [
     {
       icon: "🌸",

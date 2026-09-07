@@ -1011,6 +1011,24 @@ const SAD_DP_FOR_INSTAGRAM = [
 
 const INSTAGRAM_CUTE_DP = [
   {
+    url: "/instagram-cute-dp/cute-dp-strawberry-boba-pastel.webp",
+    label: "Pastel Strawberry Boba DP",
+    keyword: "Instagram cute DP with pastel strawberry boba sweet aesthetic portrait",
+    h: "h-96",
+  },
+  {
+    url: "/instagram-cute-dp/cute-dp-sunshine-puppy-cuddle.webp",
+    label: "Sunshine Puppy Smile DP",
+    keyword: "Cute Instagram DP with adorable puppy and sunny garden smile",
+    h: "h-80",
+  },
+  {
+    url: "/instagram-cute-dp/cute-dp-lavender-butterfly-dream.webp",
+    label: "Lavender Butterfly Garden DP",
+    keyword: "Cute Instagram DP with lavender garden and butterfly aesthetic",
+    h: "h-80",
+  },
+  {
     url: "/instagram-cute-dp/pastel-sweet-dp.webp",
     label: "Pastel Sweet DP",
     keyword: "Instagram cute DP with pastel pink aesthetic portrait",
