@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "100+ Aesthetic DP for Instagram (2026) – 1-Click HD Download",
+    title: "Aesthetic DP for Instagram – 100+ HD Photos (2026)",
     description:
-      "Download 100+ aesthetic DP for Instagram in 1080p HD. Minimalist beige, golden hour & dark mood profile pictures. 1-click free download, no watermark.",
+      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Minimalist, dark mood, golden hour & shadow styles. Free 1-tap download, no watermark!",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",
@@ -251,5 +251,31 @@ export const pageData: DPGalleryPageData = {
       ],
     },
   ],
+  siloTeaser: {
+    badge: "Complete Your Aesthetic Profile",
+    title: "Matching Aesthetic Usernames & Captions",
+    description:
+      "Pair your aesthetic DP with curated matching usernames and aesthetic Instagram captions to build an authentic cohesive feed.",
+    items: [
+      {
+        title: "Aesthetic Instagram Usernames",
+        href: "/usernames/aesthetic-instagram-usernames",
+        emoji: "✨",
+        badge: "300+ Handles",
+        description:
+          "Soft girl, dark moody, indie, and minimalist aesthetic handles with zero numbers or random letters.",
+        ctaText: "Browse Aesthetic Usernames",
+      },
+      {
+        title: "Aesthetic Captions for Instagram",
+        href: "/captions/aesthetic-captions-for-instagram",
+        emoji: "🕊️",
+        badge: "250+ Quotes",
+        description:
+          "Short, poetic, and golden-hour 1-line captions that perfectly match your aesthetic profile picture.",
+        ctaText: "Browse Aesthetic Captions",
+      },
+    ],
+  },
   accentColor: "purple",
 };

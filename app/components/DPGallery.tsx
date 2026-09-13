@@ -340,7 +340,8 @@ const DPGallery: React.FC = () => {
                         fill
                         sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, (max-width: 1024px) 25vw, 16vw"
                         className="object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
-                        loading={i < 6 ? "eager" : "lazy"}
+                        priority={i < 4}
+                        loading={i < 4 ? "eager" : "lazy"}
                       />
 
                       {/* Gradient Overlay for Text Readability */}

@@ -10,11 +10,13 @@ import { Toaster } from "sonner";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -117,13 +119,44 @@ export default function RootLayout({
           gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
 
-        {/* Monetag Ads (Loaded lazily to protect Core Web Vitals LCP/INP; verify dashboard settings to ensure Back-Button Hijacking spam policy compliance) */}
-        <Script
-          src="https://quge5.com/88/tag.min.js"
-          data-zone="272214"
-          data-cfasync="false"
-          strategy="lazyOnload"
-        />
+        {/* Monetag Ads (Deferred to user interaction or idle callback to protect Core Web Vitals LCP/INP) */}
+        <Script id="monetag-ad-init" strategy="afterInteractive">
+          {`
+            (function() {
+              var loaded = false;
+              function loadMonetag() {
+                if (loaded) return;
+                loaded = true;
+                removeListeners();
+                var s = document.createElement('script');
+                s.src = 'https://quge5.com/88/tag.min.js';
+                s.setAttribute('data-zone', '272214');
+                s.setAttribute('data-cfasync', 'false');
+                s.async = true;
+                document.head.appendChild(s);
+              }
+              var events = ['scroll', 'touchstart', 'click', 'keydown'];
+              function onInteract() {
+                loadMonetag();
+              }
+              function removeListeners() {
+                events.forEach(function(e) {
+                  window.removeEventListener(e, onInteract, { passive: true });
+                });
+              }
+              events.forEach(function(e) {
+                window.addEventListener(e, onInteract, { passive: true, once: true });
+              });
+              if ('requestIdleCallback' in window) {
+                requestIdleCallback(function() {
+                  setTimeout(loadMonetag, 3500);
+                }, { timeout: 5000 });
+              } else {
+                setTimeout(loadMonetag, 4000);
+              }
+            })();
+          `}
+        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
         <ThemeProvider>

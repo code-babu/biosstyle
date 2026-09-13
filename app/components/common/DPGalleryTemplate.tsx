@@ -23,6 +23,7 @@ import { FaqSection } from "./FaqSection";
 import { RelatedPagesGrid } from "./RelatedPagesGrid";
 import { ComparisonTable } from "./ComparisonTable";
 import { FeaturedSnippetSection } from "./FeaturedSnippetSection";
+import { ContextualSiloWidget } from "./ContextualSiloWidget";
 import { cn, formatTextWithLinks } from "@/lib/utils";
 
 interface DPGalleryTemplateProps {
@@ -492,7 +493,8 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
                         fill
                         itemProp="contentUrl"
                         priority={index < 4}
-                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                        loading={index < 4 ? "eager" : "lazy"}
+                        sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
                         className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                       />
 
@@ -597,6 +599,9 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
             </div>
           )}
         </section>
+
+        {/* ── CONTEXTUAL CROSS-CATEGORY SILO TEASER (HIGH RELEVANCE SEO) ── */}
+        {data.siloTeaser && <ContextualSiloWidget data={data.siloTeaser} accent={accent} />}
 
         {/* ── SEO INTRO CONTENT (FOR GOOGLE RANKING) ── */}
         {data.seoIntro && (

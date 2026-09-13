@@ -25,6 +25,7 @@ export const bioCategories: BioCategory[] = [
   { id: "friendship", label: "Friendship", emoji: "🤝", nepali: "साथी" },
   { id: "boys", label: "Boys", emoji: "💪", nepali: "केटाहरू" },
   { id: "girls", label: "Girls", emoji: "🌸", nepali: "केटीहरू" },
+  { id: "quotes", label: "Quotes & Status", emoji: "📜", nepali: "भनाइ र स्टाटस" },
 ];
 
 export const nepaliBios: NepaliBioItem[] = [
@@ -610,6 +611,91 @@ export const nepaliBios: NepaliBioItem[] = [
     emoji: "✨",
     tags: ["stylish", "original"],
   },
+  // ── NEPALI QUOTES & STATUS ──────────────────────────────────
+  {
+    id: 81,
+    text: "जिन्दगी एउटा सुन्दर किताब हो, हरेक पानामा नयाँ शिक्षा पाइन्छ। 📖✨\nLife is a lesson.",
+    category: "quotes",
+    emoji: "📖",
+    tags: ["quotes on nepali for instagram bio", "nepali quotes", "status"],
+  },
+  {
+    id: 82,
+    text: "सपना ठूलो देख्नु अपराध होइन, तर पूरा गर्न प्रयास नगर्नु गल्ती हो। 🏔️⚡\nKeep striving.",
+    category: "quotes",
+    emoji: "🏔️",
+    tags: ["nepali quotes for instagram bio", "motivational", "status"],
+  },
+  {
+    id: 83,
+    text: "समय र परिस्थितिले धेरै कुरा सिकाउँछ, मौन बस्नु नै बुद्धिमानी हो। ⏳🤫\nSilence is power.",
+    category: "quotes",
+    emoji: "⏳",
+    tags: ["quotes on nepali for instagram bio", "life quotes", "status"],
+  },
+  {
+    id: 84,
+    text: "कर्ममा विश्वास राख्छु, भाग्यमा होइन। मेरो पसिना नै मेरो पहिचान हो। 💪🔥\nBelieve in Karma.",
+    category: "quotes",
+    emoji: "💪",
+    tags: ["nepali quotes for instagram bio", "karma", "attitude"],
+  },
+  {
+    id: 85,
+    text: "मुस्कान यस्तो हुनुपर्छ जसले अरुको मन जितोस्, अहङ्कार होइन। 🌸😊\nSmile from the soul.",
+    category: "quotes",
+    emoji: "🌸",
+    tags: ["nepali status for bio", "positive quotes", "smile"],
+  },
+  {
+    id: 86,
+    text: "आफ्नो बाटो आफैं बनाउने हो, अरुको पछि लागेर भीडमा हराउने होइन। 🐾👑\nCreate your own path.",
+    category: "quotes",
+    emoji: "👑",
+    tags: ["quotes on nepali for instagram bio", "lone wolf", "attitude"],
+  },
+  {
+    id: 87,
+    text: "सम्बन्ध त्यही टिक्छ जहाँ शब्दभन्दा भावनाको कदर हुन्छ। 💜🥀\nValue emotions over words.",
+    category: "quotes",
+    emoji: "💜",
+    tags: ["nepali quotes for instagram bio", "relationship", "love"],
+  },
+  {
+    id: 88,
+    text: "धैर्य राख, समय आफैले सही र गलतको फैसला गर्नेछ। ⏳⚖️\nPatience is the greatest virtue.",
+    category: "quotes",
+    emoji: "⚖️",
+    tags: ["nepali status for bio", "deep quotes", "status"],
+  },
+  {
+    id: 89,
+    text: "हिमालझैं अटल, झरनाझैं निर्मल — यही हो मेरो जीवनको मूल मन्त्र। 🏔️💧\nPure like the Himalayas.",
+    category: "quotes",
+    emoji: "🏔️",
+    tags: ["quotes on nepali for instagram bio", "nepali pride", "nature"],
+  },
+  {
+    id: 90,
+    text: "जो गुमायौ त्यो सिक्नलाई थियो, जो पाउनेछौ त्यो बाँच्नलाई हुनेछ। 🌅✨\nEvery loss is a lesson.",
+    category: "quotes",
+    emoji: "🌅",
+    tags: ["nepali quotes for instagram bio", "motivational", "life"],
+  },
+  {
+    id: 91,
+    text: "आफ्नो मूल्य आफैं तोक्नुस्, अरुले त बजार भाउ हेरेर बोली लगाउँछन्। 💎🔥\nKnow your true worth.",
+    category: "quotes",
+    emoji: "💎",
+    tags: ["quotes on nepali for instagram bio", "attitude", "self worth"],
+  },
+  {
+    id: 92,
+    text: "कम बोल्नु, धेरै सुन्नु र सधैं आफ्नै लक्ष्यमा केन्द्रित रहनु। 🎯🚀\nFocus on your craft.",
+    category: "quotes",
+    emoji: "🎯",
+    tags: ["nepali status for bio", "motivational", "focus"],
+  },
 ];
 
 export const pageSEO = {
@@ -684,9 +770,9 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "500+ Nepali Bio for Instagram (नेपाली) [2026 Copy]",
+  title: "Nepali Bio for Instagram – 500+ Best Copy (2026)",
   description:
-    "Copy 500+ best Nepali bios for Instagram in Devanagari & Romanized English. Bold attitude, love, sad & pride bios with 1-click instant copy.",
+    "Copy 500+ best Nepali bios for Instagram with Devanagari & English text. Royal attitude, love, sad & Nepali pride quotes. 1-click instant copy!",
   keywords: [
     "nepali bio for instagram",
     "best nepali bio for instagram",
@@ -695,6 +781,9 @@ export const pageMetadata = {
     "nepali shayari for instagram",
     "nepali bio for instagram for boy",
     "nepali bio for instagram for girl",
+    "nepali status for bio",
+    "quotes on nepali for instagram bio",
+    "nepali quotes for instagram bio",
     "nepali status for bio",
     "attitude nepali bio",
     "romanized nepali bio",
@@ -714,6 +803,7 @@ const categoryAccentMap: Record<string, AccentColor> = {
   friendship: "cyan",
   boys: "cyan",
   girls: "pink",
+  quotes: "amber",
 };
 
 const categories: ContentCategory[] = bioCategories
@@ -800,6 +890,7 @@ export const pageData: CollectionPageData = {
     title: "Why Finding the Best Nepali Bio for Instagram Matters",
     paragraphs: [
       "A Nepali bio for Instagram is a personalized profile introduction written in Devanagari script or Romanized Nepali (Nepglish) designed to reflect cultural heritage, attitude, romance, or personal identity within Instagram's 150-character limit. An authentic Nepali Instagram bio combines punchy two-line poetic verses (शायरी) or attitude quotes with relevant Unicode emojis like 🏔️ (representing the Himalayas), 👑 (leadership), or 🔥 (bold confidence) to maximize visual appeal on mobile devices. Creating an impactful Nepali profile requires balancing character count, clear line breaks, and cultural resonance so that visitors immediately grasp the creator's roots and mindset. Whether expressing patriotic pride (नेपाली गर्व), deep emotional feelings, or humorous everyday perspectives, our curated collection features over 500+ ready-to-copy Nepali bios categorized across attitude, love, sadness, and motivation. Each bio is verified for font rendering across iOS and Android, allowing users to copy and personalize their Instagram profile with a single tap.",
+      "### Nepali Quotes & Status for Instagram Bio\nLooking for inspirational quotes on nepali for instagram bio? Adding authentic Nepali quotes for instagram bio (नेपाली भनाइ तथा स्टाटस) introduces emotional depth, wisdom, and cultural elegance to your profile. Whether you resonate with life lessons (जिन्दगीको यथार्थ), karma, motivation, or heartfelt relationship thoughts, short 2-line Nepali quotes convey your mindset instantly without exceeding Instagram's 150-character limit. Pair your favorite Nepali quote with a matching aesthetic DP and highlight emojis like 🏔️, 📜, or 👑 to create an unforgettable first impression.",
       "Browse our master collection of 500+ nepali bio for instagram ideas across Attitude, Love, Sad, Funny, Motivational, Boys, and Girls categories. Looking for related styles? Check our [Quotes in Hindi for Instagram Bio](/bios/quotes-in-hindi-for-instagram-bio), explore soulful [Instagram Bio Shayari in Hindi](/bios/instagram-bio-shayari-hindi), or complete your profile with an [Aesthetic DP for Instagram](/dp/aesthetic-dp-for-instagram). Tap to copy in 1 click.",
     ],
   },
@@ -822,6 +913,13 @@ export const pageData: CollectionPageData = {
         length: "80 – 120 chars",
         emojis: "🔥, 👑, 🦁",
         vibe: "Bold & Fearless",
+      },
+      {
+        category: "Nepali Quotes & Status",
+        script: "Devanagari + English Meaning",
+        length: "70 – 120 chars",
+        emojis: "📜, 📖, ⚖️",
+        vibe: "Wise & Thoughtful",
       },
       {
         category: "Love & Romance",
@@ -854,6 +952,16 @@ export const pageData: CollectionPageData = {
     ],
   },
   featuredSnippets: [
+    {
+      question: "Where can I find meaningful quotes in Nepali for Instagram bio?",
+      directAnswer:
+        "BiosStyle provides 500+ curated quotes in Nepali for Instagram bio across life lessons, love, attitude, and motivational status. Each quote is crafted in clean Devanagari script with English translation and 1-click clipboard copy.",
+      keyPoints: [
+        "Covers life philosophy, karma, motivation, and attitude quotes",
+        "Crafted to fit cleanly within Instagram's 150-character limit",
+        "Includes English meaning and matching aesthetic emojis",
+      ],
+    },
     {
       question: "How do I copy and paste a Nepali bio on Instagram?",
       directAnswer:

@@ -12,6 +12,7 @@ import { JsonLdScript } from "./JsonLdScript";
 import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
 import { ToolPromoBanner } from "@/components/tools/ToolPromoBanner";
+import { ContextualSiloWidget } from "./ContextualSiloWidget";
 import { Search, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
 import { cn, formatTextWithLinks } from "@/lib/utils";
@@ -214,6 +215,9 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
             </div>
           </div>
         )}
+
+        {/* ── CONTEXTUAL CROSS-CATEGORY SILO TEASER (HIGH VALUE INTERNAL LINKING) ── */}
+        {data.siloTeaser && <ContextualSiloWidget data={data.siloTeaser} accent={accentColor} />}
 
         {/* 4. Practical Tips Grid (SEO & High Value) */}
         {tips && tips.length > 0 && (

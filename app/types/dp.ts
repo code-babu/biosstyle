@@ -5,6 +5,7 @@ import type {
   StatItem,
   ComparisonTableData,
   FeaturedSnippetItem,
+  ContextualSiloSection,
 } from "./content";
 
 export interface DPImageItem {
@@ -52,7 +53,8 @@ export interface DPGalleryPageData {
   comparisonTable?: ComparisonTableData;
   featuredSnippets?: FeaturedSnippetItem[];
   faqs: FaqItem[];
-  relatedPages: RelatedPage[];
+  relatedPages?: RelatedPage[];
+  siloTeaser?: ContextualSiloSection;
   seoIntro: {
     title: string;
     paragraphs: string[];

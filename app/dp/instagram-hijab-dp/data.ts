@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "65+ Instagram Hijab DP [Aesthetic & Modest in HD]",
+    title: "Hijab DP for Instagram – 70+ Aesthetic HD (2026)",
     description:
-      "Download 65+ Instagram hijab DPs in 1080p HD. Aesthetic shadow portraits & modest Muslimah avatars with 1-click download.",
+      "Download 70+ aesthetic hijab DPs for Instagram in 1080p HD. Elegant shadow portraits, modest Muslimah & aesthetic styles. Free 1-click download!",
     keywords: [
       "instagram hijab dp",
       "hijab dp for instagram",

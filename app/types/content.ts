@@ -67,6 +67,22 @@ export type FeaturedSnippetItem = {
   keyPoints?: string[];
 };
 
+export type ContextualSiloItem = {
+  title: string;
+  href: string;
+  emoji: string;
+  badge?: string;
+  description: string;
+  ctaText?: string;
+};
+
+export type ContextualSiloSection = {
+  badge?: string;
+  title: string;
+  description?: string;
+  items: ContextualSiloItem[];
+};
+
 export type CollectionPageData = {
   meta: {
     title: string;
@@ -86,6 +102,7 @@ export type CollectionPageData = {
   tips?: TipItem[];
   faqs: FaqItem[];
   relatedPages: RelatedPage[];
+  siloTeaser?: ContextualSiloSection;
   seoIntro?: SeoIntroSection;
   comparisonTable?: ComparisonTableData;
   featuredSnippets?: FeaturedSnippetItem[];

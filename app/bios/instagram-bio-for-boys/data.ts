@@ -670,6 +670,9 @@ export const pageMetadata = {
     "instagram bio for boys",
     "cool instagram bio for boys",
     "wolf instagram bio for boy",
+    "wolf bio for instagram for boy",
+    "attitude wolf bio for instagram",
+    "lone wolf bio for instagram",
     "simple instagram bio for boys",
     "aesthetic bio for boys",
     "2 line bio for instagram for boy",
@@ -981,6 +984,81 @@ const rawCategories: ContentCategory[] = [
         text: "Not lost in the forest. I am the ruler of the woods. 🌲🐺",
         tags: ["wolf", "vip", "attitude"],
       },
+      {
+        id: "wolf-09",
+        text: "The lone wolf doesn't fear the path; the path fears the wolf. 🐺⚡",
+        tags: ["wolf bio for instagram for boy", "lone wolf", "attitude"],
+      },
+      {
+        id: "wolf-10",
+        text: "No herd. No flock. No pack. Just pure alpha mindset. 🐺👑",
+        tags: ["wolf instagram bio for boy", "attitude wolf", "alpha"],
+      },
+      {
+        id: "wolf-11",
+        text: "Wolf spirit: Calm in the storm, savage in the hunt. 🐾🔥",
+        tags: ["wolf bio", "attitude", "savage"],
+      },
+      {
+        id: "wolf-12",
+        text: "I don't need a pack to feel powerful. The moon is my witness. 🌕🐺",
+        tags: ["lone wolf bio for instagram", "attitude", "aesthetic"],
+      },
+      {
+        id: "wolf-13",
+        text: "Wolf instincts, king ambition, untouchable silence. 🐺🖤",
+        tags: ["wolf instagram bio for boy", "attitude wolf bio", "royal"],
+      },
+      {
+        id: "wolf-14",
+        text: "Born with the spirit of a lone wolf — loyal, lethal, legendary. 🐺💎",
+        tags: ["lone wolf", "attitude", "vip"],
+      },
+      {
+        id: "wolf-15",
+        text: "A wounded wolf is more dangerous than a full pack. Watch your step. ⚠️🐺",
+        tags: ["wolf bio for instagram", "attitude wolf", "savage"],
+      },
+      {
+        id: "wolf-16",
+        text: "Walk with wolves, hunt with shadows, conquer in silence. 🐺⚔️",
+        tags: ["lone wolf bio", "motivational", "hustle"],
+      },
+      {
+        id: "wolf-17",
+        text: "Lone wolf walking through the storm, building an empire alone. 🐺🌪️",
+        tags: ["wolf instagram bio for boy", "hustle", "motivational"],
+      },
+      {
+        id: "wolf-18",
+        text: "Wolf rules: Trust few, fear none, respect all, bow to no one. 🐺🦁",
+        tags: ["attitude wolf bio for instagram", "rules", "king"],
+      },
+      {
+        id: "wolf-19",
+        text: "The lion and tiger may be stronger, but a wolf never performs in the circus. 🐺🎪",
+        tags: ["wolf bio for instagram for boy", "attitude", "savage"],
+      },
+      {
+        id: "wolf-20",
+        text: "Wolf attitude: Silent eyes, sharp fangs, unstoppable ambition. 🐺🎯",
+        tags: ["wolf attitude", "motivational", "alpha"],
+      },
+      {
+        id: "wolf-21",
+        text: "Not arrogant. Just a lone wolf comfortable in my own solitude. 🐺🧘‍♂️",
+        tags: ["lone wolf bio for instagram", "cool", "aesthetic"],
+      },
+      {
+        id: "wolf-22",
+        text: "Hunting my dreams like a predator in the dark. 🐺🌌",
+        tags: ["wolf bio for boys", "attitude", "hustle"],
+      },
+      {
+        id: "wolf-23",
+        text: "Lone wolf energy: Peace in my soul, fire in my blood. 🐺🔥",
+        tags: ["wolf instagram bio for boy", "attitude wolf bio", "fire"],
+      },
     ],
   },
 ];
@@ -1087,7 +1165,39 @@ export const pageData: CollectionPageData = {
       emoji: "👑",
       description: "Cool and unique Instagram handles for boys.",
     },
+    {
+      href: "/usernames/attitude-instagram-usernames",
+      title: "Attitude Usernames",
+      emoji: "⚡",
+      description: "Savage, boss, and stylish attitude handles for boys.",
+    },
   ],
+  siloTeaser: {
+    badge: "Level Up Your Profile",
+    title: "Attitude Usernames to Match Your Bio",
+    description:
+      "A savage, lone wolf, or VIP bio deserves an equally untouchable Instagram handle. Claim a standout username before it's taken.",
+    items: [
+      {
+        title: "Attitude Instagram Usernames",
+        href: "/usernames/attitude-instagram-usernames",
+        emoji: "👑",
+        badge: "VIP & Savage",
+        description:
+          "Alpha, royal, gangster, and stylish attitude handles curated specifically for boys.",
+        ctaText: "Find Attitude Usernames",
+      },
+      {
+        title: "Attitude Bio for Boys",
+        href: "/bios/instagram-bio-for-boys-attitude",
+        emoji: "⚡",
+        badge: "High Energy",
+        description:
+          "Savage one-liners, boss energy, and unapologetic attitude bios to level up your bio section.",
+        ctaText: "Explore Attitude Bios",
+      },
+    ],
+  },
   seoIntro: {
     title: "Why Finding the Best Bio for Instagram for Boys Matters",
     paragraphs: [

@@ -14,9 +14,9 @@ const ALL_COUPLE_ITEMS = [
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "100+ Matching Couple DP for Instagram [HD 2026]",
+    title: "Couple DP for Instagram – Matching Pairs HD (2026)",
     description:
-      "Download 100+ matching couple DPs for Instagram in full HD. Cute romantic silhouettes & split avatars with 1-click free download.",
+      "Download 100+ matching couple DPs for Instagram in 1080p HD. Romantic halves, cute anime, & aesthetic split avatars. 1-click free download!",
     keywords: [
       "couple dp for instagram",
       "couple same dp for instagram",
@@ -190,6 +190,32 @@ export const pageData: DPGalleryPageData = {
       "Showcasing your relationship on social media begins with finding the perfect couple dp for instagram. Whether you want subtle romantic silhouettes, matching half-and-half avatars, or playful candid shots, your profile picture serves as the universal symbol of your partnership across story mentions, comment threads, and direct messages.",
       "Our curated catalog features 100+ high-definition couple dp for instagram options organized into popular aesthetic categories including Sunset Romance, Neon Nightlife, Moonlit Solitude, and Blooming Florals. Every image is optimized for crisp circular rendering on Retina displays and AMOLED screens.",
       "Explore the gallery below, tap any image to preview it in our live Instagram Profile Mockup simulator, and download your favorite couple dp for instagram in full HD with a single tap.",
+    ],
+  },
+  siloTeaser: {
+    badge: "Matching Couple Duo Kit",
+    title: "Matching Couple Captions & Love Bios",
+    description:
+      "Complete your matching relationship aesthetic with romantic couple captions and cute half-and-half bios.",
+    items: [
+      {
+        title: "Instagram Captions for Couples",
+        href: "/captions/instagram-captions-for-couples",
+        emoji: "💑",
+        badge: "150+ Captions",
+        description:
+          "Cute, romantic, funny, and aesthetic couple captions to tag your partner on your feed and stories.",
+        ctaText: "Explore Couple Captions",
+      },
+      {
+        title: "Love DP for Instagram",
+        href: "/dp/love-dp-for-instagram",
+        emoji: "💖",
+        badge: "HD Avatars",
+        description:
+          "Romantic hearts, holding hands, and sweet silhouette profile pictures for lovers.",
+        ctaText: "View Love DPs",
+      },
     ],
   },
   accentColor: "pink",
