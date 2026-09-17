@@ -118,45 +118,6 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
-
-        {/* Monetag Ads (Deferred to user interaction or idle callback to protect Core Web Vitals LCP/INP) */}
-        <Script id="monetag-ad-init" strategy="afterInteractive">
-          {`
-            (function() {
-              var loaded = false;
-              function loadMonetag() {
-                if (loaded) return;
-                loaded = true;
-                removeListeners();
-                var s = document.createElement('script');
-                s.src = 'https://quge5.com/88/tag.min.js';
-                s.setAttribute('data-zone', '272214');
-                s.setAttribute('data-cfasync', 'false');
-                s.async = true;
-                document.head.appendChild(s);
-              }
-              var events = ['scroll', 'touchstart', 'click', 'keydown'];
-              function onInteract() {
-                loadMonetag();
-              }
-              function removeListeners() {
-                events.forEach(function(e) {
-                  window.removeEventListener(e, onInteract, { passive: true });
-                });
-              }
-              events.forEach(function(e) {
-                window.addEventListener(e, onInteract, { passive: true, once: true });
-              });
-              if ('requestIdleCallback' in window) {
-                requestIdleCallback(function() {
-                  setTimeout(loadMonetag, 3500);
-                }, { timeout: 5000 });
-              } else {
-                setTimeout(loadMonetag, 4000);
-              }
-            })();
-          `}
-        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
         <ThemeProvider>
