@@ -16,7 +16,7 @@ export const pageData: DPGalleryPageData = {
       "pastel cute dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
-    lastModified: "2026-09-07",
+    lastModified: "2026-09-18",
   },
   hero: {
     badge: "50+ Cute Sweet Avatars · Updated 2026",
