@@ -150,6 +150,14 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-leopard",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-leopard-vest-turtleneck.webp",
+    title: "Leopard Print Vest Style",
+    alt: "Trending leopard print faux fur vest over black turtleneck aesthetic Instagram DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-1",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-luxury-gold-glow.webp",
     title: "Golden Hour Glow",
@@ -393,6 +401,39 @@ const COUPLE_DP = [
 
 const INSTA_DP_FOR_GIRLS = [
   {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-black-hoodie-streetwear-outfit.webp",
+    label: "Oversized Black Hoodie Streetwear",
+    keyword:
+      "oversized black hoodie outfit ideas with distressed jeans street style instagram dp for girls",
+    h: "h-80",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-black-zip-up-hoodie-minimal.webp",
+    label: "Black Zip Up Hoodie Minimal Chic",
+    keyword: "casual cool black zip up hoodie outfits women aesthetic instagram dp for girls",
+    h: "h-72",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-leopard-vest-turtleneck.webp",
+    label: "Leopard Chic Trendsetter",
+    keyword:
+      "stylish girl leopard print faux fur vest layered over sleek black turtleneck instagram dp",
+    h: "h-72",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-leopard-vest-denim.webp",
+    label: "Wild Streetwear Leopard Vest DP",
+    keyword:
+      "cool girl leopard print cropped vest with distressed denim jeans streetwear instagram dp",
+    h: "h-80",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-leopard-vest-attitude.webp",
+    label: "Golden Sunset Leopard Vest DP",
+    keyword: "fierce girl leopard print vest soft faux fur golden hour portrait instagram dp",
+    h: "h-72",
+  },
+  {
     url: "/instagram-dp-for-girl/instagram-dp-for-girl-golden-glow-girl-dp.webp",
     label: "Golden Glow Girl ",
     keyword: "girl with soft golden-hour portrait",
@@ -626,6 +667,39 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-black-hoodie-streetwear-outfit.webp",
+    label: "Black Hoodie Streetwear DP",
+    keyword:
+      "trending oversized black hoodie outfit with distressed denim streetwear aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-black-zip-up-hoodie-minimal.webp",
+    label: "Black Zip Up Hoodie Minimal DP",
+    keyword: "casual cool black zip up hoodie outfit with headphones aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-leopard-vest-turtleneck.webp",
+    label: "Vintage Chic Leopard Vest DP",
+    keyword:
+      "trending leopard print faux fur vest layered over sleek black turtleneck aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-leopard-vest-denim.webp",
+    label: "Retro Street Leopard Vest DP",
+    keyword:
+      "wild style leopard print vest with distressed vintage denim streetwear aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-leopard-vest-attitude.webp",
+    label: "Sunset Glow Leopard Vest DP",
+    keyword: "bold aesthetic leopard print vest with golden hour sunset bokeh instagram dp",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-casual-street.webp",
     label: "Casual Street DP",
