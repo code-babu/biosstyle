@@ -13,6 +13,10 @@ export const pageData: DPGalleryPageData = {
       "cute girl pic for dp instagram",
       "girls dp for instagram",
       "aesthetic dp for girls",
+      "hairstyles for hoco",
+      "hairstyles for hoco girls dp",
+      "hoco hairstyles aesthetic",
+      "homecoming hairstyles for girls",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
   },
@@ -54,18 +58,22 @@ export const pageData: DPGalleryPageData = {
         : "",
       item.label.toLowerCase().includes("bloom") ||
       item.label.toLowerCase().includes("flower") ||
-      item.label.toLowerCase().includes("lavender")
+      item.label.toLowerCase().includes("lavender") ||
+      item.label.toLowerCase().includes("waves")
         ? "bloom"
         : "",
       item.label.toLowerCase().includes("minimal") ||
       item.label.toLowerCase().includes("chic") ||
-      item.label.toLowerCase().includes("muse")
+      item.label.toLowerCase().includes("muse") ||
+      item.label.toLowerCase().includes("updo")
         ? "minimal"
         : "",
       item.label.toLowerCase().includes("glam") ||
       item.label.toLowerCase().includes("pink") ||
       item.label.toLowerCase().includes("queen") ||
-      item.label.toLowerCase().includes("street")
+      item.label.toLowerCase().includes("street") ||
+      item.label.toLowerCase().includes("ponytail") ||
+      item.label.toLowerCase().includes("hoco")
         ? "glam"
         : "",
     ].filter(Boolean),
@@ -124,6 +132,11 @@ export const pageData: DPGalleryPageData = {
       question: "What is the difference between this page and the Best DP for Girls collection?",
       answer:
         "Our main girls dp for instagram page features the complete versatile catalog, while our dedicated 'Best DP for Instagram for Girls' subpage highlights curated top-ranked editorial portraits.",
+    },
+    {
+      question: "What are the most trending hairstyles for hoco to use as an Instagram DP?",
+      answer:
+        "Top trending hairstyles for hoco (homecoming) include romantic half-up half-down waves with pearl pins, textured messy low bun updos with floral crystal barrettes, and sleek voluminous high ponytails with Hollywood waves. Our HD collection features Pinterest-viral homecoming hairstyles perfectly formatted for circular profile pictures.",
     },
   ],
   relatedPages: [

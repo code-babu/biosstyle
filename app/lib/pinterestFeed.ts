@@ -64,10 +64,11 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     defaultHashtags: [
       "#GirlsDP",
       "#InstagramDPForGirls",
+      "#HairstylesForHoco",
+      "#HocoHairstyles",
+      "#HomecomingHair",
       "#AestheticGirl",
       "#CuteGirlDP",
-      "#HiddenFaceDP",
-      "#StylishDP",
       "#BiosStyle",
     ],
     descriptionPrefix:

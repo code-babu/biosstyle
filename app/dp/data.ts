@@ -150,6 +150,14 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-hoco-hair",
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-half-up-waves.webp",
+    title: "Hairstyles for Hoco Waves",
+    alt: "Trending hairstyles for hoco with half-up braided crown and romantic waves girls DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-shacket",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-plaid-flannel-shacket-outfit.webp",
     title: "Plaid Flannel Shacket Outfit",
@@ -408,6 +416,27 @@ const COUPLE_DP = [
 ];
 
 const INSTA_DP_FOR_GIRLS = [
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-half-up-waves.webp",
+    label: "Hairstyles for Hoco Half Up Waves",
+    keyword:
+      "trending hairstyles for hoco with half up braided crown romantic waves girls dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-romantic-textured-updo.webp",
+    label: "Hairstyles for Hoco Textured Updo",
+    keyword:
+      "elegant hairstyles for hoco messy low bun updo with crystal barrette homecoming girls dp",
+    h: "h-72",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-glam-high-ponytail.webp",
+    label: "Hairstyles for Hoco Glam High Ponytail",
+    keyword:
+      "chic hairstyles for hoco sleek voluminous high ponytail with soft waves girls dp for instagram",
+    h: "h-80",
+  },
   {
     url: "/instagram-dp-for-girl/instagram-dp-for-girl-black-hoodie-streetwear-outfit.webp",
     label: "Oversized Black Hoodie Streetwear",
