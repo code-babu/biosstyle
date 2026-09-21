@@ -15,9 +15,11 @@ export const pageData: DPGalleryPageData = {
       "dark dp aesthetic",
       "best aesthetic dp for instagram",
       "cute aesthetic dp for instagram",
+      "shacket outfit ideas aesthetic dp",
+      "shacket outfits pinterest trend",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
-    lastModified: "2026-09-05",
+    lastModified: "2026-09-21",
   },
   hero: {
     badge: "100+ HD Aesthetic Photos · Updated 2026",
@@ -55,7 +57,8 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("beige") ||
       lbl.includes("white") ||
       lbl.includes("clean") ||
-      lbl.includes("coffee")
+      lbl.includes("coffee") ||
+      lbl.includes("shacket")
         ? "minimal"
         : "",
       lbl.includes("sunset") ||

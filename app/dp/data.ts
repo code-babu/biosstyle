@@ -150,6 +150,14 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-shacket",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-plaid-flannel-shacket-outfit.webp",
+    title: "Plaid Flannel Shacket Outfit",
+    alt: "Trending cozy plaid flannel shacket layered fall outfit aesthetic Instagram DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-leopard",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-leopard-vest-turtleneck.webp",
     title: "Leopard Print Vest Style",
@@ -667,6 +675,24 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-plaid-flannel-shacket-outfit.webp",
+    label: "Cozy Plaid Flannel Shacket Outfit",
+    keyword: "trending cozy plaid flannel shacket outfit ideas layered fall aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-sleek-denim-shacket-streetwear-outfit.webp",
+    label: "Sleek Denim Shacket Streetwear",
+    keyword: "chic sleek structured denim shacket jacket clean streetwear aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-playful-cropped-shacket-fall-outfit.webp",
+    label: "Playful Cropped Shacket Fall Outfit",
+    keyword: "playful cropped corduroy shacket outfit with vintage jeans aesthetic instagram dp",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-black-hoodie-streetwear-outfit.webp",
     label: "Black Hoodie Streetwear DP",
