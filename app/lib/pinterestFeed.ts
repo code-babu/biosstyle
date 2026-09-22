@@ -189,16 +189,16 @@ export function getPinterestFeedItems(categoryFilter?: string): PinterestFeedIte
 
   const targetConfigs = configs.length > 0 ? configs : CATEGORY_CONFIGS;
   const items: PinterestFeedItem[] = [];
+  const seenImageUrls = new Set<string>();
 
-  // Stable baseline date for RSS items (spread slightly so Pinterest sees a chronological timeline)
+  // Fixed baseline date (2026-08-01 UTC)
   const baseDate = new Date("2026-08-01T00:00:00Z").getTime();
-
-  let globalIndex = 0;
 
   for (const config of targetConfigs) {
     for (let i = 0; i < config.items.length; i++) {
       const item = config.items[i];
-      globalIndex++;
+      if (!item.url || seenImageUrls.has(item.url)) continue;
+      seenImageUrls.add(item.url);
 
       const cleanLabel = item.label.trim();
       const title = `${cleanLabel} – ${config.name} | BiosStyle`;
@@ -212,11 +212,17 @@ export function getPinterestFeedItems(categoryFilter?: string): PinterestFeedIte
         ? item.url
         : `${BASE_URL}${item.url.startsWith("/") ? "" : "/"}${item.url}`;
 
-      // Spread timestamps by 2 hours each for clean RSS ordering
-      const itemDate = new Date(baseDate + globalIndex * 2 * 3600 * 1000).toUTCString();
+      // Stable deterministic timestamp based on clean URL characters
+      // (ensures adding new items never shifts dates of existing items)
+      let hash = 0;
+      for (let c = 0; c < item.url.length; c++) {
+        hash = (hash * 31 + item.url.charCodeAt(c)) & 0x7fffffff;
+      }
+      const deterministicOffsetHours = hash % (365 * 24);
+      const itemDate = new Date(baseDate + deterministicOffsetHours * 3600 * 1000).toUTCString();
 
       items.push({
-        id: `biosstyle-${config.slug}-${i + 1}-${encodeURIComponent(cleanLabel.toLowerCase().replace(/\s+/g, "-"))}`,
+        id: `biosstyle-${config.slug}-${encodeURIComponent(cleanLabel.toLowerCase().replace(/\s+/g, "-"))}`,
         title: title.slice(0, 100),
         description: description.slice(0, 500),
         link: config.pageUrl,
