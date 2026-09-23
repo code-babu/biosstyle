@@ -22,6 +22,12 @@ export const pageData: DPGalleryPageData = {
       "best friend photoshoot",
       "friend photoshoot",
       "best friends photos",
+      "thanksgiving outfit",
+      "thanksgiving outfits aesthetic",
+      "thanksgiving outfit ideas",
+      "matching outfits",
+      "matching outfits aesthetic",
+      "best friend matching outfits",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
     lastModified: "2026-09-23",
@@ -63,20 +69,25 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("white") ||
       lbl.includes("clean") ||
       lbl.includes("coffee") ||
-      lbl.includes("shacket")
+      lbl.includes("shacket") ||
+      lbl.includes("thanksgiving") ||
+      lbl.includes("matching")
         ? "minimal"
         : "",
       lbl.includes("sunset") ||
       lbl.includes("golden") ||
       lbl.includes("glow") ||
-      lbl.includes("nature")
+      lbl.includes("nature") ||
+      lbl.includes("autumn") ||
+      lbl.includes("thanksgiving")
         ? "sunset"
         : "",
       lbl.includes("luxury") || lbl.includes("gold") || lbl.includes("emerald") ? "luxury" : "",
       lbl.includes("vintage") ||
       lbl.includes("retro") ||
       lbl.includes("rose") ||
-      lbl.includes("mirror")
+      lbl.includes("mirror") ||
+      lbl.includes("houndstooth")
         ? "vintage"
         : "",
       lbl.includes("neon") ||

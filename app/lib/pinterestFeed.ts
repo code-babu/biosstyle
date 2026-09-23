@@ -47,6 +47,8 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     defaultHashtags: [
       "#CoupleDP",
       "#InstagramDP",
+      "#MatchingOutfits",
+      "#CoupleMatchingOutfits",
       "#CoupleGoals",
       "#LoveDP",
       "#AestheticCouple",
@@ -83,6 +85,9 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     pageUrl: `${BASE_URL}/dp/aesthetic-dp-for-instagram`,
     defaultHashtags: [
       "#AestheticDP",
+      "#ThanksgivingOutfit",
+      "#ThanksgivingOutfits",
+      "#MatchingOutfits",
       "#InstagramAesthetic",
       "#DarkAesthetic",
       "#MinimalistDP",

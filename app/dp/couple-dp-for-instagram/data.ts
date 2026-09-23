@@ -26,9 +26,13 @@ export const pageData: DPGalleryPageData = {
       "aesthetic couple dp for instagram",
       "matching profile pictures instagram",
       "couple avatar hd instagram",
+      "matching outfits",
+      "couple matching outfits",
+      "matching couple outfits",
+      "matching outfits aesthetic",
     ],
     canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
-    lastModified: "2026-09-07",
+    lastModified: "2026-09-23",
   },
   hero: {
     badge: "100+ HD Romantic Couple Avatars · Updated 2026",
@@ -88,7 +92,8 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("heart") ||
       lbl.includes("sunset") ||
       lbl.includes("romance") ||
-      lbl.includes("date")
+      lbl.includes("date") ||
+      lbl.includes("matching")
         ? "matching"
         : "",
     ].filter(Boolean);

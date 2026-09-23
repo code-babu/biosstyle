@@ -150,6 +150,22 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-thanksgiving-outfit-chic",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-thanksgiving-outfit-chic-sweater-skirt.webp",
+    title: "Chic Thanksgiving Outfit",
+    alt: "Trending Thanksgiving outfit ideas cozy cream knit sweater terracotta satin skirt aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-matching-outfits-couple",
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-matching-outfits-camel-coat-aesthetic.webp",
+    title: "Matching Couple Outfits",
+    alt: "Trending matching outfits for couples aesthetic camel trench coats fall date Instagram DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-trendy-red-balayage",
     url: "/instagram-dp-for-girl/instagram-dp-for-girl-trendy-hair-colors-vivid-red-balayage.webp",
     title: "Vivid Red Balayage Waves",
@@ -281,6 +297,13 @@ export const dpHubFaqs = [
 ];
 
 const COUPLE_DP = [
+  {
+    url: "/couple-dp-for-instagram/couple-dp-for-instagram-matching-outfits-camel-coat-aesthetic.webp",
+    label: "Matching Outfits Couple Camel Coats",
+    keyword:
+      "trending matching outfits couple camel trench coat cream knit sweater autumn romance couple dp for instagram",
+    h: "h-80",
+  },
   {
     url: "/couple-dp-for-instagram/couple-dp-for-instagram-golden-hour-cafe-romance.webp",
     label: "Golden Hour Cafe Romance",
@@ -1048,6 +1071,27 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-thanksgiving-outfit-chic-sweater-skirt.webp",
+    label: "Chic Thanksgiving Outfit Sweater & Skirt",
+    keyword:
+      "trending thanksgiving outfit ideas cozy cream knit sweater terracotta slip skirt autumn aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-thanksgiving-outfit-cozy-autumn-knit.webp",
+    label: "Cozy Thanksgiving Outfit Cinnamon Knit",
+    keyword:
+      "casual cute thanksgiving outfit rust cinnamon knit sweater pleated trousers fall aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-matching-outfits-best-friends-houndstooth.webp",
+    label: "Matching Outfits Best Friends Houndstooth",
+    keyword:
+      "trending matching outfits for best friends chic houndstooth blazer street style autumn aesthetic instagram dp",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-best-friends-group-hug.webp",
     label: "Best Friends Aesthetic Group Hug",
