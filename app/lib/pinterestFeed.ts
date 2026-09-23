@@ -64,9 +64,11 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     defaultHashtags: [
       "#GirlsDP",
       "#InstagramDPForGirls",
+      "#TrendyHairColors",
+      "#HairBalayage",
+      "#RedHairInspo",
       "#HairstylesForHoco",
       "#HocoHairstyles",
-      "#HomecomingHair",
       "#AestheticGirl",
       "#CuteGirlDP",
       "#BiosStyle",

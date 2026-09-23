@@ -150,6 +150,22 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-trendy-red-balayage",
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-trendy-hair-colors-vivid-red-balayage.webp",
+    title: "Vivid Red Balayage Waves",
+    alt: "Trendy hair colors vivid red balayage with high-gloss shine aesthetic girls DP for Instagram",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-trendy-blue-balayage",
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-trendy-hair-colors-sun-kissed-pastel-blue-balayage.webp",
+    title: "Sun-Kissed Pastel Blue Balayage",
+    alt: "Trendy hair colors sun-kissed balayage with pastel blue ombre highlights aesthetic girls DP for Instagram",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-best-friends-hug",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-best-friends-group-hug.webp",
     title: "Best Friends Group Hug",
@@ -430,6 +446,20 @@ const COUPLE_DP = [
 ];
 
 const INSTA_DP_FOR_GIRLS = [
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-trendy-hair-colors-vivid-red-balayage.webp",
+    label: "Trendy Vivid Red Balayage Waves",
+    keyword:
+      "trendy hair colors vivid red balayage hair with glossy waves summer aesthetic girls dp for instagram",
+    h: "h-80",
+  },
+  {
+    url: "/instagram-dp-for-girl/instagram-dp-for-girl-trendy-hair-colors-sun-kissed-pastel-blue-balayage.webp",
+    label: "Sun-Kissed Pastel Blue Balayage",
+    keyword:
+      "trendy hair colors sun-kissed honey balayage with pastel blue highlights aesthetic girls dp for instagram",
+    h: "h-80",
+  },
   {
     url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-half-up-waves.webp",
     label: "Hairstyles for Hoco Half Up Waves",

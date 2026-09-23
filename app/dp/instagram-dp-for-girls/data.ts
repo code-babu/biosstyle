@@ -17,6 +17,11 @@ export const pageData: DPGalleryPageData = {
       "hairstyles for hoco girls dp",
       "hoco hairstyles aesthetic",
       "homecoming hairstyles for girls",
+      "trendy hair colors",
+      "trendy hair colors girls dp",
+      "vivid red hair balayage",
+      "sun kissed balayage hair",
+      "pastel blue hair aesthetic",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-dp-for-girls",
   },
@@ -48,7 +53,9 @@ export const pageData: DPGalleryPageData = {
     alt: `${item.label} — trending girls DP for Instagram HD profile picture`,
     keyword: item.keyword || "Girls DP for Instagram HD profile picture",
     category: [
-      item.label.toLowerCase().includes("golden") || item.label.toLowerCase().includes("sunset")
+      item.label.toLowerCase().includes("golden") ||
+      item.label.toLowerCase().includes("sunset") ||
+      item.label.toLowerCase().includes("sun-kissed")
         ? "golden"
         : "",
       item.label.toLowerCase().includes("silhouette") ||
@@ -59,7 +66,8 @@ export const pageData: DPGalleryPageData = {
       item.label.toLowerCase().includes("bloom") ||
       item.label.toLowerCase().includes("flower") ||
       item.label.toLowerCase().includes("lavender") ||
-      item.label.toLowerCase().includes("waves")
+      item.label.toLowerCase().includes("waves") ||
+      item.label.toLowerCase().includes("blue")
         ? "bloom"
         : "",
       item.label.toLowerCase().includes("minimal") ||
@@ -73,7 +81,9 @@ export const pageData: DPGalleryPageData = {
       item.label.toLowerCase().includes("queen") ||
       item.label.toLowerCase().includes("street") ||
       item.label.toLowerCase().includes("ponytail") ||
-      item.label.toLowerCase().includes("hoco")
+      item.label.toLowerCase().includes("hoco") ||
+      item.label.toLowerCase().includes("balayage") ||
+      item.label.toLowerCase().includes("red")
         ? "glam"
         : "",
     ].filter(Boolean),
