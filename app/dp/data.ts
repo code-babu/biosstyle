@@ -150,6 +150,14 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-best-friends-hug",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-best-friends-group-hug.webp",
+    title: "Best Friends Group Hug",
+    alt: "Trending best friends photos cozy group hug golden hour friendship aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-hoco-hair",
     url: "/instagram-dp-for-girl/instagram-dp-for-girl-hairstyles-for-hoco-half-up-waves.webp",
     title: "Hairstyles for Hoco Waves",
@@ -1011,6 +1019,20 @@ const INSTA_HIJAB_DP = [
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
   {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-best-friends-group-hug.webp",
+    label: "Best Friends Aesthetic Group Hug",
+    keyword:
+      "trending best friends photos cozy group hug cute friend photos friends aesthetic instagram dp besties",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-best-friend-photoshoot-picnic.webp",
+    label: "Best Friend Photoshoot Picnic Meadow",
+    keyword:
+      "trending best friend photoshoot ideas wildflower meadow picnic cute friend pictures friends aesthetic instagram dp",
+    h: "h-94",
+  },
+  {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-plaid-flannel-shacket-outfit.webp",
     label: "Cozy Plaid Flannel Shacket Outfit",
     keyword: "trending cozy plaid flannel shacket outfit ideas layered fall aesthetic instagram dp",
@@ -1445,6 +1467,20 @@ const SAD_DP_FOR_INSTAGRAM = [
 ];
 
 const INSTAGRAM_CUTE_DP = [
+  {
+    url: "/instagram-cute-dp/cute-dp-best-friend-poses-mirror-selfie.webp",
+    label: "Best Friend Poses Mirror Selfie DP",
+    keyword:
+      "cute best friend poses mirror selfie vintage camera quirky friend pictures besties instagram cute dp",
+    h: "h-96",
+  },
+  {
+    url: "/instagram-cute-dp/cute-dp-best-friends-sunset-cafe.webp",
+    label: "Best Friends Sunset Cafe DP",
+    keyword:
+      "cute friend photos best friends pictures coastal sunset cafe cute friend poses instagram dp",
+    h: "h-96",
+  },
   {
     url: "/instagram-cute-dp/cute-dp-blossom-pastel-smile.webp",
     label: "Pastel Blossom Smile DP",
