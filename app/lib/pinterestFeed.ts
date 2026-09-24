@@ -257,8 +257,8 @@ export function generatePinterestRssXml(categoryFilter?: string): string {
   const items = getPinterestFeedItems(categoryFilter);
   const buildDate = new Date().toUTCString();
   const feedUrl = categoryFilter
-    ? `${BASE_URL}/pinterest-feed.xml?category=${encodeURIComponent(categoryFilter)}`
-    : `${BASE_URL}/pinterest-feed.xml`;
+    ? `${BASE_URL}/feeds/${encodeURIComponent(categoryFilter)}.xml`
+    : `${BASE_URL}/feeds/all-dp.xml`;
 
   const channelTitle = categoryFilter
     ? `BiosStyle – ${categoryFilter.toUpperCase()} Pinterest Image Feed`
@@ -272,7 +272,7 @@ export function generatePinterestRssXml(categoryFilter?: string): string {
       return `    <item>
       <title>${sanitizeXml(item.title)}</title>
       <link>${sanitizeXml(item.link)}</link>
-      <guid isPermaLink="false">${sanitizeXml(item.imageUrl)}</guid>
+      <guid isPermaLink="false">${sanitizeXml(item.id)}</guid>
       <pubDate>${item.pubDate}</pubDate>
       <category>${sanitizeXml(item.category)}</category>
       <description><![CDATA[${item.description}]]></description>

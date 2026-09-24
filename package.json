@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run feeds",
     "build": "next build",
+    "feeds": "tsx scripts/generate-pinterest-feeds.ts",
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
