@@ -233,8 +233,17 @@ export function getPinterestFeedItems(categoryFilter?: string): PinterestFeedIte
       const deterministicOffsetHours = hash % (365 * 24);
       const itemDate = new Date(baseDate + deterministicOffsetHours * 3600 * 1000).toUTCString();
 
+      const fileSlug =
+        item.url
+          .split("/")
+          .pop()
+          ?.replace(/\.[^/.]+$/, "")
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]+/g, "-") ||
+        encodeURIComponent(cleanLabel.toLowerCase().replace(/\s+/g, "-"));
+
       items.push({
-        id: `biosstyle-${config.slug}-${encodeURIComponent(cleanLabel.toLowerCase().replace(/\s+/g, "-"))}`,
+        id: `biosstyle-${config.slug}-${fileSlug}`,
         title: title.slice(0, 100),
         description: description.slice(0, 500),
         link: config.pageUrl,

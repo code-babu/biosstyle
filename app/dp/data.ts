@@ -1294,8 +1294,8 @@ const AESTHETIC_DP_FOR_INSTAGRAM = [
   },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-minimalist-beige-1.webp",
-    label: "Minimalist Beige DP",
-    keyword: "aesthetic dp for instagram with minimalist beige portrait",
+    label: "Minimalist Warm Beige DP",
+    keyword: "aesthetic dp for instagram with minimalist warm beige portrait",
     h: "h-94",
   },
   {
