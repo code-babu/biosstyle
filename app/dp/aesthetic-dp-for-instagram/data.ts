@@ -28,6 +28,11 @@ export const pageData: DPGalleryPageData = {
       "matching outfits",
       "matching outfits aesthetic",
       "best friend matching outfits",
+      "apple picking outfit",
+      "apple picking outfit ideas",
+      "rainy day outfit men",
+      "outfit ideas",
+      "aesthetic clothes",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
     lastModified: "2026-09-23",
@@ -71,7 +76,8 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("coffee") ||
       lbl.includes("shacket") ||
       lbl.includes("thanksgiving") ||
-      lbl.includes("matching")
+      lbl.includes("matching") ||
+      lbl.includes("apple")
         ? "minimal"
         : "",
       lbl.includes("sunset") ||
@@ -79,7 +85,8 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("glow") ||
       lbl.includes("nature") ||
       lbl.includes("autumn") ||
-      lbl.includes("thanksgiving")
+      lbl.includes("thanksgiving") ||
+      lbl.includes("apple")
         ? "sunset"
         : "",
       lbl.includes("luxury") || lbl.includes("gold") || lbl.includes("emerald") ? "luxury" : "",
@@ -87,7 +94,8 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("retro") ||
       lbl.includes("rose") ||
       lbl.includes("mirror") ||
-      lbl.includes("houndstooth")
+      lbl.includes("houndstooth") ||
+      lbl.includes("rainy")
         ? "vintage"
         : "",
       lbl.includes("neon") ||

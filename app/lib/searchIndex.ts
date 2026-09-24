@@ -235,13 +235,103 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     href: "/usernames/unique-instagram-usernames",
   },
 
+  // ── PINTEREST TRENDING SEARCH ENTRIES ──
+  {
+    id: "s-dp-apple-picking",
+    type: "dp" as const,
+    text: "Apple Picking Outfit Fall Aesthetic",
+    category: "Aesthetic DP",
+    tags: [
+      "apple picking outfit",
+      "apple picking",
+      "outfit ideas",
+      "aesthetic clothes",
+      "fall outfit",
+      "sweater",
+      "autumn",
+    ],
+    meaning:
+      "Cozy fall apple picking outfit ideas with chunky cable knit sweater and pleated skirt.",
+    href: "/dp/aesthetic-dp-for-instagram",
+    imageUrl:
+      "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-apple-picking-fall-outfit.webp",
+  },
+  {
+    id: "s-dp-rainy-day-men",
+    type: "dp" as const,
+    text: "Rainy Day Outfit Men Streetwear",
+    category: "Aesthetic DP",
+    tags: [
+      "rainy day outfit men",
+      "rainy day outfit",
+      "men outfit",
+      "streetwear",
+      "trench coat",
+      "outfit ideas",
+      "aesthetic clothes",
+    ],
+    meaning:
+      "Editorial rainy day outfit ideas for men with charcoal trench coat, umbrella, and moody city street style.",
+    href: "/dp/aesthetic-dp-for-instagram",
+    imageUrl: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-rainy-day-outfit-men.webp",
+  },
+  {
+    id: "s-dp-modest-fashion",
+    type: "dp" as const,
+    text: "Modest Fashion Outfits Trench Coat Hijab",
+    category: "Hijab DP",
+    tags: [
+      "modest fashion outfits",
+      "modest fashion",
+      "hijab outfit",
+      "trench coat",
+      "outfit ideas",
+      "aesthetic clothes",
+    ],
+    meaning:
+      "Elegant modest fashion outfit ideas with camel trench coat, wide-leg trousers, and aesthetic chiffon hijab.",
+    href: "/dp/instagram-hijab-dp",
+    imageUrl: "/instagram-hijab-dp/instagram-hijab-dp-modest-fashion-trench-outfit.webp",
+  },
+  {
+    id: "s-dp-matching-outfits",
+    type: "dp" as const,
+    text: "Matching Outfits Couple Camel Trench Coats",
+    category: "Couple DP",
+    tags: [
+      "matching outfits",
+      "couple matching outfits",
+      "outfit ideas",
+      "aesthetic clothes",
+      "couple goals",
+      "fall date",
+    ],
+    meaning:
+      "Trending matching outfits for couples with aesthetic camel trench coats and cozy knit sweaters.",
+    href: "/dp/couple-dp-for-instagram",
+    imageUrl:
+      "/couple-dp-for-instagram/couple-dp-for-instagram-matching-outfits-camel-coat-aesthetic.webp",
+  },
+
   // ── DP SAMPLES ──
   ...AESTHETIC_DP_FOR_INSTAGRAM.map((d, i) => ({
     id: `s-dp-aes-${i + 1}`,
     type: "dp" as const,
     text: d.label,
     category: "Aesthetic DP",
-    tags: ["aesthetic", "dp", "pastel", "profile"],
+    tags: [
+      "aesthetic",
+      "dp",
+      "pastel",
+      "profile",
+      "outfit ideas",
+      "aesthetic clothes",
+      ...d.keyword
+        .toLowerCase()
+        .split(" ")
+        .filter((w) => w.length > 2),
+    ],
+    meaning: d.keyword,
     href: "/dp/aesthetic-dp-for-instagram",
     imageUrl: d.url,
   })),
@@ -250,7 +340,17 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     type: "dp" as const,
     text: d.label,
     category: "Girls DP",
-    tags: ["girls", "dp", "cute", "golden hour"],
+    tags: [
+      "girls",
+      "dp",
+      "cute",
+      "golden hour",
+      ...d.keyword
+        .toLowerCase()
+        .split(" ")
+        .filter((w) => w.length > 2),
+    ],
+    meaning: d.keyword,
     href: "/dp/instagram-dp-for-girls",
     imageUrl: d.url,
   })),
@@ -259,16 +359,40 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     type: "dp" as const,
     text: d.label,
     category: "Couple DP",
-    tags: ["couple", "dp", "romantic", "love"],
+    tags: [
+      "couple",
+      "dp",
+      "romantic",
+      "love",
+      "matching outfits",
+      "outfit ideas",
+      ...d.keyword
+        .toLowerCase()
+        .split(" ")
+        .filter((w) => w.length > 2),
+    ],
+    meaning: d.keyword,
     href: "/dp/couple-dp-for-instagram",
     imageUrl: d.url,
   })),
-  ...INSTA_HIJAB_DP.slice(0, 8).map((d, i) => ({
+  ...INSTA_HIJAB_DP.slice(0, 10).map((d, i) => ({
     id: `s-dp-hijab-${i + 1}`,
     type: "dp" as const,
     text: d.label,
     category: "Hijab DP",
-    tags: ["hijab", "dp", "modest", "aesthetic"],
+    tags: [
+      "hijab",
+      "dp",
+      "modest",
+      "aesthetic",
+      "modest fashion outfits",
+      "outfit ideas",
+      ...d.keyword
+        .toLowerCase()
+        .split(" ")
+        .filter((w) => w.length > 2),
+    ],
+    meaning: d.keyword,
     href: "/dp/instagram-hijab-dp",
     imageUrl: d.url,
   })),

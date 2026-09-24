@@ -14,6 +14,10 @@ export const pageData: DPGalleryPageData = {
       "islamic dp girl hijab for instagram",
       "modest girl dp instagram",
       "beautiful hijab dp",
+      "modest fashion outfits",
+      "modest fashion",
+      "modest outfit ideas",
+      "aesthetic clothes",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-hijab-dp",
     lastModified: "2026-09-05",
@@ -70,6 +74,8 @@ export const pageData: DPGalleryPageData = {
         : "",
       lbl.includes("street") ||
       lbl.includes("fashion") ||
+      lbl.includes("trench") ||
+      lbl.includes("outfit") ||
       lbl.includes("city") ||
       lbl.includes("mall")
         ? "street"

@@ -23,9 +23,11 @@ import { cn } from "@/lib/utils";
 
 const POPULAR_QUERIES = [
   "Attitude Bio",
-  "Aesthetic Username",
-  "Saree Caption",
+  "Outfit Ideas",
+  "Matching Outfits",
   "Cute Girl DP",
+  "Modest Fashion",
+  "Aesthetic Username",
   "Couple Love",
   "Nepali Bio",
   "Sad Shayari",

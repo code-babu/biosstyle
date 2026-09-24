@@ -150,6 +150,30 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-apple-picking-outfit",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-apple-picking-fall-outfit.webp",
+    title: "Apple Picking Outfit",
+    alt: "Trending apple picking outfit ideas cozy cream knit sweater autumn orchard aesthetic clothes DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-rainy-day-outfit-men",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-rainy-day-outfit-men.webp",
+    title: "Rainy Day Outfit Men",
+    alt: "Trending rainy day outfit men charcoal trench coat umbrella street style aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-modest-fashion-outfit",
+    url: "/instagram-hijab-dp/instagram-hijab-dp-modest-fashion-trench-outfit.webp",
+    title: "Modest Fashion Outfits",
+    alt: "Trending modest fashion outfits camel trench coat silk hijab aesthetic clothes DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-thanksgiving-outfit-chic",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-thanksgiving-outfit-chic-sweater-skirt.webp",
     title: "Chic Thanksgiving Outfit",
@@ -679,6 +703,13 @@ const INSTA_DP_FOR_GIRLS = [
 
 const INSTA_HIJAB_DP = [
   {
+    url: "/instagram-hijab-dp/instagram-hijab-dp-modest-fashion-trench-outfit.webp",
+    label: "Modest Fashion Outfits Trench Coat Hijab",
+    keyword:
+      "trending modest fashion outfits chic camel trench coat ivory trousers elegant hijab aesthetic instagram dp outfit ideas aesthetic clothes",
+    h: "h-94",
+  },
+  {
     url: "/instagram-hijab-dp/instagram-hijab-dp-minimal-beige-aesthetic.webp",
     label: "Minimal Beige Hijab DP",
     keyword: "elegant instagram hijab dp with minimalist beige aesthetic",
@@ -1071,6 +1102,20 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-apple-picking-fall-outfit.webp",
+    label: "Apple Picking Outfit Fall Aesthetic",
+    keyword:
+      "trending apple picking outfit ideas cozy cream knit sweater pleated skirt autumn orchard aesthetic instagram dp outfit ideas aesthetic clothes",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-rainy-day-outfit-men.webp",
+    label: "Rainy Day Outfit Men Streetwear",
+    keyword:
+      "trending rainy day outfit men charcoal trench coat umbrella rainy street style aesthetic instagram dp outfit ideas aesthetic clothes",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-thanksgiving-outfit-chic-sweater-skirt.webp",
     label: "Chic Thanksgiving Outfit Sweater & Skirt",
