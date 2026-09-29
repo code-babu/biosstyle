@@ -84,6 +84,11 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     name: "Aesthetic DP for Instagram",
     pageUrl: `${BASE_URL}/dp/aesthetic-dp-for-instagram`,
     defaultHashtags: [
+      "#WinterOutfits",
+      "#WinterOutfitIdeas",
+      "#CozyWinter",
+      "#WinterAesthetic",
+      "#WinterFashion",
       "#Jeans",
       "#JeansOutfit",
       "#JeansOutfitIdeas",
@@ -105,7 +110,7 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
       "#BiosStyle",
     ],
     descriptionPrefix:
-      "Download high-aesthetic Instagram DPs and trending jeans outfit ideas in crisp HD. Featuring baggy denim, wide-leg fits, minimalist portraits, luxury neon, and vintage aesthetics.",
+      "Download high-aesthetic Instagram DPs, cozy winter outfits, and trending denim fashion in crisp HD. Featuring wool coats, cropped puffers, shearling jackets, baggy denim, and minimalist portraits.",
     items: AESTHETIC_DP_FOR_INSTAGRAM,
   },
   {

@@ -5,7 +5,7 @@ export const pageData: DPGalleryPageData = {
   meta: {
     title: "Aesthetic DP for Instagram – 100+ HD Photos (2026)",
     description:
-      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Minimalist, jeans outfit ideas, dark mood, golden hour & shadow styles. Free 1-tap download, no watermark!",
+      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Cozy winter outfits, jeans outfit ideas, minimalist, golden hour & shadow styles. Free 1-tap download, no watermark!",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",
@@ -15,6 +15,12 @@ export const pageData: DPGalleryPageData = {
       "dark dp aesthetic",
       "best aesthetic dp for instagram",
       "cute aesthetic dp for instagram",
+      "winter outfits",
+      "winter outfit ideas",
+      "cozy winter outfit",
+      "aesthetic winter outfits",
+      "cute winter outfits",
+      "winter fashion aesthetic",
       "jeans",
       "jeans outfit ideas",
       "baggy jeans outfit",
@@ -50,7 +56,7 @@ export const pageData: DPGalleryPageData = {
     titlePrimary: "Aesthetic DP for Instagram",
     titleSecondary: "(Curated HD Profile Pictures)",
     subheading:
-      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 100+ trending jeans outfit ideas, minimalist beige, golden hour glow, vintage film, and luxury neon aesthetic profile pictures in 1080p HD.",
+      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 100+ trending winter outfits, chic jeans styles, minimalist beige, golden hour glow, and vintage aesthetic profile pictures in 1080p HD.",
     stats: [
       { value: "100+", label: "Aesthetic DPs" },
       { value: "1080p", label: "Ultra Crisp HD" },
@@ -87,7 +93,11 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("matching") ||
       lbl.includes("apple") ||
       lbl.includes("jeans") ||
-      lbl.includes("denim")
+      lbl.includes("denim") ||
+      lbl.includes("winter") ||
+      lbl.includes("wool") ||
+      lbl.includes("puffer") ||
+      lbl.includes("shearling")
         ? "minimal"
         : "",
       lbl.includes("sunset") ||
@@ -107,7 +117,10 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("houndstooth") ||
       lbl.includes("rainy") ||
       lbl.includes("jeans") ||
-      lbl.includes("denim")
+      lbl.includes("denim") ||
+      lbl.includes("winter") ||
+      lbl.includes("wool") ||
+      lbl.includes("shearling")
         ? "vintage"
         : "",
       lbl.includes("neon") ||
@@ -213,7 +226,7 @@ export const pageData: DPGalleryPageData = {
     title: "Why Choosing the Right Aesthetic DP for Instagram Elevates Your Profile in 2026",
     paragraphs: [
       "An aesthetic DP for Instagram is a curated 1:1 square profile picture formatted at 1080×1080 pixels that conveys a cohesive visual identity through deliberate color harmony, moody lighting, and minimalist composition. Unlike standard selfies, aesthetic display pictures prioritize artistic atmosphere—utilizing warm beige tones, golden-hour backlighting, vintage 35mm grain, or dark shadow silhouettes to create an effortless aesthetic presence. Because Instagram renders avatar icons at small dimensions (ranging from 32 pixels in comment streams to 110 pixels on profile headers), effective aesthetic DPs maintain strong subject-to-background contrast and centered framing within Instagram's circular viewport. According to social media engagement studies, profiles utilizing dedicated aesthetic profile pictures achieve up to 34% higher profile visit retention. BiosStyle provides over 100+ verified, watermark-free aesthetic DPs in high-resolution WebP format, optimized for immediate download and seamless circular cropping across Instagram, TikTok, and WhatsApp.",
-      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning trending jeans outfit ideas (baggy denim, chic wide-leg trousers, and casual straight-leg fits), Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports. Looking for partner avatars or feminine styles? Explore our [Matching Couple DP for Instagram](/dp/couple-dp-for-instagram), discover the [Best DP for Instagram for Girls](/dp/best-dp-for-instagram-for-girls), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp).",
+      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning trending winter outfits (cozy cream wool coats, chic cropped puffers, and vintage shearling aviator jackets), trending jeans outfit ideas (baggy denim, chic wide-leg trousers, and casual straight-leg fits), Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports. Looking for partner avatars or feminine styles? Explore our [Matching Couple DP for Instagram](/dp/couple-dp-for-instagram), discover the [Best DP for Instagram for Girls](/dp/best-dp-for-instagram-for-girls), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp).",
       "Explore the categories below, preview your favorite image in our live Instagram Profile Mockup simulator, pair your profile with an [Instagram Stylish Bio](/bios/instagram-stylish-bio), and download your chosen aesthetic dp for instagram in ultra-sharp 1080p HD with a single tap.",
     ],
   },

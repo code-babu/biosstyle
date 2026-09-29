@@ -150,6 +150,30 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-winter-wool-coat",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-winter-wool-coat-outfit.webp",
+    title: "Cozy Winter Wool Coat Outfit",
+    alt: "Trending winter outfits cozy cream wool coat chunky knit scarf snowfall street aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-winter-puffer-jacket",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-chic-winter-puffer-jacket-outfit.webp",
+    title: "Chic Winter Puffer Jacket Outfit",
+    alt: "Trending winter outfit ideas cropped ivory puffer jacket tailored warm wool trousers aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-winter-shearling-jacket",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-winter-shearling-leather-jacket-look.webp",
+    title: "Winter Shearling Jacket Look",
+    alt: "Trending aesthetic winter outfits vintage espresso shearling aviator jacket cozy knit DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-baggy-jeans-outfit",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-aesthetic-baggy-jeans-outfit.webp",
     title: "Aesthetic Baggy Jeans Outfit",
@@ -1126,6 +1150,27 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-winter-wool-coat-outfit.webp",
+    label: "Cozy Winter Wool Coat & Scarf Outfit",
+    keyword:
+      "trending winter outfits cozy winter wool coat chunky knit scarf turtleneck sweater snowfall street style outfit ideas aesthetic clothes instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-chic-winter-puffer-jacket-outfit.webp",
+    label: "Chic Winter Puffer Jacket & Trousers",
+    keyword:
+      "trending winter outfit ideas cropped ivory puffer jacket warm wool wide leg trousers beanie casual winter fashion aesthetic clothes instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-winter-shearling-leather-jacket-look.webp",
+    label: "Winter Shearling Leather Jacket Look",
+    keyword:
+      "trending aesthetic winter outfits vintage espresso leather aviator shearling jacket cozy cable knit sweater winter street style aesthetic clothes instagram dp",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-aesthetic-baggy-jeans-outfit.webp",
     label: "Aesthetic Baggy Jeans Outfit Streetwear",
