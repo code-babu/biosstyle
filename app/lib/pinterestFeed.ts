@@ -84,6 +84,12 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     name: "Aesthetic DP for Instagram",
     pageUrl: `${BASE_URL}/dp/aesthetic-dp-for-instagram`,
     defaultHashtags: [
+      "#Jeans",
+      "#JeansOutfit",
+      "#JeansOutfitIdeas",
+      "#BaggyJeans",
+      "#WideLegJeans",
+      "#DenimAesthetic",
       "#AestheticDP",
       "#ApplePickingOutfit",
       "#RainyDayOutfit",
@@ -99,7 +105,7 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
       "#BiosStyle",
     ],
     descriptionPrefix:
-      "Download high-aesthetic Instagram DPs in crisp HD. Featuring minimalist, sunset silhouette, luxury neon, and vintage portraits.",
+      "Download high-aesthetic Instagram DPs and trending jeans outfit ideas in crisp HD. Featuring baggy denim, wide-leg fits, minimalist portraits, luxury neon, and vintage aesthetics.",
     items: AESTHETIC_DP_FOR_INSTAGRAM,
   },
   {

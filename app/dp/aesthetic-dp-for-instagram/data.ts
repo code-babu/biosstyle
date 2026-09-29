@@ -5,7 +5,7 @@ export const pageData: DPGalleryPageData = {
   meta: {
     title: "Aesthetic DP for Instagram – 100+ HD Photos (2026)",
     description:
-      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Minimalist, dark mood, golden hour & shadow styles. Free 1-tap download, no watermark!",
+      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Minimalist, jeans outfit ideas, dark mood, golden hour & shadow styles. Free 1-tap download, no watermark!",
     keywords: [
       "aesthetic dp for instagram",
       "aesthetic dp",
@@ -15,6 +15,14 @@ export const pageData: DPGalleryPageData = {
       "dark dp aesthetic",
       "best aesthetic dp for instagram",
       "cute aesthetic dp for instagram",
+      "jeans",
+      "jeans outfit ideas",
+      "baggy jeans outfit",
+      "wide leg jeans",
+      "aesthetic jeans outfit",
+      "denim jeans outfit aesthetic",
+      "straight leg jeans outfit",
+      "casual jeans outfit ideas",
       "shacket outfit ideas aesthetic dp",
       "shacket outfits pinterest trend",
       "friends aesthetic",
@@ -35,14 +43,14 @@ export const pageData: DPGalleryPageData = {
       "aesthetic clothes",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
-    lastModified: "2026-09-23",
+    lastModified: "2026-09-29",
   },
   hero: {
     badge: "100+ HD Aesthetic Photos · Updated 2026",
     titlePrimary: "Aesthetic DP for Instagram",
     titleSecondary: "(Curated HD Profile Pictures)",
     subheading:
-      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 100+ minimalist beige, golden hour glow, vintage film, and luxury neon aesthetic profile pictures in 1080p HD.",
+      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 100+ trending jeans outfit ideas, minimalist beige, golden hour glow, vintage film, and luxury neon aesthetic profile pictures in 1080p HD.",
     stats: [
       { value: "100+", label: "Aesthetic DPs" },
       { value: "1080p", label: "Ultra Crisp HD" },
@@ -77,7 +85,9 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("shacket") ||
       lbl.includes("thanksgiving") ||
       lbl.includes("matching") ||
-      lbl.includes("apple")
+      lbl.includes("apple") ||
+      lbl.includes("jeans") ||
+      lbl.includes("denim")
         ? "minimal"
         : "",
       lbl.includes("sunset") ||
@@ -95,7 +105,9 @@ export const pageData: DPGalleryPageData = {
       lbl.includes("rose") ||
       lbl.includes("mirror") ||
       lbl.includes("houndstooth") ||
-      lbl.includes("rainy")
+      lbl.includes("rainy") ||
+      lbl.includes("jeans") ||
+      lbl.includes("denim")
         ? "vintage"
         : "",
       lbl.includes("neon") ||
@@ -201,7 +213,7 @@ export const pageData: DPGalleryPageData = {
     title: "Why Choosing the Right Aesthetic DP for Instagram Elevates Your Profile in 2026",
     paragraphs: [
       "An aesthetic DP for Instagram is a curated 1:1 square profile picture formatted at 1080×1080 pixels that conveys a cohesive visual identity through deliberate color harmony, moody lighting, and minimalist composition. Unlike standard selfies, aesthetic display pictures prioritize artistic atmosphere—utilizing warm beige tones, golden-hour backlighting, vintage 35mm grain, or dark shadow silhouettes to create an effortless aesthetic presence. Because Instagram renders avatar icons at small dimensions (ranging from 32 pixels in comment streams to 110 pixels on profile headers), effective aesthetic DPs maintain strong subject-to-background contrast and centered framing within Instagram's circular viewport. According to social media engagement studies, profiles utilizing dedicated aesthetic profile pictures achieve up to 34% higher profile visit retention. BiosStyle provides over 100+ verified, watermark-free aesthetic DPs in high-resolution WebP format, optimized for immediate download and seamless circular cropping across Instagram, TikTok, and WhatsApp.",
-      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports. Looking for partner avatars or feminine styles? Explore our [Matching Couple DP for Instagram](/dp/couple-dp-for-instagram), discover the [Best DP for Instagram for Girls](/dp/best-dp-for-instagram-for-girls), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp).",
+      "Our curated catalog features 100+ high-definition aesthetic dp for instagram options designed for creators, aesthetic accounts, and personal brands. Spanning trending jeans outfit ideas (baggy denim, chic wide-leg trousers, and casual straight-leg fits), Minimalist Beige, Golden Hour Warmth, Luxury Gold City Lights, Vintage 35mm Film Grain, and Moody Cyber Neon, each image is cropped and color-graded to shine in circular mobile viewports. Looking for partner avatars or feminine styles? Explore our [Matching Couple DP for Instagram](/dp/couple-dp-for-instagram), discover the [Best DP for Instagram for Girls](/dp/best-dp-for-instagram-for-girls), or browse [Instagram Hijab DP](/dp/instagram-hijab-dp).",
       "Explore the categories below, preview your favorite image in our live Instagram Profile Mockup simulator, pair your profile with an [Instagram Stylish Bio](/bios/instagram-stylish-bio), and download your chosen aesthetic dp for instagram in ultra-sharp 1080p HD with a single tap.",
     ],
   },

@@ -47,7 +47,7 @@ export interface FeaturedDP {
 export const dpHubMeta = {
   title: "Instagram DP – 1000+ Best HD Profile Pictures & DPs (2026)",
   description:
-    "Explore 1000+ trending Instagram DP ideas in full HD. Download aesthetic, cute, couple matching, hijab, sad & stylish DP for Instagram photo collections for free.",
+    "Explore 1000+ trending Instagram DP ideas in full HD. Download aesthetic jeans outfit ideas, cute, couple matching, hijab, sad & stylish DP for Instagram photo collections for free.",
   canonical: "https://www.biosstyle.com/dp",
   ogTitle: "Instagram DP – 1000+ Best HD Profile Pictures & DPs (2026)",
   ogDescription:
@@ -149,6 +149,30 @@ export const dpHubCards: DPHubCard[] = [
 ];
 
 export const featuredDPGallery: FeaturedDP[] = [
+  {
+    id: "dp-feat-baggy-jeans-outfit",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-aesthetic-baggy-jeans-outfit.webp",
+    title: "Aesthetic Baggy Jeans Outfit",
+    alt: "Trending jeans outfit ideas aesthetic baggy jeans street style denim pants Instagram DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-wide-leg-jeans-chic",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-wide-leg-jeans-outfit-chic.webp",
+    title: "Chic Wide Leg Jeans Outfit",
+    alt: "Trending wide leg jeans outfit ideas camel coat denim jeans aesthetic clothes DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-straight-leg-jeans",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-straight-leg-jeans-street-style.webp",
+    title: "Straight Leg Jeans Street Style",
+    alt: "Trending straight leg jeans outfit ideas oversized black blazer casual denim jeans aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
   {
     id: "dp-feat-apple-picking-outfit",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-apple-picking-fall-outfit.webp",
@@ -1102,6 +1126,27 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-aesthetic-baggy-jeans-outfit.webp",
+    label: "Aesthetic Baggy Jeans Outfit Streetwear",
+    keyword:
+      "trending jeans outfit ideas aesthetic baggy jeans ripped denim street style outfit ideas aesthetic clothes instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-wide-leg-jeans-outfit-chic.webp",
+    label: "Chic Wide Leg Jeans & Camel Coat Outfit",
+    keyword:
+      "trending wide leg jeans outfit ideas chic high waisted denim jeans camel coat autumn aesthetic instagram dp outfit ideas aesthetic clothes",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-straight-leg-jeans-street-style.webp",
+    label: "Straight Leg Jeans & Blazer Street Style",
+    keyword:
+      "classic straight leg jeans outfit ideas oversized black blazer white crop tee casual denim aesthetic instagram dp outfit ideas aesthetic clothes",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-apple-picking-fall-outfit.webp",
     label: "Apple Picking Outfit Fall Aesthetic",

@@ -8,6 +8,7 @@ const ENDPOINTS = ["https://api.indexnow.org/IndexNow", "https://www.bing.com/in
 
 const priorityUrls = [
   "https://www.biosstyle.com",
+  "https://www.biosstyle.com/dp",
   "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
   "https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls",
   "https://www.biosstyle.com/bios/nepali-bio-for-instagram",
