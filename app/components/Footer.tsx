@@ -14,7 +14,7 @@ const TRENDING_BIOS: [string, string][] = [
   ["Instagram Bio for Boys", "/bios/instagram-bio-for-boys"],
   ["Attitude Bio for Boys", "/bios/instagram-bio-for-boys-attitude"],
   ["Attitude Bio for Girls", "/bios/instagram-bio-for-girls-attitude"],
-  ["Attitude & Swag Bio for Girlss", "/bios/instagram-bio-for-girls-attitude"],
+  ["Attitude & Swag Bio for Girls", "/bios/swag-attitude-bio-for-instagram-for-girl"],
   ["Instagram Bio Shayari Hindi", "/bios/instagram-bio-shayari-hindi"],
   ["Quotes in Hindi for Instagram Bio", "/bios/quotes-in-hindi-for-instagram-bio"],
   ["Sad Bio in Hindi", "/bios/sad-bio-instagram-in-hindi"],
@@ -109,7 +109,7 @@ const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2">
               {TRENDING_BIOS.map(([label, href]) => (
-                <li key={href}>
+                <li key={`${href}-${label}`}>
                   <Link
                     href={href}
                     data-testid={`footer-link-${slug(label)}`}

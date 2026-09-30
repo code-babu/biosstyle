@@ -128,30 +128,31 @@ export default function RootLayout({
         </Script>
 
         {/* ── Google AdSense ─────────────────────────────────── */}
-        <Script
+        <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
         />
 
         {/* ── OneSignal Web Push ──────────────────────────────── */}
-        <Script
-          src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"
-          defer
-          strategy="afterInteractive"
-        />
         <Script id="onesignal-init" strategy="afterInteractive">
-          {`window.OneSignalDeferred = window.OneSignalDeferred || [];
-          OneSignalDeferred.push(async function(OneSignal) {
-            await OneSignal.init({
-              appId: "4046ab9e-73ee-4aac-a8c0-ff7544db0066",
-              safari_web_id: "web.onesignal.auto.02fb3e7d-913a-4c9d-837c-ed1a77b6978e",
-              notifyButton: {
-                enable: true,
-              },
+          {`if (typeof window !== "undefined" && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
+            var s = document.createElement("script");
+            s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+            s.defer = true;
+            document.head.appendChild(s);
+
+            window.OneSignalDeferred = window.OneSignalDeferred || [];
+            OneSignalDeferred.push(async function(OneSignal) {
+              await OneSignal.init({
+                appId: "4046ab9e-73ee-4aac-a8c0-ff7544db0066",
+                safari_web_id: "web.onesignal.auto.02fb3e7d-913a-4c9d-837c-ed1a77b6978e",
+                notifyButton: {
+                  enable: true,
+                },
+              });
             });
-          });`}
+          }`}
         </Script>
 
         {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}

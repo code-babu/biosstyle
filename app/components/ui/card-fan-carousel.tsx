@@ -11,6 +11,9 @@ export interface CardItem {
 
 interface SocialCardsProps {
   cards: CardItem[];
+  autoPlay?: boolean;
+  autoPlayInterval?: number;
+  showDots?: boolean;
 }
 
 const MAX_VISIBLE = 7;
@@ -39,7 +42,6 @@ function getResponsiveMultiplier(width: number) {
  * distances when the viewport is too short for the ideal layout height.
  */
 function getHeightMultiplier(width: number) {
-  // Ideal layout heights (in px at 16px root) matching the CSS breakpoints
   let idealPx: number;
   if (width < 480)
     idealPx = 22 * 16; // 352px
@@ -70,15 +72,19 @@ function getSlotConfig(totalCards: number, slot: number) {
   };
 }
 
-const ARROW_CLASSES =
-  "relative flex items-center justify-center rounded-full border-[1.5px] border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 backdrop-blur-[16px] text-black/40 dark:text-white/55 cursor-pointer shrink-0 z-30 outline-none shadow-[0_4px_20px_rgba(0,0,0,0.1)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.4)] hover:border-black/25 dark:hover:border-white/25 hover:text-black/70 dark:hover:text-white/80 active:opacity-70 transition-colors duration-300 before:content-[''] before:absolute before:inset-[3px] before:rounded-full before:border before:border-black/[0.04] dark:before:border-white/[0.04] before:pointer-events-none";
-
-export default function SocialCards({ cards }: SocialCardsProps) {
+export default function SocialCards({
+  cards,
+  autoPlay = true,
+  autoPlayInterval = 3200,
+  showDots = true,
+}: SocialCardsProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const isAnimating = useRef(false);
   const hasEntered = useRef(false);
   const directionRef = useRef<"left" | "right" | null>(null);
   const prevVisible = useRef<Set<number>>(new Set());
+  const [isPaused, setIsPaused] = useState(false);
+  const touchStartX = useRef<number | null>(null);
 
   const totalCards = cards.length;
   const needsPagination = totalCards > MAX_VISIBLE;
@@ -111,6 +117,21 @@ export default function SocialCards({ cards }: SocialCardsProps) {
     [totalCards, needsPagination]
   );
 
+  // Auto-scroll loop
+  useEffect(() => {
+    if (!autoPlay || !needsPagination || isPaused) return;
+
+    const timer = setInterval(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      if (!isAnimating.current) {
+        cycle("right");
+      }
+    }, autoPlayInterval);
+
+    return () => clearInterval(timer);
+  }, [autoPlay, needsPagination, isPaused, autoPlayInterval, cycle]);
+
+  // GSAP fan positioning & entry/shift animation
   useEffect(() => {
     const container = containerRef.current;
     if (!container || !totalCards) return;
@@ -154,7 +175,13 @@ export default function SocialCards({ cards }: SocialCardsProps) {
         };
 
         if (isFirstMount) {
-          gsap.set(card, { x: 0, y: `${12 * hMult}rem`, rotation: 0, scale: 0.5, opacity: 0 });
+          gsap.set(card, {
+            x: 0,
+            y: `${12 * hMult}rem`,
+            rotation: 0,
+            scale: 0.5,
+            opacity: 0,
+          });
           gsap.to(card, {
             ...target,
             duration: 1.2,
@@ -171,9 +198,19 @@ export default function SocialCards({ cards }: SocialCardsProps) {
             scale: 0.5,
             opacity: 0,
           });
-          gsap.to(card, { ...target, duration: 0.6, ease: "power2.out", onComplete: onCardDone });
+          gsap.to(card, {
+            ...target,
+            duration: 0.6,
+            ease: "power2.out",
+            onComplete: onCardDone,
+          });
         } else {
-          gsap.to(card, { ...target, duration: 0.5, ease: "power2.out", onComplete: onCardDone });
+          gsap.to(card, {
+            ...target,
+            duration: 0.5,
+            ease: "power2.out",
+            onComplete: onCardDone,
+          });
         }
       } else if (wasVisible) {
         const exitX = direction === "right" ? -40 : 40;
@@ -193,7 +230,7 @@ export default function SocialCards({ cards }: SocialCardsProps) {
 
     prevVisible.current = new Set(visibleMap.keys());
 
-    // Hover interactions
+    // Hover spread interactions
     const visibleEntries: { el: HTMLElement; slot: number }[] = [];
     cardElements.forEach((el, i) => {
       const slot = visibleMap.get(i);
@@ -299,22 +336,52 @@ export default function SocialCards({ cards }: SocialCardsProps) {
 
   if (!totalCards) return null;
 
-  const chevron = (direction: "left" | "right") => (
-    <svg
-      className="relative z-[2] w-4 h-4 md:w-5 md:h-5"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <polyline points={direction === "left" ? "15 18 9 12 15 6" : "9 18 15 12 9 6"} />
-    </svg>
-  );
+  // Touch handlers for mobile swipe
+  const handleTouchStart = (e: React.TouchEvent) => {
+    setIsPaused(true);
+    touchStartX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    setIsPaused(false);
+    if (touchStartX.current === null) return;
+    const touchEndX = e.changedTouches[0].clientX;
+    const diff = touchStartX.current - touchEndX;
+    if (Math.abs(diff) > 40) {
+      if (diff > 0) {
+        cycle("right");
+      } else {
+        cycle("left");
+      }
+    }
+    touchStartX.current = null;
+  };
+
+  // Click on a side card rotates towards it; center card opens link
+  const handleCardClick = (index: number, e: React.MouseEvent) => {
+    if (index !== centerIndex) {
+      e.preventDefault();
+      if (isAnimating.current) return;
+      const visibleMap = getVisibleMap(centerIndex);
+      const slot = visibleMap.get(index);
+      if (slot !== undefined) {
+        if (slot < HALF) {
+          cycle("left");
+        } else if (slot > HALF) {
+          cycle("right");
+        }
+      }
+    }
+  };
 
   return (
-    <section className="flex flex-col items-center w-full py-4 lg:py-8 px-4 md:px-8 relative z-20">
+    <section
+      className="flex flex-col items-center w-full py-4 lg:py-8 px-4 md:px-8 relative z-20"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
       <div className="flex items-center justify-center w-full max-w-[90rem]">
         <div
           ref={containerRef}
@@ -327,22 +394,28 @@ export default function SocialCards({ cards }: SocialCardsProps) {
                   src={card.imgUrl}
                   loading="lazy"
                   alt={card.alt || `Card ${index}`}
-                  className="absolute inset-0 w-full h-full object-cover z-10"
+                  className="absolute inset-0 w-full h-full object-cover z-10 select-none pointer-events-none"
                 />
               </div>
             );
+
             return card.linkUrl ? (
               <a
                 key={index}
                 href={card.linkUrl}
                 target={card.linkUrl.startsWith("http") ? "_blank" : "_self"}
                 rel="noopener noreferrer"
+                onClick={(e) => handleCardClick(index, e)}
                 className="fan-card block cursor-pointer"
               >
                 {image}
               </a>
             ) : (
-              <div key={index} className="fan-card">
+              <div
+                key={index}
+                onClick={(e) => handleCardClick(index, e)}
+                className="fan-card cursor-pointer"
+              >
                 {image}
               </div>
             );
@@ -350,30 +423,26 @@ export default function SocialCards({ cards }: SocialCardsProps) {
         </div>
       </div>
 
-      {needsPagination && (
-        <div className="flex items-center justify-center gap-4 mt-4 md:mt-6 z-30">
-          <button
-            className={`${ARROW_CLASSES} w-10 h-10 md:w-12 md:h-12`}
-            onClick={() => cycle("left")}
-            aria-label="Previous"
-          >
-            {chevron("left")}
-          </button>
-          <div className="flex items-center gap-2">
-            {cards.map((_, i) => (
-              <span
-                key={i}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${i === centerIndex ? "bg-black/70 dark:bg-white/80 scale-[1.3]" : "bg-black/15 dark:bg-white/15"}`}
-              />
-            ))}
-          </div>
-          <button
-            className={`${ARROW_CLASSES} w-10 h-10 md:w-12 md:h-12`}
-            onClick={() => cycle("right")}
-            aria-label="Next"
-          >
-            {chevron("right")}
-          </button>
+      {needsPagination && showDots && (
+        <div className="flex items-center justify-center gap-1.5 mt-5 md:mt-7 z-30">
+          {cards.map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              onClick={() => {
+                if (isAnimating.current || i === centerIndex) return;
+                isAnimating.current = true;
+                directionRef.current = i > centerIndex ? "right" : "left";
+                setCenterIndex(i);
+              }}
+              aria-label={`Go to slide ${i + 1}`}
+              className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                i === centerIndex
+                  ? "w-7 bg-gradient-to-r from-[#ff4fd8] to-[#06b6d4] shadow-sm"
+                  : "w-2 bg-foreground/20 hover:bg-foreground/40"
+              }`}
+            />
+          ))}
         </div>
       )}
     </section>
