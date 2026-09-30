@@ -4,7 +4,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { dpHubMeta, dpHubCards, featuredDPGallery, dpHubFaqs, type DPHubCard } from "./data";
+import { dpHubMeta, dpHubCards, dpHubFaqs, type DPHubCard } from "./data";
+import DPFeaturedFan from "./DPFeaturedFan";
 
 export const metadata: Metadata = {
   title: dpHubMeta.title,
@@ -266,12 +267,12 @@ export default function DPHubPage() {
           </div>
         </section>
 
-        {/* ── FEATURED PREVIEW GALLERY ──────────────────────────────────── */}
+        {/* ── FEATURED PREVIEW GALLERY (Fan Carousel) ────────────────── */}
         <section
           className="max-w-6xl mx-auto px-4 py-12"
           aria-labelledby="featured-dp-gallery-heading"
         >
-          <div className="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div className="mb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div>
               <span className="text-xs font-semibold text-[#06b6d4] uppercase tracking-widest block mb-1">
                 Curated Highlights
@@ -291,29 +292,7 @@ export default function DPHubPage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-            {featuredDPGallery.map((dp) => (
-              <div
-                key={dp.id}
-                className="group relative rounded-2xl overflow-hidden border border-white/[0.08] bg-white/[0.02] aspect-square flex flex-col justify-end p-3 transition-all duration-300 hover:border-white/20 hover:-translate-y-1"
-              >
-                <Image
-                  src={dp.url}
-                  alt={dp.alt}
-                  fill
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                <div className="relative z-10">
-                  <span className="text-[10px] font-semibold text-white/60 block">
-                    {dp.category}
-                  </span>
-                  <p className="text-xs font-semibold text-white truncate">{dp.title}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <DPFeaturedFan />
         </section>
 
         {/* ── SEO PROSE SECTION (800+ WORDS) ───────────────────────────── */}

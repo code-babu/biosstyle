@@ -5,7 +5,8 @@ import { HomeDownloaderHighlight } from "@/components/HomeDownloaderHighlight";
 import TrendingBios from "@/components/TrendingBios";
 import PopularCaptions from "@/components/PopularCaptions";
 import StylishUsernames from "@/components/StylishUsernames";
-import DPGallery from "@/components/DPGallery";
+import FeaturedGallery from "@/components/FeaturedGallery";
+
 import FAQ from "@/components/FAQ";
 import { ServerInContentAd } from "@/components/ads/ServerAdSlot";
 
@@ -40,7 +41,7 @@ export default function HomePage() {
 
         <PopularCaptions />
         <StylishUsernames />
-        <DPGallery />
+        <FeaturedGallery />
 
         {/* ── Ad Slot: Before FAQ ──────────────────────── */}
         <ServerInContentAd />
