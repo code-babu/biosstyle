@@ -7,6 +7,7 @@ import PopularCaptions from "@/components/PopularCaptions";
 import StylishUsernames from "@/components/StylishUsernames";
 import DPGallery from "@/components/DPGallery";
 import FAQ from "@/components/FAQ";
+import { ServerInContentAd } from "@/components/ads/ServerAdSlot";
 
 export const metadata: Metadata = {
   title: "BiosStyle – 50,000+ Instagram Bios, Captions & DP [HD]",
@@ -33,9 +34,17 @@ export default function HomePage() {
         <CategoryGrid />
         <HomeDownloaderHighlight />
         <TrendingBios />
+
+        {/* ── Ad Slot: Between content sections ─────────── */}
+        <ServerInContentAd />
+
         <PopularCaptions />
         <StylishUsernames />
         <DPGallery />
+
+        {/* ── Ad Slot: Before FAQ ──────────────────────── */}
+        <ServerInContentAd />
+
         <FAQ />
       </main>
     </div>

@@ -135,6 +135,25 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
 
+        {/* ── OneSignal Web Push ──────────────────────────────── */}
+        <Script
+          src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"
+          defer
+          strategy="afterInteractive"
+        />
+        <Script id="onesignal-init" strategy="afterInteractive">
+          {`window.OneSignalDeferred = window.OneSignalDeferred || [];
+          OneSignalDeferred.push(async function(OneSignal) {
+            await OneSignal.init({
+              appId: "4046ab9e-73ee-4aac-a8c0-ff7544db0066",
+              safari_web_id: "web.onesignal.auto.02fb3e7d-913a-4c9d-837c-ed1a77b6978e",
+              notifyButton: {
+                enable: true,
+              },
+            });
+          });`}
+        </Script>
+
         {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}
         {/* TODO: Replace XXXXXXXX with your Cuelinks publisher ID */}
         {/* Sign up at https://www.cuelinks.com — one script monetizes all outbound links */}
