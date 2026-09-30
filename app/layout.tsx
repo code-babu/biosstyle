@@ -70,6 +70,7 @@ export const metadata: Metadata = {
   category: "social media, lifestyle, instagram tools",
   other: {
     "p:domain_verify": "f921ba7012b4e7a9978fb211b5fec86f",
+    "cuelinks-verification": "VERIFY-CL-CJMBXZVC",
   },
 };
 
@@ -124,6 +125,26 @@ export default function RootLayout({
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           })(window, document, "clarity", "script", "yll7uzpau5");`}
+        </Script>
+
+        {/* ── Google AdSense ─────────────────────────────────── */}
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+
+        {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}
+        {/* TODO: Replace XXXXXXXX with your Cuelinks publisher ID */}
+        {/* Sign up at https://www.cuelinks.com — one script monetizes all outbound links */}
+        <Script id="cuelinks-init" strategy="afterInteractive">
+          {`(function(c,l,a,r,i,t,s){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://cdn.cuelinks.com/js/cuelinks.js";
+            t.setAttribute("data-clid","XXXXXXXX");
+            s=l.getElementsByTagName(r)[0];s.parentNode.insertBefore(t,s);
+          })(window, document, "cuelinks", "script");`}
         </Script>
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
