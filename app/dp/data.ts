@@ -150,6 +150,30 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-cute-winter-outfits",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cute-winter-outfits-cozy-ideas.webp",
+    title: "Cute Winter Outfits & Cozy Ideas",
+    alt: "Cute winter outfits ideas cozy cream turtleneck sweater camel wool coat snowfall aesthetic DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-baggy-jeans-streetwear",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-baggy-jeans-outfit-aesthetic-denim.webp",
+    title: "Baggy Jeans Outfit & Denim Aesthetic",
+    alt: "Baggy jeans outfit aesthetic wide leg denim jeans leather bomber jacket street style DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
+    id: "dp-feat-matching-outfits-aesthetic",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-matching-outfits-aesthetic-clothes.webp",
+    title: "Matching Outfits & Aesthetic Clothes",
+    alt: "Matching outfits for best friends aesthetic clothes wool blazers chic European street style DP",
+    category: "Trending",
+    tag: "Pinterest Hit",
+  },
+  {
     id: "dp-feat-winter-wool-coat",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-winter-wool-coat-outfit.webp",
     title: "Cozy Winter Wool Coat Outfit",
@@ -1150,6 +1174,27 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cute-winter-outfits-cozy-ideas.webp",
+    label: "Cute Winter Outfits & Cozy Ideas",
+    keyword:
+      "trending cute winter outfits cozy winter outfit winter outfit ideas aesthetic winter outfits winter fashion aesthetic aesthetic clothes instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-baggy-jeans-outfit-aesthetic-denim.webp",
+    label: "Baggy Jeans Outfit & Denim Aesthetic",
+    keyword:
+      "trending baggy jeans outfit wide leg jeans jeans outfit ideas aesthetic jeans outfit denim jeans outfit aesthetic street style aesthetic clothes instagram dp",
+    h: "h-94",
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-matching-outfits-aesthetic-clothes.webp",
+    label: "Matching Outfits & Aesthetic Clothes Ideas",
+    keyword:
+      "trending matching outfits outfit ideas aesthetic clothes winter fashion aesthetic chic street style instagram dp best friends",
+    h: "h-94",
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cozy-winter-wool-coat-outfit.webp",
     label: "Cozy Winter Wool Coat & Scarf Outfit",
