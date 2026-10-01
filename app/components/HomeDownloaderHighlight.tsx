@@ -23,6 +23,8 @@ const TOOLS_TABS = [
     icon: Film,
     href: "/tools/instagram-reel-downloader",
     color: "from-fuchsia-500 to-pink-500",
+    buttonText: "Download Reel HD Free",
+    placeholder: "Paste Instagram Reel link (e.g. instagram.com/reel/...)",
   },
   {
     id: "video",
@@ -30,6 +32,8 @@ const TOOLS_TABS = [
     icon: Video,
     href: "/tools/instagram-video-downloader",
     color: "from-purple-500 to-indigo-500",
+    buttonText: "Download Video HD Free",
+    placeholder: "Paste Instagram Video link (e.g. instagram.com/p/...)",
   },
   {
     id: "photo",
@@ -37,6 +41,8 @@ const TOOLS_TABS = [
     icon: ImageIcon,
     href: "/tools/instagram-photo-downloader",
     color: "from-pink-500 to-rose-500",
+    buttonText: "Download Photo HD Free",
+    placeholder: "Paste Instagram Photo or Carousel link...",
   },
   {
     id: "audio",
@@ -44,6 +50,8 @@ const TOOLS_TABS = [
     icon: Music,
     href: "/tools/instagram-audio-downloader",
     color: "from-cyan-500 to-blue-500",
+    buttonText: "Extract Audio MP3 Free",
+    placeholder: "Paste Instagram Reel link to save MP3 audio...",
   },
 ];
 
@@ -52,14 +60,13 @@ export const HomeDownloaderHighlight: React.FC = () => {
   const [inputUrl, setInputUrl] = useState("");
   const [activeTab, setActiveTab] = useState("reel");
 
+  const currentTab = TOOLS_TABS.find((t) => t.id === activeTab) || TOOLS_TABS[0];
+
   const handleQuickSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (inputUrl.trim()) {
-      // Direct user to reel downloader with pre-filled url parameter if provided
-      const currentTab = TOOLS_TABS.find((t) => t.id === activeTab) || TOOLS_TABS[0];
       router.push(`${currentTab.href}?url=${encodeURIComponent(inputUrl.trim())}`);
     } else {
-      const currentTab = TOOLS_TABS.find((t) => t.id === activeTab) || TOOLS_TABS[0];
       router.push(currentTab.href);
     }
   };
@@ -123,16 +130,19 @@ export const HomeDownloaderHighlight: React.FC = () => {
             {/* Right Interactive Downloader Launcher (5 Cols) */}
             <div className="lg:col-span-5 w-full">
               <div className="rounded-2xl border border-white/[0.12] bg-black/60 p-5 sm:p-6 backdrop-blur-xl shadow-xl space-y-4">
-                {/* Tool Selection Tabs */}
+                {/* Tool Selection Tabs with crawlable links */}
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-white/[0.04] p-1.5 rounded-xl border border-white/[0.08]">
                   {TOOLS_TABS.map((tab) => {
                     const Icon = tab.icon;
                     const isActive = activeTab === tab.id;
                     return (
-                      <button
+                      <Link
                         key={tab.id}
-                        type="button"
-                        onClick={() => setActiveTab(tab.id)}
+                        href={tab.href}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          setActiveTab(tab.id);
+                        }}
                         className={`flex flex-col items-center justify-center py-2 px-1 rounded-lg text-[11px] font-semibold transition-all ${
                           isActive
                             ? "bg-gradient-to-r from-fuchsia-500/20 to-cyan-500/20 text-white border border-fuchsia-500/40 shadow-sm"
@@ -143,7 +153,7 @@ export const HomeDownloaderHighlight: React.FC = () => {
                           className={`w-3.5 h-3.5 mb-1 ${isActive ? "text-fuchsia-400" : ""}`}
                         />
                         <span className="truncate max-w-full">{tab.name.split(" ")[0]}</span>
-                      </button>
+                      </Link>
                     );
                   })}
                 </div>
@@ -155,7 +165,7 @@ export const HomeDownloaderHighlight: React.FC = () => {
                       type="text"
                       value={inputUrl}
                       onChange={(e) => setInputUrl(e.target.value)}
-                      placeholder="Paste Instagram Reel or Post link..."
+                      placeholder={currentTab.placeholder}
                       className="w-full rounded-xl border border-white/[0.12] bg-zinc-900/90 px-4 py-3.5 text-xs sm:text-sm text-white placeholder:text-zinc-500 outline-none transition-all focus:border-fuchsia-500 focus:ring-2 focus:ring-fuchsia-500/20"
                       spellCheck="false"
                       autoComplete="off"
@@ -167,21 +177,56 @@ export const HomeDownloaderHighlight: React.FC = () => {
                     className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-fuchsia-500/25 transition-all hover:scale-[1.02] active:scale-95"
                   >
                     <Download className="w-4 h-4" />
-                    <span>Download Media Free</span>
+                    <span>{currentTab.buttonText}</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </form>
 
-                {/* Direct Tools Quick Navigation */}
-                <div className="pt-2 border-t border-white/[0.06] flex items-center justify-between text-[11px] text-zinc-400">
-                  <span>Explore all tools:</span>
-                  <Link
-                    href="/tools"
-                    className="text-fuchsia-300 hover:text-white inline-flex items-center gap-1 font-semibold transition-colors"
-                  >
-                    <span>View Tools Hub</span>
-                    <ArrowRight className="w-3 h-3" />
-                  </Link>
+                {/* Direct Crawlable Tool Links for Googlebot */}
+                <div className="pt-2 border-t border-white/[0.06] space-y-2">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-zinc-400">
+                    <span className="text-zinc-500 font-medium">Quick Tools:</span>
+                    <Link
+                      href="/tools/instagram-reel-downloader"
+                      className="hover:text-fuchsia-300 transition-colors"
+                    >
+                      Reel Downloader
+                    </Link>
+                    <Link
+                      href="/tools/instagram-video-downloader"
+                      className="hover:text-fuchsia-300 transition-colors"
+                    >
+                      Video Downloader
+                    </Link>
+                    <Link
+                      href="/tools/instagram-photo-downloader"
+                      className="hover:text-fuchsia-300 transition-colors"
+                    >
+                      Photo Downloader
+                    </Link>
+                    <Link
+                      href="/tools/instagram-story-saver"
+                      className="hover:text-fuchsia-300 transition-colors"
+                    >
+                      Story Saver
+                    </Link>
+                    <Link
+                      href="/tools/instagram-audio-downloader"
+                      className="hover:text-fuchsia-300 transition-colors"
+                    >
+                      Audio Extractor
+                    </Link>
+                  </div>
+                  <div className="flex items-center justify-between text-[11px] text-zinc-400 pt-1">
+                    <span>All creator utilities:</span>
+                    <Link
+                      href="/tools"
+                      className="text-fuchsia-300 hover:text-white inline-flex items-center gap-1 font-semibold transition-colors"
+                    >
+                      <span>Explore Tools Hub</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>

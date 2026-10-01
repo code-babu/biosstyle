@@ -47,7 +47,7 @@ export interface FeaturedDP {
 export const dpHubMeta = {
   title: "Instagram DP – 1000+ Best HD Profile Pictures & DPs (2026)",
   description:
-    "Explore 1000+ trending Instagram DP ideas in full HD. Download aesthetic jeans outfit ideas, cute, couple matching, hijab, sad & stylish DP for Instagram photo collections for free.",
+    "Explore 1000+ trending Instagram DP ideas in full HD. Download aesthetic, cute, couple matching, hijab, sad & stylish DP for Instagram profile pictures for free.",
   canonical: "https://www.biosstyle.com/dp",
   ogTitle: "Instagram DP – 1000+ Best HD Profile Pictures & DPs (2026)",
   ogDescription:

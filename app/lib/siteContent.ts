@@ -1,4 +1,4 @@
-import { Sparkles, Quote, Image as ImageIcon, Users, Crown } from "lucide-react";
+import { Sparkles, Quote, Image as ImageIcon, Users, Crown, Film } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export interface NavLink {
@@ -71,6 +71,13 @@ export const CATEGORIES: CategoryCard[] = [
     icon: ImageIcon,
     gradient: "from-rose-500/80 via-pink-500/60 to-fuchsia-600/40",
     href: "/dp",
+  },
+  {
+    title: "Instagram Downloader Tools",
+    sub: "Reels, videos, audio & photos",
+    icon: Film,
+    gradient: "from-amber-500/80 via-orange-500/60 to-pink-600/40",
+    href: "/tools",
   },
 ];
 
