@@ -156,13 +156,11 @@ export default function RootLayout({
         </Script>
 
         {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}
-        {/* TODO: Replace XXXXXXXX with your Cuelinks publisher ID */}
-        {/* Sign up at https://www.cuelinks.com — one script monetizes all outbound links */}
         <Script id="cuelinks-init" strategy="afterInteractive">
           {`(function(c,l,a,r,i,t,s){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://cdn.cuelinks.com/js/cuelinks.js";
-            t.setAttribute("data-clid","XXXXXXXX");
+            t.setAttribute("data-clid","277192");
             s=l.getElementsByTagName(r)[0];s.parentNode.insertBefore(t,s);
           })(window, document, "cuelinks", "script");`}
         </Script>

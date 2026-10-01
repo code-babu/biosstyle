@@ -6,6 +6,7 @@ import TrendingBios from "@/components/TrendingBios";
 import PopularCaptions from "@/components/PopularCaptions";
 import StylishUsernames from "@/components/StylishUsernames";
 import FeaturedGallery from "@/components/FeaturedGallery";
+import AffiliatePromo from "@/components/AffiliatePromo";
 
 import FAQ from "@/components/FAQ";
 import { ServerInContentAd } from "@/components/ads/ServerAdSlot";
@@ -40,6 +41,10 @@ export default function HomePage() {
         <ServerInContentAd />
 
         <PopularCaptions />
+
+        {/* ── Affiliate: Plum Goodness (Cuelinks) ──────── */}
+        <AffiliatePromo />
+
         <StylishUsernames />
         <FeaturedGallery />
 
