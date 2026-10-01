@@ -119,7 +119,7 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-1R4F6CTD4C');`}
         </Script>
-        <Script id="clarity-init" strategy="afterInteractive">
+        <Script id="clarity-init" strategy="lazyOnload">
           {`(function(c,l,a,r,i,t,y){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -128,14 +128,16 @@ export default function RootLayout({
         </Script>
 
         {/* ── Google AdSense ─────────────────────────────────── */}
-        <script
+        <Script
+          id="google-adsense"
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
           crossOrigin="anonymous"
+          strategy="lazyOnload"
         />
 
         {/* ── OneSignal Web Push ──────────────────────────────── */}
-        <Script id="onesignal-init" strategy="afterInteractive">
+        <Script id="onesignal-init" strategy="lazyOnload">
           {`if (typeof window !== "undefined" && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
             var s = document.createElement("script");
             s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
@@ -156,7 +158,7 @@ export default function RootLayout({
         </Script>
 
         {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}
-        <Script id="cuelinks-init" strategy="afterInteractive">
+        <Script id="cuelinks-init" strategy="lazyOnload">
           {`(function(c,l,a,r,i,t,s){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://cdn.cuelinks.com/js/cuelinks.js";

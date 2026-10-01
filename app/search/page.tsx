@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/search",
   },
   robots: {
-    index: true,
+    index: false,
     follow: true,
   },
 };

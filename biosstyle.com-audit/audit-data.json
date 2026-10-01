@@ -1,0 +1,161 @@
+{
+  "summary": {
+    "domain": "biosstyle.com",
+    "site_url": "https://www.biosstyle.com/",
+    "audit_date": "2026-10-01",
+    "health_score": 74,
+    "business_type": "Social Media Content Hub & Utility Publisher",
+    "traffic_summary_28d": {
+      "clicks": 1100,
+      "impressions": 37203,
+      "ctr": 0.0296,
+      "avg_position": 8.8
+    },
+    "cwv_mobile": {
+      "score": 66,
+      "fcp": "2.5s",
+      "lcp": "5.2s",
+      "tbt": "380ms",
+      "cls": "0.007"
+    },
+    "cwv_desktop": {
+      "score": 88,
+      "fcp": "0.6s",
+      "lcp": "2.0s",
+      "tbt": "120ms",
+      "cls": "0.018"
+    },
+    "top_findings": [
+      "Massive CTR leak on /dp/aesthetic-dp-for-instagram: 23,101 impressions (62% of site) with only 0.19% CTR due to off-topic keyword stuffing (winter outfits/jeans) in meta description.",
+      "Internal search page /search is indexed in sitemap and robots metadata, exposing crawl budget to parameter bloat.",
+      "Keyword cannibalization & duplicate image dataset between /dp/best-dp-for-instagram-for-girls and /dp/instagram-dp-for-girls.",
+      "Mobile LCP (5.2s) and TBT (380ms) degraded by synchronous third-party scripts (AdSense, Clarity, OneSignal) in layout head.",
+      "404 page renders a 'Coming Soon - Launching in 14 days' countdown instead of a standard navigational 404 page."
+    ],
+    "quick_wins": [
+      "Rewrite /dp/aesthetic-dp-for-instagram title and meta description to match DP avatar intent (estimated +500 to +1,200 monthly clicks).",
+      "Add robots: noindex, follow to /search and remove it from sitemap.xml.",
+      "Consolidate or differentiate /dp/best-dp-for-instagram-for-girls and /dp/instagram-dp-for-girls to stop cannibalizing girl DP queries.",
+      "Defer AdSense and Clarity scripts with strategy='lazyOnload' in RootLayout to instantly drop Mobile TBT and cut LCP by ~2s."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Search Experience & Intent (SXO)",
+      "score": 65,
+      "what_works": [
+        "Interactive 1-click copy feature on bios and captions drives high on-page engagement.",
+        "Deep coverage of niche categories (Hindi bio shayari, Nepali bio, cute/attitude bios).",
+        "Clean circular preview simulator for Instagram DPs."
+      ],
+      "findings": [
+        {
+          "title": "Severe SERP Snippet Intent Mismatch on /dp/aesthetic-dp-for-instagram",
+          "severity": "Critical",
+          "description": "The page accounts for 23,101 impressions (62.1% of entire site). Queries like 'aesthetic dp for instagram' (7,479 imp, pos 7.9) and 'aesthetic dp' (1,981 imp, pos 1.1) have <0.2% CTR because meta description and intro text mention 'winter outfits, jeans outfit ideas, thanksgiving outfits'.",
+          "recommendation": "Rewrite meta title to '100+ Aesthetic DP for Instagram (2026) – HD Profile Pictures' and meta description to focus exclusively on aesthetic circular profile avatars, dark/minimal/golden hour DP downloads."
+        },
+        {
+          "title": "Keyword Cannibalization on Girls DP Sub-Pages",
+          "severity": "High",
+          "description": "/dp/best-dp-for-instagram-for-girls and /dp/instagram-dp-for-girls import identical INSTA_DP_FOR_GIRLS arrays and target identical keyword clusters, causing split impressions and zero top-3 rankings.",
+          "recommendation": "301 redirect one route to the other or distinctly segment them into 'Cute / Aesthetic Girls DP' vs 'Attitude / Swag Girls DP' with unique image sets."
+        }
+      ]
+    },
+    {
+      "name": "Technical SEO & Crawlability",
+      "score": 78,
+      "what_works": [
+        "Sitemap.xml dynamically generated and verified in Google Search Console with 0 errors.",
+        "Canonical tags correctly configured across all pages using metadataBase.",
+        "AI crawlers (GPTBot, ClaudeBot, PerplexityBot) explicitly allowed in robots.txt.",
+        "llms.txt implemented adhering to standard format."
+      ],
+      "findings": [
+        {
+          "title": "Internal Search Page Indexed in Sitemap and Robots",
+          "severity": "High",
+          "description": "/search is included in sitemap.xml with priority 0.8 and has robots: { index: true, follow: true }. Layout head includes a SearchAction schema pointing to /search?q={search_term_string}.",
+          "recommendation": "Set /search robots metadata to { index: false, follow: true }, add Disallow: /search to robots.txt, and remove /search from sitemap.xml."
+        },
+        {
+          "title": "404 Not Found Page Masquerading as 'Coming Soon'",
+          "severity": "Medium",
+          "description": "app/not-found.tsx displays a countdown timer saying 'Coming Soon - Launching in 14 days' with heavy canvas animation rather than a helpful 404 recovery page.",
+          "recommendation": "Replace with a lightweight 404 layout providing direct links to top categories (/bios, /captions, /dp, /tools)."
+        }
+      ]
+    },
+    {
+      "name": "Core Web Vitals & Performance",
+      "score": 66,
+      "what_works": [
+        "Desktop performance is solid (88/100, FCP 0.6s, LCP 2.0s).",
+        "Cumulative Layout Shift (CLS) is exceptional on both mobile (0.007) and desktop (0.018)."
+      ],
+      "findings": [
+        {
+          "title": "Mobile LCP Bottleneck (5.2s) & High TBT (380ms)",
+          "severity": "High",
+          "description": "Mobile Google PageSpeed score is 66/100. Synchronous AdSense, Microsoft Clarity, and OneSignal scripts in app/layout.tsx block main thread during initial parse.",
+          "recommendation": "Load AdSense and Clarity with strategy='lazyOnload' or after hydration. Preload hero DP images using priority={true} on the first 2 above-the-fold cards."
+        }
+      ]
+    },
+    {
+      "name": "Structured Data & Schema",
+      "score": 88,
+      "what_works": [
+        "WebSite and SearchAction schema in root layout.",
+        "CollectionPage and ItemList ImageObject schema generated for DP galleries.",
+        "FAQPage schema correctly formatted with Question and Answer entities."
+      ],
+      "findings": [
+        {
+          "title": "Schema Computation Inside Client-Side Components",
+          "severity": "Low",
+          "description": "ContentCollectionTemplate and DPGalleryTemplate run schema generator functions on the client inside 'use client' components, shipping schema logic to browser bundles.",
+          "recommendation": "Generate JSON-LD objects in page.tsx (Server Components) and pass rendered JSON-LD strings into HTML."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Quick-Win CTR & Cannibalization Fixes",
+        "timeframe": "Immediate (Days 1-3)",
+        "items": [
+          "Rewrite title and meta description for /dp/aesthetic-dp-for-instagram to eliminate off-topic outfit keywords and capture high-intent DP clicks.",
+          "Set /search to noindex, follow and remove from sitemap.xml.",
+          "Consolidate duplicate girls DP routes to resolve keyword cannibalization."
+        ]
+      },
+      {
+        "name": "Phase 2: Core Web Vitals & Mobile Performance",
+        "timeframe": "Week 1",
+        "items": [
+          "Optimize script loading in app/layout.tsx (lazyOnload for Clarity and AdSense).",
+          "Add priority attribute to above-the-fold Next.js images in DPGallery and Hero components."
+        ]
+      },
+      {
+        "name": "Phase 3: 404 & User Experience Refactoring",
+        "timeframe": "Week 2",
+        "items": [
+          "Replace not-found.tsx 'Coming Soon' countdown with standard high-converting 404 page.",
+          "Add internal cross-links between DP sub-pages and Bio/Caption collections."
+        ]
+      },
+      {
+        "name": "Phase 4: Ongoing Monitoring & Expansion",
+        "timeframe": "Monthly",
+        "items": [
+          "Track CTR recovery on 'aesthetic dp for instagram' in Google Search Console.",
+          "Monitor mobile Core Web Vitals in Search Console CrUX report."
+        ]
+      }
+    ]
+  }
+}

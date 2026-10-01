@@ -30,7 +30,6 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/captions", changefreq: "daily", priority: 0.9 },
   { path: "/usernames", changefreq: "daily", priority: 0.9 },
   { path: "/dp", changefreq: "daily", priority: 0.9 },
-  { path: "/search", changefreq: "daily", priority: 0.8 },
 
   // ── Bios Sub-Pages (10 routes) ──
   { path: "/bios/instagram-bio-for-girls", changefreq: "weekly", priority: 0.85 },
