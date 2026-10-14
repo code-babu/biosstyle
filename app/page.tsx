@@ -42,7 +42,7 @@ export default function HomePage() {
 
         <PopularCaptions />
 
-        {/* ── Affiliate: Plum Goodness (Cuelinks) ──────── */}
+        {/* ── Affiliate: ClickBank (Unlock The Scrambler) ── */}
         <AffiliatePromo />
 
         <StylishUsernames />
