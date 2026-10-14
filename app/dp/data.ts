@@ -150,6 +150,30 @@ export const dpHubCards: DPHubCard[] = [
 
 export const featuredDPGallery: FeaturedDP[] = [
   {
+    id: "dp-feat-dark-shadow-silhouette",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-dark-shadow-silhouette.webp",
+    title: "Dark Moody Shadow Aesthetic DP",
+    alt: "Dark moody shadow silhouette aesthetic DP for Instagram circular profile picture",
+    category: "Aesthetic",
+    tag: "Trending 2026",
+  },
+  {
+    id: "dp-feat-golden-hour-glow-portrait",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-golden-hour-glow-portrait.webp",
+    title: "Golden Hour Glow Aesthetic DP",
+    alt: "Golden hour sunset glow aesthetic DP for Instagram profile avatar with warm bokeh",
+    category: "Aesthetic",
+    tag: "New Release",
+  },
+  {
+    id: "dp-feat-vintage-35mm-film-portrait",
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-vintage-35mm-film-portrait.webp",
+    title: "Vintage 35mm Retro Film DP",
+    alt: "Vintage 35mm retro film grain aesthetic DP for Instagram cute profile picture",
+    category: "Aesthetic",
+    tag: "Staff Pick",
+  },
+  {
     id: "dp-feat-cute-winter-outfits",
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cute-winter-outfits-cozy-ideas.webp",
     title: "Cute Winter Outfits & Cozy Ideas",
@@ -1174,6 +1198,30 @@ const INSTA_HIJAB_DP = [
 ];
 
 const AESTHETIC_DP_FOR_INSTAGRAM = [
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-dark-shadow-silhouette.webp",
+    label: "Dark Moody Shadow Silhouette",
+    keyword:
+      "aesthetic dp black dark dp aesthetic aesthetic shadow dp dark moody silhouette chiaroscuro profile picture instagram dp",
+    h: "h-94",
+    isNew: true,
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-golden-hour-glow-portrait.webp",
+    label: "Golden Hour Sunset Warm Glow",
+    keyword:
+      "aesthetic dp for instagram golden hour aesthetic dp minimalist aesthetic dp warm glow bokeh portrait profile picture instagram dp",
+    h: "h-94",
+    isNew: true,
+  },
+  {
+    url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-vintage-35mm-film-portrait.webp",
+    label: "Vintage 35mm Film Grain Portrait",
+    keyword:
+      "vintage aesthetic dp aesthetic dp for girls cute aesthetic dp retro 90s indie film profile picture instagram dp",
+    h: "h-94",
+    isNew: true,
+  },
   {
     url: "/aesthetic-dp-for-instagram/aesthetic-dp-for-instagram-cute-winter-outfits-cozy-ideas.webp",
     label: "Cute Winter Outfits & Cozy Ideas",
