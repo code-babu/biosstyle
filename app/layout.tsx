@@ -96,14 +96,6 @@ export default function RootLayout({
               url: "https://www.biosstyle.com",
               description:
                 "Discover the best Instagram bios, captions, usernames and DP ideas for girls and boys.",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: {
-                  "@type": "EntryPoint",
-                  urlTemplate: "https://www.biosstyle.com/search?q={search_term_string}",
-                },
-                "query-input": "required name=search_term_string",
-              },
             }),
           }}
         />

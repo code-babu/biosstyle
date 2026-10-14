@@ -1,16 +1,16 @@
 {
   "site": "https://www.biosstyle.com/",
   "date_range": {
-    "start": "2026-08-31",
-    "end": "2026-09-28"
+    "start": "2026-09-13",
+    "end": "2026-10-11"
   },
   "totals": {
     "rows": [
       {
-        "clicks": 1100,
-        "impressions": 37203,
-        "ctr": 0.029567507996666936,
-        "position": 8.77388920248367
+        "clicks": 1440,
+        "impressions": 55017,
+        "ctr": 0.02617372812039915,
+        "position": 6.930548739480524
       }
     ],
     "responseAggregationType": "byProperty"
@@ -22,18 +22,18 @@
       "isPending": false,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-09-30T17:35:01.500Z",
+      "lastDownloaded": "2026-10-13T09:31:03.959Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "51",
+          "submitted": "50",
           "indexed": "0"
         },
         {
           "type": "image",
-          "submitted": "351",
+          "submitted": "350",
           "indexed": "0"
         }
       ]
@@ -42,164 +42,229 @@
   "top_queries": [
     {
       "keys": ["biostylist. com"],
-      "clicks": 228,
-      "impressions": 844,
-      "ctr": 0.27014218009478674,
-      "position": 2.0343601895734595
+      "clicks": 326,
+      "impressions": 1347,
+      "ctr": 0.24201930215293244,
+      "position": 2.0267260579064588
     },
     {
       "keys": ["boistyle. com"],
-      "clicks": 31,
-      "impressions": 37,
-      "ctr": 0.8378378378378378,
-      "position": 1.2162162162162162
+      "clicks": 62,
+      "impressions": 76,
+      "ctr": 0.8157894736842105,
+      "position": 1.131578947368421
     },
     {
       "keys": ["biostylist.com"],
-      "clicks": 15,
-      "impressions": 66,
-      "ctr": 0.22727272727272727,
-      "position": 2.0454545454545454
-    },
-    {
-      "keys": ["biostyish com"],
-      "clicks": 13,
-      "impressions": 118,
-      "ctr": 0.11016949152542373,
-      "position": 3.9661016949152543
+      "clicks": 28,
+      "impressions": 127,
+      "ctr": 0.2204724409448819,
+      "position": 2.0551181102362204
     },
     {
       "keys": ["bio stylist.com"],
-      "clicks": 12,
-      "impressions": 183,
-      "ctr": 0.06557377049180328,
-      "position": 5.666666666666667
+      "clicks": 16,
+      "impressions": 322,
+      "ctr": 0.049689440993788817,
+      "position": 5.636645962732919
     },
     {
       "keys": ["bio stylus.com"],
-      "clicks": 11,
-      "impressions": 47,
-      "ctr": 0.23404255319148937,
-      "position": 5.085106382978723
+      "clicks": 14,
+      "impressions": 37,
+      "ctr": 0.3783783783783784,
+      "position": 3.2972972972972974
     },
     {
-      "keys": ["aesthetic dp for instagram"],
+      "keys": ["bio instagram boy 2 line"],
+      "clicks": 11,
+      "impressions": 290,
+      "ctr": 0.03793103448275862,
+      "position": 9.282758620689656
+    },
+    {
+      "keys": ["biostyish com"],
+      "clicks": 11,
+      "impressions": 95,
+      "ctr": 0.11578947368421053,
+      "position": 3.4
+    },
+    {
+      "keys": ["biostylist"],
+      "clicks": 10,
+      "impressions": 52,
+      "ctr": 0.19230769230769232,
+      "position": 2.0769230769230766
+    },
+    {
+      "keys": ["biostyish. com"],
       "clicks": 9,
-      "impressions": 7479,
-      "ctr": 0.0012033694344163659,
-      "position": 7.904532691536302
+      "impressions": 64,
+      "ctr": 0.140625,
+      "position": 3.25
     },
     {
       "keys": ["biostylih com"],
       "clicks": 9,
-      "impressions": 25,
-      "ctr": 0.36,
-      "position": 1.92
-    },
-    {
-      "keys": ["biostylist"],
-      "clicks": 8,
-      "impressions": 53,
-      "ctr": 0.1509433962264151,
-      "position": 3.5849056603773586
+      "impressions": 27,
+      "ctr": 0.3333333333333333,
+      "position": 2.0740740740740744
     },
     {
       "keys": ["biostylist com"],
+      "clicks": 9,
+      "impressions": 51,
+      "ctr": 0.17647058823529413,
+      "position": 2.0588235294117645
+    },
+    {
+      "keys": ["aesthetic dp"],
+      "clicks": 7,
+      "impressions": 8679,
+      "ctr": 0.0008065445327802742,
+      "position": 1.0506970849176172
+    },
+    {
+      "keys": ["aesthetic dp for instagram"],
+      "clicks": 7,
+      "impressions": 6954,
+      "ctr": 0.0010066148979004888,
+      "position": 8.285591026747195
+    },
+    {
+      "keys": ["2 line bio for instagram for boy"],
       "clicks": 6,
-      "impressions": 27,
-      "ctr": 0.2222222222222222,
-      "position": 2.111111111111111
+      "impressions": 193,
+      "ctr": 0.031088082901554404,
+      "position": 9.83419689119171
     },
     {
       "keys": ["biosty"],
-      "clicks": 5,
-      "impressions": 118,
-      "ctr": 0.0423728813559322,
-      "position": 6.677966101694915
+      "clicks": 6,
+      "impressions": 147,
+      "ctr": 0.04081632653061224,
+      "position": 6.401360544217687
     },
     {
-      "keys": ["biostyish. com"],
+      "keys": ["biostylih. com"],
       "clicks": 5,
-      "impressions": 38,
-      "ctr": 0.13157894736842105,
-      "position": 3.289473684210526
+      "impressions": 27,
+      "ctr": 0.18518518518518517,
+      "position": 2.6296296296296298
+    },
+    {
+      "keys": ["biostylisn. com"],
+      "clicks": 5,
+      "impressions": 30,
+      "ctr": 0.16666666666666666,
+      "position": 2.6
+    },
+    {
+      "keys": ["boistyle"],
+      "clicks": 5,
+      "impressions": 13,
+      "ctr": 0.38461538461538464,
+      "position": 5.6923076923076925
     },
     {
       "keys": ["\u092c\u093e\u092f\u094b\u0938\u094d\u091f\u093e\u0908\u0932 \u0915\u0949\u092e"],
       "clicks": 5,
-      "impressions": 10,
-      "ctr": 0.5,
-      "position": 1.2
+      "impressions": 12,
+      "ctr": 0.4166666666666667,
+      "position": 1.25
     },
     {
-      "keys": ["biostylih. com"],
+      "keys": ["bio style"],
       "clicks": 4,
-      "impressions": 17,
-      "ctr": 0.23529411764705882,
-      "position": 1.7647058823529411
+      "impressions": 99,
+      "ctr": 0.04040404040404041,
+      "position": 9.323232323232324
     },
     {
-      "keys": ["bio style dot com"],
+      "keys": ["bio instagram boy 2 line stylish font"],
       "clicks": 3,
-      "impressions": 16,
-      "ctr": 0.1875,
-      "position": 1.5625
+      "impressions": 25,
+      "ctr": 0.12,
+      "position": 5.8
+    },
+    {
+      "keys": ["biost lish.com"],
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 0.21428571428571427,
+      "position": 5.857142857142857
     },
     {
       "keys": ["biostylich com"],
       "clicks": 3,
-      "impressions": 22,
-      "ctr": 0.13636363636363635,
-      "position": 3.0454545454545454
+      "impressions": 20,
+      "ctr": 0.15,
+      "position": 3.15
     },
     {
-      "keys": ["boistyle"],
+      "keys": [
+        "\u0907\u0902\u0938\u094d\u091f\u093e\u0917\u094d\u0930\u093e\u092e \u0938\u094d\u091f\u093e\u0907\u0932\u093f\u0936 \u092c\u093e\u092f\u094b \u0939\u093f\u0902\u0926\u0940 \u092e\u0947\u0902 sad"
+      ],
       "clicks": 3,
-      "impressions": 6,
-      "ctr": 0.5,
-      "position": 6.5
+      "impressions": 33,
+      "ctr": 0.09090909090909091,
+      "position": 8.212121212121211
     },
     {
-      "keys": ["aesthetic dp"],
+      "keys": ["2 line bio for instagram for boy attitude"],
       "clicks": 2,
-      "impressions": 1981,
-      "ctr": 0.0010095911155981827,
-      "position": 1.0610802624936901
+      "impressions": 24,
+      "ctr": 0.08333333333333333,
+      "position": 10.541666666666666
     },
     {
-      "keys": ["asthetic instagram dp"],
+      "keys": ["bayo stile dot com"],
       "clicks": 2,
-      "impressions": 60,
-      "ctr": 0.03333333333333333,
-      "position": 7.933333333333334
+      "impressions": 2,
+      "ctr": 1,
+      "position": 1
     },
     {
-      "keys": ["bio stylish dot com"],
+      "keys": ["bio stil"],
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 0.2222222222222222,
+      "position": 5.666666666666667
+    },
+    {
+      "keys": ["bio style dot com"],
       "clicks": 2,
       "impressions": 11,
       "ctr": 0.18181818181818182,
-      "position": 3.3636363636363638
+      "position": 2.090909090909091
     },
     {
       "keys": ["bio stylist .com"],
       "clicks": 2,
-      "impressions": 8,
-      "ctr": 0.25,
-      "position": 4.5
+      "impressions": 11,
+      "ctr": 0.18181818181818182,
+      "position": 4.818181818181818
     },
     {
-      "keys": ["biost lish.com"],
+      "keys": ["bioestyle.com"],
       "clicks": 2,
-      "impressions": 10,
-      "ctr": 0.2,
-      "position": 6.2
+      "impressions": 5,
+      "ctr": 0.4,
+      "position": 1.4
+    },
+    {
+      "keys": ["biostlish com"],
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 0.5,
+      "position": 3.5
     },
     {
       "keys": ["biostyish.com"],
       "clicks": 2,
-      "impressions": 13,
-      "ctr": 0.15384615384615385,
-      "position": 3.769230769230769
+      "impressions": 24,
+      "ctr": 0.08333333333333333,
+      "position": 3.4166666666666665
     },
     {
       "keys": ["biostylet.com"],
@@ -207,6 +272,20 @@
       "impressions": 2,
       "ctr": 1,
       "position": 2
+    },
+    {
+      "keys": ["biostyliah. com"],
+      "clicks": 2,
+      "impressions": 2,
+      "ctr": 1,
+      "position": 2
+    },
+    {
+      "keys": ["biostylich"],
+      "clicks": 2,
+      "impressions": 64,
+      "ctr": 0.03125,
+      "position": 5.484375
     },
     {
       "keys": ["biostylis. com"],
@@ -218,509 +297,439 @@
     {
       "keys": ["biostylis.com"],
       "clicks": 2,
-      "impressions": 20,
-      "ctr": 0.1,
-      "position": 2.35
+      "impressions": 21,
+      "ctr": 0.09523809523809523,
+      "position": 2.571428571428571
     },
     {
-      "keys": ["biosylish com"],
+      "keys": ["biostylish. com"],
       "clicks": 2,
       "impressions": 5,
       "ctr": 0.4,
-      "position": 2.6
+      "position": 41.8
     },
     {
-      "keys": ["classic dp for instagram"],
+      "keys": ["cute insta dp"],
       "clicks": 2,
-      "impressions": 61,
-      "ctr": 0.03278688524590164,
-      "position": 7.737704918032787
+      "impressions": 419,
+      "ctr": 0.00477326968973747,
+      "position": 8.894988066825775
     },
     {
-      "keys": ["\u092c\u093e\u092f\u094b style.com"],
+      "keys": ["instagram bio for boys simple 2 line"],
       "clicks": 2,
-      "impressions": 5,
-      "ctr": 0.4,
-      "position": 3.4
+      "impressions": 32,
+      "ctr": 0.0625,
+      "position": 8
     },
     {
-      "keys": ["2 line bio for instagram for boy attitude"],
+      "keys": ["instagram dp aesthetic"],
+      "clicks": 2,
+      "impressions": 554,
+      "ctr": 0.0036101083032490976,
+      "position": 7.680505415162455
+    },
+    {
+      "keys": ["short self love hindi captions for instagram"],
+      "clicks": 2,
+      "impressions": 53,
+      "ctr": 0.03773584905660377,
+      "position": 8.264150943396228
+    },
+    {
+      "keys": ["wolf instagram bio for boy"],
+      "clicks": 2,
+      "impressions": 25,
+      "ctr": 0.08,
+      "position": 6.36
+    },
+    {
+      "keys": ["2 line bio for boy"],
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333333333333333,
-      "position": 28.666666666666668
+      "impressions": 13,
+      "ctr": 0.07692307692307693,
+      "position": 4.384615384615385
+    },
+    {
+      "keys": ["aesthetic dp for instagram hd"],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5.5
     },
     {
       "keys": ["aesthetic dp hd"],
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 6.2
+      "impressions": 23,
+      "ctr": 0.043478260869565216,
+      "position": 7.304347826086956
     },
     {
       "keys": ["aesthetic dp instagram"],
       "clicks": 1,
-      "impressions": 69,
-      "ctr": 0.014492753623188406,
-      "position": 9.391304347826088
+      "impressions": 100,
+      "ctr": 0.01,
+      "position": 9.4
     },
     {
-      "keys": ["aesthetic dps for instagram"],
+      "keys": ["aesthetic pic dp for instagram"],
       "clicks": 1,
-      "impressions": 126,
-      "ctr": 0.007936507936507936,
-      "position": 8.103174603174603
+      "impressions": 6,
+      "ctr": 0.16666666666666666,
+      "position": 9
     },
     {
-      "keys": ["aesthetic insta dp"],
+      "keys": ["asthetic instagram dp"],
       "clicks": 1,
-      "impressions": 919,
-      "ctr": 0.001088139281828074,
-      "position": 7.714907508161045
+      "impressions": 75,
+      "ctr": 0.013333333333333334,
+      "position": 7.866666666666666
     },
     {
-      "keys": ["aesthetic instagram dps"],
-      "clicks": 1,
-      "impressions": 21,
-      "ctr": 0.047619047619047616,
-      "position": 7.095238095238095
-    },
-    {
-      "keys": ["bayo stylish dot kom"],
-      "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 3.8
-    },
-    {
-      "keys": ["best aesthetic dp for instagram"],
-      "clicks": 1,
-      "impressions": 233,
-      "ctr": 0.004291845493562232,
-      "position": 8.300429184549357
-    },
-    {
-      "keys": ["best dp for instagram aesthetic"],
-      "clicks": 1,
-      "impressions": 109,
-      "ctr": 0.009174311926605505,
-      "position": 8.954128440366972
-    },
-    {
-      "keys": ["bio in nepali"],
-      "clicks": 1,
-      "impressions": 33,
-      "ctr": 0.030303030303030304,
-      "position": 6.121212121212121
-    },
-    {
-      "keys": ["bio st"],
-      "clicks": 1,
-      "impressions": 10,
-      "ctr": 0.1,
-      "position": 6
-    },
-    {
-      "keys": ["biostlish com"],
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 3
-    },
-    {
-      "keys": ["biostvlish com"],
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 3.25
-    },
-    {
-      "keys": ["biostyl"],
-      "clicks": 1,
-      "impressions": 16,
-      "ctr": 0.0625,
-      "position": 9.0625
-    },
-    {
-      "keys": ["biostylesh. com"],
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 2
-    },
-    {
-      "keys": ["biostyliah. com"],
+      "keys": ["bayo style dot kom"],
       "clicks": 1,
       "impressions": 1,
       "ctr": 1,
-      "position": 2
-    },
-    {
-      "keys": ["biostylich"],
-      "clicks": 1,
-      "impressions": 24,
-      "ctr": 0.041666666666666664,
-      "position": 5.375
-    },
-    {
-      "keys": ["biostylih"],
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 2
-    },
-    {
-      "keys": ["biostylis com"],
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 2
-    },
-    {
-      "keys": ["boi style.com"],
-      "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
       "position": 3
-    },
-    {
-      "keys": ["by style.com"],
-      "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 5.4
     }
   ],
   "top_pages": [
     {
       "keys": ["https://www.biosstyle.com/"],
-      "clicks": 798,
-      "impressions": 3275,
-      "ctr": 0.24366412213740457,
-      "position": 3.8983206106870227
+      "clicks": 1018,
+      "impressions": 4433,
+      "ctr": 0.22964132641551996,
+      "position": 3.572749830814347
     },
     {
       "keys": ["https://www.biosstyle.com/bios"],
-      "clicks": 118,
-      "impressions": 468,
-      "ctr": 0.25213675213675213,
-      "position": 6.1260683760683765
+      "clicks": 163,
+      "impressions": 611,
+      "ctr": 0.26677577741407527,
+      "position": 5.890343698854337
     },
     {
       "keys": ["https://www.biosstyle.com/bios/nepali-bio-for-instagram"],
-      "clicks": 50,
-      "impressions": 1320,
-      "ctr": 0.03787878787878788,
-      "position": 6.3090909090909095
+      "clicks": 58,
+      "impressions": 1588,
+      "ctr": 0.036523929471032744,
+      "position": 5.9634760705289676
     },
     {
       "keys": ["https://www.biosstyle.com/dp/aesthetic-dp-for-instagram"],
-      "clicks": 43,
-      "impressions": 23101,
-      "ctr": 0.0018613912817626943,
-      "position": 7.038396606207524
-    },
-    {
-      "keys": ["https://www.biosstyle.com/bios/instagram-stylish-bio"],
-      "clicks": 26,
-      "impressions": 322,
-      "ctr": 0.08074534161490683,
-      "position": 16.83229813664596
-    },
-    {
-      "keys": ["https://www.biosstyle.com/dp/couple-dp-for-instagram"],
-      "clicks": 11,
-      "impressions": 596,
-      "ctr": 0.018456375838926176,
-      "position": 8.221476510067113
+      "clicks": 41,
+      "impressions": 35768,
+      "ctr": 0.0011462760008946545,
+      "position": 5.448753075374636
     },
     {
       "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-boys"],
-      "clicks": 8,
-      "impressions": 324,
-      "ctr": 0.024691358024691357,
-      "position": 28.114197530864196
+      "clicks": 38,
+      "impressions": 983,
+      "ctr": 0.038657171922685654,
+      "position": 11.185147507629704
+    },
+    {
+      "keys": ["https://www.biosstyle.com/bios/instagram-stylish-bio"],
+      "clicks": 23,
+      "impressions": 254,
+      "ctr": 0.09055118110236221,
+      "position": 16
+    },
+    {
+      "keys": ["https://www.biosstyle.com/bios/sad-bio-instagram-in-hindi"],
+      "clicks": 18,
+      "impressions": 395,
+      "ctr": 0.04556962025316456,
+      "position": 8.665822784810127
     },
     {
       "keys": ["https://www.biosstyle.com/captions/hashtag-caption-for-instagram"],
-      "clicks": 6,
-      "impressions": 336,
-      "ctr": 0.017857142857142856,
-      "position": 17.074404761904763
+      "clicks": 11,
+      "impressions": 497,
+      "ctr": 0.022132796780684104,
+      "position": 14.217303822937625
     },
     {
-      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude"],
-      "clicks": 5,
-      "impressions": 245,
-      "ctr": 0.02040816326530612,
-      "position": 13.310204081632653
+      "keys": ["https://www.biosstyle.com/usernames/stylish-instagram-usernames"],
+      "clicks": 8,
+      "impressions": 300,
+      "ctr": 0.02666666666666667,
+      "position": 7.81
+    },
+    {
+      "keys": ["https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio"],
+      "clicks": 6,
+      "impressions": 1094,
+      "ctr": 0.005484460694698354,
+      "position": 10.483546617915906
+    },
+    {
+      "keys": ["https://www.biosstyle.com/dp"],
+      "clicks": 6,
+      "impressions": 634,
+      "ctr": 0.00946372239747634,
+      "position": 7.794952681388013
+    },
+    {
+      "keys": ["https://www.biosstyle.com/dp/couple-dp-for-instagram"],
+      "clicks": 6,
+      "impressions": 368,
+      "ctr": 0.016304347826086956,
+      "position": 8.991847826086957
     },
     {
       "keys": ["https://www.biosstyle.com/dp/love-dp-for-instagram"],
       "clicks": 5,
-      "impressions": 282,
-      "ctr": 0.01773049645390071,
-      "position": 8.095744680851064
+      "impressions": 310,
+      "ctr": 0.016129032258064516,
+      "position": 7.503225806451613
+    },
+    {
+      "keys": ["https://www.biosstyle.com/usernames"],
+      "clicks": 5,
+      "impressions": 198,
+      "ctr": 0.025252525252525252,
+      "position": 9.45959595959596
     },
     {
       "keys": ["https://www.biosstyle.com/usernames/instagram-usernames-for-boys"],
       "clicks": 5,
-      "impressions": 448,
-      "ctr": 0.011160714285714286,
-      "position": 8.823660714285715
+      "impressions": 363,
+      "ctr": 0.013774104683195593,
+      "position": 8.278236914600551
     },
     {
-      "keys": ["https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio"],
-      "clicks": 4,
-      "impressions": 855,
-      "ctr": 0.004678362573099415,
-      "position": 10.58830409356725
+      "keys": ["https://www.biosstyle.com/usernames/self-love-instagram-usernames"],
+      "clicks": 5,
+      "impressions": 560,
+      "ctr": 0.008928571428571428,
+      "position": 6.473214285714286
     },
     {
       "keys": ["https://www.biosstyle.com/usernames/unique-instagram-usernames"],
-      "clicks": 4,
-      "impressions": 425,
-      "ctr": 0.009411764705882352,
-      "position": 23.79529411764706
+      "clicks": 5,
+      "impressions": 484,
+      "ctr": 0.010330578512396695,
+      "position": 21.820247933884296
     },
     {
-      "keys": ["https://www.biosstyle.com/dp"],
+      "keys": ["https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls"],
+      "clicks": 4,
+      "impressions": 956,
+      "ctr": 0.0041841004184100415,
+      "position": 7.376569037656904
+    },
+    {
+      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude"],
       "clicks": 3,
-      "impressions": 338,
-      "ctr": 0.008875739644970414,
-      "position": 7.795857988165681
+      "impressions": 236,
+      "ctr": 0.012711864406779662,
+      "position": 8.75
+    },
+    {
+      "keys": ["https://www.biosstyle.com/bios/swag-attitude-bio-for-instagram-for-girl"],
+      "clicks": 3,
+      "impressions": 58,
+      "ctr": 0.05172413793103448,
+      "position": 8.879310344827587
+    },
+    {
+      "keys": ["https://www.biosstyle.com/dp/instagram-cute-dp"],
+      "clicks": 3,
+      "impressions": 1406,
+      "ctr": 0.0021337126600284497,
+      "position": 8.517780938833571
     },
     {
       "keys": ["https://www.biosstyle.com/tools/instagram-story-saver"],
       "clicks": 3,
-      "impressions": 51,
-      "ctr": 0.058823529411764705,
-      "position": 14.823529411764707
+      "impressions": 330,
+      "ctr": 0.00909090909090909,
+      "position": 9.987878787878788
     },
     {
-      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude"],
+      "keys": ["https://www.biosstyle.com/captions"],
       "clicks": 2,
-      "impressions": 444,
-      "ctr": 0.0045045045045045045,
-      "position": 9.468468468468469
+      "impressions": 10,
+      "ctr": 0.2,
+      "position": 6
     },
     {
-      "keys": ["https://www.biosstyle.com/bios/sad-bio-instagram-in-hindi"],
+      "keys": ["https://www.biosstyle.com/captions/self-love-captions-in-hindi-for-instagram"],
       "clicks": 2,
-      "impressions": 87,
-      "ctr": 0.022988505747126436,
-      "position": 9.10344827586207
+      "impressions": 269,
+      "ctr": 0.007434944237918215,
+      "position": 9.520446096654275
     },
     {
-      "keys": ["https://www.biosstyle.com/captions/nature-captions-for-instagram"],
+      "keys": ["https://www.biosstyle.com/dp/instagram-hijab-dp"],
       "clicks": 2,
-      "impressions": 443,
-      "ctr": 0.004514672686230248,
-      "position": 52.309255079006775
-    },
-    {
-      "keys": ["https://www.biosstyle.com/dp/best-dp-for-instagram-for-girls"],
-      "clicks": 2,
-      "impressions": 286,
-      "ctr": 0.006993006993006993,
-      "position": 7.933566433566433
-    },
-    {
-      "keys": ["https://www.biosstyle.com/dp/sad-dp-for-instagram"],
-      "clicks": 2,
-      "impressions": 140,
-      "ctr": 0.014285714285714285,
-      "position": 8.057142857142857
-    },
-    {
-      "keys": ["https://www.biosstyle.com/usernames"],
-      "clicks": 2,
-      "impressions": 102,
-      "ctr": 0.0196078431372549,
-      "position": 7.46078431372549
-    },
-    {
-      "keys": ["https://www.biosstyle.com/usernames/aesthetic-instagram-usernames"],
-      "clicks": 2,
-      "impressions": 544,
-      "ctr": 0.003676470588235294,
-      "position": 19.220588235294116
+      "impressions": 580,
+      "ctr": 0.0034482758620689655,
+      "position": 6.710344827586207
     },
     {
       "keys": ["https://www.biosstyle.com/usernames/attitude-instagram-usernames"],
       "clicks": 2,
-      "impressions": 106,
-      "ctr": 0.018867924528301886,
-      "position": 13.056603773584905
+      "impressions": 123,
+      "ctr": 0.016260162601626018,
+      "position": 15.333333333333334
     },
     {
       "keys": ["https://www.biosstyle.com/usernames/instagram-username-for-girls"],
       "clicks": 2,
-      "impressions": 125,
-      "ctr": 0.016,
-      "position": 9.696
+      "impressions": 182,
+      "ctr": 0.01098901098901099,
+      "position": 9.554945054945055
     },
     {
-      "keys": ["https://www.biosstyle.com/usernames/self-love-instagram-usernames"],
-      "clicks": 2,
-      "impressions": 229,
-      "ctr": 0.008733624454148471,
-      "position": 6.183406113537118
-    },
-    {
-      "keys": ["https://www.biosstyle.com/usernames/stylish-instagram-usernames"],
-      "clicks": 2,
-      "impressions": 158,
-      "ctr": 0.012658227848101266,
-      "position": 8.632911392405063
-    },
-    {
-      "keys": ["https://www.biosstyle.com/bios/swag-attitude-bio-for-instagram-for-girl"],
+      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-girls"],
       "clicks": 1,
-      "impressions": 104,
-      "ctr": 0.009615384615384616,
-      "position": 12.48076923076923
+      "impressions": 207,
+      "ctr": 0.004830917874396135,
+      "position": 57.65700483091788
     },
     {
-      "keys": ["https://www.biosstyle.com/captions"],
+      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude"],
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 0.16666666666666666,
-      "position": 7.833333333333333
+      "impressions": 415,
+      "ctr": 0.0024096385542168677,
+      "position": 8.25301204819277
     },
     {
-      "keys": ["https://www.biosstyle.com/captions/instagram-captions-for-couples"],
+      "keys": ["https://www.biosstyle.com/captions/nature-captions-for-instagram"],
       "clicks": 1,
-      "impressions": 76,
-      "ctr": 0.013157894736842105,
-      "position": 36.35526315789474
+      "impressions": 362,
+      "ctr": 0.0027624309392265192,
+      "position": 44.58839779005525
+    },
+    {
+      "keys": ["https://www.biosstyle.com/captions/self-love-captions-for-instagram"],
+      "clicks": 1,
+      "impressions": 190,
+      "ctr": 0.005263157894736842,
+      "position": 31.936842105263157
     },
     {
       "keys": ["https://www.biosstyle.com/captions/self-love-captions-for-instagram-for-girl"],
       "clicks": 1,
-      "impressions": 58,
-      "ctr": 0.017241379310344827,
-      "position": 9.189655172413794
+      "impressions": 79,
+      "ctr": 0.012658227848101266,
+      "position": 8.88607594936709
     },
     {
-      "keys": ["https://www.biosstyle.com/captions/self-love-captions-in-hindi-for-instagram"],
+      "keys": ["https://www.biosstyle.com/dp/instagram-dp-for-girls"],
       "clicks": 1,
-      "impressions": 122,
-      "ctr": 0.00819672131147541,
-      "position": 9.180327868852459
+      "impressions": 36,
+      "ctr": 0.027777777777777776,
+      "position": 8.13888888888889
     },
     {
-      "keys": ["https://www.biosstyle.com/dp/instagram-cute-dp"],
+      "keys": ["https://www.biosstyle.com/usernames/aesthetic-instagram-usernames"],
       "clicks": 1,
-      "impressions": 911,
-      "ctr": 0.0010976948408342481,
-      "position": 8.79582875960483
-    },
-    {
-      "keys": ["https://www.biosstyle.com/dp/instagram-hijab-dp"],
-      "clicks": 1,
-      "impressions": 469,
-      "ctr": 0.0021321961620469083,
-      "position": 6.070362473347548
+      "impressions": 279,
+      "ctr": 0.0035842293906810036,
+      "position": 14.236559139784946
     },
     {
       "keys": ["https://www.biosstyle.com/usernames/sad-instagram-usernames"],
       "clicks": 1,
       "impressions": 168,
       "ctr": 0.005952380952380952,
-      "position": 25.791666666666668
+      "position": 24.398809523809526
     },
     {
       "keys": ["https://www.biosstyle.com/about"],
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 41,
       "ctr": 0,
-      "position": 6.826086956521739
-    },
-    {
-      "keys": ["https://www.biosstyle.com/bios/instagram-bio-for-girls"],
-      "clicks": 0,
-      "impressions": 145,
-      "ctr": 0,
-      "position": 41.92413793103448
+      "position": 6.097560975609756
     },
     {
       "keys": ["https://www.biosstyle.com/bios/instagram-bio-shayari-hindi"],
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 13,
       "ctr": 0,
-      "position": 18.433333333333334
+      "position": 18
     },
     {
       "keys": ["https://www.biosstyle.com/captions/aesthetic-captions-for-instagram"],
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 49,
       "ctr": 0,
-      "position": 8.967741935483872
+      "position": 8.591836734693878
+    },
+    {
+      "keys": ["https://www.biosstyle.com/captions/instagram-captions-for-couples"],
+      "clicks": 0,
+      "impressions": 109,
+      "ctr": 0,
+      "position": 26.853211009174313
     },
     {
       "keys": ["https://www.biosstyle.com/captions/instagram-captions-for-girls"],
       "clicks": 0,
-      "impressions": 90,
+      "impressions": 193,
       "ctr": 0,
-      "position": 11.122222222222222
+      "position": 14.186528497409327
     },
     {
       "keys": ["https://www.biosstyle.com/captions/instagram-captions-for-girls-attitude"],
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9.821428571428571
+      "position": 9.588235294117647
     },
     {
       "keys": ["https://www.biosstyle.com/captions/instagram-captions-for-girls-traditional"],
       "clicks": 0,
-      "impressions": 95,
+      "impressions": 93,
       "ctr": 0,
-      "position": 13.91578947368421
+      "position": 19.881720430107528
     },
     {
-      "keys": ["https://www.biosstyle.com/captions/self-love-captions-for-instagram"],
+      "keys": ["https://www.biosstyle.com/dp/instagram-hijab-dp/"],
       "clicks": 0,
-      "impressions": 191,
+      "impressions": 1,
       "ctr": 0,
-      "position": 36.62303664921466
+      "position": 1
     },
     {
-      "keys": ["https://www.biosstyle.com/dp/instagram-dp-for-girls"],
+      "keys": ["https://www.biosstyle.com/dp/sad-dp-for-instagram"],
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 141,
       "ctr": 0,
-      "position": 8.333333333333332
+      "position": 7.8936170212765955
+    },
+    {
+      "keys": ["https://www.biosstyle.com/privacy-policy"],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": ["https://www.biosstyle.com/terms-and-conditions"],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.6
     },
     {
       "keys": ["https://www.biosstyle.com/tools"],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 18,
       "ctr": 0,
-      "position": 13
+      "position": 15.11111111111111
     }
   ],
   "pagespeed": {
     "mobile": {
-      "performance_score": 66.0,
-      "fcp": "2.5 s",
-      "lcp": "5.2 s",
-      "tbt": "380 ms",
-      "cls": "0.007",
-      "crux_overall": "POOR_OR_NEEDS_IMPROVEMENT_LCP"
+      "error": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=30)"
     },
     "desktop": {
-      "performance_score": 88.0,
-      "seo_score": 0,
-      "accessibility_score": 0,
-      "best_practices_score": 0,
-      "fcp": "0.6\u00a0s",
-      "lcp": "2.0\u00a0s",
-      "tbt": "120\u00a0ms",
-      "cls": "0.018",
-      "speed_index": "1.2\u00a0s",
-      "crux_overall": "NO_DATA"
+      "error": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=30)"
     }
   }
 }
