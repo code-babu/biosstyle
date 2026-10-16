@@ -33,6 +33,11 @@ export const metadata: Metadata = {
     "instagram reel audio download mp3",
     "save instagram reel music",
   ],
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools/instagram-audio-downloader",
   },

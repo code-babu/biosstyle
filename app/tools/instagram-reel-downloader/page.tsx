@@ -38,6 +38,11 @@ export const metadata: Metadata = {
     "insta reel download hd",
     "instagram reel mp4 downloader",
   ],
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools/instagram-reel-downloader",
   },

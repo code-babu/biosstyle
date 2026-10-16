@@ -70,7 +70,6 @@ export const metadata: Metadata = {
   category: "social media, lifestyle, instagram tools",
   other: {
     "p:domain_verify": "f921ba7012b4e7a9978fb211b5fec86f",
-    "cuelinks-verification": "VERIFY-CL-CJMBXZVC",
   },
 };
 
@@ -91,11 +90,41 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "BiosStyle",
-              url: "https://www.biosstyle.com",
-              description:
-                "Discover the best Instagram bios, captions, usernames and DP ideas for girls and boys.",
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  "@id": "https://www.biosstyle.com/#website",
+                  url: "https://www.biosstyle.com",
+                  name: "BiosStyle",
+                  description:
+                    "Discover 10,000+ curated Instagram bios, aesthetic captions, stylish usernames, and HD profile picture DPs.",
+                  publisher: {
+                    "@id": "https://www.biosstyle.com/#organization",
+                  },
+                },
+                {
+                  "@type": "Organization",
+                  "@id": "https://www.biosstyle.com/#organization",
+                  name: "BiosStyle",
+                  url: "https://www.biosstyle.com",
+                  logo: "https://www.biosstyle.com/logo/transparent-logo.png",
+                  foundingDate: "2024",
+                  founder: {
+                    "@type": "Person",
+                    name: "Rohan K.",
+                    jobTitle: "Founder & Lead Curator",
+                  },
+                  contactPoint: {
+                    "@type": "ContactPoint",
+                    contactType: "Customer Support",
+                    email: "contact@biosstyle.com",
+                  },
+                  sameAs: [
+                    "https://www.pinterest.com/biosstyle",
+                    "https://www.instagram.com/biosstyle",
+                  ],
+                },
+              ],
             }),
           }}
         />
@@ -119,15 +148,6 @@ export default function RootLayout({
           })(window, document, "clarity", "script", "yll7uzpau5");`}
         </Script>
 
-        {/* ── Google AdSense ─────────────────────────────────── */}
-        <Script
-          id="google-adsense"
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
-          crossOrigin="anonymous"
-          strategy="lazyOnload"
-        />
-
         {/* ── OneSignal Web Push ──────────────────────────────── */}
         <Script id="onesignal-init" strategy="lazyOnload">
           {`if (typeof window !== "undefined" && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
@@ -147,16 +167,6 @@ export default function RootLayout({
               });
             });
           }`}
-        </Script>
-
-        {/* ── Cuelinks (Auto-Affiliate for 1000+ Indian stores) ── */}
-        <Script id="cuelinks-init" strategy="lazyOnload">
-          {`(function(c,l,a,r,i,t,s){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://cdn.cuelinks.com/js/cuelinks.js";
-            t.setAttribute("data-clid","277192");
-            s=l.getElementsByTagName(r)[0];s.parentNode.insertBefore(t,s);
-          })(window, document, "cuelinks", "script");`}
         </Script>
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">

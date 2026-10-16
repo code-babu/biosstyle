@@ -56,6 +56,7 @@ export function ServerAdSlot({ slot, className = "" }: ServerAdSlotProps) {
  * In-content ad break for server components.
  */
 export function ServerInContentAd({ className = "" }: { className?: string }) {
+  if (!ADSENSE_CONFIG.enabled) return null;
   return (
     <div className={`w-full max-w-4xl mx-auto px-4 py-6 ${className}`}>
       <ServerAdSlot slot="inContentBanner" />

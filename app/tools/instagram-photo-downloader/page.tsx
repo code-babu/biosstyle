@@ -30,6 +30,11 @@ export const metadata: Metadata = {
     "download insta photos online",
     "instagram carousel downloader",
   ],
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools/instagram-photo-downloader",
   },

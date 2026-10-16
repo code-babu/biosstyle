@@ -22,6 +22,11 @@ export const metadata: Metadata = {
     "instagram highlight downloader",
     "download instagram highlights",
   ],
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools/instagram-story-saver",
   },

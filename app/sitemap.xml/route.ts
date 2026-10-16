@@ -20,12 +20,6 @@ interface SitemapRoute {
 const ALL_ROUTES: SitemapRoute[] = [
   // ── Core / Hub Routes ──
   { path: "", changefreq: "daily", priority: 1.0 },
-  { path: "/tools", changefreq: "daily", priority: 0.95 },
-  { path: "/tools/instagram-video-downloader", changefreq: "daily", priority: 0.95 },
-  { path: "/tools/instagram-reel-downloader", changefreq: "daily", priority: 0.95 },
-  { path: "/tools/instagram-photo-downloader", changefreq: "weekly", priority: 0.9 },
-  { path: "/tools/instagram-story-saver", changefreq: "weekly", priority: 0.9 },
-  { path: "/tools/instagram-audio-downloader", changefreq: "weekly", priority: 0.9 },
   { path: "/bios", changefreq: "daily", priority: 0.9 },
   { path: "/captions", changefreq: "daily", priority: 0.9 },
   { path: "/usernames", changefreq: "daily", priority: 0.9 },
@@ -91,6 +85,34 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/contact", changefreq: "monthly", priority: 0.5 },
   { path: "/privacy-policy", changefreq: "monthly", priority: 0.3 },
   { path: "/terms-and-conditions", changefreq: "monthly", priority: 0.3 },
+
+  // ── Editorial Blog Routes (6 routes) ──
+  { path: "/blog", changefreq: "daily", priority: 0.8 },
+  {
+    path: "/blog/how-to-write-the-perfect-instagram-bio-2026",
+    changefreq: "weekly",
+    priority: 0.85,
+  },
+  {
+    path: "/blog/instagram-bio-character-limit-guide",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+  {
+    path: "/blog/best-aesthetic-fonts-symbols-instagram",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+  {
+    path: "/blog/how-to-make-instagram-profile-aesthetic",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
+  {
+    path: "/blog/instagram-bio-ideas-for-small-business",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
 ];
 
 const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {

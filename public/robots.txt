@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /search
+Disallow: /tools/
+Disallow: /api/
 
 # Dedicated AI Search Engine & Grounding Crawlers
 User-agent: GPTBot

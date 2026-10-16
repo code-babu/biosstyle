@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import CategoryGrid from "@/components/CategoryGrid";
-import { HomeDownloaderHighlight } from "@/components/HomeDownloaderHighlight";
+
 import TrendingBios from "@/components/TrendingBios";
 import PopularCaptions from "@/components/PopularCaptions";
 import StylishUsernames from "@/components/StylishUsernames";
 import FeaturedGallery from "@/components/FeaturedGallery";
-import AffiliatePromo from "@/components/AffiliatePromo";
 
 import FAQ from "@/components/FAQ";
-import { ServerInContentAd } from "@/components/ads/ServerAdSlot";
 
 export const metadata: Metadata = {
   title: "BiosStyle – 50,000+ Instagram Bios, Captions & DP [HD]",
@@ -34,22 +32,13 @@ export default function HomePage() {
       <main>
         <Hero />
         <CategoryGrid />
-        <HomeDownloaderHighlight />
-        <TrendingBios />
 
-        {/* ── Ad Slot: Between content sections ─────────── */}
-        <ServerInContentAd />
+        <TrendingBios />
 
         <PopularCaptions />
 
-        {/* ── Affiliate: ClickBank (Unlock The Scrambler) ── */}
-        <AffiliatePromo />
-
         <StylishUsernames />
         <FeaturedGallery />
-
-        {/* ── Ad Slot: Before FAQ ──────────────────────── */}
-        <ServerInContentAd />
 
         <FAQ />
       </main>

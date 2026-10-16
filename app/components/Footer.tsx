@@ -58,14 +58,14 @@ const DP_LINKS: [string, string][] = [
   ["Sad DP", "/dp/sad-dp-for-instagram"],
 ];
 
-// Tools — explicit hrefs
-const TOOLS_LINKS: [string, string][] = [
-  ["Video Downloader", "/tools/instagram-video-downloader"],
-  ["Reel Downloader", "/tools/instagram-reel-downloader"],
-  ["Photo Downloader", "/tools/instagram-photo-downloader"],
-  ["Story Saver", "/tools/instagram-story-saver"],
-  ["Audio Downloader", "/tools/instagram-audio-downloader"],
-  ["All Free Tools", "/tools"],
+// Explore & Info links replacing tool downloader links
+const QUICK_LINKS: [string, string][] = [
+  ["Creator Blog", "/blog"],
+  ["About BiosStyle", "/about"],
+  ["Contact Us", "/contact"],
+  ["Privacy Policy", "/privacy-policy"],
+  ["Terms of Service", "/terms-and-conditions"],
+  ["Trending Bios", "/bios"],
 ];
 
 const Footer: React.FC = () => {
@@ -182,11 +182,11 @@ const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Free Tools */}
+          {/* Quick Links */}
           <div>
-            <h4 className="font-display font-semibold text-sm text-foreground mb-3">Free Tools</h4>
+            <h4 className="font-display font-semibold text-sm text-foreground mb-3">Quick Links</h4>
             <ul className="space-y-2">
-              {TOOLS_LINKS.map(([label, href]) => (
+              {QUICK_LINKS.map(([label, href]) => (
                 <li key={href}>
                   <Link
                     href={href}

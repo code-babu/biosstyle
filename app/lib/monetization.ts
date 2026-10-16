@@ -10,13 +10,6 @@ export const ADSENSE_CONFIG = {
   enabled: false,
 } as const;
 
-// ── Cuelinks ────────────────────────────────────────────────────────────────
-export const CUELINKS_CONFIG = {
-  /** Your Cuelinks publisher ID — sign up at cuelinks.com */
-  publisherId: "XXXXXXXX", // TODO: Replace with your Cuelinks publisher ID
-  enabled: true,
-} as const;
-
 // ── Ad Slot Definitions ─────────────────────────────────────────────────────
 // Define reusable ad units with slot IDs from your AdSense dashboard.
 // After creating ad units in AdSense, paste the slot IDs here.

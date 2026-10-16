@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Download, Sparkles, ArrowRight } from "lucide-react";
+import { BookOpen, Sparkles, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface ToolPromoBannerProps {
@@ -12,10 +12,10 @@ interface ToolPromoBannerProps {
 }
 
 export const ToolPromoBanner: React.FC<ToolPromoBannerProps> = ({
-  title = "⚡ Save Trending Reels & Videos in 1080p Full HD",
-  subtitle = "Need to download an aesthetic Reel or audio track for your profile? Use our free Instagram Video & Reel Downloader — no watermark, 100% fast & unlimited.",
-  ctaText = "Download Reels & Videos Free",
-  ctaHref = "/tools/instagram-video-downloader",
+  title = "✨ Master Your Instagram Aesthetic with Expert Guides",
+  subtitle = "Learn how to craft high-converting bios, master Instagram character limits, format line breaks, and combine aesthetic symbols effortlessly.",
+  ctaText = "Explore Creator Guides",
+  ctaHref = "/blog",
   className,
 }) => {
   return (
@@ -34,8 +34,8 @@ export const ToolPromoBanner: React.FC<ToolPromoBannerProps> = ({
       <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2 text-center md:text-left">
           <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 px-3 py-1 text-xs font-bold text-fuchsia-300 mb-1">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Free Creator Utility</span>
+            <BookOpen className="w-3.5 h-3.5" />
+            <span>Profile Strategy & Guides</span>
           </div>
           <h3 className="font-display text-xl sm:text-2xl font-bold text-white tracking-tight">
             {title}
@@ -47,7 +47,7 @@ export const ToolPromoBanner: React.FC<ToolPromoBannerProps> = ({
           href={ctaHref}
           className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-fuchsia-500/25 transition-all hover:scale-105 active:scale-95"
         >
-          <Download className="w-4 h-4" />
+          <BookOpen className="w-4 h-4" />
           <span>{ctaText}</span>
           <ArrowRight className="w-4 h-4" />
         </Link>

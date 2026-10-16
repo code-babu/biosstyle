@@ -80,6 +80,7 @@ export const AdSlot: React.FC<AdSlotProps> = ({ slot, className = "", showLabel 
  * between content sections. Use this between bio/caption card grids.
  */
 export const InContentAd: React.FC<{ className?: string }> = ({ className = "" }) => {
+  if (!ADSENSE_CONFIG.enabled) return null;
   return (
     <div className={`w-full max-w-4xl mx-auto px-4 py-6 ${className}`}>
       <AdSlot slot="inContentBanner" />
@@ -92,6 +93,7 @@ export const InContentAd: React.FC<{ className?: string }> = ({ className = "" }
  * Matches the visual style of content cards.
  */
 export const InFeedAd: React.FC<{ className?: string }> = ({ className = "" }) => {
+  if (!ADSENSE_CONFIG.enabled) return null;
   return (
     <div
       className={`rounded-2xl border border-white/[0.07] bg-white/[0.03] backdrop-blur-xl p-4 flex items-center justify-center min-h-[250px] ${className}`}

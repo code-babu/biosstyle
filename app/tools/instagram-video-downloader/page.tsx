@@ -57,6 +57,11 @@ export const metadata: Metadata = {
     "how to download instagram videos",
     "instagram video download --",
   ],
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools/instagram-video-downloader",
   },

@@ -8,6 +8,11 @@ export const metadata: Metadata = {
   title: "Free Instagram Tools – Downloaders & Bio Generators",
   description:
     "Explore our free collection of online Instagram tools. Download videos and reels in 1080p HD, save stories, extract MP3 audio, and generate aesthetic bios and captions.",
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+  },
   alternates: {
     canonical: "https://www.biosstyle.com/tools",
   },

@@ -1,4 +1,4 @@
-import { Sparkles, Quote, Image as ImageIcon, Users, Crown, Film } from "lucide-react";
+import { Sparkles, Quote, Image as ImageIcon, Users, Crown, Heart } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export interface NavLink {
@@ -7,12 +7,11 @@ export interface NavLink {
 }
 
 export const NAV_LINKS: NavLink[] = [
-  { label: "Downloader", href: "/tools/instagram-video-downloader" },
   { label: "Bios", href: "/bios" },
   { label: "Captions", href: "/captions" },
   { label: "Usernames", href: "/usernames" },
   { label: "DP", href: "/dp" },
-  { label: "Tools", href: "/tools" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export const HERO_CHIPS = [
@@ -73,11 +72,11 @@ export const CATEGORIES: CategoryCard[] = [
     href: "/dp",
   },
   {
-    title: "Instagram Downloader Tools",
-    sub: "Reels, videos, audio & photos",
-    icon: Film,
+    title: "About BiosStyle",
+    sub: "Our mission & values",
+    icon: Heart,
     gradient: "from-amber-500/80 via-orange-500/60 to-pink-600/40",
-    href: "/tools",
+    href: "/about",
   },
 ];
 

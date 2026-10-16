@@ -1,5 +1,5 @@
 import React from "react";
-import { Sparkles, ArrowDown } from "lucide-react";
+import { Sparkles, ArrowDown, CheckCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { StatItem, AccentColor } from "@/types/content";
 
@@ -127,6 +127,16 @@ export const PageHero: React.FC<PageHeroProps> = ({
           ))}
         </div>
       )}
+
+      {/* Curation & Last Updated E-E-A-T Signal */}
+      <div className="mx-auto mb-6 flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-xs text-zinc-400">
+        <span className="inline-flex items-center gap-1.5 text-zinc-300 font-medium">
+          <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />
+          Updated: October 2026
+        </span>
+        <span className="hidden sm:inline text-zinc-600">•</span>
+        <span>Curated & Tested by BiosStyle Editorial Team</span>
+      </div>
 
       {/* Quick Jump CTA */}
       {ctaAnchor && (
