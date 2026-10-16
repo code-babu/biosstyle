@@ -129,6 +129,15 @@ export default function RootLayout({
           }}
         />
 
+        {/* ── Google AdSense (Auto Ads) ─────────────────────────── */}
+        <Script
+          id="google-adsense"
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+
         <Script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-1R4F6CTD4C"

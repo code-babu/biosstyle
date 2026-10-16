@@ -25,7 +25,6 @@ import { ComparisonTable } from "./ComparisonTable";
 import { FeaturedSnippetSection } from "./FeaturedSnippetSection";
 import { ContextualSiloWidget } from "./ContextualSiloWidget";
 import { cn, formatTextWithLinks } from "@/lib/utils";
-import AffiliatePromo from "@/components/AffiliatePromo";
 
 interface DPGalleryTemplateProps {
   data: DPGalleryPageData;
@@ -603,11 +602,6 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
 
         {/* ── CONTEXTUAL CROSS-CATEGORY SILO TEASER (HIGH RELEVANCE SEO) ── */}
         {data.siloTeaser && <ContextualSiloWidget data={data.siloTeaser} accent={accent} />}
-
-        {/* ── AFFILIATE PROMOTION: PLUM GOODNESS ── */}
-        <div className="-my-6 sm:-my-8">
-          <AffiliatePromo />
-        </div>
 
         {/* ── SEO INTRO CONTENT (FOR GOOGLE RANKING) ── */}
         {data.seoIntro && (

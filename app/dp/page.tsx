@@ -6,7 +6,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { dpHubMeta, dpHubCards, dpHubFaqs, type DPHubCard } from "./data";
 import DPFeaturedFan from "./DPFeaturedFan";
-import AffiliatePromo from "@/components/AffiliatePromo";
 
 export const metadata: Metadata = {
   title: dpHubMeta.title,
@@ -295,9 +294,6 @@ export default function DPHubPage() {
 
           <DPFeaturedFan />
         </section>
-
-        {/* ── AFFILIATE PROMOTION: PLUM GOODNESS ── */}
-        <AffiliatePromo />
 
         {/* ── SEO PROSE SECTION (800+ WORDS) ───────────────────────────── */}
         <section

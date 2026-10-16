@@ -549,6 +549,78 @@ export default function UsernameHubPage() {
           </div>
         </section>
 
+        {/* ── USERNAME SELECTION STRATEGY GUIDE ─────────────────────────── */}
+        <section className="max-w-5xl mx-auto px-4 py-8" aria-labelledby="username-guide-heading">
+          <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-white/[0.01] p-8 sm:p-10 backdrop-blur-md">
+            <div className="mb-6">
+              <span className="text-xs font-semibold text-[#8b5cf6] uppercase tracking-widest mb-1 block">
+                Creator Handbook
+              </span>
+              <h2
+                id="username-guide-heading"
+                className="font-display font-bold text-2xl sm:text-3xl text-white mb-2"
+              >
+                How to Pick a Memorable Instagram Username
+              </h2>
+              <p className="text-sm text-white/50 max-w-2xl leading-relaxed">
+                Your handle is your digital address. Follow these four proven rules to pick a
+                username that stands out and stays easy to type.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="p-5 rounded-2xl border border-white/5 bg-white/[0.02]">
+                <span className="font-display font-black text-2xl text-[#ff4fd8] block mb-2">
+                  01
+                </span>
+                <h3 className="font-display font-semibold text-white text-sm mb-1">
+                  Avoid Number Stacking
+                </h3>
+                <p className="text-xs text-white/45 leading-relaxed">
+                  Avoid trailing random digits like &apos;alex83921&apos;. If your name is taken,
+                  add subtle prefixes like &apos;iam&apos;, &apos;hey&apos;, or &apos;the&apos;.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl border border-white/5 bg-white/[0.02]">
+                <span className="font-display font-black text-2xl text-[#8b5cf6] block mb-2">
+                  02
+                </span>
+                <h3 className="font-display font-semibold text-white text-sm mb-1">
+                  Clean Underscore Use
+                </h3>
+                <p className="text-xs text-white/45 leading-relaxed">
+                  Never use more than one underscore or period. Multiple symbols make word-of-mouth
+                  sharing nearly impossible.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl border border-white/5 bg-white/[0.02]">
+                <span className="font-display font-black text-2xl text-[#06b6d4] block mb-2">
+                  03
+                </span>
+                <h3 className="font-display font-semibold text-white text-sm mb-1">
+                  Match Your Visual Vibe
+                </h3>
+                <p className="text-xs text-white/45 leading-relaxed">
+                  Pair soft aesthetic profiles with airy, lowercase handles; pair dark streetwear
+                  feeds with concise attitude words.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl border border-white/5 bg-white/[0.02]">
+                <span className="font-display font-black text-2xl text-emerald-400 block mb-2">
+                  04
+                </span>
+                <h3 className="font-display font-semibold text-white text-sm mb-1">
+                  Under 15 Characters
+                </h3>
+                <p className="text-xs text-white/45 leading-relaxed">
+                  Short handles display cleanly in comments and DMs without truncating on small
+                  smartphone screens.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ── FAQ SECTION ───────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 py-4 pb-16" aria-labelledby="faq-heading">
           <h2

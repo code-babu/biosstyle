@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
-import { usePathname } from "next/navigation";
 import { PageHero } from "./PageHero";
 import { FilterTabs, type TabItem } from "./FilterTabs";
 import { ContentCard } from "./ContentCard";
@@ -14,8 +13,6 @@ import { generateCollectionJsonLd } from "@/lib/contentSchema";
 import { useCopy } from "@/lib/useCopy";
 import { ToolPromoBanner } from "@/components/tools/ToolPromoBanner";
 import { ContextualSiloWidget } from "./ContextualSiloWidget";
-import { InContentAd, InFeedAd } from "@/components/ads/AdSlot";
-import { AffiliateWidget } from "@/components/ads/AffiliateWidget";
 import { Search, Lightbulb } from "lucide-react";
 import type { CollectionPageData, ContentItem } from "@/types/content";
 import { cn, formatTextWithLinks } from "@/lib/utils";
@@ -41,9 +38,6 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
     contentType = "bio",
     accentColor = "pink",
   } = data;
-
-  const pathname = usePathname();
-  const pageSlug = pathname.split("/").filter(Boolean).pop() || "default";
 
   const [activeTab, setActiveTab] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
@@ -183,10 +177,6 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
                   isCopied={isCopied(item.id)}
                   onCopy={() => copy(item.id, item.text, item.isOneWord ? "Word" : contentType)}
                 />
-                {/* Insert an in-feed ad after every 12th card */}
-                {(index + 1) % 12 === 0 && index < displayedItems.length - 1 && (
-                  <InFeedAd className="col-span-1" />
-                )}
               </React.Fragment>
             ))}
           </section>
@@ -276,9 +266,6 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
         {/* In-Content Creator Tools Funnel */}
         <ToolPromoBanner />
 
-        {/* ── In-Content Ad Break ──────────────────────────── */}
-        <InContentAd className="my-8" />
-
         {/* 5. Editorial SEO Content Block (Topical Authority for Google) */}
         {seoIntro && seoIntro.paragraphs && seoIntro.paragraphs.length > 0 && (
           <section aria-labelledby="seo-heading" className="my-16">
@@ -320,9 +307,6 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
           title={`Frequently Asked Questions`}
           subtitle={`Quick answers about choosing and copying ${contentType}s.`}
         />
-
-        {/* ── Contextual Affiliate Recommendations ─────── */}
-        <AffiliateWidget pageSlug={pageSlug} maxProducts={2} />
 
         {/* 7. Related Collections (Internal Link Grid) */}
         <RelatedPagesGrid
