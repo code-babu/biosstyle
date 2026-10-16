@@ -79,8 +79,64 @@ const SECTIONS = [
     ),
   },
   {
+    id: "google-adsense",
+    title: "4. Google AdSense & Third-Party Advertising Cookies",
+    content: (
+      <>
+        <p className="mb-3">
+          We partner with Google AdSense to serve advertisements when you visit our website.
+        </p>
+        <p className="mb-3">
+          Third-party vendors, including Google, use cookies (such as the DoubleClick cookie) to
+          serve ads based on a user&apos;s prior visits to BiosStyle or other websites across the
+          Internet.
+        </p>
+        <p className="mb-3">
+          Google&apos;s use of advertising cookies enables it and its partners to serve relevant
+          advertisements to our visitors based on their visit to our site and other destinations
+          across the web.
+        </p>
+        <p className="mb-3">
+          Users may opt out of personalized advertising by visiting{" "}
+          <a
+            href="https://www.google.com/settings/ads"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-pink-400 hover:underline"
+          >
+            Google Ads Settings
+          </a>
+          . Alternatively, you can opt out of third-party advertising vendors&apos; use of cookies
+          for personalized advertising by visiting{" "}
+          <a
+            href="https://www.aboutads.info/choices/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-pink-400 hover:underline"
+          >
+            aboutads.info
+          </a>
+          .
+        </p>
+        <p>
+          For more information on how Google manages data in its advertising products, please visit
+          Google&apos;s{" "}
+          <a
+            href="https://policies.google.com/technologies/ads"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-pink-400 hover:underline"
+          >
+            Advertising &amp; Privacy Policy
+          </a>
+          .
+        </p>
+      </>
+    ),
+  },
+  {
     id: "third-party",
-    title: "4. Third-Party Services & Analytics",
+    title: "5. Third-Party Services & Analytics",
     content: (
       <>
         <p className="mb-3">
@@ -97,7 +153,7 @@ const SECTIONS = [
   },
   {
     id: "copyright",
-    title: "5. Content Ownership & Personal Use",
+    title: "6. Content Ownership & Personal Use",
     content: (
       <>
         <p className="mb-3">
@@ -113,7 +169,7 @@ const SECTIONS = [
   },
   {
     id: "updates",
-    title: "6. Changes to This Privacy Policy",
+    title: "7. Changes to This Privacy Policy",
     content: (
       <>
         <p className="mb-3">

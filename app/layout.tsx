@@ -171,7 +171,7 @@ export default function RootLayout({
                 appId: "4046ab9e-73ee-4aac-a8c0-ff7544db0066",
                 safari_web_id: "web.onesignal.auto.02fb3e7d-913a-4c9d-837c-ed1a77b6978e",
                 notifyButton: {
-                  enable: true,
+                  enable: false,
                 },
               });
             });
