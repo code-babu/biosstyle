@@ -27,14 +27,16 @@ export function formatTextWithLinks(text: string): React.ReactNode {
     }
     const label = match[1];
     const href = match[2];
+    const isExternal = href.startsWith("http://") || href.startsWith("https://");
     parts.push(
       React.createElement(
-        Link,
+        isExternal ? "a" : Link,
         {
           key: `${href}-${match.index}`,
           href: href,
           className:
             "text-fuchsia-400 hover:text-fuchsia-300 underline underline-offset-4 font-medium transition-colors",
+          ...(isExternal ? { target: "_blank", rel: "noopener" } : {}),
         },
         label
       )

@@ -119,7 +119,7 @@ export const pageData: DPGalleryPageData = {
   seoIntro: {
     title: "Express Romance with Beautiful Love DPs for Instagram",
     paragraphs: [
-      "Whether you're celebrating a relationship, expressing deep affection, or looking for a heart-themed avatar, our love DP gallery offers HD romantic visuals.",
+      "Whether you're celebrating a relationship, expressing deep affection, or looking for a heart-themed avatar, our love DP gallery offers HD romantic visuals. Curious about your love compatibility? Test your bond with the [FLAMES Calculator](https://www.flamecalculator.in) to discover your relationship destiny with the classic love name game.",
       "Explore 50+ love DPs across Rose Romance, Sunset Love Silhouettes, Fairy Lights, Neon Hearts, and Vintage Love Letters. Test in our live Instagram Profile Simulator.",
     ],
   },

@@ -192,7 +192,7 @@ export const pageData: DPGalleryPageData = {
   seoIntro: {
     title: "The Ultimate Guide to Selecting the Best Couple DP for Instagram in 2026",
     paragraphs: [
-      "Showcasing your relationship on social media begins with finding the perfect couple dp for instagram. Whether you want subtle romantic silhouettes, matching half-and-half avatars, or playful candid shots, your profile picture serves as the universal symbol of your partnership across story mentions, comment threads, and direct messages.",
+      "Showcasing your relationship on social media begins with finding the perfect couple dp for instagram. Whether you want subtle romantic silhouettes, matching half-and-half avatars, or playful candid shots, your profile picture serves as the universal symbol of your partnership. Want to test your compatibility before setting matching avatars? Try the classic [FLAMES Calculator](https://www.flamecalculator.in) — a nostalgic relationship game that predicts your destiny using your names.",
       "Our curated catalog features 100+ high-definition couple dp for instagram options organized into popular aesthetic categories including Sunset Romance, Neon Nightlife, Moonlit Solitude, and Blooming Florals. Every image is optimized for crisp circular rendering on Retina displays and AMOLED screens.",
       "Explore the gallery below, tap any image to preview it in our live Instagram Profile Mockup simulator, and download your favorite couple dp for instagram in full HD with a single tap.",
     ],

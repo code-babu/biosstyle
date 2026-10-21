@@ -234,7 +234,7 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
           </h1>
 
           <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-8">
-            {data.hero.subheading}
+            {formatTextWithLinks(data.hero.subheading)}
           </p>
 
           {/* Stats Row */}
@@ -324,6 +324,20 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
             </div>
           )}
         </section>
+
+        {/* ── SEO INTRO CONTENT (TOP SECTION AUTHORITY & CONTEXT) ── */}
+        {data.seoIntro && (
+          <section className="mb-12 max-w-4xl mx-auto rounded-3xl bg-card/60 border border-border p-6 sm:p-8 backdrop-blur-xl">
+            <h2 className="font-display text-xl sm:text-2xl font-extrabold text-foreground mb-4">
+              {data.seoIntro.title}
+            </h2>
+            <div className="space-y-4 text-foreground/90 text-sm sm:text-base leading-relaxed">
+              {data.seoIntro.paragraphs.map((p, i) => (
+                <p key={i}>{formatTextWithLinks(p)}</p>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* ── CONTROLS: SEARCH & CATEGORY FILTER TABS ── */}
         <section id="gallery" className="mb-10 space-y-5">
@@ -602,20 +616,6 @@ export const DPGalleryTemplate: React.FC<DPGalleryTemplateProps> = ({ data }) =>
 
         {/* ── CONTEXTUAL CROSS-CATEGORY SILO TEASER (HIGH RELEVANCE SEO) ── */}
         {data.siloTeaser && <ContextualSiloWidget data={data.siloTeaser} accent={accent} />}
-
-        {/* ── SEO INTRO CONTENT (FOR GOOGLE RANKING) ── */}
-        {data.seoIntro && (
-          <section className="mb-14 max-w-4xl mx-auto rounded-3xl bg-card/60 border border-border p-6 sm:p-10 backdrop-blur-xl">
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-foreground mb-4">
-              {data.seoIntro.title}
-            </h2>
-            <div className="space-y-4 text-foreground/90 text-sm sm:text-base leading-relaxed">
-              {data.seoIntro.paragraphs.map((p, i) => (
-                <p key={i}>{formatTextWithLinks(p)}</p>
-              ))}
-            </div>
-          </section>
-        )}
 
         {/* ── COMPARISON TABLE (FOR POSITION 0 & AI OVERVIEWS) ── */}
         {data.comparisonTable && <ComparisonTable data={data.comparisonTable} accent={accent} />}

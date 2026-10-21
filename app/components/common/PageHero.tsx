@@ -1,6 +1,6 @@
 import React from "react";
 import { Sparkles, ArrowDown, CheckCircle } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, formatTextWithLinks } from "@/lib/utils";
 import type { StatItem, AccentColor } from "@/types/content";
 
 interface PageHeroProps {
@@ -109,7 +109,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
 
       {/* Subheading */}
       <p className="mx-auto max-w-2xl text-base sm:text-lg text-zinc-400 leading-relaxed mb-8">
-        {subheading}
+        {formatTextWithLinks(subheading)}
       </p>
 
       {/* Stats row */}

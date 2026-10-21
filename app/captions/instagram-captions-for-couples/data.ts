@@ -634,7 +634,7 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Best Instagram Captions for Couple Photos & Reels",
     paragraphs: [
-      "Whether you're posting a candid selfie, an anniversary portrait, a wedding reel, or a vacation sunset, the right couple caption captures the magic of your relationship.",
+      "Whether you're posting a candid selfie, an anniversary portrait, a wedding reel, or a vacation sunset, the right couple caption captures the magic of your relationship. Before sharing your couple memories, test your relationship compatibility with the classic [FLAMES Calculator](https://www.flamecalculator.in) — a fun love game that predicts your romantic destiny using your names.",
       "Explore 200+ couple captions across Short, Romantic Love, Funny banter, Wedding, Beach, and Hindi lines. Copy in one click.",
     ],
   },

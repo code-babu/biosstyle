@@ -114,6 +114,27 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
       />
 
       <main id="collection" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        {/* Editorial SEO Content Block (Top Section Authority & Context) */}
+        {seoIntro && seoIntro.paragraphs && seoIntro.paragraphs.length > 0 && (
+          <section aria-labelledby="seo-heading" className="mb-10">
+            <div className="rounded-3xl border border-white/[0.08] bg-white/[0.02] p-6 sm:p-8 backdrop-blur-md">
+              {seoIntro.title && (
+                <h2
+                  id="seo-heading"
+                  className="font-display text-xl sm:text-2xl font-bold text-white mb-4"
+                >
+                  {seoIntro.title}
+                </h2>
+              )}
+              <div className="space-y-4 text-sm sm:text-base text-zinc-400 leading-relaxed">
+                {seoIntro.paragraphs.map((p, i) => (
+                  <p key={i}>{formatTextWithLinks(p)}</p>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* 2. Filter Tabs & Search Bar */}
         <section aria-label="Filter Collection" className="mb-10 space-y-4">
           <FilterTabs
@@ -265,27 +286,6 @@ export const ContentCollectionTemplate: React.FC<ContentCollectionTemplateProps>
 
         {/* In-Content Creator Tools Funnel */}
         <ToolPromoBanner />
-
-        {/* 5. Editorial SEO Content Block (Topical Authority for Google) */}
-        {seoIntro && seoIntro.paragraphs && seoIntro.paragraphs.length > 0 && (
-          <section aria-labelledby="seo-heading" className="my-16">
-            <div className="rounded-3xl border border-white/[0.08] bg-white/[0.02] p-6 sm:p-10 backdrop-blur-md">
-              {seoIntro.title && (
-                <h2
-                  id="seo-heading"
-                  className="font-display text-xl sm:text-2xl font-bold text-white mb-4"
-                >
-                  {seoIntro.title}
-                </h2>
-              )}
-              <div className="space-y-4 text-sm sm:text-base text-zinc-400 leading-relaxed">
-                {seoIntro.paragraphs.map((p, i) => (
-                  <p key={i}>{formatTextWithLinks(p)}</p>
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
 
         {/* ── COMPARISON TABLE (FOR POSITION 0 & AI OVERVIEWS) ── */}
         {data.comparisonTable && (
