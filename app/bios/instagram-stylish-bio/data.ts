@@ -957,7 +957,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/instagram-bio-for-boys",
         emoji: "👑",
         badge: "Boys Hub",
-        description: "600+ stylish font & 2-line bio ideas for boys.",
+        description: "500+ stylish font & 2-line bio ideas for boys.",
         ctaText: "View Boys Bios →",
       },
       {

@@ -49,12 +49,12 @@ const STATS = [
 const PILLARS = [
   {
     title: "Instagram Bios",
-    desc: "From attitude and VIP styles to soft girl aesthetics and Hindi shayari — discover 10,000+ bios crafted to make your profile unmissable.",
+    desc: "From attitude and VIP styles to soft girl aesthetics and Hindi shayari — discover 7,500+ bios across 15 curated categories crafted to make your profile unmissable.",
     icon: Sparkles,
     href: "/bios",
     gradient: "from-pink-500/20 via-purple-500/10 to-transparent",
     border: "border-pink-500/30",
-    badge: "10 Sub-Categories",
+    badge: "15 Curated Categories",
   },
   {
     title: "Instagram Captions",

@@ -879,9 +879,9 @@ export const relatedPages: RelatedPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio for Boys Attitude (2026) – 400+ Savage & King Bios",
+  title: "Instagram Bio for Boys Attitude (2026) – 500+ Savage & King Bios",
   description:
-    "400+ savage instagram bio for boys attitude. Copy king energy status, sigma mindset lines, and killer attitude bio for instagram for boy templates in 1 click.",
+    "500+ savage instagram bio for boys attitude. Copy king energy status, sigma mindset lines, and killer attitude bio for instagram for boy templates in 1 click.",
   keywords: [
     "instagram bio for boys attitude",
     "attitude bio for instagram for boy",
@@ -925,7 +925,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ Savage & King Bios · Updated 2026",
     titlePrimary: "Instagram Bio for Boys Attitude",
-    titleSecondary: "400+ Savage & King Mindset Bios",
+    titleSecondary: "500+ Savage & King Mindset Bios",
     subheading:
       "Command respect with an elite attitude bio for instagram for boy. Savage comebacks, silent hustle quotes, and king status bios ready to copy.",
     stats: [
@@ -978,7 +978,7 @@ export const pageData: CollectionPageData = {
     title: "Why an Attitude Bio for Instagram Defines Your Profile",
     paragraphs: [
       "You don't need a paragraph to show your strength—a sharp instagram bio for boys attitude speaks volumes. Whether you navigate life as a lone wolf or hold king energy, your bio should radiate dominance.",
-      "Explore over 400 fierce options, including bold killer attitude bio for instagram for boy selections that keep your profile unbothered and unforgettable.",
+      "Explore over 500 fierce options, including bold killer attitude bio for instagram for boy selections that keep your profile unbothered and unforgettable.",
     ],
   },
   contentType: "bio",

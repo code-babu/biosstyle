@@ -77,7 +77,7 @@ const Hero: React.FC = () => {
           className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs text-foreground/80 mb-6"
         >
           <Sparkles className="w-3.5 h-3.5 text-primary" />
-          <span>1000+ trending bios, captions & usernames</span>
+          <span>7,500+ trending bios, captions & usernames</span>
         </motion.div>
 
         <motion.h1

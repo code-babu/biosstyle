@@ -4320,9 +4320,9 @@ export const SAD_BIO_TIPS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Sad Bio for Instagram in Hindi (2026) – 300+ Broken Heart Bios",
+  title: "Sad Bio for Instagram in Hindi (2026) – 500+ Broken Heart Bios",
   description:
-    "300+ emotional sad bio for instagram in hindi. Express heartbreak, loneliness, and deep dard with alone sad bio for instagram in hindi ready to copy.",
+    "500+ emotional sad bio for instagram in hindi. Express heartbreak, loneliness, and deep dard with alone sad bio for instagram in hindi ready to copy.",
   keywords: [
     "sad bio for instagram in hindi",
     "sad bio instagram in hindi",
@@ -4364,7 +4364,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ Emotional & Broken Heart Hindi Bios · Updated 2026",
     titlePrimary: "Sad Bio for Instagram in Hindi",
-    titleSecondary: "300+ Emotional & Broken Heart Bios (2026)",
+    titleSecondary: "500+ Emotional & Broken Heart Bios (2026)",
     subheading:
       "Express silent emotions with authentic sad bio instagram in hindi templates. Heartbreak, pain, and alone vibes formatted for clean 1-tap copy.",
     stats: [
@@ -4383,7 +4383,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/instagram-bio-shayari-hindi",
         emoji: "📜",
         badge: "2-Line Shayari",
-        description: "400+ rhyming couplets, royal attitude sher, and soulful poetry.",
+        description: "500+ rhyming couplets, royal attitude sher, and soulful poetry.",
         ctaText: "View Hindi Shayari →",
       },
       {
@@ -4391,7 +4391,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/quotes-in-hindi-for-instagram-bio",
         emoji: "✨",
         badge: "Life Suvichar",
-        description: "450+ inspirational life thoughts, motivation, and positive karma quotes.",
+        description: "500+ inspirational life thoughts, motivation, and positive karma quotes.",
         ctaText: "View Hindi Quotes →",
       },
     ],
@@ -4415,7 +4415,7 @@ export const pageData: CollectionPageData = {
     title: "Why Choosing a Sad Bio for Instagram in Hindi Resonates",
     paragraphs: [
       "Social media often masks genuine emotion behind cheerful photos, but your bio can be a space for honesty. Choosing a heartfelt sad bio for instagram in hindi lets you express grief, healing, and unspoken pain.",
-      "Explore 300+ deeply relatable lines, from quiet alone sad bio for instagram in hindi thoughts to moving heartbreak reflections designed for 1-click copy.",
+      "Explore 500+ deeply relatable lines, from quiet alone sad bio for instagram in hindi thoughts to moving heartbreak reflections designed for 1-click copy.",
     ],
   },
   contentType: "bio",

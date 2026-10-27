@@ -3743,9 +3743,9 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Nepali Bio for Instagram (2026) – 350+ Attitude & Love Bios",
+  title: "Nepali Bio for Instagram (2026) – 500+ Attitude & Love Bios",
   description:
-    "Copy 350+ best nepali bio for instagram. Explore attitude nepali bio for instagram, romantic lines, and authentic instagram bio in nepali with 1 click.",
+    "Copy 500+ best nepali bio for instagram. Explore attitude nepali bio for instagram, romantic lines, and authentic instagram bio in nepali with 1 click.",
   keywords: [
     "nepali bio for instagram",
     "instagram bio in nepali",
@@ -3792,7 +3792,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ Best Nepali Bios · Updated 2026",
     titlePrimary: "Nepali Bio for Instagram",
-    titleSecondary: "350+ Best Attitude & Love Bios (2026)",
+    titleSecondary: "500+ Best Attitude & Love Bios (2026)",
     subheading:
       "Showcase Himalayan pride with the best nepali bio for instagram. Attitude lines, deep quotes, and romantic couplets in Nepali font and English script.",
     stats: [
@@ -3811,7 +3811,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/instagram-bio-shayari-hindi",
         emoji: "📜",
         badge: "Hindi Shayari",
-        description: "400+ rhyming couplets, royal attitude sher, and soulful poetry.",
+        description: "500+ rhyming couplets, royal attitude sher, and soulful poetry.",
         ctaText: "View Hindi Shayari →",
       },
       {
@@ -3876,7 +3876,7 @@ export const pageData: CollectionPageData = {
     title: "Why Finding the Best Nepali Bio for Instagram Matters",
     paragraphs: [
       "Celebrate your Nepali identity with words that reflect genuine culture, warmth, and resilience. Having an authentic nepali bio for instagram instantly connects you with friends and followers across Nepal and abroad.",
-      "Browse 350+ options below, including fearless attitude nepali bio for instagram punchlines and soft romantic lines ready for instant copy-paste.",
+      "Browse 500+ options below, including fearless attitude nepali bio for instagram punchlines and soft romantic lines ready for instant copy-paste.",
     ],
   },
   comparisonTable: {

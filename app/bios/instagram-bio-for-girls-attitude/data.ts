@@ -2783,9 +2783,9 @@ export const relatedPages: RelatedPage[] = [
 ];
 
 export const pageMetadata = {
-  title: "Instagram Bio for Girls Attitude (2026) – 350+ Savage & Queen Bios",
+  title: "Instagram Bio for Girls Attitude (2026) – 500+ Savage & Queen Bios",
   description:
-    "Copy 350+ savage instagram bio for girls attitude. Unleash queen energy with bold, unbothered attitude bio for instagram for girl templates ready to paste.",
+    "Copy 500+ savage instagram bio for girls attitude. Unleash queen energy with bold, unbothered attitude bio for instagram for girl templates ready to paste.",
   keywords: [
     "instagram bio for girls attitude",
     "attitude bio for instagram for girl",
@@ -2836,7 +2836,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "525+ Savage & Queen Bios · Updated 2026",
     titlePrimary: "Instagram Bio for Girls Attitude",
-    titleSecondary: "350+ Savage & Queen Bios (2026)",
+    titleSecondary: "500+ Savage & Queen Bios (2026)",
     subheading:
       "Rule your feed with an unapologetic attitude bio for instagram for girl. Bold, savage, and independent bios engineered for confident women.",
     stats: [
@@ -2889,7 +2889,7 @@ export const pageData: CollectionPageData = {
     title: "Why an Attitude Bio for Instagram Defines Your Profile",
     paragraphs: [
       "True confidence speaks for itself, but a fierce instagram bio for girls attitude makes sure nobody forgets it. If you believe in owning your space and living unapologetically, your bio should match that energy.",
-      "Explore 350+ royal and savage one-liners, including fearless queen attitude bio for instagram for girl templates designed for instant copy-paste.",
+      "Explore 500+ royal and savage one-liners, including fearless queen attitude bio for instagram for girl templates designed for instant copy-paste.",
     ],
   },
   contentType: "bio",

@@ -4284,9 +4284,9 @@ export const GIRL_ATTITUDE_TIPS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Swag Attitude Bio for Instagram for Girl – 300+ Stylish Bios (2026)",
+  title: "Swag Attitude Bio for Instagram for Girl – 500+ Stylish Bios (2026)",
   description:
-    "300+ swag attitude bio for instagram for girl. Get trendy baddie quotes, modern drip status, and instagram bio for girls stylish fonts ready to copy paste.",
+    "500+ swag attitude bio for instagram for girl. Get trendy baddie quotes, modern drip status, and instagram bio for girls stylish fonts ready to copy paste.",
   keywords: [
     "swag attitude bio for instagram for girl",
     "instagram bio for girls stylish",
@@ -4332,7 +4332,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ Swag & Baddie Bios · Updated 2026",
     titlePrimary: "Swag Attitude Bio",
-    titleSecondary: "for Instagram Girl: 300+ Stylish Ideas",
+    titleSecondary: "for Instagram Girl: 500+ Stylish Ideas",
     subheading:
       "Upgrade your profile drip with an authentic swag attitude bio for instagram for girl. Fresh, stylish fonts and trendy baddie captions for 2026.",
     stats: [

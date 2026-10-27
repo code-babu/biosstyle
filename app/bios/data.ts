@@ -1,20 +1,20 @@
 // bioHubData.ts — Bio Hub Page Content & SEO Data
 
 export const bioHubMeta = {
-  title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
+  title: "Instagram Bios Copy Paste (2026) – 7500+ Stylish Bios",
   description:
-    "Free Instagram bio copy and paste hub with 1000+ stylish bios for boys, girls, attitude, Hindi & aesthetic profiles. Use our Instagram bio generator & copypasta templates.",
+    "Free Instagram bio copy and paste hub with 7500+ stylish bios for boys, girls, attitude, Hindi & aesthetic profiles across 15 categories. Use our Instagram bio generator & copypasta templates.",
   canonical: "https://www.biosstyle.com/bios",
-  ogTitle: "Instagram Bio Copy Paste (2026) – 1000+ Stylish Bios",
+  ogTitle: "Instagram Bio Copy Paste (2026) – 7500+ Stylish Bios",
   ogDescription:
-    "Explore 1000+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
+    "Explore 7,500+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
   ogImage: "https://www.biosstyle.com/images/bio-hub-og.jpg",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Instagram Bio Copy Paste Hub – 1000+ Stylish Bios",
+    name: "Instagram Bio Copy Paste Hub – 7500+ Stylish Bios",
     description:
-      "Explore 1000+ ready-to-use Instagram bio copy and paste templates, copypasta formatting, and Instagram bio generator styles for boys and girls.",
+      "Explore 7,500+ ready-to-use Instagram bio copy and paste templates, copypasta formatting, and Instagram bio generator styles for boys and girls across 15 categories.",
     url: "https://www.biosstyle.com/bios",
     publisher: {
       "@type": "Organization",
@@ -47,7 +47,7 @@ export const bioPages: BioPage[] = [
     title: "Instagram Bio for Girls",
     shortTitle: "Bio for Girls",
     description:
-      "Best Instagram bio for girls — cute, classy, attitude, aesthetic, and stylish bios in English & Hindi. 300+ cool instagram bios for girls curated fresh every week.",
+      "Best Instagram bio for girls — cute, classy, attitude, aesthetic, and stylish bios in English & Hindi. 500+ cool instagram bios for girls curated fresh every week.",
     badge: "450K searches",
     volume: 450000,
     gradient: "pink",
@@ -142,7 +142,7 @@ export const bioPages: BioPage[] = [
     title: "Boys Attitude Bio",
     shortTitle: "Boys Attitude Bio",
     description:
-      "200+ attitude bios for boys — savage, bold, short attitude lines, and king status bios. The ultimate attitude bio for instagram boys collection.",
+      "500+ attitude bios for boys — savage, bold, short attitude lines, and king status bios. The ultimate attitude bio for instagram boys collection.",
     badge: "74K searches",
     volume: 74000,
     gradient: "purple",
@@ -169,7 +169,7 @@ export const bioPages: BioPage[] = [
     title: "Instagram Bio Shayari Hindi",
     shortTitle: "Hindi Shayari Bio",
     description:
-      "400+ Hindi shayari bios for Instagram — romantic, motivational, attitude, and sad shayari in Devanagari & Hinglish font.",
+      "500+ Hindi shayari bios for Instagram — romantic, motivational, attitude, and sad shayari in Devanagari & Hinglish font.",
     badge: "49.5K searches",
     volume: 49500,
     gradient: "pink",
@@ -219,7 +219,7 @@ export const bioPages: BioPage[] = [
     title: "Quotes in Hindi for Bio",
     shortTitle: "Hindi Bio Quotes",
     description:
-      "300+ inspiring, meaningful, and attitude Hindi quotes perfect for Instagram bios. Life, success, love, and royal quotes in Hindi.",
+      "500+ inspiring, meaningful, and attitude Hindi quotes perfect for Instagram bios. Life, success, love, and royal quotes in Hindi.",
     badge: "49.5K searches",
     volume: 49500,
     gradient: "purple",
@@ -243,7 +243,7 @@ export const bioPages: BioPage[] = [
     title: "Attitude & Swag Bio for Girls",
     shortTitle: "Girls Attitude & Swag",
     description:
-      "350+ savage, swag, and queen attitude bios for girls — bold, fierce, confident statements and classy royal lines that command respect.",
+      "500+ savage, swag, and queen attitude bios for girls — bold, fierce, confident statements and classy royal lines that command respect.",
     badge: "67K searches",
     volume: 67600,
     gradient: "pink",
@@ -314,7 +314,7 @@ export const bioPages: BioPage[] = [
     title: "Mahadev Bio in Hindi",
     shortTitle: "Mahadev Shiva Bio",
     description:
-      "300+ sacred mahadev bio for instagram in hindi. Copy fearless bholenath bio for instagram in hindi, shiva attitude quotes, and Har Har Mahadev status.",
+      "500+ sacred mahadev bio for instagram in hindi. Copy fearless bholenath bio for instagram in hindi, shiva attitude quotes, and Har Har Mahadev status.",
     badge: "40.5K searches",
     volume: 40500,
     gradient: "cyan",
@@ -335,7 +335,7 @@ export const bioPages: BioPage[] = [
     title: "Rajputana Bio in Hindi",
     shortTitle: "Rajput & Banna Bio",
     description:
-      "300+ royal rajputana bio for instagram in hindi. Copy proud rajput instagram bio lines, Maharana Pratap quotes, and royal kshatriya status in 1 click.",
+      "500+ royal rajputana bio for instagram in hindi. Copy proud rajput instagram bio lines, Maharana Pratap quotes, and royal kshatriya status in 1 click.",
     badge: "40.5K searches",
     volume: 40500,
     gradient: "multi",
@@ -356,7 +356,7 @@ export const bioPages: BioPage[] = [
     title: "Bangla Bio for Instagram",
     shortTitle: "Bangla Bio",
     description:
-      "300+ best bangla bio for instagram. Copy authentic instagram bio in bengali, attitude lines, and romantic couplets in Bengali script with 1 tap.",
+      "500+ best bangla bio for instagram. Copy authentic instagram bio in bengali, attitude lines, and romantic couplets in Bengali script with 1 tap.",
     badge: "27.1K searches",
     volume: 27100,
     gradient: "pink",
@@ -377,7 +377,7 @@ export const bioPages: BioPage[] = [
     title: "2 Line Bio for Boy",
     shortTitle: "2 Line Boy Bio",
     description:
-      "Copy 350+ clean 2 line bio for instagram for boy. Short, stylish attitude lines, VIP font status, and aesthetic two-line formats ready to paste.",
+      "Copy 500+ clean 2 line bio for instagram for boy. Short, stylish attitude lines, VIP font status, and aesthetic two-line formats ready to paste.",
     badge: "27.1K searches",
     volume: 27100,
     gradient: "purple",
@@ -398,8 +398,8 @@ export const bioPages: BioPage[] = [
 // ─── Hub Page Static Sections ──────────────────────────────────────────────────
 
 export const hubStats = [
-  { value: "10+", label: "Bio Categories" },
-  { value: "1000+", label: "Ready-to-Copy Bios" },
+  { value: "15", label: "Bio Categories" },
+  { value: "7,500+", label: "Ready-to-Copy Bios" },
   { value: "Weekly", label: "Fresh Updates" },
   { value: "0", label: "Logins Required" },
 ];
@@ -428,7 +428,7 @@ export const hubFaqs = [
   {
     question: "What is the best Instagram bio for boys with attitude?",
     answer:
-      "The best Instagram bio for boys balances attitude with personality. Popular choices include VIP bios, stylish font bios, and attitude lines that show confidence. Browse our Instagram bio for boys and attitude bio for boys pages for 300+ curated options.",
+      "The best Instagram bio for boys balances attitude with personality. Popular choices include VIP bios, stylish font bios, and attitude lines that show confidence. Browse our Instagram bio for boys and attitude bio for boys pages for 500+ curated options each.",
   },
   {
     question: "How do I write a cool Instagram bio for girls?",

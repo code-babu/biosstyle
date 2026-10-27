@@ -4565,9 +4565,9 @@ export const RELATED_PAGES: RelatedCategoryLink[] = [
 // ─── Page Metadata ──────────────────────────────────────────────────────────
 
 export const pageMetadata = {
-  title: "Quotes in Hindi for Instagram Bio – 450+ Best Hindi Bio Quotes",
+  title: "Quotes in Hindi for Instagram Bio – 500+ Best Hindi Bio Quotes",
   description:
-    "Copy 450+ quotes in hindi for instagram bio. Explore inspiring life thoughts, attitude status, and best instagram bio quotes in hindi for 1-click copy.",
+    "Copy 500+ quotes in hindi for instagram bio. Explore inspiring life thoughts, attitude status, and best instagram bio quotes in hindi for 1-click copy.",
   keywords: [
     "quotes in hindi for instagram bio",
     "instagram bio quotes in hindi",
@@ -4584,7 +4584,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ Motivational & Royal Hindi Quotes · Updated 2026",
     titlePrimary: "Quotes in Hindi for Instagram Bio",
-    titleSecondary: "450+ Inspiring Thoughts (2026)",
+    titleSecondary: "500+ Inspiring Thoughts (2026)",
     subheading:
       "Discover deep, motivational instagram bio quotes in hindi. Beautiful thoughts on life, success, and self-respect to showcase your true worldview.",
     stats: [
@@ -4603,7 +4603,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/instagram-bio-shayari-hindi",
         emoji: "📜",
         badge: "2-Line Shayari",
-        description: "400+ rhyming couplets, royal attitude sher, and soulful poetry.",
+        description: "500+ rhyming couplets, royal attitude sher, and soulful poetry.",
         ctaText: "View Hindi Shayari →",
       },
       {
@@ -4611,7 +4611,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/sad-bio-instagram-in-hindi",
         emoji: "🥀",
         badge: "Broken Heart",
-        description: "300+ emotional heartbreak, alone, and silent pain Hindi bios.",
+        description: "500+ emotional heartbreak, alone, and silent pain Hindi bios.",
         ctaText: "View Sad Bios →",
       },
     ],
@@ -4663,7 +4663,7 @@ export const pageData: CollectionPageData = {
     {
       question: "क्या ये सभी best hindi lines for instagram bio कॉपीराइट फ्री हैं?",
       answer:
-        "हाँ, इस पेज पर संग्रहित सभी 350+ quotes in hindi for instagram bio और best hindi lines for instagram bio सोशल मीडिया प्रोफाइल के लिए 100% फ्री और रेडी-टू-यूज हैं।",
+        "हाँ, इस पेज पर संग्रहित सभी 500+ quotes in hindi for instagram bio और best hindi lines for instagram bio सोशल मीडिया प्रोफाइल के लिए 100% फ्री और रेडी-टू-यूज हैं।",
     },
   ],
   relatedPages: RELATED_PAGES.map((item) => ({

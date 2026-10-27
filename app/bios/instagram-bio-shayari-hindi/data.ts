@@ -3752,9 +3752,9 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio Shayari Hindi (2026) – 400+ Best 2-Line Shayaris",
+  title: "Instagram Bio Shayari Hindi (2026) – 500+ Best 2-Line Shayaris",
   description:
-    "400+ best instagram bio shayari hindi. Copy royal attitude, romantic, and emotional 2 line shayari for instagram bio in hindi with 1 click.",
+    "500+ best instagram bio shayari hindi. Copy royal attitude, romantic, and emotional 2 line shayari for instagram bio in hindi with 1 click.",
   keywords: [
     "instagram bio shayari hindi",
     "instagram bio shayari",
@@ -3799,7 +3799,7 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "520+ 2-Line Hindi Shayaris · Updated 2026",
     titlePrimary: "Instagram Bio Shayari Hindi",
-    titleSecondary: "400+ Best 2-Line Rhymes (2026)",
+    titleSecondary: "500+ Best 2-Line Rhymes (2026)",
     subheading:
       "Express your soul through heartfelt instagram bio shayari. Beautiful 2-line couplets in Hindi and Hinglish crafted for genuine profile distinction.",
     stats: [
@@ -3818,7 +3818,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/quotes-in-hindi-for-instagram-bio",
         emoji: "✨",
         badge: "Life Suvichar",
-        description: "450+ inspirational life thoughts, motivation, and positive karma quotes.",
+        description: "500+ inspirational life thoughts, motivation, and positive karma quotes.",
         ctaText: "View Hindi Quotes →",
       },
       {
@@ -3826,7 +3826,7 @@ export const pageData: CollectionPageData = {
         href: "/bios/sad-bio-instagram-in-hindi",
         emoji: "🥀",
         badge: "Broken Heart",
-        description: "300+ emotional heartbreak, alone, and silent pain Hindi bios.",
+        description: "500+ emotional heartbreak, alone, and silent pain Hindi bios.",
         ctaText: "View Sad Bios →",
       },
     ],

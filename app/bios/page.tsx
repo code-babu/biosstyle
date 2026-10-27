@@ -11,9 +11,9 @@ import {
 } from "./data";
 
 export const metadata: Metadata = {
-  title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
+  title: "Instagram Bio Copy Paste (2026) – 7500+ Best Stylish Bios",
   description:
-    "One-click Instagram bio copy paste collection. Browse 1000+ best bios for Instagram with stylish fonts, emojis & attitude templates for boys and girls.",
+    "One-click Instagram bio copy paste collection. Browse 7,500+ best bios for Instagram across 15 categories with stylish fonts, emojis & attitude templates for boys and girls.",
   keywords: [
     "instagram bio copy paste",
     "best bio for instagram",
@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     canonical: "https://www.biosstyle.com/bios",
   },
   openGraph: {
-    title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
+    title: "Instagram Bio Copy Paste (2026) – 7500+ Best Stylish Bios",
     description:
-      "One-click Instagram bio copy paste collection. Browse 1000+ best bios for Instagram with stylish fonts, emojis & attitude templates for boys and girls.",
+      "One-click Instagram bio copy paste collection. Browse 7,500+ best bios for Instagram across 15 categories with stylish fonts, emojis & attitude templates for boys and girls.",
     url: "https://www.biosstyle.com/bios",
     type: "website",
     siteName: "BiosStyle",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
+    title: "Instagram Bio Copy Paste (2026) – 7500+ Best Stylish Bios",
     description:
-      "1000+ copy-paste Instagram bios with stylish fonts, emojis & templates for boys and girls.",
+      "7,500+ copy-paste Instagram bios with stylish fonts, emojis & templates for boys and girls across 15 categories.",
   },
 };
 
@@ -213,7 +213,7 @@ export default function BioHubPage() {
                 className="w-1.5 h-1.5 rounded-full bg-[#ff4fd8] animate-pulse"
                 aria-hidden="true"
               />
-              Updated Weekly · 1000+ Copy-Paste Bios · No Login
+              Updated Weekly · 7,500+ Copy-Paste Bios · 15 Categories
             </span>
 
             {/* H1 */}
@@ -222,7 +222,7 @@ export default function BioHubPage() {
                 Instagram Bio Copy Paste
               </span>
               <br />
-              <span className="text-white">1000+ Best Stylish Bios (2026)</span>
+              <span className="text-white">7500+ Best Stylish Bios (2026)</span>
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
@@ -231,7 +231,7 @@ export default function BioHubPage() {
               styled with trending fonts, aesthetic symbols, and instant 1-tap copy paste.
             </p>
 
-            {/* Quick links — all 10 real categories */}
+            {/* Quick links — all 15 real categories */}
             <nav aria-label="Bio category quick links">
               <div className="flex flex-wrap justify-center gap-2 mb-10">
                 {relatedLinks.map((l) => (
@@ -406,8 +406,9 @@ export default function BioHubPage() {
                 <strong className="text-white/80 font-semibold">Instagram bio for girls</strong>,
                 our free{" "}
                 <strong className="text-white font-semibold">Instagram bio copy and paste</strong>{" "}
-                hub makes upgrading your profile effortless. With over 1,000 handpicked options, you
-                can browse, copy with one tap, and refresh your profile in seconds.
+                hub makes upgrading your profile effortless. With over 7,500 handpicked options
+                across 15 curated categories, you can browse, copy with one tap, and refresh your
+                profile in seconds.
               </p>
 
               <div className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-6 space-y-4">

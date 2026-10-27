@@ -2916,9 +2916,9 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio for Boys (2026) – 600+ Stylish Font & Cool Bios",
+  title: "Instagram Bio for Boys (2026) – 500+ Stylish Font & Cool Bios",
   description:
-    "Copy 600+ best instagram bio for boys. Explore instagram bio for boys stylish font ideas, cool 2 line bio for instagram for boy, and VIP templates.",
+    "Copy 500+ best instagram bio for boys. Explore instagram bio for boys stylish font ideas, cool 2 line bio for instagram for boy, and VIP templates.",
   keywords: [
     "instagram bio for boys",
     "instagram bio for boys stylish font",
@@ -2972,13 +2972,13 @@ const faqs = [
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "600+ Ready-to-Copy Bios · Updated 2026",
+    badge: "540+ Ready-to-Copy Bios · Updated 2026",
     titlePrimary: "Instagram Bio for Boys",
-    titleSecondary: "600+ Stylish Font & Cool Ideas (2026)",
+    titleSecondary: "500+ Stylish Font & Cool Ideas (2026)",
     subheading:
       "Discover the best instagram bio for boys. Clean 2-line formats, stylish Unicode fonts, and cool aesthetic templates built for one-click copy paste.",
     stats: [
-      { value: "600+", label: "Unique Bios" },
+      { value: "540+", label: "Unique Bios" },
       { value: "15+", label: "Genres" },
       { value: "2026", label: "Fresh Collection" },
     ],
