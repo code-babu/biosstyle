@@ -76,26 +76,53 @@ export function generateCollectionJsonLd(data: CollectionPageData) {
     {
       "@type": "BreadcrumbList",
       "@id": `${canonical}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.biosstyle.com",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: sectionName,
-          item: sectionUrl,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: data.meta.title,
-          item: canonical,
-        },
-      ],
+      itemListElement: data.meta.parentPage
+        ? [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: "https://www.biosstyle.com",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: sectionName,
+              item: sectionUrl,
+            },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: data.meta.parentPage.name,
+              item: data.meta.parentPage.url,
+            },
+            {
+              "@type": "ListItem",
+              position: 4,
+              name: data.meta.title,
+              item: canonical,
+            },
+          ]
+        : [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: "https://www.biosstyle.com",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: sectionName,
+              item: sectionUrl,
+            },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: data.meta.title,
+              item: canonical,
+            },
+          ],
     },
     {
       "@type": "ItemList",

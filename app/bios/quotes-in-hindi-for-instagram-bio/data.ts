@@ -1303,17 +1303,16 @@ export const RELATED_PAGES: RelatedCategoryLink[] = [
 // ─── Page Metadata ──────────────────────────────────────────────────────────
 
 export const pageMetadata = {
-  title: "Hindi Quotes for Instagram Bio – 350+ Copy (2026)",
+  title: "Quotes in Hindi for Instagram Bio – 450+ Best Hindi Bio Quotes",
   description:
-    "Copy 350+ quotes in Hindi for Instagram bio with English translation. Royal attitude, motivational & life lines. 1-click copy paste, fits 150 chars!",
+    "Copy 450+ quotes in hindi for instagram bio. Explore inspiring life thoughts, attitude status, and best instagram bio quotes in hindi for 1-click copy.",
   keywords: [
-    "hindi quotes for instagram bio",
     "quotes in hindi for instagram bio",
+    "instagram bio quotes in hindi",
     "best quotes for instagram bio in hindi",
-    "best hindi lines for instagram bio",
   ],
   canonical: "https://www.biosstyle.com/bios/quotes-in-hindi-for-instagram-bio",
-  lastModified: "2026-09-05",
+  lastModified: "2026-10-27",
 };
 
 // ─── Page Data Object ───────────────────────────────────────────────────────
@@ -1321,15 +1320,38 @@ export const pageMetadata = {
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "200+ Ready-to-Copy Hindi Quotes · Updated for 2026",
-    titlePrimary: "Hindi Quotes",
-    titleSecondary: "for Instagram Bio (2026)",
+    badge: "450+ Ready-to-Copy Hindi Quotes · Updated for 2026",
+    titlePrimary: "Quotes in Hindi for Instagram Bio",
+    titleSecondary: "450+ Inspiring Thoughts (2026)",
     subheading:
-      "Explore the ultimate collection of Hindi quotes for Instagram bio. Copy attitude, love, and motivational Hindi lines with English translations. Looking for poetic 2-liners? Check our Instagram Bio Shayari.",
+      "Discover deep, motivational instagram bio quotes in hindi. Beautiful thoughts on life, success, and self-respect to showcase your true worldview.",
     stats: [
-      { value: "350+", label: "Hindi Bio Quotes" },
+      { value: "450+", label: "Hindi Bio Quotes" },
       { value: `${categories.length}`, label: "Curated Categories" },
       { value: "100%", label: "Copy & Paste Ready" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Hindi Bio Silo",
+    title: "Looking for Poetic Rhymes or Heartbreak Bios?",
+    description: "Explore our rhyming 2-line shayari collection and emotional sad bios.",
+    items: [
+      {
+        title: "Instagram Bio Shayari Hindi",
+        href: "/bios/instagram-bio-shayari-hindi",
+        emoji: "📜",
+        badge: "2-Line Shayari",
+        description: "400+ rhyming couplets, royal attitude sher, and soulful poetry.",
+        ctaText: "View Hindi Shayari →",
+      },
+      {
+        title: "Sad Bio for Instagram in Hindi",
+        href: "/bios/sad-bio-instagram-in-hindi",
+        emoji: "🥀",
+        badge: "Broken Heart",
+        description: "300+ emotional heartbreak, alone, and silent pain Hindi bios.",
+        ctaText: "View Sad Bios →",
+      },
     ],
   },
   categories,
@@ -1391,8 +1413,8 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Why Quotes in Hindi for Instagram Bio Define Your Profile Brand",
     paragraphs: [
-      "आपकी Instagram Profile का बायो आपके व्यक्तित्व का आईना होता है। जब कोई विजिटर आपकी प्रोफाइल पर आता है, तो 'quotes in hindi for instagram bio' और 'best quotes for instagram bio in hindi' आपकी प्रोफाइल को एक प्रभावशाली और रॉयल लुक देती हैं।",
-      "चाहे वह ऐटिट्यूड हो या सफलता का जज्बा, 'bio quotes for instagram in hindi' और 'best hindi lines for instagram bio' सीधे दिल पर असर करती हैं। इसके साथ ही आप हमारे [Instagram Bio Shayari in Hindi](/bios/instagram-bio-shayari-hindi), [Nepali Bio for Instagram](/bios/nepali-bio-for-instagram) या प्रोफाइल को आकर्षक बनाने के लिए [Aesthetic DP for Instagram](/dp/aesthetic-dp-for-instagram) भी देख सकते हैं। ऊपर दिए गए 350+ बेस्ट कोट्स में से अपनी पसंदीदा लाइन 1-क्लिक में कॉपी करें।",
+      "A meaningful quote can inspire visitors the second they land on your page. Adding curated quotes in hindi for instagram bio reflects your values, wisdom, and life perspective in powerful words.",
+      "We gathered the best quotes for instagram bio in hindi, ranging from motivational success reminders to high-attitude self-respect quotes ready to copy.",
     ],
   },
   comparisonTable: {

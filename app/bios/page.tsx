@@ -11,36 +11,32 @@ import {
 } from "./data";
 
 export const metadata: Metadata = {
-  title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
+  title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
   description:
-    "Free Instagram bio copy and paste collection. Explore 1000+ stylish bios, aesthetic bio templates, and trending copypasta for boys, girls & attitude.",
+    "One-click Instagram bio copy paste collection. Browse 1000+ best bios for Instagram with stylish fonts, emojis & attitude templates for boys and girls.",
   keywords: [
-    "instagram bio copy and paste",
     "instagram bio copy paste",
-    "instagram caption copy",
-    "instagram bio generator",
-    "instagram copypasta",
+    "best bio for instagram",
+    "stylish bio for instagram",
     "instagram bio for girls",
     "instagram bio for boys",
-    "attitude bio for instagram",
-    "stylish bio for instagram",
   ],
   alternates: {
     canonical: "https://www.biosstyle.com/bios",
   },
   openGraph: {
-    title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
+    title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
     description:
-      "Explore 1000+ ready-to-use Instagram bio copy paste templates, Instagram copypasta, stylish caption copy, and bio generator ideas. 100% free.",
+      "One-click Instagram bio copy paste collection. Browse 1000+ best bios for Instagram with stylish fonts, emojis & attitude templates for boys and girls.",
     url: "https://www.biosstyle.com/bios",
     type: "website",
     siteName: "BiosStyle",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Instagram Bios Copy Paste (2026) – 1000+ Stylish Bios",
+    title: "Instagram Bio Copy Paste (2026) – 1000+ Best Stylish Bios",
     description:
-      "1000+ copy-paste Instagram bios, copypasta formatting, and generator templates for boys and girls.",
+      "1000+ copy-paste Instagram bios with stylish fonts, emojis & templates for boys and girls.",
   },
 };
 
@@ -222,22 +218,17 @@ export default function BioHubPage() {
 
             {/* H1 */}
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
-              The Ultimate{" "}
               <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
                 Instagram Bio Copy Paste
-              </span>{" "}
-              Collection
+              </span>
+              <br />
+              <span className="text-white">1000+ Best Stylish Bios (2026)</span>
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Explore our master{" "}
-              <strong className="text-white/80 font-semibold">Instagram bio copy and paste</strong>{" "}
-              hub with over 1,000 stylish bios for girls, boys, attitude, shayari, and aesthetic
-              profiles. Use our pre-built{" "}
-              <strong className="text-white/80 font-semibold">Instagram bio generator</strong>{" "}
-              templates and viral{" "}
-              <strong className="text-white/80 font-semibold">Instagram copypasta</strong> blocks
-              for instant 1-click copying.
+              Elevate your profile in seconds. Explore our curated library of the{" "}
+              <strong className="text-white/80 font-semibold">best bio for instagram</strong>,
+              styled with trending fonts, aesthetic symbols, and instant 1-tap copy paste.
             </p>
 
             {/* Quick links — all 10 real categories */}

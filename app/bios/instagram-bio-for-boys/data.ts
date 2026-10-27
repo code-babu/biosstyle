@@ -663,22 +663,16 @@ export const seoTips = {
 import type { CollectionPageData, ContentCategory } from "@/types/content";
 
 export const pageMetadata = {
-  title: "300+ Instagram Bio for Boys [Cool & Attitude 2026]",
+  title: "Instagram Bio for Boys (2026) – 600+ Stylish Font & Cool Bios",
   description:
-    "Discover 300+ cool, attitude, wolf & stylish Instagram bios for boys. Simple, savage & 2-line bio ideas with 1-click copy paste.",
+    "Copy 600+ best instagram bio for boys. Explore instagram bio for boys stylish font ideas, cool 2 line bio for instagram for boy, and VIP templates.",
   keywords: [
     "instagram bio for boys",
-    "cool instagram bio for boys",
-    "wolf instagram bio for boy",
-    "wolf bio for instagram for boy",
-    "attitude wolf bio for instagram",
-    "lone wolf bio for instagram",
-    "simple instagram bio for boys",
-    "aesthetic bio for boys",
+    "instagram bio for boys stylish font",
     "2 line bio for instagram for boy",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys",
-  lastModified: "2026-09-05",
+  lastModified: "2026-10-27",
 };
 
 const rawCategories: ContentCategory[] = [
@@ -1094,13 +1088,13 @@ const faqs = [
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "300+ Ready-to-Copy Bios · Updated 2026",
-    titlePrimary: "Funny & Cool",
-    titleSecondary: "Instagram Bio for Boys (2026)",
+    badge: "600+ Ready-to-Copy Bios · Updated 2026",
+    titlePrimary: "Instagram Bio for Boys",
+    titleSecondary: "600+ Stylish Font & Cool Ideas (2026)",
     subheading:
-      "Browse 300+ funny, cool, aesthetic, and motivational Instagram bios for boys. Easy 1-click copy for clean and impressive profile bios. Looking for savage king energy? Check our Boys Attitude Bio edition.",
+      "Discover the best instagram bio for boys. Clean 2-line formats, stylish Unicode fonts, and cool aesthetic templates built for one-click copy paste.",
     stats: [
-      { value: "300+", label: "Unique Bios" },
+      { value: "600+", label: "Unique Bios" },
       { value: "15+", label: "Genres" },
       { value: "2026", label: "Fresh Collection" },
     ],
@@ -1173,36 +1167,34 @@ export const pageData: CollectionPageData = {
     },
   ],
   siloTeaser: {
-    badge: "Level Up Your Profile",
-    title: "Attitude Usernames to Match Your Bio",
+    badge: "Boys Sub-Categories",
+    title: "Looking for Savage Attitude Bios?",
     description:
-      "A savage, lone wolf, or VIP bio deserves an equally untouchable Instagram handle. Claim a standout username before it's taken.",
+      "Explore our dedicated attitude and king mindset collections designed specifically for boys.",
     items: [
       {
-        title: "Attitude Instagram Usernames",
-        href: "/usernames/attitude-instagram-usernames",
+        title: "Boys Attitude Bios",
+        href: "/bios/instagram-bio-for-boys-attitude",
         emoji: "👑",
-        badge: "VIP & Savage",
-        description:
-          "Alpha, royal, gangster, and stylish attitude handles curated specifically for boys.",
-        ctaText: "Find Attitude Usernames",
+        badge: "Savage & King",
+        description: "King energy, sigma mindset, and killer attitude bios for boys.",
+        ctaText: "View Attitude Bios →",
       },
       {
-        title: "Attitude Bio for Boys",
-        href: "/bios/instagram-bio-for-boys-attitude",
-        emoji: "⚡",
-        badge: "High Energy",
-        description:
-          "Savage one-liners, boss energy, and unapologetic attitude bios to level up your bio section.",
-        ctaText: "Explore Attitude Bios",
+        title: "Instagram Stylish Bio",
+        href: "/bios/instagram-stylish-bio",
+        emoji: "✨",
+        badge: "VIP Fonts",
+        description: "Fancy Unicode symbols, VIP borders, and stylish font generator.",
+        ctaText: "Generate Stylish Fonts →",
       },
     ],
   },
   seoIntro: {
     title: "Why Finding the Best Bio for Instagram for Boys Matters",
     paragraphs: [
-      "Your bio for instagram for boys is the first impression visitors receive. An impressive instagram bio for boys helps you look confident and unique.",
-      "This collection features 300+ instagram bio for boys options including instagram bio for boys stylish font, attitude lines, and 2 line bio for instagram for boy templates.",
+      "Every guy wants a profile that commands respect at first glance. Setting up a standout instagram bio for boys defines your personality, lifestyle, and ambitions in just 150 characters.",
+      "We handpicked hundreds of options featuring instagram bio for boys stylish font typography alongside clean 2 line bio for instagram for boy formats that look sharp on mobile screens.",
     ],
   },
   contentType: "bio",

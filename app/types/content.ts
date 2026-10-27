@@ -90,6 +90,7 @@ export type CollectionPageData = {
     canonical: string;
     keywords?: string[];
     lastModified?: string;
+    parentPage?: { name: string; url: string };
   };
   hero: {
     badge: string;

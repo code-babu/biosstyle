@@ -493,20 +493,16 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "500+ Instagram Stylish Bio [VIP Fonts & Cool 2026]",
+  title: "Instagram Stylish Bio (2026) – 500+ Fancy Font & Symbol Bios",
   description:
-    "Discover 500+ stylish bios for Instagram. Copy cool VIP fonts, aesthetic symbols & stylish bio ideas with 1-click instant copy.",
+    "Copy 500+ instagram stylish bio templates. Elevate your instagram bio style with fancy Unicode fonts, aesthetic symbols, and VIP frames ready to paste.",
   keywords: [
     "instagram stylish bio",
-    "stylish bio for instagram",
-    "instagram style bio",
     "instagram bio style",
-    "cool bio for instagram",
-    "instagram bio stylish font",
-    "instagram vip bio stylish font",
+    "stylish bio for instagram with symbols",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-stylish-bio",
-  lastModified: "2026-09-05",
+  lastModified: "2026-10-27",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -539,13 +535,36 @@ export const pageData: CollectionPageData = {
   hero: {
     badge: "500+ Stylish Bios · Updated 2026",
     titlePrimary: "Instagram Stylish Bio",
-    titleSecondary: "& Cool Bio for Instagram",
+    titleSecondary: "500+ Fancy Font & Symbol Templates (2026)",
     subheading:
-      "Explore the ultimate instagram stylish bio collection — discover instagram style bio templates, instagram bio style converters, cool bio for instagram ideas, and instagram vip bio stylish font styles.",
+      "Transform your instagram bio style. Aesthetic font styles, decorative Unicode symbols, and VIP border templates formatted for instant copy paste.",
     stats: [
       { value: "500+", label: "Bio Ideas" },
       { value: "9", label: "Categories" },
       { value: "1-Click", label: "Copy" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Bio Styling Silo",
+    title: "Pair Your Stylish Bio with Matching Handles",
+    description: "Browse matching usernames and dedicated boy/girl bio hubs.",
+    items: [
+      {
+        title: "Instagram Bio for Boys",
+        href: "/bios/instagram-bio-for-boys",
+        emoji: "👑",
+        badge: "Boys Hub",
+        description: "600+ stylish font & 2-line bio ideas for boys.",
+        ctaText: "View Boys Bios →",
+      },
+      {
+        title: "Instagram Bio for Girls",
+        href: "/bios/instagram-bio-for-girls",
+        emoji: "💅",
+        badge: "Girls Hub",
+        description: "500+ cute, aesthetic, and VIP bios for girls.",
+        ctaText: "View Girls Bios →",
+      },
     ],
   },
   categories,
@@ -602,10 +621,10 @@ export const pageData: CollectionPageData = {
     },
   ],
   seoIntro: {
-    title: "How to Build a Memorable Instagram Stylish Bio & Cool Bio for Instagram",
+    title: "How to Build a Memorable Instagram Stylish Bio",
     paragraphs: [
-      "An instagram stylish bio instantly sets your profile apart. Whether you are searching for a creative instagram style bio, a cool bio for instagram, or want to apply an instagram bio style with VIP fonts, typography shapes how followers perceive your personal brand.",
-      "Browse our master collection of 500+ bio templates featuring instagram bio style ideas, instagram style bio fonts, and cool bio for instagram templates. Simply tap to copy and paste directly into your Instagram profile.",
+      "Standard fonts can look flat on a competitive social platform. Creating an eye-catching instagram stylish bio helps your account pop immediately with custom script, gothic, and aesthetic lettering.",
+      "Every template here is optimized for clean display without breaking Instagram's bio borders. Browse our instagram bio style catalog below to copy unique font combinations.",
     ],
   },
   contentType: "bio",

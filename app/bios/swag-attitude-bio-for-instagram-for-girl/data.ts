@@ -562,16 +562,20 @@ export const GIRL_ATTITUDE_TIPS = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "150+ Swag Attitude Bio for Instagram for Girl – Queen Vibes",
+  title: "Swag Attitude Bio for Instagram for Girl – 300+ Stylish Bios (2026)",
   description:
-    "Find 150+ best swag attitude bio for instagram for girl. Copy queen attitude bio for instagram, savage bio for instagram for girl & baddie quotes in 1 click.",
+    "300+ swag attitude bio for instagram for girl. Get trendy baddie quotes, modern drip status, and instagram bio for girls stylish fonts ready to copy paste.",
   keywords: [
     "swag attitude bio for instagram for girl",
-    "queen attitude bio for instagram",
-    "savage bio for instagram for girl",
+    "instagram bio for girls stylish",
+    "stylish attitude bio for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/bios/swag-attitude-bio-for-instagram-for-girl",
-  lastModified: "2026-05-29",
+  lastModified: "2026-10-27",
+  parentPage: {
+    name: "Instagram Bio for Girls",
+    url: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
+  },
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -604,15 +608,38 @@ const categories: ContentCategory[] = GIRL_CATEGORIES.filter((c) => c.key !== "A
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "150+ Ready-to-Copy Swag Bios · Updated 2026",
+    badge: "300+ Ready-to-Copy Swag Bios · Updated 2026",
     titlePrimary: "Swag Attitude Bio",
-    titleSecondary: "for Instagram Girl",
+    titleSecondary: "for Instagram Girl: 300+ Stylish Ideas",
     subheading:
-      "Explore 150+ fierce swag attitude bio for instagram for girl options — discover queen attitude bio for instagram templates and savage bio for instagram for girl quotes ready to copy.",
+      "Upgrade your profile drip with an authentic swag attitude bio for instagram for girl. Fresh, stylish fonts and trendy baddie captions for 2026.",
     stats: [
-      { value: "150+", label: "Swag Bios" },
+      { value: "300+", label: "Swag Bios" },
       { value: "8", label: "Categories" },
       { value: "1-Click", label: "Copy" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Girls Bios Silo",
+    title: "Explore More Girls Bio Collections",
+    description: "Switch between cute aesthetic profiles and fierce royal queen energy.",
+    items: [
+      {
+        title: "All Instagram Bios for Girls",
+        href: "/bios/instagram-bio-for-girls",
+        emoji: "🌸",
+        badge: "Master Hub",
+        description: "500+ cute, aesthetic, VIP, and simple bio ideas for girls.",
+        ctaText: "← Back to Master Girls Bios",
+      },
+      {
+        title: "Girls Attitude & Queen Bios",
+        href: "/bios/instagram-bio-for-girls-attitude",
+        emoji: "👑",
+        badge: "Queen Energy",
+        description: "Savage comebacks, unbothered attitude, and royal authority.",
+        ctaText: "View Attitude Bios →",
+      },
     ],
   },
   categories,
@@ -633,8 +660,8 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Why a Swag Attitude Bio for Instagram for Girl Sets the Standard",
     paragraphs: [
-      "A girl with swag and attitude doesn't need to compete — she sets the standard. Choosing the right swag attitude bio for instagram for girl establishes your confidence, elegance, and unique voice.",
-      "Browse our curated collection of queen attitude bio for instagram lines and savage bio for instagram for girl quotes across Queen Attitude, Self Love, Boss Girl, Savage, and Baddie vibes. Tap any bio to copy instantly.",
+      "Swag isn't just about what you wear—it is the confident energy you project across your social media. Finding an authentic swag attitude bio for instagram for girl gives your profile that effortless modern drip.",
+      "Whether you need punchy street-style one-liners or an instagram bio for girls stylish font aesthetic, browse our curated collection below. Tap any bio to copy instantly.",
     ],
   },
   contentType: "bio",

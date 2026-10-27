@@ -451,20 +451,16 @@ export const RELATED_CATEGORIES = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "450+ Instagram Bio for Girls – Attitude & Aesthetic (2026)",
+  title: "Instagram Bio for Girls (2026) – 500+ Aesthetic & Cute Bios",
   description:
-    "Copy 450+ best Instagram bios for girls. Explore attitude, cute aesthetic, simple, and stylish bio ideas with emojis and fonts for 1-click copy paste.",
+    "Copy 500+ best bio for instagram for girls. Explore cute, aesthetic bio for instagram for girl, simple VIP quotes, and stylish fonts with 1-click copy.",
   keywords: [
     "instagram bio for girls",
-    "bio for instagram for girls",
-    "cool instagram bio for girls",
-    "instagram bio for girls attitude",
-    "instagram bio for girls simple",
     "best bio for instagram for girls",
     "aesthetic bio for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
-  lastModified: "2026-05-29",
+  lastModified: "2026-10-27",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -496,15 +492,39 @@ const categories: ContentCategory[] = BIO_CATEGORIES.filter((c) => c.id !== "all
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "450+ Ready-to-Copy Bios · Updated 2026",
+    badge: "500+ Ready-to-Copy Bios · Updated 2026",
     titlePrimary: "Instagram Bio",
-    titleSecondary: "for Girls",
+    titleSecondary: "for Girls: 500+ Best Aesthetic & Cute Ideas",
     subheading:
-      "Find the best bio for instagram for girls — explore cool instagram bio for girls, instagram bio for girls attitude, instagram bio for girls simple, and aesthetic bio for instagram for girl templates ready to copy.",
+      "Stand out with the best bio for instagram for girls. Hand-crafted aesthetic, cute, and elegant bios ready to copy and paste directly into your profile.",
     stats: [
-      { value: "450+", label: "Unique Bios" },
+      { value: "500+", label: "Unique Bios" },
       { value: "9", label: "Categories" },
       { value: "1-Click", label: "Copy" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Girls Sub-Categories",
+    title: "Looking for Bold & Attitude Bios?",
+    description:
+      "Explore our specialized sub-collections for fierce attitude, queen status, and modern street swag.",
+    items: [
+      {
+        title: "Girls Attitude Bios",
+        href: "/bios/instagram-bio-for-girls-attitude",
+        emoji: "👑",
+        badge: "Savage & Bold",
+        description: "Queen energy, bold savage comebacks, and unbothered attitude quotes.",
+        ctaText: "View Attitude Bios →",
+      },
+      {
+        title: "Swag Attitude for Girls",
+        href: "/bios/swag-attitude-bio-for-instagram-for-girl",
+        emoji: "🔥",
+        badge: "Drip & Trend",
+        description: "Baddie aesthetic, streetwear drip, and modern stylish font bios.",
+        ctaText: "View Swag Bios →",
+      },
     ],
   },
   categories,
@@ -525,8 +545,8 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Why Choosing the Best Bio for Instagram for Girls Matters",
     paragraphs: [
-      "Your bio for instagram for girls is the first thing visitors notice when they land on your profile. Whether you want a fierce instagram bio for girls attitude, an elegant aesthetic bio for instagram for girl, or an instagram bio for girls simple one-liner, the right phrasing establishes your personal brand.",
-      "Browse our master collection of 450+ cool instagram bio for girls ideas. Tap any bio to copy in 1 click and elevate your profile presence instantly.",
+      "Finding the perfect instagram bio for girls shouldn't take hours of searching. Your profile bio needs to capture your personality, passions, and vibe within Instagram's 150-character limit.",
+      "From dreamy aesthetic bio for instagram for girl layouts to soft pastel quotes and VIP styles, explore our verified collection below. Simply tap to copy your favorite line.",
     ],
   },
   contentType: "bio",

@@ -1070,20 +1070,20 @@ export const relatedPages: RelatedPage[] = [
 ];
 
 export const pageMetadata = {
-  title: "Attitude & Swag Instagram Bio for Girls (2026)",
+  title: "Instagram Bio for Girls Attitude (2026) – 350+ Savage & Queen Bios",
   description:
-    "Copy 200+ attitude and swag Instagram bio ideas for girls. Discover bold queen energy, savage one-liners, VIP aesthetics, and confident quotes ready in 1-tap.",
+    "Copy 350+ savage instagram bio for girls attitude. Unleash queen energy with bold, unbothered attitude bio for instagram for girl templates ready to paste.",
   keywords: [
-    "attitude and swag instagram bio for girls",
-    "swag attitude bio for instagram for girl",
     "instagram bio for girls attitude",
     "attitude bio for instagram for girl",
-    "queen attitude bio for instagram",
-    "savage attitude bio for girls",
-    "2 line bio for instagram for girl",
+    "queen attitude bio for instagram for girl",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-girls-attitude",
-  lastModified: "2026-08-31",
+  lastModified: "2026-10-27",
+  parentPage: {
+    name: "Instagram Bio for Girls",
+    url: "https://www.biosstyle.com/bios/instagram-bio-for-girls",
+  },
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -1121,16 +1121,39 @@ const categories: ContentCategory[] = girlsAttitudeBioCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "600+ Attitude & Swag Bios · Updated for 2026",
-    titlePrimary: "Attitude & Swag",
-    titleSecondary: "Instagram Bio for Girls (2026)",
+    badge: "350+ Savage & Queen Bios · Updated 2026",
+    titlePrimary: "Instagram Bio for Girls Attitude",
+    titleSecondary: "350+ Savage & Queen Bios (2026)",
     subheading:
-      "Upgrade your profile with 550+ curated instagram bio for girls attitude templates — explore bio for instagram for girls attitude ideas, 2 line bio for instagram for girl quotes, and savage attitude bio for instagram for girl lines ready to copy.",
+      "Rule your feed with an unapologetic attitude bio for instagram for girl. Bold, savage, and independent bios engineered for confident women.",
     stats: [
-      { value: "550+", label: "Attitude Bios" },
+      { value: "350+", label: "Attitude Bios" },
       { value: "12", label: "Curated Styles" },
       { value: "1-Click", label: "Instant Copy" },
       { value: "2026", label: "Trending Layouts" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Parent Category",
+    title: "Looking for Soft, Cute or Aesthetic Bios?",
+    description: "Explore our master girls bio directory for aesthetic, pastel, and cute quotes.",
+    items: [
+      {
+        title: "All Instagram Bios for Girls",
+        href: "/bios/instagram-bio-for-girls",
+        emoji: "🌸",
+        badge: "Master Hub",
+        description: "500+ cute, aesthetic, VIP, and simple bio ideas for girls.",
+        ctaText: "← Back to Master Girls Bios",
+      },
+      {
+        title: "Swag Attitude for Girls",
+        href: "/bios/swag-attitude-bio-for-instagram-for-girl",
+        emoji: "🔥",
+        badge: "Drip & Trend",
+        description: "Baddie aesthetic, streetwear drip, and modern stylish font bios.",
+        ctaText: "View Swag Bios →",
+      },
     ],
   },
   categories,
@@ -1150,10 +1173,10 @@ export const pageData: CollectionPageData = {
     description: r.description,
   })),
   seoIntro: {
-    title: "Mastering the Ultimate Bio for Instagram for Girls Attitude & 2 Line Bios",
+    title: "Why an Attitude Bio for Instagram Defines Your Profile",
     paragraphs: [
-      "Your Instagram profile is the digital front door to your personal brand. In 2026, crafting the perfect instagram bio for girls attitude — or a sharp 2 line bio for instagram for girl — is about declaring sovereign confidence, commanding respect, and captivating every profile visitor.",
-      "Whether you are looking for a bold bio for instagram for girls attitude with queen energy, a punchy 2 line bio for instagram for girl with savage one-liners, or a fierce girl attitude bio for instagram, this master collection offers over 550+ copy-paste ready bios crafted to elevate your profile presence.",
+      "True confidence speaks for itself, but a fierce instagram bio for girls attitude makes sure nobody forgets it. If you believe in owning your space and living unapologetically, your bio should match that energy.",
+      "Explore 350+ royal and savage one-liners, including fearless queen attitude bio for instagram for girl templates designed for instant copy-paste.",
     ],
   },
   contentType: "bio",

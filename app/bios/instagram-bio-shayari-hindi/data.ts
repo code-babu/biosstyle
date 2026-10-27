@@ -512,17 +512,16 @@ export const faqs = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio Shayari in Hindi [500+ 2-Line 2026]",
+  title: "Instagram Bio Shayari Hindi (2026) – 400+ Best 2-Line Shayaris",
   description:
-    "Copy 500+ best Instagram bio shayari in Hindi. 2-line attitude, love, sad & motivational Hindi shayari ready to copy in 1 click.",
+    "400+ best instagram bio shayari hindi. Copy royal attitude, romantic, and emotional 2 line shayari for instagram bio in hindi with 1 click.",
   keywords: [
-    "instagram bio shayari in hindi",
     "instagram bio shayari hindi",
-    "hindi shayari for instagram bio",
-    "2 line shayari for instagram bio",
+    "instagram bio shayari",
+    "2 line shayari for instagram bio in hindi",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-shayari-hindi",
-  lastModified: "2026-09-05",
+  lastModified: "2026-10-27",
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -558,15 +557,38 @@ const categories: ContentCategory[] = shayariCategories
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "500+ Ready-to-Copy Shayari Bios · Updated 2026",
-    titlePrimary: "Instagram Bio Shayari",
-    titleSecondary: "in Hindi (हिंदी)",
+    badge: "400+ Ready-to-Copy Shayari Bios · Updated 2026",
+    titlePrimary: "Instagram Bio Shayari Hindi",
+    titleSecondary: "400+ Best 2-Line Rhymes (2026)",
     subheading:
-      "Find the best poetic 2-line Instagram bio shayari in Hindi — copy royal attitude sher, romantic couple verses, and heartfelt lines. Looking for plain quotes? Check our Hindi Quotes collection.",
+      "Express your soul through heartfelt instagram bio shayari. Beautiful 2-line couplets in Hindi and Hinglish crafted for genuine profile distinction.",
     stats: [
-      { value: "500+", label: "Shayari Lines" },
+      { value: "400+", label: "Shayari Lines" },
       { value: "8", label: "Categories" },
       { value: "1-Click", label: "Copy" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Hindi Bio Silo",
+    title: "Looking for Philosophical Quotes or Sad Lines?",
+    description: "Explore our non-rhyming life suvichar and emotional broken-heart collections.",
+    items: [
+      {
+        title: "Quotes in Hindi for Instagram Bio",
+        href: "/bios/quotes-in-hindi-for-instagram-bio",
+        emoji: "✨",
+        badge: "Life Suvichar",
+        description: "450+ inspirational life thoughts, motivation, and positive karma quotes.",
+        ctaText: "View Hindi Quotes →",
+      },
+      {
+        title: "Sad Bio for Instagram in Hindi",
+        href: "/bios/sad-bio-instagram-in-hindi",
+        emoji: "🥀",
+        badge: "Broken Heart",
+        description: "300+ emotional heartbreak, alone, and silent pain Hindi bios.",
+        ctaText: "View Sad Bios →",
+      },
     ],
   },
   categories,
@@ -618,10 +640,10 @@ export const pageData: CollectionPageData = {
     },
   ],
   seoIntro: {
-    title: "Why Instagram Bio Shayari in Hindi Defines Your Profile",
+    title: "Why Instagram Bio Shayari Hindi Defines Your Profile",
     paragraphs: [
-      "Unlike plain quotes, traditional Hindi Shayari (काव्यात्मक शायरी) uses rhythmic two-line verses (शायराना अंदाज़) to convey deep emotions, royal swagger, and soulful romance in under 150 characters.",
-      "Explore 500+ ready-to-copy Instagram bio shayari selections. Tap any verse to copy in 1 click. If you're looking for motivational thoughts or non-rhyming quotes instead, browse our companion collection of Hindi Quotes for Instagram Bio.",
+      "Hindi poetry possesses a depth that standard English bios cannot match. Setting an authentic instagram bio shayari hindi gives your profile emotional resonance, cultural pride, and poetic elegance.",
+      "Explore over 400 curated couplets, including royal attitude sher and touching 2 line shayari for instagram bio in hindi ready for direct copy-paste.",
     ],
   },
   contentType: "bio",

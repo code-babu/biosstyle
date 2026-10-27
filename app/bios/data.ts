@@ -288,6 +288,111 @@ export const bioPages: BioPage[] = [
       "heart broken bio for instagram in hindi",
     ],
   },
+  {
+    slug: "instagram-bio-for-yadav",
+    title: "Instagram Bio for Yadav",
+    shortTitle: "Yadav & Rao Sahab",
+    description:
+      "250+ royal instagram bio for yadav. Copy fearless yadav attitude bio for instagram, Rao Sahab status, and Ahir pride quotes ready for 1-click paste.",
+    badge: "74K searches",
+    volume: 74000,
+    gradient: "purple",
+    emoji: "👑",
+    previewBios: [
+      "👑 Rao Sahab · Ahir Kul · Royal Blood",
+      "⚡ यादव ब्रांड · शौक से नहीं, खौफ से जीते हैं",
+      "🔥 Name says it all · Yadav Sarkar 👑",
+    ],
+    tags: [
+      "instagram bio for yadav",
+      "yadav attitude bio for instagram",
+      "yadav bio for instagram in hindi",
+    ],
+  },
+  {
+    slug: "mahadev-bio-for-instagram-in-hindi",
+    title: "Mahadev Bio in Hindi",
+    shortTitle: "Mahadev Shiva Bio",
+    description:
+      "300+ sacred mahadev bio for instagram in hindi. Copy fearless bholenath bio for instagram in hindi, shiva attitude quotes, and Har Har Mahadev status.",
+    badge: "40.5K searches",
+    volume: 40500,
+    gradient: "cyan",
+    emoji: "🔱",
+    previewBios: [
+      "🔱 काल भी तुम महाकाल भी तुम · हर हर महादेव",
+      "🕉️ भस्म की खुशबू और महादेव का नाम · शिव भक्त",
+      "⚡ महादेव के भक्त हैं, डरते तो किसी से नहीं",
+    ],
+    tags: [
+      "mahadev bio for instagram in hindi",
+      "bholenath bio for instagram in hindi",
+      "mahadev attitude bio for instagram",
+    ],
+  },
+  {
+    slug: "rajputana-bio-for-instagram-in-hindi",
+    title: "Rajputana Bio in Hindi",
+    shortTitle: "Rajput & Banna Bio",
+    description:
+      "300+ royal rajputana bio for instagram in hindi. Copy proud rajput instagram bio lines, Maharana Pratap quotes, and royal kshatriya status in 1 click.",
+    badge: "40.5K searches",
+    volume: 40500,
+    gradient: "multi",
+    emoji: "⚔️",
+    previewBios: [
+      "⚔️ क्षत्रिय कुल · राजपूताना खून · बन्ना हुकुम",
+      "👑 शान से जीते हैं, राजपूती ठाठ से रहते हैं",
+      "🦁 Rajputana Royalty · Respect is earned, not given",
+    ],
+    tags: [
+      "rajputana bio for instagram in hindi",
+      "rajput instagram bio",
+      "royal rajputana bio for instagram",
+    ],
+  },
+  {
+    slug: "bangla-bio-for-instagram",
+    title: "Bangla Bio for Instagram",
+    shortTitle: "Bangla Bio",
+    description:
+      "300+ best bangla bio for instagram. Copy authentic instagram bio in bengali, attitude lines, and romantic couplets in Bengali script with 1 tap.",
+    badge: "27.1K searches",
+    volume: 27100,
+    gradient: "pink",
+    emoji: "🇧🇩",
+    previewBios: [
+      "✨ নিজের নিয়মে বাঁচি · কারোর কথায় নয়",
+      "🖤 নীরবতাই আমার সেরা উত্তর · Bengali Vibe",
+      "🌸 স্বপ্ন আকাশ ছোঁয়ার · মনটা খাঁটি মাটির",
+    ],
+    tags: [
+      "bangla bio for instagram",
+      "instagram bio in bengali",
+      "attitude bangla bio for instagram",
+    ],
+  },
+  {
+    slug: "2-line-bio-for-instagram-for-boy",
+    title: "2 Line Bio for Boy",
+    shortTitle: "2 Line Boy Bio",
+    description:
+      "Copy 350+ clean 2 line bio for instagram for boy. Short, stylish attitude lines, VIP font status, and aesthetic two-line formats ready to paste.",
+    badge: "27.1K searches",
+    volume: 27100,
+    gradient: "purple",
+    emoji: "⚡",
+    previewBios: [
+      "👑 King of my own world\n🔥 Silence is my loudest attitude",
+      "🚀 Dream big · Work harder\n⚡ Staying humble · Staying royal",
+      "🔥 Born to stand out\n🎯 Focused on goals, not drama",
+    ],
+    tags: [
+      "2 line bio for instagram for boy",
+      "bio instagram boy 2 line",
+      "2 line attitude bio for instagram for boy",
+    ],
+  },
 ];
 
 // ─── Hub Page Static Sections ──────────────────────────────────────────────────
@@ -389,7 +494,12 @@ export const relatedLinks = [
   { label: "Bio for Boys", href: "/bios/instagram-bio-for-boys/" },
   { label: "Boys Attitude Bio", href: "/bios/instagram-bio-for-boys-attitude/" },
   { label: "Girls Attitude Bio", href: "/bios/instagram-bio-for-girls-attitude/" },
-  { label: "Swag Girl Bio", href: "/bios/instagram-bio-for-girls-attitude/" },
+  { label: "Swag Girl Bio", href: "/bios/swag-attitude-bio-for-instagram-for-girl/" },
+  { label: "2 Line Bio for Boys", href: "/bios/2-line-bio-for-instagram-for-boy/" },
+  { label: "Yadav Bio", href: "/bios/instagram-bio-for-yadav/" },
+  { label: "Mahadev Bio", href: "/bios/mahadev-bio-for-instagram-in-hindi/" },
+  { label: "Rajputana Bio", href: "/bios/rajputana-bio-for-instagram-in-hindi/" },
+  { label: "Bangla Bio", href: "/bios/bangla-bio-for-instagram/" },
   { label: "Hindi Shayari Bio", href: "/bios/instagram-bio-shayari-hindi/" },
   { label: "Quotes in Hindi", href: "/bios/quotes-in-hindi-for-instagram-bio/" },
   { label: "Sad Hindi Bio", href: "/bios/sad-bio-instagram-in-hindi/" },

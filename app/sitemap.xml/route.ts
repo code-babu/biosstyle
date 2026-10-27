@@ -25,15 +25,21 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/usernames", changefreq: "daily", priority: 0.9 },
   { path: "/dp", changefreq: "daily", priority: 0.9 },
 
-  // ── Bios Sub-Pages (10 routes) ──
+  // ── Bios Sub-Pages (15 routes) ──
   { path: "/bios/instagram-bio-for-girls", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-for-girls-attitude", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/swag-attitude-bio-for-instagram-for-girl", changefreq: "weekly", priority: 0.85 },
   { path: "/bios/instagram-bio-for-boys", changefreq: "weekly", priority: 0.85 },
   { path: "/bios/instagram-bio-for-boys-attitude", changefreq: "weekly", priority: 0.85 },
-  { path: "/bios/instagram-bio-for-girls-attitude", changefreq: "weekly", priority: 0.85 },
-  { path: "/bios/instagram-bio-shayari-hindi", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/2-line-bio-for-instagram-for-boy", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/instagram-bio-for-yadav", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/mahadev-bio-for-instagram-in-hindi", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/rajputana-bio-for-instagram-in-hindi", changefreq: "weekly", priority: 0.85 },
+  { path: "/bios/bangla-bio-for-instagram", changefreq: "weekly", priority: 0.85 },
   { path: "/bios/instagram-stylish-bio", changefreq: "weekly", priority: 0.85 },
-  { path: "/bios/nepali-bio-for-instagram", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/instagram-bio-shayari-hindi", changefreq: "weekly", priority: 0.8 },
   { path: "/bios/quotes-in-hindi-for-instagram-bio", changefreq: "weekly", priority: 0.8 },
+  { path: "/bios/nepali-bio-for-instagram", changefreq: "weekly", priority: 0.8 },
   { path: "/bios/sad-bio-instagram-in-hindi", changefreq: "weekly", priority: 0.8 },
 
   // ── Captions Sub-Pages (10 routes) ──

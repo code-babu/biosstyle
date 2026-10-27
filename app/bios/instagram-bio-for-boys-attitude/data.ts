@@ -457,21 +457,20 @@ export const relatedPages: RelatedPage[] = [
 import type { CollectionPageData, ContentCategory, AccentColor } from "@/types/content";
 
 export const pageMetadata = {
-  title: "Instagram Bio for Boys Attitude [200+ Savage 2026]",
+  title: "Instagram Bio for Boys Attitude (2026) – 400+ Savage & King Bios",
   description:
-    "Copy 200+ savage attitude Instagram bios for boys. King energy, silent killer & dark aesthetic lines with 1-click copy paste.",
+    "400+ savage instagram bio for boys attitude. Copy king energy status, sigma mindset lines, and killer attitude bio for instagram for boy templates in 1 click.",
   keywords: [
-    "attitude bio for instagram",
-    "instagram attitude bio",
-    "instagram bio attitude",
     "instagram bio for boys attitude",
-    "bio for instagram for boy attitude",
-    "wolf instagram bio for boy",
-    "wolf bio for instagram for boy",
-    "lone wolf bio for instagram",
+    "attitude bio for instagram for boy",
+    "killer attitude bio for instagram for boy",
   ],
   canonical: "https://www.biosstyle.com/bios/instagram-bio-for-boys-attitude",
-  lastModified: "2026-09-05",
+  lastModified: "2026-10-27",
+  parentPage: {
+    name: "Instagram Bio for Boys",
+    url: "https://www.biosstyle.com/bios/instagram-bio-for-boys",
+  },
 };
 
 const categoryAccentMap: Record<string, AccentColor> = {
@@ -502,15 +501,39 @@ const categories: ContentCategory[] = boysAttitudeBioCategories.map((cat) => ({
 export const pageData: CollectionPageData = {
   meta: pageMetadata,
   hero: {
-    badge: "200+ Ready-to-Copy Bios · Updated 2026",
-    titlePrimary: "Attitude Bio",
-    titleSecondary: "for Instagram Boys",
+    badge: "400+ Savage & King Bios · Updated 2026",
+    titlePrimary: "Instagram Bio for Boys Attitude",
+    titleSecondary: "400+ Savage & King Mindset Bios",
     subheading:
-      "Find the ultimate attitude bio for instagram — explore instagram bio for boys attitude, instagram attitude bio templates, and bio for instagram for boy attitude options ready to copy.",
+      "Command respect with an elite attitude bio for instagram for boy. Savage comebacks, silent hustle quotes, and king status bios ready to copy.",
     stats: [
-      { value: "200+", label: "Attitude Bios" },
+      { value: "400+", label: "Attitude Bios" },
       { value: "8", label: "Categories" },
       { value: "1-Click", label: "Copy" },
+    ],
+  },
+  siloTeaser: {
+    badge: "Boys Bios Silo",
+    title: "Looking for Clean or Stylish Font Bios?",
+    description:
+      "Explore our general boys bio directory for cool 2-line formats and fancy Unicode fonts.",
+    items: [
+      {
+        title: "All Instagram Bios for Boys",
+        href: "/bios/instagram-bio-for-boys",
+        emoji: "👑",
+        badge: "Master Hub",
+        description: "600+ stylish font, 2-line, and cool bio templates for boys.",
+        ctaText: "← Back to Master Boys Bios",
+      },
+      {
+        title: "Instagram Stylish Bio",
+        href: "/bios/instagram-stylish-bio",
+        emoji: "✨",
+        badge: "VIP Fonts",
+        description: "Fancy Unicode symbols, VIP borders, and stylish bio fonts.",
+        ctaText: "Generate Stylish Fonts →",
+      },
     ],
   },
   categories,
@@ -532,8 +555,8 @@ export const pageData: CollectionPageData = {
   seoIntro: {
     title: "Why an Attitude Bio for Instagram Defines Your Profile",
     paragraphs: [
-      "A powerful attitude bio for instagram establishes authority, confidence, and uniqueness before someone even scrolls your feed. Whether you want a savage instagram attitude bio or a royal instagram bio for boys attitude, the right words make an instant impression.",
-      "Browse our master collection of instagram bio attitude ideas and bio for instagram for boy attitude lines. Tap any bio to copy and upgrade your profile in seconds.",
+      "You don't need a paragraph to show your strength—a sharp instagram bio for boys attitude speaks volumes. Whether you navigate life as a lone wolf or hold king energy, your bio should radiate dominance.",
+      "Explore over 400 fierce options, including bold killer attitude bio for instagram for boy selections that keep your profile unbothered and unforgettable.",
     ],
   },
   contentType: "bio",
