@@ -86,11 +86,12 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/dp/love-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/sad-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
 
-  // ── Info / Legal Routes (4 routes) ──
+  // ── Info / Legal Routes (5 routes) ──
   { path: "/about", changefreq: "monthly", priority: 0.5 },
   { path: "/contact", changefreq: "monthly", priority: 0.5 },
   { path: "/privacy-policy", changefreq: "monthly", priority: 0.3 },
   { path: "/terms-and-conditions", changefreq: "monthly", priority: 0.3 },
+  { path: "/disclaimer", changefreq: "monthly", priority: 0.3 },
 
   // ── Editorial Blog Routes (6 routes) ──
   { path: "/blog", changefreq: "daily", priority: 0.8 },

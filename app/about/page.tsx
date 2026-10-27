@@ -438,6 +438,28 @@ export default function AboutPage() {
             </Link>
           </div>
         </section>
+
+        {/* Legal & Transparency Note */}
+        <div className="mt-10 text-center text-xs text-zinc-500">
+          <p>
+            BiosStyle is an independent creative platform and is not affiliated with Instagram or
+            Meta Platforms, Inc.
+          </p>
+          <p className="mt-1.5 text-[11px] text-zinc-600">
+            Learn more:{" "}
+            <Link href="/privacy-policy" className="text-zinc-400 hover:underline">
+              Privacy Policy
+            </Link>{" "}
+            ·{" "}
+            <Link href="/terms-and-conditions" className="text-zinc-400 hover:underline">
+              Terms &amp; Conditions
+            </Link>{" "}
+            ·{" "}
+            <Link href="/disclaimer" className="text-zinc-400 hover:underline">
+              Disclaimer
+            </Link>
+          </p>
+        </div>
       </div>
     </main>
   );

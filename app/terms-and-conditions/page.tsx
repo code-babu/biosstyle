@@ -191,6 +191,33 @@ export default function TermsAndConditionsPage() {
           ))}
         </div>
 
+        {/* Related Policies Navigation */}
+        <section className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 mb-12">
+          <h3 className="font-display text-base font-bold text-white mb-3 text-center sm:text-left">
+            Related Legal &amp; Policy Resources
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+            <Link
+              href="/privacy-policy"
+              className="px-4 py-3 rounded-2xl border border-white/5 bg-white/[0.02] hover:bg-white/[0.05] hover:border-white/15 text-xs font-medium text-zinc-300 hover:text-white transition-all"
+            >
+              🔒 Privacy Policy
+            </Link>
+            <Link
+              href="/disclaimer"
+              className="px-4 py-3 rounded-2xl border border-white/5 bg-white/[0.02] hover:bg-white/[0.05] hover:border-white/15 text-xs font-medium text-zinc-300 hover:text-white transition-all"
+            >
+              ⚠️ Disclaimer &amp; Notice
+            </Link>
+            <Link
+              href="/about"
+              className="px-4 py-3 rounded-2xl border border-white/5 bg-white/[0.02] hover:bg-white/[0.05] hover:border-white/15 text-xs font-medium text-zinc-300 hover:text-white transition-all"
+            >
+              ✨ About BiosStyle
+            </Link>
+          </div>
+        </section>
+
         {/* Footer Support Card */}
         <section className="text-center rounded-3xl border border-white/10 bg-gradient-to-r from-pink-500/10 via-purple-500/10 to-transparent p-8 backdrop-blur-sm">
           <FileCheck className="w-8 h-8 text-pink-400 mx-auto mb-2" />

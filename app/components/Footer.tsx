@@ -65,6 +65,7 @@ const QUICK_LINKS: [string, string][] = [
   ["Contact Us", "/contact"],
   ["Privacy Policy", "/privacy-policy"],
   ["Terms of Service", "/terms-and-conditions"],
+  ["Disclaimer", "/disclaimer"],
   ["Trending Bios", "/bios"],
 ];
 
@@ -225,6 +226,9 @@ const Footer: React.FC = () => {
             </Link>
             <Link href="/terms-and-conditions" className="hover:text-foreground transition-colors">
               Terms
+            </Link>
+            <Link href="/disclaimer" className="hover:text-foreground transition-colors">
+              Disclaimer
             </Link>
           </div>
         </div>

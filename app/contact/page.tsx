@@ -172,7 +172,7 @@ export default function ContactPage() {
         </section>
 
         {/* Internal Link Navigation */}
-        <section className="text-center text-xs text-zinc-500">
+        <section className="text-center text-xs text-zinc-500 space-y-3">
           <p>
             Looking for something specific? Browse our{" "}
             <Link href="/bios" className="text-pink-400 hover:underline">
@@ -191,6 +191,20 @@ export default function ContactPage() {
               Profile Pictures
             </Link>
             .
+          </p>
+          <p className="text-[11px] text-zinc-600">
+            Legal &amp; Transparency:{" "}
+            <Link href="/privacy-policy" className="text-zinc-400 hover:underline">
+              Privacy Policy
+            </Link>{" "}
+            ·{" "}
+            <Link href="/terms-and-conditions" className="text-zinc-400 hover:underline">
+              Terms &amp; Conditions
+            </Link>{" "}
+            ·{" "}
+            <Link href="/disclaimer" className="text-zinc-400 hover:underline">
+              Disclaimer
+            </Link>
           </p>
         </section>
       </div>
