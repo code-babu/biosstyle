@@ -214,23 +214,24 @@ export default function CaptionHubPage() {
                 className="w-1.5 h-1.5 rounded-full bg-[#ff4fd8] animate-pulse"
                 aria-hidden="true"
               />
-              Updated Weekly · 500+ Copy-Paste Captions · No Login
+              Updated Weekly · 5,200+ Copy-Paste Captions · No Login
             </span>
 
             {/* H1 */}
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
-              Trending{" "}
+              Instagram{" "}
               <span className="bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                Instagram Captions
+                Caption Copy
               </span>{" "}
-              (2026)
+              (2026) – Cool & Short Lines
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Discover 1000+ top-rated{" "}
-              <strong className="text-white/80 font-semibold">Instagram captions</strong> for girls
-              and boys — attitude, self love, aesthetic, traditional, nature, Hindi & romantic
-              lines. Free to{" "}
+              Discover 5,200+ top-rated{" "}
+              <strong className="text-white/80 font-semibold">Instagram caption copy</strong>{" "}
+              templates and{" "}
+              <strong className="text-white/80 font-semibold">cool Instagram captions</strong> for
+              girls and boys — attitude, saree, self love, aesthetic, nature & couple lines. Free to{" "}
               <strong className="text-white/80 font-semibold">1-click copy and paste</strong>{" "}
               directly into your posts.
             </p>

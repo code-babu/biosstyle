@@ -1,18 +1,18 @@
 // captionHubData.ts — Caption Hub Page Content & SEO Data
 
 export const captionHubMeta = {
-  title: "Instagram Captions Copy (2026) – 1000+ Best Captions",
+  title: "Instagram Caption Copy (2026) – 5,200+ Cool & Short Captions",
   description:
-    "Discover 1000+ top Instagram caption copy templates and emoji comment Instagram combos. Copy and paste stylish attitude, aesthetic & viral captions in 1 click.",
+    "Discover 5,200+ trending Instagram caption copy templates and cool Instagram captions. Copy aesthetic, short, attitude, and vibe captions in 1 click.",
   canonical: "https://www.biosstyle.com/captions",
-  ogTitle: "Instagram Captions Copy (2026) – 1000+ Best Captions",
+  ogTitle: "Instagram Caption Copy (2026) – 5,200+ Cool & Short Captions",
   ogDescription:
-    "1-click Instagram caption copy & trending emoji comment Instagram combinations. Attitude, aesthetic, self love, nature & viral captions.",
+    "1-click Instagram caption copy & cool Instagram captions across 10 categories. Attitude, aesthetic, self love, saree & nature captions.",
   ogImage: "https://www.biosstyle.com/images/caption-hub-og.jpg",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Instagram Caption Copy – 1000+ Best Captions & Emoji Comments",
+    name: "Instagram Caption Copy – 5,200+ Best Captions & Emoji Comments",
     description:
       "Find trending Instagram caption copy options, emoji comment Instagram sets, attitude lines, and aesthetic quotes for your posts.",
     url: "https://www.biosstyle.com/captions",
@@ -99,26 +99,26 @@ export const captionPages: CaptionPage[] = [
 
   {
     slug: "instagram-captions-for-girls-traditional",
-    title: "Traditional Captions for Instagram for Girls",
-    shortTitle: "Traditional Captions",
+    title: "Saree Caption for Instagram & Traditional Look",
+    shortTitle: "Saree & Traditional Captions",
     description:
-      "Traditional look captions for instagram for girl — saree, lehenga, suit, garba, and ethnic wear captions that celebrate your roots. Perfect for every traditional outfit post.",
-    volume: 8100,
+      "Find 520+ saree caption for Instagram and traditional look captions for Instagram for girl — silk sarees, lehengas, kurtis, and ethnic festive wear ready to copy in 1 click.",
+    volume: 74000,
     fastWin: true,
     gradient: "purple",
     emoji: "🥻",
     previewCaptions: [
-      "🥻 Six yards of pure grace.",
+      "🥻 Six yards of pure grace and timeless Indian heritage.",
       "✨ Ethnic at heart · modern by choice.",
-      "🌸 She wears her culture like a crown.",
+      "🌸 She wears her culture like an unbreakable crown.",
     ],
     tags: [
+      "saree caption for instagram",
+      "saree captions for instagram",
       "traditional look captions for instagram for girl",
-      "traditional outfit captions for instagram for girl",
-      "caption for instagram post for girls in traditional",
-      "caption for suit girl for instagram",
+      "traditional captions for instagram",
+      "saree captions for instagram in hindi",
       "lehenga captions for instagram for girl",
-      "saree captions for instagram for girl",
     ],
   },
 
@@ -307,8 +307,8 @@ export const captionPages: CaptionPage[] = [
 
 // ─── Hub Stats ─────────────────────────────────────────────────────────────────
 export const captionHubStats = [
-  { value: "10+", label: "Caption Categories" },
-  { value: "500+", label: "Ready-to-Copy Captions" },
+  { value: "10", label: "Dedicated Silos" },
+  { value: "5,200+", label: "Ready-to-Copy Captions" },
   { value: "Weekly", label: "Fresh Updates" },
   { value: "0", label: "Logins Required" },
 ];
