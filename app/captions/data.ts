@@ -1,18 +1,18 @@
 // captionHubData.ts — Caption Hub Page Content & SEO Data
 
 export const captionHubMeta = {
-  title: "Instagram Caption Copy (2026) – 5,200+ Cool & Short Captions",
+  title: "Instagram Caption Copy (2026) – 6,800+ Cool & Short Captions",
   description:
-    "Discover 5,200+ trending Instagram caption copy templates and cool Instagram captions. Copy aesthetic, short, attitude, and vibe captions in 1 click.",
+    "Discover 6,800+ trending Instagram caption copy templates and cool Instagram captions. Copy aesthetic, short, attitude, saree, and vibe captions in 1 click.",
   canonical: "https://www.biosstyle.com/captions",
-  ogTitle: "Instagram Caption Copy (2026) – 5,200+ Cool & Short Captions",
+  ogTitle: "Instagram Caption Copy (2026) – 6,800+ Cool & Short Captions",
   ogDescription:
-    "1-click Instagram caption copy & cool Instagram captions across 10 categories. Attitude, aesthetic, self love, saree & nature captions.",
+    "1-click Instagram caption copy & cool Instagram captions across 13 categories. Attitude, aesthetic, saree, self love, boys attitude & comments in Hindi.",
   ogImage: "https://www.biosstyle.com/images/caption-hub-og.jpg",
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Instagram Caption Copy – 5,200+ Best Captions & Emoji Comments",
+    name: "Instagram Caption Copy – 6,800+ Best Captions & Emoji Comments",
     description:
       "Find trending Instagram caption copy options, emoji comment Instagram sets, attitude lines, and aesthetic quotes for your posts.",
     url: "https://www.biosstyle.com/captions",
@@ -303,21 +303,101 @@ export const captionPages: CaptionPage[] = [
       "savage couple captions",
     ],
   },
+
+  {
+    slug: "attitude-captions-for-instagram-for-boy",
+    title: "Attitude Captions for Instagram for Boy",
+    shortTitle: "Boys Attitude Captions",
+    description:
+      "Discover 525+ attitude captions for Instagram for boy. King energy quotes, savage one-liners, sigma male hustle lines, and royal Instagram captions for boys in Hindi.",
+    volume: 22200,
+    fastWin: false,
+    gradient: "cyan",
+    emoji: "👑",
+    previewCaptions: [
+      "👑 A king doesn't need to beg for respect; his presence commands it.",
+      "🐺 Silence is better than unnecessary drama.",
+      "⚡ बात उन्हीं की होती है, जिनमें कोई बात होती है।",
+    ],
+    tags: [
+      "attitude captions for instagram for boy",
+      "instagram captions for boys in hindi",
+      "boy attitude caption",
+      "attitude quotes for boys instagram",
+      "king attitude quotes for boy",
+      "bad boy caption for instagram",
+      "sigma male captions instagram",
+    ],
+  },
+
+  {
+    slug: "saree-captions-for-instagram",
+    title: "Saree Caption for Instagram",
+    shortTitle: "Saree Captions",
+    description:
+      "Copy 525+ best saree caption for Instagram. Elegant quotes for six yards of grace, royal silk handloom, black & red sarees, and saree captions for Instagram in Hindi in 1 click.",
+    volume: 74000,
+    fastWin: true,
+    gradient: "pink",
+    emoji: "🥻",
+    previewCaptions: [
+      "🥻 Six yards of pure grace and endless elegance.",
+      "🖤 A woman in a black saree is poetry wrapped in midnight.",
+      "📜 साड़ी में लिपटी सादगी ही असली खूबसूरती है।",
+    ],
+    tags: [
+      "saree caption for instagram",
+      "saree captions for instagram in hindi",
+      "saree quotes for instagram",
+      "black saree captions for instagram",
+      "red saree captions",
+      "ethnic saree captions",
+      "traditional saree quotes",
+    ],
+  },
+
+  {
+    slug: "comments-for-instagram-in-hindi",
+    title: "Comments for Instagram in Hindi",
+    shortTitle: "Hindi Comments & Tareef",
+    description:
+      "Explore 525+ comments for Instagram in Hindi. Respectful tareef compliments for girls, funny comments on friends photo Instagram in Hindi, and royal bawal lines for boys.",
+    volume: 22200,
+    fastWin: true,
+    gradient: "purple",
+    emoji: "💬",
+    previewCaptions: [
+      "👸 कुदरत का सबसे खूबसूरत शाहकार! नज़र न लगे। 🧿✨",
+      "🤣 भाई तू नहाया भी है या सिर्फ फिल्टर का कमाल है? 🧼",
+      "🔥 कड़क भाई! पूरे शहर में एक ही नाम गूंजता है। 👑",
+    ],
+    tags: [
+      "comments for instagram in hindi",
+      "instagram comments for girls",
+      "funny comments on friends photo instagram in hindi",
+      "bawal comment in hindi",
+      "best comment for pic in hindi",
+      "killer comment in hindi",
+    ],
+  },
 ];
 
 // ─── Hub Stats ─────────────────────────────────────────────────────────────────
 export const captionHubStats = [
-  { value: "10", label: "Dedicated Silos" },
-  { value: "5,200+", label: "Ready-to-Copy Captions" },
+  { value: "13", label: "Dedicated Silos" },
+  { value: "6,800+", label: "Ready-to-Copy Captions" },
   { value: "Weekly", label: "Fresh Updates" },
   { value: "0", label: "Logins Required" },
 ];
 
-// ─── Related Links (all 10 real routes — used for quicknav + internal linking) ──
+// ─── Related Links (all 13 real routes — used for quicknav + internal linking) ──
 export const captionRelatedLinks = [
   { label: "Captions for Girls", href: "/captions/instagram-captions-for-girls/" },
   { label: "Attitude Captions", href: "/captions/instagram-captions-for-girls-attitude" },
+  { label: "Boys Attitude Captions", href: "/captions/attitude-captions-for-instagram-for-boy/" },
+  { label: "Saree Captions", href: "/captions/saree-captions-for-instagram/" },
   { label: "Traditional Captions", href: "/captions/instagram-captions-for-girls-traditional/" },
+  { label: "Comments in Hindi", href: "/captions/comments-for-instagram-in-hindi/" },
   { label: "Self Love Captions", href: "/captions/self-love-captions-for-instagram/" },
   { label: "Self Love for Girls", href: "/captions/self-love-captions-for-instagram-for-girl/" },
   { label: "Self Love in Hindi", href: "/captions/self-love-captions-in-hindi-for-instagram/" },

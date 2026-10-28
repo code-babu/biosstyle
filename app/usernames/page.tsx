@@ -180,7 +180,7 @@ export default function UsernameHubPage() {
                 className="w-1.5 h-1.5 rounded-full bg-[#8b5cf6] animate-pulse"
                 aria-hidden="true"
               />
-              Updated Weekly · 1000+ Handle Ideas · 100% Free
+              Updated Weekly · 5,000+ Handle Ideas · 100% Free
             </span>
 
             <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight mb-5">
@@ -192,7 +192,7 @@ export default function UsernameHubPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Explore 1000+ viral{" "}
+              Explore 5,000+ viral{" "}
               <strong className="text-white/80 font-semibold">instagram names for girls</strong>,{" "}
               <strong className="text-white/80 font-semibold">instagram names for boys</strong>, and
               trendy <strong className="text-white/80 font-semibold">instagram style name</strong>{" "}
@@ -216,14 +216,14 @@ export default function UsernameHubPage() {
             <div className="inline-flex flex-wrap justify-center gap-6 sm:gap-10 px-6 py-4 rounded-2xl bg-white/3 border border-white/7 backdrop-blur-xl">
               <div className="text-center">
                 <p className="font-display font-black text-2xl sm:text-3xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                  1000+
+                  3,000+
                 </p>
                 <p className="text-[11px] text-white/40 mt-0.5">Handle Ideas</p>
               </div>
 
               <div className="text-center">
                 <p className="font-display font-black text-2xl sm:text-3xl bg-gradient-to-r from-[#ff4fd8] via-[#8b5cf6] to-[#06b6d4] bg-clip-text text-transparent">
-                  7+
+                  8
                 </p>
                 <p className="text-[11px] text-white/40 mt-0.5">Categories</p>
               </div>
@@ -256,7 +256,7 @@ export default function UsernameHubPage() {
               href="/usernames/instagram-username-for-girls"
               className="text-xs sm:text-sm font-semibold text-[#ff4fd8] hover:underline"
             >
-              View all 200+ girls names →
+              View all 360+ girls names →
             </Link>
           </div>
 
@@ -285,7 +285,7 @@ export default function UsernameHubPage() {
               href="/usernames/instagram-usernames-for-boys"
               className="text-xs sm:text-sm font-semibold text-[#06b6d4] hover:underline"
             >
-              View all 200+ boys names →
+              View all 360+ boys names →
             </Link>
           </div>
 
@@ -450,7 +450,7 @@ export default function UsernameHubPage() {
 
               <p className="text-sm text-white/55 leading-relaxed">
                 Whether you want a stylish username for girls, an attitude username for boys, or a
-                unique brand handle, BiosStyle provides 1000+ curated handles sorted by personality
+                unique brand handle, BiosStyle provides 3,000+ curated handles sorted by personality
                 and vibe. Explore each dedicated sub-category below to copy your favorite username
                 directly into your Instagram settings.
               </p>

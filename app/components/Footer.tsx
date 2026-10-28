@@ -22,11 +22,14 @@ const TRENDING_BIOS: [string, string][] = [
   ["Instagram Stylish Bio", "/bios/instagram-stylish-bio"],
 ];
 
-// Captions — unchanged
+// Captions
 const POPULAR_CAPTIONS: [string, string][] = [
   ["Captions for Girls", "/captions/instagram-captions-for-girls"],
   ["Attitude Captions", "/captions/instagram-captions-for-girls-attitude"],
+  ["Boys Attitude Captions", "/captions/attitude-captions-for-instagram-for-boy"],
+  ["Saree Captions", "/captions/saree-captions-for-instagram"],
   ["Traditional Captions", "/captions/instagram-captions-for-girls-traditional"],
+  ["Comments in Hindi", "/captions/comments-for-instagram-in-hindi"],
   ["Self Love Captions", "/captions/self-love-captions-for-instagram"],
   ["Self Love for Girls", "/captions/self-love-captions-for-instagram-for-girl"],
   ["Self Love in Hindi", "/captions/self-love-captions-in-hindi-for-instagram"],
@@ -40,11 +43,14 @@ const POPULAR_CAPTIONS: [string, string][] = [
 const STYLISH_USERNAMES: [string, string][] = [
   ["Username for Girls", "/usernames/instagram-username-for-girls"],
   ["Usernames for Boys", "/usernames/instagram-usernames-for-boys"],
+  ["Fake Account Names", "/usernames/instagram-fake-account-names"],
+  ["Hindi Attitude (Girls)", "/usernames/attitude-names-for-instagram-for-girl-in-hindi"],
   ["Aesthetic Usernames", "/usernames/aesthetic-instagram-usernames"],
   ["Attitude Usernames", "/usernames/attitude-instagram-usernames"],
   ["Stylish Usernames", "/usernames/stylish-instagram-usernames"],
   ["Unique Usernames", "/usernames/unique-instagram-usernames"],
   ["Sad Usernames", "/usernames/sad-instagram-usernames"],
+  ["Self-Love Usernames", "/usernames/self-love-instagram-usernames"],
 ];
 
 // DP — explicit hrefs matching live routes

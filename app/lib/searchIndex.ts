@@ -169,6 +169,30 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     tags: ["hashtags", "viral", "explore", "trending"],
     href: "/captions/hashtag-caption-for-instagram",
   },
+  {
+    id: "s-cap-9",
+    type: "caption",
+    text: "A king doesn't need to beg for respect; his presence commands it 👑⚡",
+    category: "Boys Attitude Captions",
+    tags: ["attitude", "boy", "king", "sigma", "swag"],
+    href: "/captions/attitude-captions-for-instagram-for-boy",
+  },
+  {
+    id: "s-cap-10",
+    type: "caption",
+    text: "Six yards of pure grace and timeless Indian heritage 🥻✨",
+    category: "Saree Captions",
+    tags: ["saree", "traditional", "ethnic", "handloom", "silk"],
+    href: "/captions/saree-captions-for-instagram",
+  },
+  {
+    id: "s-cap-11",
+    type: "caption",
+    text: "कुदरत का सबसे खूबसूरत शाहकार! नज़र न लगे 🧿✨",
+    category: "Hindi Comments & Tareef",
+    tags: ["comments", "hindi", "tareef", "compliments", "girls"],
+    href: "/captions/comments-for-instagram-in-hindi",
+  },
 
   // ── USERNAME SAMPLES ──
   {
@@ -233,6 +257,24 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     tags: ["unique", "rare", "nature"],
     meaning: "Rain-on-dry-earth scent + feminine identity.",
     href: "/usernames/unique-instagram-usernames",
+  },
+  {
+    id: "s-user-8",
+    type: "username",
+    text: "ghost.protocol.x",
+    category: "Fake Account Names",
+    tags: ["fake", "burner", "finsta", "ghost", "stalker-proof"],
+    meaning: "Zero digital trail with high-tech stealth protocol.",
+    href: "/usernames/instagram-fake-account-names",
+  },
+  {
+    id: "s-user-9",
+    type: "username",
+    text: "rajkumari_attitude",
+    category: "Hindi Attitude Girls",
+    tags: ["attitude", "hindi", "rajkumari", "desi queen", "royal"],
+    meaning: "Royal princess who commands respect with her regal demeanor.",
+    href: "/usernames/attitude-names-for-instagram-for-girl-in-hindi",
   },
 
   // ── PINTEREST TRENDING SEARCH ENTRIES ──

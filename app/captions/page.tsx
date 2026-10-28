@@ -214,7 +214,7 @@ export default function CaptionHubPage() {
                 className="w-1.5 h-1.5 rounded-full bg-[#ff4fd8] animate-pulse"
                 aria-hidden="true"
               />
-              Updated Weekly · 5,200+ Copy-Paste Captions · No Login
+              Updated Weekly · 6,800+ Copy-Paste Captions · No Login
             </span>
 
             {/* H1 */}
@@ -227,7 +227,7 @@ export default function CaptionHubPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-white/55 max-w-2xl mx-auto leading-relaxed mb-8">
-              Discover 5,200+ top-rated{" "}
+              Discover 6,800+ top-rated{" "}
               <strong className="text-white/80 font-semibold">Instagram caption copy</strong>{" "}
               templates and{" "}
               <strong className="text-white/80 font-semibold">cool Instagram captions</strong> for

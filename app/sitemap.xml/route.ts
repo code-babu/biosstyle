@@ -42,8 +42,18 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/bios/nepali-bio-for-instagram", changefreq: "weekly", priority: 0.8 },
   { path: "/bios/sad-bio-instagram-in-hindi", changefreq: "weekly", priority: 0.8 },
 
-  // ── Captions Sub-Pages (10 routes) ──
+  // ── Captions Sub-Pages (13 routes) ──
   { path: "/captions/aesthetic-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
+  {
+    path: "/captions/attitude-captions-for-instagram-for-boy",
+    changefreq: "weekly",
+    priority: 0.85,
+  },
+  {
+    path: "/captions/comments-for-instagram-in-hindi",
+    changefreq: "weekly",
+    priority: 0.85,
+  },
   { path: "/captions/hashtag-caption-for-instagram", changefreq: "weekly", priority: 0.8 },
   { path: "/captions/instagram-captions-for-couples", changefreq: "weekly", priority: 0.85 },
   { path: "/captions/instagram-captions-for-girls", changefreq: "weekly", priority: 0.85 },
@@ -54,6 +64,11 @@ const ALL_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   { path: "/captions/nature-captions-for-instagram", changefreq: "weekly", priority: 0.8 },
+  {
+    path: "/captions/saree-captions-for-instagram",
+    changefreq: "weekly",
+    priority: 0.85,
+  },
   { path: "/captions/self-love-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
   {
     path: "/captions/self-love-captions-for-instagram-for-girl",
@@ -66,9 +81,15 @@ const ALL_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
 
-  // ── Usernames Sub-Pages (8 routes) ──
+  // ── Usernames Sub-Pages (10 routes) ──
   { path: "/usernames/aesthetic-instagram-usernames", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/attitude-instagram-usernames", changefreq: "weekly", priority: 0.85 },
+  {
+    path: "/usernames/attitude-names-for-instagram-for-girl-in-hindi",
+    changefreq: "weekly",
+    priority: 0.85,
+  },
+  { path: "/usernames/instagram-fake-account-names", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/instagram-username-for-girls", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/instagram-usernames-for-boys", changefreq: "weekly", priority: 0.85 },
   { path: "/usernames/sad-instagram-usernames", changefreq: "weekly", priority: 0.8 },
