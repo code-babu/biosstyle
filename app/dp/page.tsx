@@ -541,10 +541,16 @@ export default function DPHubPage() {
                   🎨 Aesthetic DPs
                 </Link>
                 <Link
-                  href="/dp/instagram-dp-for-girls"
+                  href="/dp/best-dp-for-instagram-for-girls"
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white/80 border border-white/15 hover:border-white/30 hover:text-white transition-all duration-200"
                 >
                   👸 Girls DPs
+                </Link>
+                <Link
+                  href="/dp/instagram-dp-for-boys"
+                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white/80 border border-white/15 hover:border-white/30 hover:text-white transition-all duration-200"
+                >
+                  🕶️ Boys DPs
                 </Link>
               </div>
             </div>

@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Sad DP for Instagram [Moody & Broken Heart HD]",
+    title: "Sad DP for Instagram (2026) – 100+ Moody, Broken Heart & Alone HD",
     description:
-      "Download 50+ sad DP for Instagram in 1080p HD. Rainy night portraits, lonely shadows & dark aesthetic avatars with 1-click save.",
+      "Download 100+ sad DP for Instagram in 1080p HD. Rainy nights, lonely shadows, broken heart melancholy & dark aesthetic avatars with free 1-click download.",
     keywords: [
       "sad dp for instagram",
       "sad dp",
@@ -14,9 +14,12 @@ export const pageData: DPGalleryPageData = {
       "insta sad dp",
       "rainy sad dp",
       "heartbreak dp instagram",
+      "alone dp for instagram",
+      "sad dp for boys",
+      "sad dp for girls",
     ],
     canonical: "https://www.biosstyle.com/dp/sad-dp-for-instagram",
-    lastModified: "2026-09-05",
+    lastModified: "2026-10-28",
   },
   hero: {
     badge: "50+ Moody & Rainy Avatars · Updated 2026",
@@ -87,15 +90,58 @@ export const pageData: DPGalleryPageData = {
     {
       question: "What is a sad DP for Instagram?",
       answer:
-        "A sad DP for Instagram is a moody, melancholic profile picture featuring rainy scenes, dark shadows, solitary silhouettes, or subtle artistic representations of heartbreak.",
+        "A sad DP for Instagram is a moody, melancholic profile picture featuring rainy scenes, dark shadows, solitary silhouettes, or subtle artistic representations of heartbreak that quietly express deep emotional states.",
     },
     {
-      question: "How do I download sad DPs from BiosStyle?",
+      question: "How do I download sad DPs from BiosStyle in HD?",
       answer:
-        "Tap the 'Download' button on any photo to instantly save the HD WebP image without watermarks.",
+        "Tap the 'Download' button on any photo to instantly save the uncompressed 1080×1080 WebP image to your phone or desktop with zero watermarks.",
+    },
+    {
+      question: "Can I simulate how a sad DP will look inside the Instagram profile circle?",
+      answer:
+        "Yes! BiosStyle features a built-in live Instagram Profile Simulator. Click 'Preview in Profile Mockup' on any sad DP to verify that the moody silhouette and rain effects sit inside the circular safe area before uploading.",
+    },
+    {
+      question: "Why are alone and silhouette sad DPs popular for boys and girls?",
+      answer:
+        "Solitude and silhouette DPs communicate vulnerability or quiet resilience without exposing facial identity, offering privacy while retaining powerful artistic emotion.",
+    },
+    {
+      question: "How do I upload a sad DP to Instagram without quality degradation?",
+      answer:
+        "Always download our native 1080×1080 pixel square files, and ensure 'Upload at highest quality' is turned on in your Instagram mobile settings (Settings > Account > Cellular Data Usage).",
+    },
+    {
+      question: "Can I use these sad DPs for WhatsApp and TikTok profile pictures?",
+      answer:
+        "Yes! All our sad profile pictures are created in universal 1:1 square ratio, making them fully compatible with WhatsApp, TikTok, Discord, and Telegram avatars.",
+    },
+    {
+      question: "Are all the sad DPs on BiosStyle completely free?",
+      answer:
+        "Yes, every image in our sad DP collection is 100% free for personal social media use with no fees, subscriptions, or watermarks.",
     },
   ],
   relatedPages: [
+    {
+      href: "/dp/instagram-dp-for-boys",
+      title: "Instagram DP for Boys",
+      emoji: "🕶️",
+      description: "Attitude & alone boys DPs",
+    },
+    {
+      href: "/dp/best-dp-for-instagram-for-girls",
+      title: "Best DP for Girls",
+      emoji: "👸",
+      description: "150+ curated girls profile pictures",
+    },
+    {
+      href: "/dp/aesthetic-dp-for-instagram",
+      title: "Aesthetic DP",
+      emoji: "✨",
+      description: "Aesthetic profile pictures",
+    },
     {
       href: "/bios/sad-bio-instagram-in-hindi",
       title: "Sad Bio in Hindi",
@@ -107,18 +153,6 @@ export const pageData: DPGalleryPageData = {
       title: "Sad Usernames",
       emoji: "💧",
       description: "Poetic sad handles",
-    },
-    {
-      href: "/dp/aesthetic-dp-for-instagram",
-      title: "Aesthetic DP",
-      emoji: "✨",
-      description: "Aesthetic profile pictures",
-    },
-    {
-      href: "/dp/instagram-dp-for-girls",
-      title: "Instagram DP for Girls",
-      emoji: "🌸",
-      description: "Girls DP collection",
     },
   ],
   seoIntro: {

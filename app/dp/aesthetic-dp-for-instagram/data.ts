@@ -3,15 +3,19 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Aesthetic DP for Instagram – 100+ HD Photos & Profile Pictures (2026)",
+    title: "Aesthetic DP for Instagram (2026) – 150+ HD Aesthetic Avatars",
     description:
-      "Download 100+ aesthetic DPs for Instagram in 1080p HD. Minimalist, dark moody shadows, golden hour glow, stylish outfit ideas & vintage profile photos. Free 1-tap download, no watermark!",
+      "Download 150+ aesthetic DP for Instagram in 1080p HD. Dark moody shadows, golden hour glow, minimalist beige & aesthetic insta DPs with free 1-click download.",
     keywords: [
       "aesthetic dp",
       "aesthetic dp for instagram",
       "asthetic dp",
-      "aesthetic photos for instagram dp",
       "aesthetic insta dp",
+      "aesthetic photos for instagram dp",
+      "aesthetic photo for instagram dp",
+      "dp aesthetic",
+      "insta dp aesthetic",
+      "cute insta dp",
       "aesthetic dp for instagram for girl",
       "aesthetic dp for instagram for boy",
       "dark dp aesthetic",
@@ -28,16 +32,16 @@ export const pageData: DPGalleryPageData = {
       "jeans outfit aesthetic dp",
     ],
     canonical: "https://www.biosstyle.com/dp/aesthetic-dp-for-instagram",
-    lastModified: "2026-10-14",
+    lastModified: "2026-10-28",
   },
   hero: {
-    badge: "100+ HD Aesthetic Photos · Updated 2026",
+    badge: "150+ HD Aesthetic Avatars · Updated 2026",
     titlePrimary: "Aesthetic DP for Instagram",
     titleSecondary: "(Curated HD Profile Pictures)",
     subheading:
-      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 100+ trending dark aesthetic shadows, minimalist beige, golden hour glow, hidden face, and vintage aesthetic profile pictures in 1080p HD.",
+      "Transform your profile with the ultimate collection of aesthetic dp for instagram. Download 150+ trending dark aesthetic shadows, minimalist beige, golden hour glow, hidden face, and vintage aesthetic profile pictures in 1080p HD.",
     stats: [
-      { value: "100+", label: "Aesthetic DPs" },
+      { value: "150+", label: "Aesthetic DPs" },
       { value: "1080p", label: "Ultra Crisp HD" },
       { value: "100%", label: "Free Download" },
       { value: "0", label: "Watermarks" },
@@ -155,6 +159,17 @@ export const pageData: DPGalleryPageData = {
         "Simply hover over or tap your preferred image in our gallery and click the 'Download' button. The high-resolution 1080p WebP aesthetic dp for instagram will instantly save to your camera roll or desktop.",
     },
     {
+      question:
+        "Can I test how an aesthetic DP looks inside Instagram's circular ring before uploading?",
+      answer:
+        "Yes! BiosStyle features a built-in live Instagram Profile Simulator. Simply click 'Preview in Profile Mockup' on any aesthetic DP card to test exact circular crop boundaries, ring visibility, and avatar clarity in real time.",
+    },
+    {
+      question: "What should I do if my aesthetic DP looks blurry after uploading to Instagram?",
+      answer:
+        "Instagram automatically compresses large files. To preserve crisp clarity, always download our native 1080×1080 WebP files, and in your Instagram app go to Settings > Account > Data Usage and enable 'Upload at highest quality'.",
+    },
+    {
       question: "What are the most trending aesthetic DP for Instagram themes in 2026?",
       answer:
         "The most popular themes include minimalist beige portraits, golden hour backlighting, cinematic rainy window shots, vintage 35mm film grain, luxury Parisian architecture, and cyber neon nightscapes.",
@@ -177,10 +192,10 @@ export const pageData: DPGalleryPageData = {
   ],
   relatedPages: [
     {
-      href: "/dp/instagram-dp-for-girls",
-      title: "Instagram DP for Girls",
-      emoji: "🌸",
-      description: "Cute and stylish girls DPs",
+      href: "/dp/instagram-dp-for-boys",
+      title: "Instagram DP for Boys",
+      emoji: "🕶️",
+      description: "Attitude, gym & aesthetic boys DPs",
     },
     {
       href: "/dp/best-dp-for-instagram-for-girls",

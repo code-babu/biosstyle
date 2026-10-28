@@ -54,6 +54,12 @@ const nextConfig: NextConfig = {
         destination: "/bios/instagram-bio-for-girls-attitude",
         permanent: true,
       },
+      // SEO Cannibalization 301 Redirect: Low-ranking Girls DP -> Best DP for Instagram for Girls
+      {
+        source: "/dp/instagram-dp-for-girls",
+        destination: "/dp/best-dp-for-instagram-for-girls",
+        permanent: true,
+      },
     ];
   },
 };

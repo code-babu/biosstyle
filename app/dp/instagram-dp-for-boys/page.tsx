@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function InstagramDPForGirlsPage() {
+export default function InstagramDPForBoysPage() {
   const jsonLd = generateDPGalleryJsonLd(pageData);
   const faqJsonLd = generateDPFaqJsonLd(pageData.faqs);
 

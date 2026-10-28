@@ -57,9 +57,10 @@ const STYLISH_USERNAMES: [string, string][] = [
 const DP_LINKS: [string, string][] = [
   ["Aesthetic DP", "/dp/aesthetic-dp-for-instagram"],
   ["Best DP for Girls", "/dp/best-dp-for-instagram-for-girls"],
+  ["Boys DP for Instagram", "/dp/instagram-dp-for-boys"],
   ["Couple DP", "/dp/couple-dp-for-instagram"],
   ["Cute DP", "/dp/instagram-cute-dp"],
-  ["DP for Girls", "/dp/instagram-dp-for-girls"],
+  ["Hijab DP", "/dp/instagram-hijab-dp"],
   ["Love DP", "/dp/love-dp-for-instagram"],
   ["Sad DP", "/dp/sad-dp-for-instagram"],
 ];

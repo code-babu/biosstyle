@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Cute DP for Instagram [Sweet Aesthetic in HD]",
+    title: "Instagram Cute DP (2026) – 100+ Sweet & Aesthetic Profile Pictures",
     description:
-      "Download 50+ cute DP for Instagram in 1080p HD. Pastel pink, sweet cartoon & aesthetic girl avatars with 1-click save.",
+      "Download 100+ cute DP for Instagram in 1080p HD. Sweet pastel pink, smiling portraits, floral blossoms & cute aesthetic avatars with free 1-click download.",
     keywords: [
       "instagram cute dp",
       "cute dp for instagram",
@@ -21,7 +21,7 @@ export const pageData: DPGalleryPageData = {
       "besties cute dp",
     ],
     canonical: "https://www.biosstyle.com/dp/instagram-cute-dp",
-    lastModified: "2026-09-23",
+    lastModified: "2026-10-28",
   },
   hero: {
     badge: "50+ Cute Sweet Avatars · Updated 2026",
@@ -100,32 +100,57 @@ export const pageData: DPGalleryPageData = {
     {
       question: "What is an Instagram cute DP?",
       answer:
-        "A cute DP for Instagram is a sweet, cheerful, or pastel-themed profile picture featuring warm smiles, floral backdrops, or cozy lifestyle aesthetics.",
+        "A cute DP for Instagram is a sweet, cheerful, or pastel-themed profile picture featuring warm smiles, floral backdrops, gentle candid moments, or cozy lifestyle aesthetics designed to make your account look friendly and inviting.",
     },
     {
       question: "How do I download cute DPs from BiosStyle?",
       answer:
-        "Tap the 'Download' button on any photo to instantly save the HD WebP image without watermarks.",
+        "Tap the 'Download' button on any photo to instantly save the original high-resolution 1080p WebP image to your camera roll or desktop with zero watermarks.",
+    },
+    {
+      question: "Can I preview how a cute DP looks inside the circular Instagram profile ring?",
+      answer:
+        "Yes! BiosStyle features a built-in interactive Instagram profile simulator. Click 'Preview in Profile Mockup' on any card to test the circular crop perimeter, margin alignment, and thumbnail clarity before uploading.",
+    },
+    {
+      question: "How do I prevent my cute DP from losing sharpness on Instagram?",
+      answer:
+        "Always download our native 1080×1080 pixel square files, and in your Instagram app mobile settings under Cellular Data Usage, make sure 'Upload at highest quality' is toggled on.",
+    },
+    {
+      question: "Are cute hidden face DPs available for privacy?",
+      answer:
+        "Yes, our collection features aesthetic hidden face options including soft sweater paws, coffee cup mugs, sun hats, and playful flower cover poses that preserve personal privacy.",
+    },
+    {
+      question: "Can I use these cute DPs for WhatsApp and TikTok profile pictures?",
+      answer:
+        "Yes! All our cute profile pictures are created in universal 1:1 square ratio, making them fully compatible with WhatsApp, TikTok, Discord, Pinterest, and Telegram avatars.",
+    },
+    {
+      question: "Are all cute DPs on BiosStyle completely free?",
+      answer:
+        "Yes, every cute display picture is 100% free for personal social media use with no signups, subscriptions, or hidden fees.",
     },
   ],
   relatedPages: [
     {
-      href: "/dp/instagram-dp-for-girls",
-      title: "Instagram DP for Girls",
-      emoji: "👑",
-      description: "Complete girls DP collection",
+      href: "/dp/best-dp-for-instagram-for-girls",
+      title: "Best DP for Girls",
+      emoji: "👸",
+      description: "150+ top curated girl profile pictures",
+    },
+    {
+      href: "/dp/instagram-dp-for-boys",
+      title: "Instagram DP for Boys",
+      emoji: "🕶️",
+      description: "Attitude & aesthetic boys DPs",
     },
     {
       href: "/dp/aesthetic-dp-for-instagram",
       title: "Aesthetic DP",
       emoji: "✨",
-      description: "Aesthetic profile pictures",
-    },
-    {
-      href: "/dp/best-dp-for-instagram-for-girls",
-      title: "Best DP for Girls",
-      emoji: "🌟",
-      description: "Top curated girl avatars",
+      description: "Moody & minimalist profile pictures",
     },
     {
       href: "/usernames/instagram-username-for-girls",

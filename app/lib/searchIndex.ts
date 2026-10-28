@@ -6,6 +6,7 @@ import {
   SAD_DP_FOR_INSTAGRAM,
   INSTAGRAM_CUTE_DP,
   LOVE_DP_FOR_INSTAGRAM,
+  INSTA_DP_FOR_BOYS,
 } from "@/dp/data";
 
 export interface SearchResultItem {
@@ -393,7 +394,7 @@ export const SEARCH_INDEX: SearchResultItem[] = [
         .filter((w) => w.length > 2),
     ],
     meaning: d.keyword,
-    href: "/dp/instagram-dp-for-girls",
+    href: "/dp/best-dp-for-instagram-for-girls",
     imageUrl: d.url,
   })),
   ...COUPLE_DP.map((d, i) => ({
@@ -463,6 +464,26 @@ export const SEARCH_INDEX: SearchResultItem[] = [
     category: "Sad DP",
     tags: ["sad", "dp", "rainy", "moody"],
     href: "/dp/sad-dp-for-instagram",
+    imageUrl: d.url,
+  })),
+  ...INSTA_DP_FOR_BOYS.slice(0, 10).map((d, i) => ({
+    id: `s-dp-boy-${i + 1}`,
+    type: "dp" as const,
+    text: d.label,
+    category: "Boys DP",
+    tags: [
+      "boys",
+      "dp",
+      "attitude",
+      "gym",
+      "cool",
+      ...d.keyword
+        .toLowerCase()
+        .split(" ")
+        .filter((w) => w.length > 2),
+    ],
+    meaning: d.keyword,
+    href: "/dp/instagram-dp-for-boys",
     imageUrl: d.url,
   })),
 ];

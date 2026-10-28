@@ -3,9 +3,9 @@ import type { DPGalleryPageData } from "@/types/dp";
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "50+ Love DP for Instagram [Romantic Hearts in HD]",
+    title: "Love DP for Instagram (2026) – 100+ Romantic, Rose & Heart HD",
     description:
-      "Download 50+ romantic love DPs for Instagram in 1080p HD. Rose romance, sunset silhouettes & fairy lights with 1-click download.",
+      "Download 100+ romantic love DP for Instagram in 1080p HD. Red roses, sunset silhouettes, fairy lights & neon heart avatars with free 1-click download.",
     keywords: [
       "love dp for instagram",
       "romantic love dp",
@@ -14,9 +14,11 @@ export const pageData: DPGalleryPageData = {
       "dp for love",
       "rose love dp",
       "romantic profile picture",
+      "cute love dp for instagram",
+      "aesthetic love dp",
     ],
     canonical: "https://www.biosstyle.com/dp/love-dp-for-instagram",
-    lastModified: "2026-09-05",
+    lastModified: "2026-10-28",
   },
   hero: {
     badge: "50+ Romantic Heart Avatars · Updated 2026",
@@ -82,12 +84,37 @@ export const pageData: DPGalleryPageData = {
     {
       question: "What is a love DP for Instagram?",
       answer:
-        "A love DP for Instagram is a romantic profile picture featuring hearts, roses, sunset silhouettes, or emotional artistic imagery.",
+        "A love DP for Instagram is a romantic profile picture featuring hearts, roses, sunset couple silhouettes, neon love lights, or emotional artistic imagery celebrating romantic affection.",
     },
     {
       question: "How do I download love DPs from BiosStyle?",
       answer:
-        "Tap the 'Download' button on any photo to instantly save the HD WebP image without watermarks.",
+        "Tap the 'Download' button on any photo to instantly save the uncompressed 1080×1080 WebP image to your phone or desktop with zero watermarks.",
+    },
+    {
+      question: "Can I preview how a love DP looks inside the circular Instagram ring?",
+      answer:
+        "Yes! BiosStyle features a built-in live Instagram Profile Simulator. Click 'Preview in Profile Mockup' on any photo to check circular crop margins and ring visibility in real time.",
+    },
+    {
+      question: "How can I upload a love DP without losing image clarity?",
+      answer:
+        "Always download our native 1080×1080 pixel square files, and in your Instagram mobile app settings under Cellular Data Usage, make sure 'Upload at highest quality' is enabled.",
+    },
+    {
+      question: "Can I use these romantic love DPs on WhatsApp, Discord, or Facebook?",
+      answer:
+        "Yes! Every love DP in our catalog is created in standard 1:1 square aspect ratio, making it fully compatible with WhatsApp, Facebook, TikTok, Discord, and Telegram avatars.",
+    },
+    {
+      question: "What are the most popular love DP themes in 2026?",
+      answer:
+        "The most popular themes include velvet red roses, sunset beach silhouettes, neon heart cityscapes, glowing fairy light candids, and vintage handwritten love letter aesthetics.",
+    },
+    {
+      question: "Are these love DPs free to use for personal social profiles?",
+      answer:
+        "Yes, every display picture in our love DP gallery is 100% free to download for personal use with zero signups or subscription fees.",
     },
   ],
   relatedPages: [
@@ -98,10 +125,16 @@ export const pageData: DPGalleryPageData = {
       description: "Matching couple profile pictures",
     },
     {
-      href: "/captions/instagram-captions-for-couples",
-      title: "Couple Captions",
-      emoji: "✨",
-      description: "Romantic love captions",
+      href: "/dp/instagram-dp-for-boys",
+      title: "Instagram DP for Boys",
+      emoji: "🕶️",
+      description: "Attitude & aesthetic boys DPs",
+    },
+    {
+      href: "/dp/best-dp-for-instagram-for-girls",
+      title: "Best DP for Girls",
+      emoji: "👸",
+      description: "150+ curated girls profile pictures",
     },
     {
       href: "/dp/aesthetic-dp-for-instagram",
@@ -110,10 +143,10 @@ export const pageData: DPGalleryPageData = {
       description: "Pastel & aesthetic profile pictures",
     },
     {
-      href: "/bios/instagram-bio-for-girls",
-      title: "Instagram Bio for Girls",
-      emoji: "👑",
-      description: "Matching bios",
+      href: "/captions/instagram-captions-for-couples",
+      title: "Couple Captions",
+      emoji: "✨",
+      description: "Romantic love captions",
     },
   ],
   seoIntro: {

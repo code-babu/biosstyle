@@ -14,9 +14,9 @@ const ALL_COUPLE_ITEMS = [
 
 export const pageData: DPGalleryPageData = {
   meta: {
-    title: "Couple DP for Instagram – Matching Pairs HD (2026)",
+    title: "Couple DP for Instagram (2026) – 100+ Matching Pairs & Romantic HD",
     description:
-      "Download 100+ matching couple DPs for Instagram in 1080p HD. Romantic halves, cute anime, & aesthetic split avatars. 1-click free download!",
+      "Download 100+ matching couple DP for Instagram in 1080p HD. Romantic pairs, sunset silhouettes, cute anime split & aesthetic partner avatars in 1 click.",
     keywords: [
       "couple dp for instagram",
       "couple same dp for instagram",
@@ -32,7 +32,7 @@ export const pageData: DPGalleryPageData = {
       "matching outfits aesthetic",
     ],
     canonical: "https://www.biosstyle.com/dp/couple-dp-for-instagram",
-    lastModified: "2026-09-23",
+    lastModified: "2026-10-28",
   },
   hero: {
     badge: "100+ HD Romantic Couple Avatars · Updated 2026",
@@ -143,6 +143,16 @@ export const pageData: DPGalleryPageData = {
         "Matching split DPs consist of two complementary images (e.g. boy on the left looking right, girl on the right looking left) that form a complete romantic picture when your profiles appear next to each other in DMs or comment sections.",
     },
     {
+      question: "Can we test how our couple DP looks in the Instagram circle before uploading?",
+      answer:
+        "Yes! BiosStyle features a live interactive Instagram Profile Simulator. Click 'Preview in Profile Mockup' on any couple photo to ensure both partners' silhouettes or faces sit perfectly inside the circular margin without cutting off.",
+    },
+    {
+      question: "How can we prevent our couple DP from getting blurry after upload?",
+      answer:
+        "Always upload native 1080×1080 pixel square images and enable 'Upload at highest quality' in Instagram Settings > Account > Cellular Data Usage on both phones.",
+    },
+    {
       question: "Are these couple DP for Instagram photos free to download in HD?",
       answer:
         "Yes! All couple dp for instagram pictures on BiosStyle are 100% free to download in high definition (1080p WebP format) with zero watermarks or subscription requirements.",
@@ -169,6 +179,18 @@ export const pageData: DPGalleryPageData = {
       title: "Love DP for Instagram",
       emoji: "💖",
       description: "Romantic love profile pictures",
+    },
+    {
+      href: "/dp/instagram-dp-for-boys",
+      title: "Instagram DP for Boys",
+      emoji: "🕶️",
+      description: "Attitude & aesthetic boys DPs",
+    },
+    {
+      href: "/dp/best-dp-for-instagram-for-girls",
+      title: "Best DP for Girls",
+      emoji: "👸",
+      description: "150+ curated girls profile pictures",
     },
     {
       href: "/dp/aesthetic-dp-for-instagram",

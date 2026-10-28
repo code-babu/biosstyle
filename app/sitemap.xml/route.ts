@@ -100,9 +100,9 @@ const ALL_ROUTES: SitemapRoute[] = [
   // ── DP Sub-Pages (8 routes) ──
   { path: "/dp/aesthetic-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/best-dp-for-instagram-for-girls", changefreq: "weekly", priority: 0.9 },
+  { path: "/dp/instagram-dp-for-boys", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/couple-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/instagram-cute-dp", changefreq: "weekly", priority: 0.9 },
-  { path: "/dp/instagram-dp-for-girls", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/instagram-hijab-dp", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/love-dp-for-instagram", changefreq: "weekly", priority: 0.9 },
   { path: "/dp/sad-dp-for-instagram", changefreq: "weekly", priority: 0.9 },

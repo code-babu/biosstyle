@@ -6,6 +6,7 @@ import {
   SAD_DP_FOR_INSTAGRAM,
   INSTAGRAM_CUTE_DP,
   LOVE_DP_FOR_INSTAGRAM,
+  INSTA_DP_FOR_BOYS,
 } from "@/dp/data";
 
 export interface PinterestFeedItem {
@@ -61,8 +62,8 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
   },
   {
     slug: "girls-dp",
-    name: "Instagram DP for Girls",
-    pageUrl: `${BASE_URL}/dp/instagram-dp-for-girls`,
+    name: "Best DP for Instagram for Girls",
+    pageUrl: `${BASE_URL}/dp/best-dp-for-instagram-for-girls`,
     defaultHashtags: [
       "#GirlsDP",
       "#InstagramDPForGirls",
@@ -178,6 +179,25 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     descriptionPrefix:
       "Deep, emotional, and moody profile pictures for Instagram and WhatsApp. Aesthetic rain, lone silhouette, and shadow DPs in HD.",
     items: SAD_DP_FOR_INSTAGRAM,
+  },
+  {
+    slug: "boys-dp",
+    name: "Instagram DP for Boys",
+    pageUrl: `${BASE_URL}/dp/instagram-dp-for-boys`,
+    defaultHashtags: [
+      "#BoysDP",
+      "#InstagramDPForBoys",
+      "#AttitudeDP",
+      "#GymDP",
+      "#StreetwearAesthetic",
+      "#SuperbikeDP",
+      "#DarkAesthetic",
+      "#CoolDP",
+      "#BiosStyle",
+    ],
+    descriptionPrefix:
+      "Level up your Instagram profile with HD boys DPs. King attitude, gym fitness, dark shadow silhouettes, and cool anime avatars in crisp HD.",
+    items: INSTA_DP_FOR_BOYS,
   },
 ];
 

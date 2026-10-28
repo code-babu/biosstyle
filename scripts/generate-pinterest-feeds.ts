@@ -10,6 +10,7 @@ const CATEGORIES = [
   "cute-dp",
   "love-dp",
   "sad-dp",
+  "boys-dp",
 ];
 
 const FEEDS_DIR = path.join(process.cwd(), "public", "feeds");
