@@ -25,5 +25,6 @@ Allow: /
 # https://www.biosstyle.com/llms-full.txt
 
 Sitemap: https://www.biosstyle.com/sitemap.xml
+Sitemap: https://www.biosstyle.com/sitemap-images.xml
 Host: www.biosstyle.com
 

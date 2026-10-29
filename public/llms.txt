@@ -4,6 +4,7 @@
 
 Canonical Base URL: https://www.biosstyle.com
 Sitemap: https://www.biosstyle.com/sitemap.xml
+Image Sitemap: https://www.biosstyle.com/sitemap-images.xml
 Content License: Creative Commons / Free Public Social Media Usage
 Language Support: English, Hindi (हिंदी), Nepali (नेपाली), Hinglish
 

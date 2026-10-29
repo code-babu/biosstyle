@@ -1,15 +1,4 @@
-import {
-  COUPLE_DP,
-  INSTA_DP_FOR_GIRLS,
-  INSTA_HIJAB_DP,
-  AESTHETIC_DP_FOR_INSTAGRAM,
-  SAD_DP_FOR_INSTAGRAM,
-  INSTAGRAM_CUTE_DP,
-  LOVE_DP_FOR_INSTAGRAM,
-} from "@/dp/data";
-
 const SITE_URL = "https://www.biosstyle.com";
-const DEFAULT_PAGE_IMAGE = "/og-image/biosstyle-og-image.webp";
 
 interface SitemapRoute {
   path: string;
@@ -49,11 +38,7 @@ const ALL_ROUTES: SitemapRoute[] = [
     changefreq: "weekly",
     priority: 0.85,
   },
-  {
-    path: "/captions/comments-for-instagram-in-hindi",
-    changefreq: "weekly",
-    priority: 0.85,
-  },
+  { path: "/captions/comments-for-instagram-in-hindi", changefreq: "weekly", priority: 0.85 },
   { path: "/captions/hashtag-caption-for-instagram", changefreq: "weekly", priority: 0.8 },
   { path: "/captions/instagram-captions-for-couples", changefreq: "weekly", priority: 0.85 },
   { path: "/captions/instagram-captions-for-girls", changefreq: "weekly", priority: 0.85 },
@@ -64,11 +49,7 @@ const ALL_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   { path: "/captions/nature-captions-for-instagram", changefreq: "weekly", priority: 0.8 },
-  {
-    path: "/captions/saree-captions-for-instagram",
-    changefreq: "weekly",
-    priority: 0.85,
-  },
+  { path: "/captions/saree-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
   { path: "/captions/self-love-captions-for-instagram", changefreq: "weekly", priority: 0.85 },
   {
     path: "/captions/self-love-captions-for-instagram-for-girl",
@@ -121,92 +102,11 @@ const ALL_ROUTES: SitemapRoute[] = [
     changefreq: "weekly",
     priority: 0.85,
   },
-  {
-    path: "/blog/instagram-bio-character-limit-guide",
-    changefreq: "weekly",
-    priority: 0.8,
-  },
-  {
-    path: "/blog/best-aesthetic-fonts-symbols-instagram",
-    changefreq: "weekly",
-    priority: 0.8,
-  },
-  {
-    path: "/blog/how-to-make-instagram-profile-aesthetic",
-    changefreq: "weekly",
-    priority: 0.8,
-  },
-  {
-    path: "/blog/instagram-bio-ideas-for-small-business",
-    changefreq: "weekly",
-    priority: 0.8,
-  },
+  { path: "/blog/instagram-bio-character-limit-guide", changefreq: "weekly", priority: 0.8 },
+  { path: "/blog/best-aesthetic-fonts-symbols-instagram", changefreq: "weekly", priority: 0.8 },
+  { path: "/blog/how-to-make-instagram-profile-aesthetic", changefreq: "weekly", priority: 0.8 },
+  { path: "/blog/instagram-bio-ideas-for-small-business", changefreq: "weekly", priority: 0.8 },
 ];
-
-const DP_PAGE_IMAGES: Record<string, { url: string; caption: string; title: string }[]> = {
-  "/dp": [
-    ...AESTHETIC_DP_FOR_INSTAGRAM.slice(0, 3).map((img) => ({
-      url: img.url,
-      caption: `${img.label} - Instagram DP hub aesthetic photo`,
-      title: `${img.label} - BiosStyle Instagram DP`,
-    })),
-    ...INSTA_DP_FOR_GIRLS.slice(0, 3).map((img) => ({
-      url: img.url,
-      caption: `${img.label} - Best Instagram DP for Girls`,
-      title: `${img.label} - Girls Instagram DP`,
-    })),
-    ...COUPLE_DP.slice(0, 2).map((img) => ({
-      url: img.url,
-      caption: `${img.label} - Couple DP for Instagram matching avatar`,
-      title: `${img.label} - Couple DP`,
-    })),
-    ...INSTA_HIJAB_DP.slice(0, 2).map((img) => ({
-      url: img.url,
-      caption: `${img.label} - Instagram Hijab DP aesthetic style`,
-      title: `${img.label} - Hijab DP`,
-    })),
-  ],
-  "/dp/aesthetic-dp-for-instagram": AESTHETIC_DP_FOR_INSTAGRAM.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Aesthetic DP for Instagram free HD download`,
-    title: `${img.label} - Aesthetic DP for Instagram`,
-  })),
-  "/dp/best-dp-for-instagram-for-girls": INSTA_DP_FOR_GIRLS.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Best DP for Instagram for Girls HD profile picture`,
-    title: `${img.label} - Best DP for Instagram for Girls`,
-  })),
-  "/dp/couple-dp-for-instagram": COUPLE_DP.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Couple DP for Instagram matching partner avatar`,
-    title: `${img.label} - Matching Couple DP for Instagram`,
-  })),
-  "/dp/instagram-cute-dp": INSTAGRAM_CUTE_DP.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Cute DP for Instagram sweet pastel avatar`,
-    title: `${img.label} - Instagram Cute DP`,
-  })),
-  "/dp/instagram-dp-for-girls": INSTA_DP_FOR_GIRLS.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Instagram DP for Girls cute & aesthetic photo`,
-    title: `${img.label} - Instagram DP for Girls`,
-  })),
-  "/dp/instagram-hijab-dp": INSTA_HIJAB_DP.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Instagram Hijab DP aesthetic modest profile picture`,
-    title: `${img.label} - Instagram Hijab DP`,
-  })),
-  "/dp/love-dp-for-instagram": LOVE_DP_FOR_INSTAGRAM.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Love DP for Instagram romantic heart avatar`,
-    title: `${img.label} - Love DP for Instagram`,
-  })),
-  "/dp/sad-dp-for-instagram": SAD_DP_FOR_INSTAGRAM.map((img) => ({
-    url: img.url,
-    caption: `${img.label} - Sad DP for Instagram moody heartbreak profile picture`,
-    title: `${img.label} - Sad DP for Instagram`,
-  })),
-};
 
 function escapeXml(unsafe: string): string {
   return unsafe
@@ -218,39 +118,18 @@ function escapeXml(unsafe: string): string {
 }
 
 export async function GET(): Promise<Response> {
-  const lastmod = new Date().toISOString().split("T")[0]; // YYYY-MM-DD standard format
+  const lastmod = new Date().toISOString().split("T")[0];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
+  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 
   for (const route of ALL_ROUTES) {
     const fullUrl = `${SITE_URL}${route.path}`;
-    const pageImages = DP_PAGE_IMAGES[route.path] || [
-      {
-        url: DEFAULT_PAGE_IMAGE,
-        caption: `BiosStyle Instagram Bio & Captions — ${route.path ? route.path.replace(/^\//, "").replace(/-/g, " ") : "Home"}`,
-        title: "BiosStyle — Instagram Bios, Captions, Usernames & DP",
-      },
-    ];
-
     xml += `  <url>\n`;
-    xml += `    <loc>${fullUrl}</loc>\n`;
+    xml += `    <loc>${escapeXml(fullUrl)}</loc>\n`;
     xml += `    <lastmod>${lastmod}</lastmod>\n`;
     xml += `    <changefreq>${route.changefreq}</changefreq>\n`;
     xml += `    <priority>${route.priority.toFixed(2)}</priority>\n`;
-
-    for (const pageImage of pageImages) {
-      const imgUrl = pageImage.url.startsWith("http")
-        ? pageImage.url
-        : `${SITE_URL}${pageImage.url.startsWith("/") ? "" : "/"}${pageImage.url}`;
-
-      xml += `    <image:image>\n`;
-      xml += `      <image:loc>${escapeXml(imgUrl)}</image:loc>\n`;
-      xml += `      <image:caption>${escapeXml(pageImage.caption)}</image:caption>\n`;
-      xml += `      <image:title>${escapeXml(pageImage.title)}</image:title>\n`;
-      xml += `    </image:image>\n`;
-    }
-
     xml += `  </url>\n`;
   }
 
