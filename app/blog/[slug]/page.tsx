@@ -57,11 +57,30 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       modifiedTime: post.updatedDate,
       authors: [post.author.name],
       siteName: "BiosStyle",
+      images: post.coverImage
+        ? [
+            {
+              url: post.coverImage.url.startsWith("http")
+                ? post.coverImage.url
+                : `https://www.biosstyle.com${post.coverImage.url}`,
+              alt: post.coverImage.alt,
+              width: post.coverImage.width || 1200,
+              height: post.coverImage.height || 675,
+            },
+          ]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
+      images: post.coverImage
+        ? [
+            post.coverImage.url.startsWith("http")
+              ? post.coverImage.url
+              : `https://www.biosstyle.com${post.coverImage.url}`,
+          ]
+        : undefined,
     },
   };
 }
@@ -89,6 +108,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         },
         headline: post.title,
         description: post.description,
+        image: post.coverImage
+          ? post.coverImage.url.startsWith("http")
+            ? post.coverImage.url
+            : `https://www.biosstyle.com${post.coverImage.url}`
+          : "https://www.biosstyle.com/og-image/biosstyle-og-image.webp",
         url: `https://www.biosstyle.com/blog/${post.slug}`,
         datePublished: post.publishedDate,
         dateModified: post.updatedDate,
@@ -195,6 +219,25 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
         </header>
 
+        {/* Cover Hero Image */}
+        {post.coverImage && (
+          <figure className="mb-12 rounded-3xl overflow-hidden border border-white/10 bg-white/[0.02] shadow-2xl">
+            <img
+              src={post.coverImage.url}
+              alt={post.coverImage.alt}
+              width={post.coverImage.width || 1200}
+              height={post.coverImage.height || 675}
+              className="w-full h-auto object-cover rounded-3xl aspect-[16/9]"
+              loading="eager"
+            />
+            {post.coverImage.caption && (
+              <figcaption className="p-3 text-center text-xs text-zinc-400 border-t border-white/5 bg-black/20">
+                {post.coverImage.caption}
+              </figcaption>
+            )}
+          </figure>
+        )}
+
         {/* Table of Contents */}
         {post.tableOfContents.length > 0 && (
           <aside className="mb-12 p-6 rounded-3xl border border-white/10 bg-white/[0.02] backdrop-blur-md">
@@ -232,6 +275,26 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 <p className="text-base sm:text-lg text-zinc-300 font-medium leading-relaxed mb-4">
                   {sec.intro}
                 </p>
+              )}
+
+              {/* Section Image */}
+              {sec.image && (
+                <figure className="my-8 rounded-2xl overflow-hidden border border-white/10 bg-white/[0.02] shadow-lg">
+                  <img
+                    src={sec.image.url}
+                    alt={sec.image.alt}
+                    width={sec.image.width || 1200}
+                    height={sec.image.height || 675}
+                    className="w-full h-auto object-cover rounded-2xl aspect-[16/9]"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  {sec.image.caption && (
+                    <figcaption className="p-3 text-center text-xs text-zinc-400 border-t border-white/5 bg-black/20">
+                      {sec.image.caption}
+                    </figcaption>
+                  )}
+                </figure>
               )}
 
               {sec.paragraphs && sec.paragraphs.length > 0 && (

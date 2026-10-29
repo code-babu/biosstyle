@@ -95,8 +95,28 @@ const ALL_ROUTES: SitemapRoute[] = [
   { path: "/terms-and-conditions", changefreq: "monthly", priority: 0.3 },
   { path: "/disclaimer", changefreq: "monthly", priority: 0.3 },
 
-  // ── Editorial Blog Routes (6 routes) ──
+  // ── Editorial Blog Routes (8 routes) ──
   { path: "/blog", changefreq: "daily", priority: 0.8 },
+  {
+    path: "/blog/why-are-instagram-messages-purple-dm-theme-guide",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/instagram-pro-apk-download-features-safety-review",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/attitude-bio-for-instagram-swag-ideas-quotes",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/gujarati-marathi-punjabi-instagram-bio-collection",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
   {
     path: "/blog/how-to-write-the-perfect-instagram-bio-2026",
     changefreq: "weekly",

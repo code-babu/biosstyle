@@ -49,6 +49,38 @@ const DP_IMAGE_PAGES: { path: string; images: { url: string }[] }[] = [
     path: "/dp/sad-dp-for-instagram",
     images: SAD_DP_FOR_INSTAGRAM,
   },
+  {
+    path: "/blog/why-are-instagram-messages-purple-dm-theme-guide",
+    images: [
+      { url: "/images/blog/purple-instagram-dm-chat-theme-preview.webp" },
+      { url: "/images/blog/how-to-change-instagram-dm-theme-steps.webp" },
+      { url: "/images/blog/instagram-purple-messages-reset-fix.webp" },
+    ],
+  },
+  {
+    path: "/blog/instagram-pro-apk-download-features-safety-review",
+    images: [
+      { url: "/images/blog/instagram-pro-apk-download-safety-review-preview.webp" },
+      { url: "/images/blog/instagram-pro-vs-official-app-comparison.webp" },
+      { url: "/images/blog/safe-instagram-downloader-tools-guide.webp" },
+    ],
+  },
+  {
+    path: "/blog/attitude-bio-for-instagram-swag-ideas-quotes",
+    images: [
+      { url: "/images/blog/attitude-instagram-bio-swag-ideas-hero.webp" },
+      { url: "/images/blog/boys-attitude-bio-instagram-hindi-swag.webp" },
+      { url: "/images/blog/girls-attitude-bio-instagram-baisa-queen.webp" },
+    ],
+  },
+  {
+    path: "/blog/gujarati-marathi-punjabi-instagram-bio-collection",
+    images: [
+      { url: "/images/blog/gujarati-marathi-punjabi-instagram-bio-hero.webp" },
+      { url: "/images/blog/gujarati-marathi-instagram-bio-status-showcase.webp" },
+      { url: "/images/blog/punjabi-haryanvi-instagram-bio-swag-showcase.webp" },
+    ],
+  },
 ];
 
 function escapeXml(unsafe: string): string {
