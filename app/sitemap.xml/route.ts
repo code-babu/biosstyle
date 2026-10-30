@@ -103,6 +103,11 @@ const ALL_ROUTES: SitemapRoute[] = [
     priority: 0.9,
   },
   {
+    path: "/blog/how-to-download-audio-songs-from-instagram-reels",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
     path: "/blog/instagram-pro-apk-download-features-safety-review",
     changefreq: "weekly",
     priority: 0.9,
@@ -114,6 +119,21 @@ const ALL_ROUTES: SitemapRoute[] = [
   },
   {
     path: "/blog/gujarati-marathi-punjabi-instagram-bio-collection",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/mahadev-shiv-bhakt-krishna-bio-for-instagram",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/instagram-story-hacks-hide-music-stickers-black-screen-aesthetic",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/blog/instagram-vip-bio-stylish-font-symbols-copypasta",
     changefreq: "weekly",
     priority: 0.9,
   },

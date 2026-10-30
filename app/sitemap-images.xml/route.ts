@@ -58,6 +58,13 @@ const DP_IMAGE_PAGES: { path: string; images: { url: string }[] }[] = [
     ],
   },
   {
+    path: "/blog/how-to-download-audio-songs-from-instagram-reels",
+    images: [
+      { url: "/images/blog/how-to-download-audio-songs-from-instagram-reels-hero.webp" },
+      { url: "/images/blog/instagram-audio-mp3-extractor-interface.webp" },
+    ],
+  },
+  {
     path: "/blog/instagram-pro-apk-download-features-safety-review",
     images: [
       { url: "/images/blog/instagram-pro-apk-download-safety-review-preview.webp" },
@@ -79,6 +86,27 @@ const DP_IMAGE_PAGES: { path: string; images: { url: string }[] }[] = [
       { url: "/images/blog/gujarati-marathi-punjabi-instagram-bio-hero.webp" },
       { url: "/images/blog/gujarati-marathi-instagram-bio-status-showcase.webp" },
       { url: "/images/blog/punjabi-haryanvi-instagram-bio-swag-showcase.webp" },
+    ],
+  },
+  {
+    path: "/blog/mahadev-shiv-bhakt-krishna-bio-for-instagram",
+    images: [
+      { url: "/images/blog/mahadev-shiv-bhakt-krishna-bio-hero.webp" },
+      { url: "/images/blog/mahadev-krishna-instagram-bio-showcase.webp" },
+    ],
+  },
+  {
+    path: "/blog/instagram-story-hacks-hide-music-stickers-black-screen-aesthetic",
+    images: [
+      { url: "/images/blog/instagram-story-hacks-hide-music-sticker-hero.webp" },
+      { url: "/images/blog/instagram-story-black-screen-aesthetic-showcase.webp" },
+    ],
+  },
+  {
+    path: "/blog/instagram-vip-bio-stylish-font-symbols-copypasta",
+    images: [
+      { url: "/images/blog/instagram-vip-bio-stylish-font-hero.webp" },
+      { url: "/images/blog/instagram-vip-bio-copypasta-showcase.webp" },
     ],
   },
 ];
