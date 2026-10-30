@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "sonner";
+import { FaWhatsapp } from "react-icons/fa6";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -184,6 +185,15 @@ export default function RootLayout({
           {children}
           <Footer />
           <Toaster position="bottom-right" richColors />
+          <a
+            href="https://whatsapp.com/channel/0029VbEecG11CYoRfIaC0R0h"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Join our WhatsApp Channel"
+            className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-110 active:scale-95"
+          >
+            <FaWhatsapp className="h-8 w-8" />
+          </a>
         </ThemeProvider>
       </body>
     </html>
