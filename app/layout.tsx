@@ -157,27 +157,6 @@ export default function RootLayout({
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           })(window, document, "clarity", "script", "yll7uzpau5");`}
         </Script>
-
-        {/* ── OneSignal Web Push ──────────────────────────────── */}
-        <Script id="onesignal-init" strategy="lazyOnload">
-          {`if (typeof window !== "undefined" && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
-            var s = document.createElement("script");
-            s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
-            s.defer = true;
-            document.head.appendChild(s);
-
-            window.OneSignalDeferred = window.OneSignalDeferred || [];
-            OneSignalDeferred.push(async function(OneSignal) {
-              await OneSignal.init({
-                appId: "4046ab9e-73ee-4aac-a8c0-ff7544db0066",
-                safari_web_id: "web.onesignal.auto.02fb3e7d-913a-4c9d-837c-ed1a77b6978e",
-                notifyButton: {
-                  enable: false,
-                },
-              });
-            });
-          }`}
-        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
         <ThemeProvider>
